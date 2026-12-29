@@ -1,0 +1,31 @@
+{
+  "ALL_CPU_UNIT_TESTS_PASS": true,
+  "ccd_geometry_guards": {
+    "intra_CA_C_3A_break_caught": true,
+    "missing_required_atom_fails_closed": true,
+    "n_rings_incl_PRO": 7,
+    "n_total_ccd_bonds_APF_AC": 72,
+    "phe_6ring_pierced_by_CA_C": 1,
+    "phe_6ring_pierced_by_CA_CB": 1,
+    "phe_6ring_pierced_by_N_CA": 1,
+    "pro_5ring_pierced_by_N_CA": 1
+  },
+  "schema": "phase5_card5_gate3_v2_cpu_unit_test",
+  "selector_statuses": {
+    "five_of_five_all_bad": "NO_SOLUTION_ALL_5_INFEASIBLE",
+    "four_of_five_all_bad": "EVAL_INCOMPLETE_MISSING_SLOTS",
+    "four_of_five_conf_trunc": "EVAL_INCOMPLETE_MISSING_SLOTS",
+    "incomplete_geom": "EVAL_INCOMPLETE_MISSING_SLOTS",
+    "nan_score_on_only_feasible": "INCOMPLETE_FEASIBLE_MISSING_FINITE_SCORE",
+    "tie_break_ok_idx": [
+      "OK",
+      1,
+      0
+    ]
+  },
+  "strict_lt15_boundary_1499_1500_1501": [
+    1,
+    0,
+    0
+  ]
+}

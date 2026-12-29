@@ -1,0 +1,187 @@
+{
+  "H800_PARITY_PILOT_V3_PASS": true,
+  "base_ckpt_sha256": "8f931f9774a396b67033d0e58628e1834f4a1448165e04254b40a780b0c0d599",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "gpu_name": "NVIDIA H800",
+  "m0_derived_trunk_feature_keys": [
+    "d_lm",
+    "pad_info",
+    "relp",
+    "v_lm"
+  ],
+  "m0_m1_post_subsample_prot_deletion_value_identical": true,
+  "m0_m1_post_subsample_prot_has_deletion_identical": true,
+  "m0_m1_post_subsample_prot_msa_identical": true,
+  "m1_derived_trunk_feature_keys": [
+    "d_lm",
+    "pad_info",
+    "relp",
+    "v_lm"
+  ],
+  "model_entry_audit": {
+    "dropped_keys": [
+      "bond_mask",
+      "constraint_feature",
+      "deletion_matrix",
+      "entity_mol_id",
+      "modified_res_mask",
+      "mol_atom_index",
+      "msa_mask",
+      "prot_pair_num_alignments",
+      "prot_paired_num_alignments",
+      "prot_unpair_num_alignments",
+      "prot_unpaired_num_alignments",
+      "resolution",
+      "rna_pair_num_alignments",
+      "rna_unpair_num_alignments",
+      "rna_unpaired_num_alignments"
+    ],
+    "live_c1_reverse_map_matched_3240254b": true,
+    "matched_3240254b_all_33_keys_m0_and_m1": true,
+    "model_entry_33key_summary_sha256": "702c1acb097a26ecb65b4191c137fe379aaa372138620ad43b5f09e9317baf90",
+    "n_live_c1_atoms": 71,
+    "n_passed_keys": 33
+  },
+  "msa_observed_cutoffs_m0": [
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384
+  ],
+  "msa_observed_cutoffs_m1": [
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384
+  ],
+  "mu01_coords_sha256": "f488a3df6c804d402b1fe19881974c2eb1638df5c4ba5b676fdd4aa72ab5e3cc",
+  "mu01_guidance_cum_and_precap_stats": {
+    "cum_disp_aggregation_spec": "FP64 sum over active guidance steps of realized per-step Euclidean norm ||x0_guided - x0_raw||_2 per (sample, atom); summarized per sample as max-over-atoms, mean-over-constrained-atoms, and sum-over-atoms, plus cohort-level max/mean/sum across the 5 samples.",
+    "n_active_steps_observed": 70,
+    "near_cap_realized_atom_events_num_den": [
+      0,
+      16800
+    ],
+    "near_cap_realized_sample_steps_num_den": [
+      0,
+      350
+    ],
+    "overall_max_atom_cum_disp_A": 17.97459,
+    "overall_mean_constrained_atom_cum_disp_A": 4.405577,
+    "overall_total_atom_cum_disp_A": 1057.338411,
+    "per_sample_max_atom_cum_disp_A": [
+      17.97459,
+      16.473986,
+      17.609423,
+      16.855917,
+      17.3701
+    ],
+    "per_sample_mean_constrained_atom_cum_disp_A": [
+      4.292748,
+      4.520571,
+      4.833275,
+      4.106917,
+      4.274372
+    ],
+    "per_sample_total_atom_cum_disp_A": [
+      206.051928,
+      216.987398,
+      231.99722,
+      197.132011,
+      205.169855
+    ],
+    "pre_cap_clipped_atom_events_num_den": [
+      0,
+      16800
+    ],
+    "pre_cap_clipped_sample_steps_num_den": [
+      0,
+      350
+    ],
+    "pre_cap_max_proposed_disp_A": 0.27468
+  },
+  "mu01_wrapper_validation": {
+    "active_steps": 70,
+    "changed_steps": 70,
+    "peak_step_disp_A": 0.27468,
+    "per_sample_strict_drop_and_zero_plateau": [
+      350,
+      0
+    ]
+  },
+  "off_vs_mu01_max_atom_euclid_diff_A": 2.163013,
+  "off_vs_mu01_max_coord_component_diff_A": 2.071401,
+  "off_vs_mu0_200step_exact_parity": 200,
+  "off_vs_mu0_coords_sha256": "c5b7b0d9740d1b021368934416f3f0425fa18f542bfafa8b7b47495eafe6abcc",
+  "opaque_target_id": "T09",
+  "pilot_blind_top1_raw_off": {
+    "binary_endpoint_pre_eval_state": "ZERO_NO_SOLUTION",
+    "errata_v12_pre_eval_status": "NO_SOLUTION_ALL_5_INFEASIBLE",
+    "expected_n_samples": 5,
+    "feasible_top1_idx": null,
+    "n_conf_present": 5,
+    "n_feasible_of_5": 0,
+    "n_finite_raw_scores": 5,
+    "n_geom_eval_complete": 5,
+    "n_geom_present": 5,
+    "ranking_scores": [
+      0.390966,
+      0.424008,
+      0.385536,
+      0.392106,
+      0.400647
+    ],
+    "raw_unconstrained_top1_idx": 1
+  },
+  "pilot_blind_top1_seq2d_mu01": {
+    "binary_endpoint_pre_eval_state": "ZERO_NO_SOLUTION",
+    "errata_v12_pre_eval_status": "NO_SOLUTION_ALL_5_INFEASIBLE",
+    "expected_n_samples": 5,
+    "feasible_top1_idx": null,
+    "n_conf_present": 5,
+    "n_feasible_of_5": 0,
+    "n_finite_raw_scores": 5,
+    "n_geom_eval_complete": 5,
+    "n_geom_present": 5,
+    "ranking_scores": [
+      0.390964,
+      0.424015,
+      0.385543,
+      0.392092,
+      0.400655
+    ],
+    "raw_unconstrained_top1_idx": 1
+  },
+  "schema": "phase5_card5_gate3_h800_parity_pilot_v3",
+  "step_rng_trace_sha256_all_equal": "75b728976e9117def9ff228ae9828bd1511a6962e7261ad2fe640d2bb1459456",
+  "topology_summary": {
+    "expected_cross_cn_bonds": 292,
+    "expected_cross_op_bonds": 70,
+    "expected_intra_ccd_bonds": 3798,
+    "n_atoms": 3938,
+    "n_chiral_prot": 284,
+    "n_chiral_rna": 71,
+    "n_cross_cn_bonds": 292,
+    "n_cross_op_bonds": 70,
+    "n_cross_other_bonds": 0,
+    "n_intra_ccd_bonds": 3798,
+    "n_rings_checked": 224,
+    "n_total_ccd_bonds": 4160,
+    "topology_complete": true,
+    "topology_errors": [],
+    "topology_sha256": "4ed31ddce8c2bb55fbd89ef83e5c88be4346882368b182bdfd2cc89fb621ae32"
+  },
+  "total_wall_s": 248.915
+}

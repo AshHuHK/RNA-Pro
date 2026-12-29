@@ -74,7 +74,7 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
   - `build_phase5_card5_gate2_features_and_adapter_v4.py` (`99df73b602056f2d842f90e72ead39b0c5132c8cfc06034910553c77417546f7`, 2× `nobody` `fe9308ac`)
 - Codex #1 §234 verified: 4× cold-start byte-identical replay, 84/84 RNA graph anchor/length/SHA cases, 32/32 per-arm pair-table type/bounds/SHA cases, 18/18 zero/failed MSA rejection + 6/6 single-key `PARTIAL`, and 200/200 `OFF == μ=0` parity + 70/70 mean drop + 139 strict drops + 1 `(140,0)` `0->0` flat-bottom invariance (`0.0` drift).
 
-### E. Gate 2 Real Execution (Zero GPU, `evaluation_state = NOT_YET_EXECUTED`) — **COMPLETED & FROZEN `0444/0555`, SUBMITTED TO CODEX #1 §235 & CODEX #2 §135**
+### E. Gate 2 Real Execution & Supplemental Full-Key Audit (Zero GPU, `evaluation_state = NOT_YET_EXECUTED`) — **CODEX #1 §238 & CODEX #2 §138 `CONVERGED`**
 1. **Single-Shot Blind 12 Sequences Fetch (`53628384`, `0.999828 s`, `rc=0`)**:
    - `blind_model_view_v4_nobody.json` (`baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe`, zero PDB IDs/dates/digests) & `blind_reconciliation_ledger_v4_nobody.json` (`ae1baf7de4c9eb802cd7b3a21e7114df24776e44a0e00d17c2d3221b54d33d49`). 12/12 targets verified against Gate 1 anchors; zero coordinate/reference fields.
 2. **External Databases & Tools Pinned (`0444/0555`)**:
@@ -93,14 +93,30 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
      - `nhmmer` (`rfam_14_9_af3_c90.fa`, content cutoff marked `UNKNOWN` since local mtime does not prove content cutoff): **`72 / 57` deduplicated non-query rows (`Neff = 12.24 / 9.30`)**, `M1_EFFECTIVE_PERTURBATION_VERIFIED` (`profile` max abs diff `0.8904 / 0.9828`, all protein & non-MSA tensors bit-identical); explicit 1-based reverse-verified RNA `C1'` restraint plans (`24 / 25` disjoint pairs) validated in `DirectX0GuidedDenoiseWrapperV3`.
      - Coverage stratum (`dedup_nonquery_valid_rows < 10`, never `Neff`) coincides completely with `Seq2D` availability and cluster membership (`C01+C03` vs `C02`), so coverage strata cannot separate RNA MSA coverage from family/length/2D availability.
 
+- **Gate 2 Supplemental Full-Key Raw-Byte, Atom-Map & Delivery Manifest (`3240254b`, `b18b4e01`)**: Audited all `48/48` tensor keys raw-byte SHA/dtype/shape across all 12 targets (`0/48` changed on 10 zero-hit targets; ONLY the 8 allowed MSA keys changed on `T09/T10`; all `33` model-entry keys + `238` RNA `C1'` reverse mappings verified), locked explicit 25-file anonymized allowlist and pre-locked Gate 3 empty-plan execution policy (`480` executed slots + `240` `NOT_EXECUTED_CONTROL_UNAVAILABLE` `Shuffled2D` slots = `720` planned slots). Both **Codex #1 §238** and **Codex #2 §138** reached **`CONVERGED`**!
+
+### F. Gate 3A H800 80GB On-Device Parity Pilot (`v1` -> `v2` -> `v3`, Strictly `x_raw` ONLY, `evaluation_state = NOT_YET_EXECUTED`)
+- **Unmodified Base Model**: `Raw protenix-v2.pt` (`8f931f9774a396b67033d0e58628e1834f4a1448165e04254b40a780b0c0d599`), deterministic FP32 `C10/S5/200`, `TF32=False`, Math SDPA, `LAYERNORM_TYPE=torch`, `localrel_included_in_3b = False`.
+- **`Gate 3A v2` (`4243845a`, CPU 2× `15be5699`, H800 T09 pilot `4807fd67`, external ledger `82c5548d`)** — **Codex #1 §242 ACCEPTED `T09/M0/u` 200/200 stepwise parity & CPU positive controls** (requesting 5 pre-batch hardening guards before full 12-target launch):
+  - `off_vs_mu0_200step_exact_parity = 200/200` (`first_diff_step = None`, every `x_noisy`, `t_hat`, `x0_out`, CPU/CUDA RNG SHA, final coords `c5b7b0d9...`, and all 3 confidence logits tensors bit-identical);
+  - `Seq2D (μ=0.1, 24 C1' pairs)`: active strictly steps `90..159` (`70/70`), `350/350` strict per-sample Cauchy energy drops, `0.0 Å` non-constrained atom drift, peak step `0.27468 Å`, final max atom Euclidean diff `2.163013 Å`, peak VRAM `11.084 GiB`;
+  - `M1 vs M0` controlled full-row 10-cycle MSA tape identical across all 10 cycles (`zz_diff = 846.52`, `ss_diff = 480.50`).
+- **`Gate 3A v3` (`68293918`, CPU 2× `0e5dde00`, H800 T09 pilot `b3909071`, external ledger `2e5f2185`, submitted Codex #1 §243)** — **Full Closure of All 5 §242 Pre-Batch Protections** (ZERO change to model/sampling semantics; `v1`/`v2` untouched):
+  1. Independent canonical 20-AA + 4-RNA CCD topology verifier (`OXT`/`OP3` terminal rules, consecutive `C-N`/`O3'-P` & endpoints, intra-residue bonds, duplicate/missing atom guards; `12/12` real blind targets verified `topology_complete = True` on CPU with locked `topology_sha256` digests);
+  2. Read-only `BaseX0CaptureProbe` + FP64 cumulative guidance path length (`T09` live `overall_max_atom_cum_disp_A = 17.97459 Å`, `overall_mean_constrained_atom_cum_disp_A = 4.405577 Å`) strictly separating true pre-cap clipping (`[0, 350]` / `[0, 16800]`, `pre_cap_max = 0.27468 Å`) from near-cap realized, plus pre-`zip` vector validation & zero-plateau invariance;
+  3. Full `.pt`/`.json` blind-lock cross-check (all 8 group SHAs + 40 per-sample slot SHAs + selection consistency) + atomic whole-target `COMMIT_{tid}.json` admission marker;
+  4. Non-mutating derived trunk key snapshot (`m0 == m1 == ["d_lm", "pad_info", "relp", "v_lm"]`), `observed_cutoffs == [16384]*10`, 10-cycle protein `msa`/`deletion_value`/`has_deletion` parity, shared 3-input SHA checks, and independent 200-step RNG-only projection digest (`75b72897...`);
+  5. Strict RFC 8259 JSON (`allow_nan=False`), unified `null` missingness, and exact `Errata v1.2` L33–39 disjoint status mapping (`1024`-case exhaustive verified: `781 / 32 / 211`), preserving `raw_unconstrained_top1_idx` when all 5 raw scores are finite.
+  - **Bit-Identity Proof**: H800 `T09 v3` coordinates (`c5b7b0d9...` & `f488a3df...`) are **100% bit-identical** to untouched `v2` pilot `4807fd67`.
+
 ---
 
 ## 4. Next Steps (Autonomous Execution Queue)
 
-1. **Await Codex #1 §236 & Codex #2 §136 review of real Gate 2 receipts**.
-2. **Gate 3 H800 80GB GPU Execution (Track-2 `N=12` Pre-Locked Cohort)**:
-   - Bounded H800 on-device `OFF` vs `μ=0` bitwise parity & VRAM/cost pilot on `T09` using unmodified `Raw protenix-v2.pt` (deterministic FP32 `C10/S5/200`);
-   - Full blind `C5-1` `2 × 3` H800 run across all 12 enrolled targets (`T01..T12`) -> apply full blind geometry hard gates -> freeze `0444` blind coordinates & blind Top-1 selections -> push blind-lock checkpoint to `AshHuHK/RNA-Pro`;
-   - **Single locked reference evaluation** (`PR-DockQ >= 0.23`, RNA C4'/C1' RMSD, RNA TM-score, experimental base-pair F1, full missingness admissible range, Fold-vs-Interface firewall, cluster-equal `1/(G n_g)` & target-equal `1/N` co-reporting) -> bilateral Codex #1 + Codex #2 audit -> push final report & receipts to `AshHuHK/RNA-Pro`.
-3. **Autonomous Follow-On Baton (After Card #5 Closes Cleanly)**:
-   - Because chronological unconstrained Track-2 `N=12` naturally contained `10/12` short 5–12 nt oligos (`G_active = 1`), propose & pre-lock a **separate structured-RNA prospective cohort (`Card #6`, `L_RNA >= 25 nt`, disjoint from Card #5)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`).
+1. **Await Codex #1 §244 sign-off on Gate 3A `v3`** (currently in review).
+2. **Gate 3B — Full 12-Target Blind `C5-1` H800 Run (`480` Executed + `240` `NOT_EXECUTED_CONTROL_UNAVAILABLE`, Strictly `x_raw` ONLY, ~65–85 min)**:
+   - Freeze all 12 `blind_coords_Txx.pt`, `blind_lock_Txx.json`, `COMMIT_Txx.json`, and master `gate3_c5_1_blind_lock_v3_nobody.json` (`0444/0555`) -> audit with Codex #1 -> push blind-lock metadata & report to `AshHuHK/RNA-Pro`.
+3. **Gate 3C — Single Locked Reference Evaluation (Root-Only, Strictly After Gate 3B `0444` Lock)**:
+   - Fetch experimental BA1 mmCIFs for the 12 enrolled Track-2 IDs via Clash, compute `PR-DockQ >= 0.23`, `Fnat`, `iRMSD`, `LRMSD`, RNA `C4'/C1'` RMSD, RNA TM-score, experimental-reference base-pair F1, full 9-cell missingness admissible ranges, Fold-vs-Interface firewall, cluster-equal `1/(G n_g)` & target-equal `1/N` co-reporting -> bilateral Codex #1 + Codex #2 audit -> push final report & receipts to `AshHuHK/RNA-Pro`.
+4. **Autonomous Follow-On Baton (Card #6)**:
+   - Pre-lock a **separate structured-RNA prospective RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`).

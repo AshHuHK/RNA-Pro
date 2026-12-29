@@ -1,0 +1,31 @@
+{
+  "cpu_unit_test": {
+    "byte_identical": true,
+    "bytes": 894,
+    "mode": "0444",
+    "owner": "65534:65534",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3_v2_cpu_unit_test_out/gate3_v2_cpu_unit_test_nobody.json",
+    "run1_elapsed_s": 12.354696,
+    "run2_elapsed_s": 12.142383,
+    "sha256": "15be56995c373682bda858473e2e36a614d2e38a29e9ab8c4f586af7866024b6"
+  },
+  "h800_parity_pilot_v2": {
+    "bytes": 9222,
+    "elapsed_s": 252.843383,
+    "finished_utc": "2026-12-29T22:51:43Z",
+    "mode": "0444",
+    "owner": "65534:65534",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3_h800_parity_pilot_v2_out/gate3_h800_parity_pilot_T09_v2_nobody.json",
+    "returncode": 0,
+    "sha256": "4807fd67448d3ddc4996697d2df815d0ca37aa379a775c092a7c5c7b28bd7011",
+    "started_utc": "2026-12-29T22:47:30Z"
+  },
+  "schema": "phase5_card5_gate3_h800_parity_pilot_v2_external_ledger",
+  "script": {
+    "bytes": 77135,
+    "mode": "0444",
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/run_phase5_card5_gate3_h800_blind_v2.py",
+    "sha256": "4243845a4f505351949e05f6d83742dd0656b3541dbb4903d16ffab0b32720f7"
+  }
+}

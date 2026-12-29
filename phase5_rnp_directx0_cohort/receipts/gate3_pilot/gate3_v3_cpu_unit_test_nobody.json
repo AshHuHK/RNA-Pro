@@ -1,0 +1,185 @@
+{
+  "ALL_CPU_UNIT_TESTS_V3_PASS": true,
+  "blind_lock_crosscheck_guards_v3": {
+    "missing_commit_marker_rejected": true,
+    "positive_commit_admitted": true,
+    "sample_slot_order_swap_rejected": true,
+    "selection_tamper_rejected": true,
+    "uv_swap_in_pt_rejected": true
+  },
+  "derived_key_snapshot_non_mutating": true,
+  "guidance_cum_and_precap_guards_v3": {
+    "empty_plan_zero_activity_verified": true,
+    "malformed_wrapper_vectors_caught": 3,
+    "near_cap_realized_atom_events_num_den": [
+      30,
+      40
+    ],
+    "near_cap_realized_sample_steps_num_den": [
+      15,
+      20
+    ],
+    "overall_max_atom_cum_disp_A": 1.49999,
+    "per_sample_strict_drop_and_zero_plateau": [
+      15,
+      5
+    ],
+    "pre_cap_clipped_atom_events_num_den": [
+      10,
+      40
+    ],
+    "pre_cap_clipped_sample_steps_num_den": [
+      5,
+      20
+    ],
+    "pre_cap_max_proposed_disp_A": 0.6
+  },
+  "schema": "phase5_card5_gate3_v3_cpu_unit_test",
+  "selector_errata_v12": {
+    "exhaustive_1024_counts": {
+      "NO_SOLUTION_ALL_5_INFEASIBLE": 32,
+      "SELECTED_PENDING_REF_EVAL": 781,
+      "UNRANKABLE_NO_FINITE_RANKING_SCORE": 211
+    },
+    "geom_partial_with_5_raw_scores": [
+      "PARTIAL_CANDIDATES_MISSING",
+      1
+    ],
+    "geom_zero_with_5_raw_scores": [
+      "UNEXECUTED_OR_EVAL_FAILED",
+      1
+    ],
+    "partial_with_null_status": "PARTIAL_CANDIDATES_MISSING",
+    "unexecuted_status": "UNEXECUTED_OR_EVAL_FAILED"
+  },
+  "strict_lt15_boundary_1499_1500_1501": [
+    1,
+    0,
+    0
+  ],
+  "topology_guards_v3": {
+    "dup_atom_name_fails_closed": true,
+    "gly_gly_4p2A_intact_breaks_cn_and_infeasible": [
+      true,
+      1,
+      false
+    ],
+    "gly_gly_deleted_cn_fails_closed": [
+      false,
+      false,
+      false
+    ],
+    "physically_missing_cb_fails_closed": [
+      false,
+      false,
+      false
+    ],
+    "prot_deleted_intra_cac_fails_closed": true,
+    "real12_blind_targets_all_topology_complete": true,
+    "real12_topology_digests": {
+      "T01": {
+        "n_atoms": 3237,
+        "n_cross_cn": 378,
+        "n_cross_op": 8,
+        "n_rings": 75,
+        "n_total_ccd_bonds": 3310,
+        "topology_sha256": "5f275583db06a2290dcc2ef1ebdb5e6f7fdaca34ad2ab6ba5c3f6d6b99795f6c"
+      },
+      "T02": {
+        "n_atoms": 3504,
+        "n_cross_cn": 410,
+        "n_cross_op": 9,
+        "n_rings": 81,
+        "n_total_ccd_bonds": 3583,
+        "topology_sha256": "68471ddf15848ef396369558aefebf95e01fee0bb49c32467e5015273d5b2242"
+      },
+      "T03": {
+        "n_atoms": 3259,
+        "n_cross_cn": 378,
+        "n_cross_op": 9,
+        "n_rings": 78,
+        "n_total_ccd_bonds": 3335,
+        "topology_sha256": "1dbb3503fb88ea31a64983dd58e6ae85b77a95389ee73c7a10578c72cf813ef2"
+      },
+      "T04": {
+        "n_atoms": 3279,
+        "n_cross_cn": 378,
+        "n_cross_op": 10,
+        "n_rings": 80,
+        "n_total_ccd_bonds": 3357,
+        "topology_sha256": "6bcc303d88e65d2d4670aad125268793aaf8b38355f59ec6f02113a061e31982"
+      },
+      "T05": {
+        "n_atoms": 3524,
+        "n_cross_cn": 410,
+        "n_cross_op": 10,
+        "n_rings": 83,
+        "n_total_ccd_bonds": 3605,
+        "topology_sha256": "9f5904b93400a392f35dce6128092bc250eb9a5f5c8f4ffa06446ec907230d2f"
+      },
+      "T06": {
+        "n_atoms": 3524,
+        "n_cross_cn": 410,
+        "n_cross_op": 10,
+        "n_rings": 83,
+        "n_total_ccd_bonds": 3605,
+        "topology_sha256": "15d94cf5e90f39b8b0d4d4fc440a7a5469dcb8ffdc62673f94ccddfd57447b55"
+      },
+      "T07": {
+        "n_atoms": 3526,
+        "n_cross_cn": 410,
+        "n_cross_op": 10,
+        "n_rings": 84,
+        "n_total_ccd_bonds": 3608,
+        "topology_sha256": "67bdc821cd607fb701f43c282f3495d49c2a9cefd331e97e534915b7403d9850"
+      },
+      "T08": {
+        "n_atoms": 3544,
+        "n_cross_cn": 410,
+        "n_cross_op": 11,
+        "n_rings": 85,
+        "n_total_ccd_bonds": 3627,
+        "topology_sha256": "1c82d02d9f51fd56e59bbd1661f288275c9714a3febeb6192bd9a5ffcaf1b631"
+      },
+      "T09": {
+        "n_atoms": 3938,
+        "n_cross_cn": 292,
+        "n_cross_op": 70,
+        "n_rings": 224,
+        "n_total_ccd_bonds": 4160,
+        "topology_sha256": "4ed31ddce8c2bb55fbd89ef83e5c88be4346882368b182bdfd2cc89fb621ae32"
+      },
+      "T10": {
+        "n_atoms": 6367,
+        "n_cross_cn": 584,
+        "n_cross_op": 70,
+        "n_rings": 273,
+        "n_total_ccd_bonds": 6637,
+        "topology_sha256": "fcf49db36cb5c447ebe55ec38719e904ed547fd4dd65cc8b389cce11b0795e1f"
+      },
+      "T11": {
+        "n_atoms": 7116,
+        "n_cross_cn": 869,
+        "n_cross_op": 4,
+        "n_rings": 167,
+        "n_total_ccd_bonds": 7281,
+        "topology_sha256": "18d525d87f9bb4d9df3c00565b433f9c4564758f253686908e89a22993050748"
+      },
+      "T12": {
+        "n_atoms": 7138,
+        "n_cross_cn": 869,
+        "n_cross_op": 5,
+        "n_rings": 170,
+        "n_total_ccd_bonds": 7306,
+        "topology_sha256": "28762bd1a7e27cf7c760b6b055551fe2fbe68398f784cb6cf89ea27b0e5378dc"
+      }
+    },
+    "ring_piercing_phe_nca_cac_cacb_pro_nca": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "rna_deleted_op_fails_closed": true
+  }
+}
