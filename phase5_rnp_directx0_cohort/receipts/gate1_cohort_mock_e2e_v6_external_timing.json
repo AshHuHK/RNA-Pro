@@ -1,0 +1,81 @@
+{
+  "byte_identical_2x_cold_start": true,
+  "cold_start_runs": [
+    {
+      "bundle_bytes": 546987,
+      "bundle_sha256": "452022be2021f0045324e279de9ddf060ac65be9304ab00a1b2f393680fca60e",
+      "mock_bytes": 7261,
+      "mock_sha256": "4e6df65d87acd37dd08de6f2960b7460dda1e43aeb800f491497e5f69c124ed8",
+      "rc": 0,
+      "run": 1,
+      "stderr": "",
+      "stdout": "GATE1_V6_MOCK_OK sha256=4e6df65d87acd37dd08de6f2960b7460dda1e43aeb800f491497e5f69c124ed8",
+      "wall_s": 1.298094
+    },
+    {
+      "bundle_bytes": 546987,
+      "bundle_sha256": "452022be2021f0045324e279de9ddf060ac65be9304ab00a1b2f393680fca60e",
+      "mock_bytes": 7261,
+      "mock_sha256": "4e6df65d87acd37dd08de6f2960b7460dda1e43aeb800f491497e5f69c124ed8",
+      "rc": 0,
+      "run": 2,
+      "stderr": "",
+      "stdout": "GATE1_V6_MOCK_OK sha256=4e6df65d87acd37dd08de6f2960b7460dda1e43aeb800f491497e5f69c124ed8",
+      "wall_s": 1.294575
+    }
+  ],
+  "external_verify_pins": {
+    "expected_bundle_sha256": "452022be2021f0045324e279de9ddf060ac65be9304ab00a1b2f393680fca60e",
+    "expected_inputs_sha256": "cd39849cebaae7598961d0681e689ead1d7632337521345b9071d5f035d6b511",
+    "expected_queries_sha256": "3d925534d9a3d6bf0a11492625c42fa3c47e46c9de246cacfcfae15018d6275e"
+  },
+  "guard_refusal_tests": {
+    "invalid_cli_arg": {
+      "rc": 2,
+      "stderr": "GATE1_V6_ERROR:ERR_INVALID_CLI_ARGS"
+    },
+    "live_no_confirm": {
+      "rc": 2,
+      "stderr": "GATE1_V6_ERROR:ERR_LIVE_CONFIRMATION_FLAGS_REQUIRED"
+    },
+    "nonempty_cuda": {
+      "rc": 2,
+      "stderr": "GATE1_V6_ERROR:ERR_CUDA_VISIBLE_DEVICES_MUST_BE_EMPTY"
+    },
+    "verify_missing_ext_shas": {
+      "rc": 2,
+      "stderr": "GATE1_V6_ERROR:ERR_EXTERNAL_VERIFY_SHAS_REQUIRED"
+    },
+    "verify_wrong_bundle_sha": {
+      "rc": 2,
+      "stderr": "GATE1_V6_ERROR:REPLAY_ERR_EXTERNAL_BUNDLE_SHA_MISMATCH"
+    }
+  },
+  "independent_replay_cli_runs": [
+    {
+      "rc": 0,
+      "run": 1,
+      "stderr": "",
+      "stdout": "GATE1_V6_REPLAY_OK canon_sha256=6764e4fb8cd88c000e82982366cc2f8c5c6199827aa8d716a480f1ab8bea1009",
+      "wall_s": 0.189247
+    },
+    {
+      "rc": 0,
+      "run": 2,
+      "stderr": "",
+      "stdout": "GATE1_V6_REPLAY_OK canon_sha256=6764e4fb8cd88c000e82982366cc2f8c5c6199827aa8d716a480f1ab8bea1009",
+      "wall_s": 0.183595
+    }
+  ],
+  "mock_audit_bytes": 7261,
+  "mock_audit_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate1_cohort_mock_e2e_audit_v6_nobody.json",
+  "mock_audit_sha256": "4e6df65d87acd37dd08de6f2960b7460dda1e43aeb800f491497e5f69c124ed8",
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "schema": "phase5_card5_gate1_cohort_mock_e2e_v6_external_timing",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/build_phase5_card5_gate1_cohort_v6.py",
+  "script_sha256": "7ef63bed63f7439d1e5debfa1889c881ab0af51d5ce259cc37e00a27cc63eac7",
+  "synth_bundle_bytes": 546987,
+  "synth_bundle_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate1_cohort_full105_synth_bundle_v6_nobody.json",
+  "synth_bundle_sha256": "452022be2021f0045324e279de9ddf060ac65be9304ab00a1b2f393680fca60e"
+}

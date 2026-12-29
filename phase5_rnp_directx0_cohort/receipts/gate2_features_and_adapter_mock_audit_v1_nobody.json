@@ -1,0 +1,73 @@
+{
+  "ALL_TESTS_PASS": true,
+  "codex1_210_2_adapter_v3_closure": {
+    "d_low_negative_rejected": "ERR_INVALID_PARAM_D_LOW",
+    "d_low_zero_rejected": "ERR_INVALID_PARAM_D_LOW",
+    "mu_bool_false_static_rejected": "ERR_INVALID_PARAM_MU",
+    "mu_bool_true_static_rejected": "ERR_INVALID_PARAM_MU",
+    "wrapper_init_bool_mu_false_rejected": "ERR_INVALID_PARAM_MU",
+    "wrapper_init_bool_mu_true_rejected": "ERR_INVALID_PARAM_MU",
+    "wrapper_init_d_low_zero_rejected": "ERR_INVALID_PARAM_D_LOW"
+  },
+  "nhmmer_a3m_accounting_tests": {
+    "confirmed_zero_hits": {
+      "clean_a3m_sha256": "6eb403b67b958b628c5c7ec402754af8e12761a48e044a385701d0e025232a20",
+      "dedup_nonquery_valid_rows": 0,
+      "low_coverage_stratum_lt10": true,
+      "neff_80": 1.0,
+      "raw_nonquery_hits": 0,
+      "rows_entering_protenix": 1,
+      "search_status": "CONFIRMED_ZERO_HITS"
+    },
+    "failed_search": {
+      "clean_a3m_sha256": null,
+      "dedup_nonquery_valid_rows": null,
+      "low_coverage_stratum_lt10": null,
+      "neff_80": null,
+      "raw_nonquery_hits": null,
+      "rows_entering_protenix": 1,
+      "search_status": "SEARCH_FAILED_UNKNOWN"
+    },
+    "nonempty_hits_dedup": {
+      "clean_a3m_sha256": "565c59425a9e40639665c6d5d989bda88703f74b4748d732cf804329fe6c1be0",
+      "dedup_nonquery_valid_rows": 2,
+      "low_coverage_stratum_lt10": true,
+      "neff_80": 1.0,
+      "raw_nonquery_hits": 4,
+      "rows_entering_protenix": 3,
+      "search_status": "NHMMER_HITS_NONEMPTY"
+    }
+  },
+  "pinned_module_shas_verified": {
+    "gate0_synth_v3": "d7b1ea5b2b7b1f2b2bd17caa4ea729f47d06aeb491dfce631b58c5ef6a735dae",
+    "gate2_adapter_v2": "b3648dc9ffc9d31acb9c86857d9985e793f0df62bfb555c85836c15efb4d071c",
+    "nhmmer_bin": "4671e35172e2f57b7f84678794d31c6902769c7b262c4cd3c4ac4f7260b74965"
+  },
+  "rna2d_numerical_bpp_tests": {
+    "negative_guards": {
+      "invalid_dna_base": "ERR_RNA2D_INVALID_SEQUENCE",
+      "nonzero_diag": "ERR_BPP_NONZERO_DIAGONAL",
+      "row_sum_gt_1": "ERR_BPP_ROW_SUM_EXCEEDS_1"
+    },
+    "proven_infeasible_shuffle_status": "NO_MATCHED_SHUFFLE_PROVEN_INFEASIBLE_IN_SLOT_DOMAIN",
+    "seq2d_count": 5,
+    "shuffled2d_count": 5,
+    "shuffled2d_status": "OK"
+  },
+  "runtime": {
+    "gid": 65534,
+    "python": "3.11.14",
+    "torch": "2.7.1+cu128",
+    "uid": 65534
+  },
+  "schema": "phase5_card5_gate2_features_and_adapter_mock_audit_v1",
+  "six_arm_single_switch_audit": {
+    "all_6_arms_protein_msa_identical": true,
+    "all_6_arms_protein_msa_sha256": "aced164b32035a2bff7b4bef24c06e4f38d578f7f805082b9af85f5640b3acdb",
+    "m1_rna_profile_max_abs_diff": 0.25,
+    "prot_msa_drift_rejected": "ERR_PROT_MSA_DRIFT_M1_Seq2D_msa",
+    "seq2d_shared_across_msa_rows_sha256": "7afa2043d46c8da2c827ddf3561e00a6735ef620c8232482ed2aebb48173e83f",
+    "shuffled2d_shared_across_msa_rows_sha256": "5fc624410e808a7f629fc5586ec22a98c7ec78597630af591ad289fb8037bcee",
+    "single_switch_verified": true
+  }
+}
