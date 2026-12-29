@@ -1,0 +1,134 @@
+{
+  "blind_model_view_sha256": "baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe",
+  "contains_source_pdb_ids_or_dates": false,
+  "opaque_target_to_puid": {
+    "T01": "PSEQ_9dbf8a8c142a38d4",
+    "T02": "PSEQ_9a33602f468ad08b",
+    "T03": "PSEQ_9dbf8a8c142a38d4",
+    "T04": "PSEQ_9dbf8a8c142a38d4",
+    "T05": "PSEQ_9a33602f468ad08b",
+    "T06": "PSEQ_9a33602f468ad08b",
+    "T07": "PSEQ_9a33602f468ad08b",
+    "T08": "PSEQ_9a33602f468ad08b",
+    "T09": "PSEQ_22d438b08ad09db3",
+    "T10": "PSEQ_22d438b08ad09db3",
+    "T11": "PSEQ_96cf0731e03a5d45",
+    "T12": "PSEQ_96cf0731e03a5d45"
+  },
+  "proxy_policy": "http://127.0.0.1:7890 (NO_PROXY=localhost,127.0.0.1,::1)",
+  "schema": "phase5_card5_gate2_blind_protein_msa_index_v2",
+  "server_mode": "colabfold_mmseqs2_env_unpaired_no_templates",
+  "server_url": "https://api.colabfold.com",
+  "third_party_submission_disclosure": "Submitted ONLY 4 deduplicated raw canonical protein sequences (zero PDB IDs, zero dates, zero RNA sequences, use_templates=False) to https://api.colabfold.com via Clash. Remote protein MSA DB is contemporary/unpinned-cutoff and disclosed in multi-timeline matrix as contemporary-DB retrieval.",
+  "unique_proteins": {
+    "PSEQ_22d438b08ad09db3": {
+      "colabfold_job_id": "Npl1Vaa3AFJ96rKzf_d2yMwjzK5xWTEvO0PC3w",
+      "elapsed_s": 21.563,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 1513643,
+          "n_sequences_incl_query": 4056,
+          "relpath": "PSEQ_22d438b08ad09db3/non_pairing.a3m",
+          "sha256": "69d8775967281d1dc731b63188c153baa2af7bdfca39612be3a04848d67b2f27"
+        },
+        "pairing.a3m": {
+          "bytes": 299,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_22d438b08ad09db3/pairing.a3m",
+          "sha256": "840de19d54a6304c5f07f1d4a3eb4e80540f1d1c61fb83b993a5d9a6eaa63c74"
+        }
+      },
+      "puid": "PSEQ_22d438b08ad09db3",
+      "raw_tar_gz_bytes": 513477,
+      "raw_tar_gz_sha256": "1e80f77e39b148f2ad9c0afb2eb37b95dce33b6387f54dd56c75151ae2908e11",
+      "seq_len": 293,
+      "seq_sha256": "22d438b08ad09db3da87a588aa5db4930e8c97971dc2ac54598d34680fdb04af"
+    },
+    "PSEQ_96cf0731e03a5d45": {
+      "colabfold_job_id": "MdVBcfsmQe4LeEtnaw4BEtww5mUWQbtAvPIyYg",
+      "elapsed_s": 37.667,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 6914081,
+          "n_sequences_incl_query": 7298,
+          "relpath": "PSEQ_96cf0731e03a5d45/non_pairing.a3m",
+          "sha256": "d11b0b330c5ce27c4524e6305f57616f86e87f82d0e54045c33174f73a178a84"
+        },
+        "pairing.a3m": {
+          "bytes": 876,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_96cf0731e03a5d45/pairing.a3m",
+          "sha256": "2628c21a46b580fee56adfd48f0a3d7bc9b41c7a9edab2194a435a078b44abbe"
+        }
+      },
+      "puid": "PSEQ_96cf0731e03a5d45",
+      "raw_tar_gz_bytes": 1648712,
+      "raw_tar_gz_sha256": "5b35e4644d504c763fb9eae4356b6818d48397fde2b634b4a7bf7712b89c6c8d",
+      "seq_len": 870,
+      "seq_sha256": "96cf0731e03a5d45c88e2663d0c370616da05082b90913e569658adaf6121f28"
+    },
+    "PSEQ_9a33602f468ad08b": {
+      "colabfold_job_id": "qmNVT2OqdjZTS_Bup8oT4YM_uCye_4tTKXFuDA",
+      "elapsed_s": 21.522,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 1110080,
+          "n_sequences_incl_query": 2315,
+          "relpath": "PSEQ_9a33602f468ad08b/non_pairing.a3m",
+          "sha256": "d00ace536c0a2a47167ca29b35eeeb5cd7277afe1a17ee655bcffb352c1d9b18"
+        },
+        "pairing.a3m": {
+          "bytes": 417,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_9a33602f468ad08b/pairing.a3m",
+          "sha256": "6476103d223ee7e3ef5cccb5f15873b524ea6520caf97cec61601f134b118442"
+        }
+      },
+      "puid": "PSEQ_9a33602f468ad08b",
+      "raw_tar_gz_bytes": 269784,
+      "raw_tar_gz_sha256": "8d677aa476c98c1238822bd7cf18ed5f8f91709b831b3abd04c54240e76d9bf5",
+      "seq_len": 411,
+      "seq_sha256": "9a33602f468ad08bca2d986ac9594a873515f68fdac41f3c44d97067127dc0d6"
+    },
+    "PSEQ_9dbf8a8c142a38d4": {
+      "colabfold_job_id": "7FCVMNAH7R-vnMUxjvKxyOW3kiBYow09waevuQ",
+      "elapsed_s": 21.548,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 1137303,
+          "n_sequences_incl_query": 2545,
+          "relpath": "PSEQ_9dbf8a8c142a38d4/non_pairing.a3m",
+          "sha256": "8ab4c2bc0a80603ffa3de41dcd3a4f8300f6eb41284486d545db12df04404547"
+        },
+        "pairing.a3m": {
+          "bytes": 385,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_9dbf8a8c142a38d4/pairing.a3m",
+          "sha256": "d3db1bdd409fe82470735dbfbccf45c2036f577b45075ed0f33379d1a71e0c4c"
+        }
+      },
+      "puid": "PSEQ_9dbf8a8c142a38d4",
+      "raw_tar_gz_bytes": 292035,
+      "raw_tar_gz_sha256": "f6bad59a4813a887f13c553d3f542d67bb7e1c6bd6c423d519b4676ce7725af6",
+      "seq_len": 379,
+      "seq_sha256": "9dbf8a8c142a38d41b33884f1bbd8340454352f34641991667e599908a79e2df"
+    }
+  },
+  "use_templates": false
+}

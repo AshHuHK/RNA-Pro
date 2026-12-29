@@ -1,0 +1,59 @@
+{
+  "artifacts": {
+    "PHASE5_CARD5_GATE2_PRELOCK_v4.md": {
+      "bytes": 5010,
+      "mode": "0444",
+      "owner": "0:0",
+      "sha256": "deecbab81d87017a6e789e57b6c37f9b72bffe19e87c2473d421159051f6cc64"
+    },
+    "build_phase5_card5_gate2_blind_inputs_v4.py": {
+      "bytes": 102043,
+      "mode": "0444",
+      "owner": "0:0",
+      "sha256": "989987bd28503ec377cd538b4c3532a3aee457d98e5a7bd46330f51329f7d569"
+    },
+    "build_phase5_card5_gate2_features_and_adapter_v4.py": {
+      "bytes": 52458,
+      "mode": "0444",
+      "owner": "0:0",
+      "sha256": "99df73b602056f2d842f90e72ead39b0c5132c8cfc06034910553c77417546f7"
+    },
+    "gate2_blind_inputs_mock_audit_v4_nobody.json": {
+      "bytes": 2391,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "d31ea0247fbf1ec9c528937e048d76caeaef05ae94dc34be4608823d49cbb115"
+    },
+    "gate2_features_and_adapter_mock_audit_v4_nobody.json": {
+      "bytes": 2838,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "fe9308acff921c27eed885e2cd4e892977fde20d2cc3900133d18b0b30c5cb63"
+    }
+  },
+  "cold_start_runs": {
+    "blind_inputs_v4": {
+      "byte_identical": true,
+      "output_sha256": "d31ea0247fbf1ec9c528937e048d76caeaef05ae94dc34be4608823d49cbb115",
+      "run1_elapsed_s": 8.713327,
+      "run2_elapsed_s": 7.653492,
+      "stdout": "GATE2_BLIND_V4_MOCK_OK sha256=d31ea0247fbf1ec9c528937e048d76caeaef05ae94dc34be4608823d49cbb115"
+    },
+    "features_and_adapter_v4": {
+      "byte_identical": true,
+      "output_sha256": "fe9308acff921c27eed885e2cd4e892977fde20d2cc3900133d18b0b30c5cb63",
+      "run1_elapsed_s": 4.597032,
+      "run2_elapsed_s": 4.134838,
+      "stdout": "inference scheduler 16.0\nGATE2_FEAT_V4_MOCK_OK sha256=fe9308acff921c27eed885e2cd4e892977fde20d2cc3900133d18b0b30c5cb63"
+    }
+  },
+  "cuda_visible_devices": "",
+  "execution_user": "nobody (65534:65534)",
+  "flags": [
+    "-I",
+    "-B"
+  ],
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "schema": "phase5_card5_gate2_offline_v4_external_timing"
+}

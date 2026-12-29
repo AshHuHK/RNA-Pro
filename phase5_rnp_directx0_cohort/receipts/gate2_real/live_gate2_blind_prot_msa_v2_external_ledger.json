@@ -1,0 +1,18 @@
+{
+  "elapsed_s": 102.333641,
+  "finished_utc": "2026-12-29T22:16:20Z",
+  "index_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate2_blind_prot_msa_v2_out/blind_protein_msa_index_v2.json",
+  "index_sha256": "36a8ba4553313e369c0d8f13514f86c52f36399b85f3efd9e706e04eef80fead",
+  "n_unique_proteins_submitted": 4,
+  "proxy_used": "http://127.0.0.1:7890",
+  "schema": "phase5_card5_gate2_blind_prot_msa_v2_external_ledger",
+  "server_url": "https://api.colabfold.com",
+  "started_utc": "2026-12-29T22:14:38Z",
+  "unpaired_depths": {
+    "PSEQ_22d438b08ad09db3": 4056,
+    "PSEQ_96cf0731e03a5d45": 7298,
+    "PSEQ_9a33602f468ad08b": 2315,
+    "PSEQ_9dbf8a8c142a38d4": 2545
+  },
+  "use_templates": false
+}

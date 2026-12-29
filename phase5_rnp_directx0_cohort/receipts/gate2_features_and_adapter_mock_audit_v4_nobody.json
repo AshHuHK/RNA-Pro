@@ -1,0 +1,56 @@
+{
+  "ALL_TESTS_PASS": true,
+  "codex1_230_4_adapter_v3_and_200step_stepwise": {
+    "mu0_1_active_steps": 70,
+    "mu0_1_changed_steps": 70,
+    "mu0_1_non_constrained_max_disp": 0.0,
+    "mu0_1_peak_realized_disp_A": 0.359828,
+    "mu0_1_per_sample_strict_drop_and_zero_invar": [
+      139,
+      1
+    ],
+    "off_vs_mu0_200_step_exact_parity": 200,
+    "production_guards": {
+      "bad_constrained_set_rejected": "ERR_PLAN_CONSTRAINED_SET_MISMATCH",
+      "bool_mu_rejected": "ERR_INVALID_PARAM_MU",
+      "bool_t_hat_rejected": "ERR_T_HAT_NOT_FLOATING_POINT",
+      "d_high_20_non_locked_rejected": "ERR_NON_LOCKED_D_HIGH",
+      "d_low_1_non_locked_rejected": "ERR_NON_LOCKED_D_LOW",
+      "empty_pair_i_nonempty_j_rejected": "ERR_PLAN_TRIPLET_LEN_MISMATCH"
+    }
+  },
+  "codex1_230_4_six_arm_6key_and_frozen2d": {
+    "effective_m1_status": "M1_EFFECTIVE_PERTURBATION_VERIFIED",
+    "msa_only_partial_m1_status": "M1_PARTIAL_TENSOR_CHANGE_BELOW_EFFECTIVE_THRESHOLD",
+    "three_2d_column_status_and_reuse_guards": {
+      "forged_expected_bundle_reusing_seq2d_rejected": "ERR_EXPECTED_SHUFFLED2D_EXCLUSION_VIOLATION",
+      "m1_shuffled2d_float_index_rejected": "ERR_SHUFFLED2D_ARM_TABLE_INVALID_OR_SHA_MISMATCH",
+      "seq2d_as_2d_off_rejected": "ERR_SEQ2D_INVALID_COLUMN_STATUS",
+      "shuffled2d_active_when_seq2d_empty_rejected": "ERR_SHUFFLED2D_ACTIVE_WHEN_SEQ2D_EMPTY",
+      "shuffled2d_plus100_out_of_seq_len_rejected": "ERR_EXPECTED_SHUFFLED2D_BUNDLE_MALFORMED",
+      "shuffled2d_reusing_seq2d_rejected": "ERR_SHUFFLED2D_TABLE_MISMATCHES_FROZEN",
+      "tampered_seq2d_count_rejected": "ERR_EXPECTED_2D_COUNT_MISMATCH",
+      "wrong_expected_rna_seq_rejected": "ERR_EXPECTED_2D_SEQ_BINDING_MISMATCH"
+    },
+    "zero_and_failed_6_sync_mutations_caught": {
+      "DEDUP_ZERO_HITS_NONEMPTY_RAW_deletion_matrix": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION",
+      "DEDUP_ZERO_HITS_NONEMPTY_RAW_deletion_mean": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION",
+      "RAW_ZERO_HITS_deletion_matrix": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION",
+      "RAW_ZERO_HITS_deletion_mean": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION",
+      "SEARCH_FAILED_UNKNOWN_deletion_matrix": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION",
+      "SEARCH_FAILED_UNKNOWN_deletion_mean": "ERR_M1_ZERO_OR_FAILED_HAS_TENSOR_PERTURBATION"
+    }
+  },
+  "pinned_module_shas_verified": {
+    "gate0_synth_v3": "d7b1ea5b2b7b1f2b2bd17caa4ea729f47d06aeb491dfce631b58c5ef6a735dae",
+    "gate2_adapter_v2": "b3648dc9ffc9d31acb9c86857d9985e793f0df62bfb555c85836c15efb4d071c",
+    "nhmmer_bin": "4671e35172e2f57b7f84678794d31c6902769c7b262c4cd3c4ac4f7260b74965"
+  },
+  "runtime": {
+    "gid": 65534,
+    "python": "3.11.14",
+    "torch": "2.7.1+cu128",
+    "uid": 65534
+  },
+  "schema": "phase5_card5_gate2_features_and_adapter_mock_audit_v4"
+}

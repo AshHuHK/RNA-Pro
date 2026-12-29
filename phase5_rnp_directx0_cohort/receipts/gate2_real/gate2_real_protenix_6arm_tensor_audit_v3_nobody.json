@@ -1,0 +1,810 @@
+{
+  "all_12_single_switch_verified": true,
+  "contains_source_pdb_ids_or_dates": false,
+  "n_targets_audited": 12,
+  "pinned_inputs": {
+    "blind_model_view_sha256": "baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe",
+    "blind_prot_msa_index_sha256": "36a8ba4553313e369c0d8f13514f86c52f36399b85f3efd9e706e04eef80fead",
+    "blind_rna_2d_msa_sha256": "d75c69cede42b40cd90f4c0f2a4a9e0bea4922bc9954e4eb1ee55a15eb304dd7",
+    "gate2_adapter_v2_sha256": "b3648dc9ffc9d31acb9c86857d9985e793f0df62bfb555c85836c15efb4d071c",
+    "gate2_feat_v4_sha256": "99df73b602056f2d842f90e72ead39b0c5132c8cfc06034910553c77417546f7"
+  },
+  "schema": "phase5_card5_gate2_real_protenix_6arm_tensor_audit_v3",
+  "targets": [
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2537,
+        388
+      ],
+      "n_atoms": 3237,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 9,
+      "n_tokens": 388,
+      "opaque_target_id": "T01",
+      "puid": "PSEQ_9dbf8a8c142a38d4",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "82798b49c25cdb67262a2875f20f851b8563a3d3c68d749117bce90d51c26ff5",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2307,
+        421
+      ],
+      "n_atoms": 3504,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 10,
+      "n_tokens": 421,
+      "opaque_target_id": "T02",
+      "puid": "PSEQ_9a33602f468ad08b",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "4ac56906451f8015b04bc563d622c537e8beaa9d307fef393d5c00364c201431",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2537,
+        389
+      ],
+      "n_atoms": 3259,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 10,
+      "n_tokens": 389,
+      "opaque_target_id": "T03",
+      "puid": "PSEQ_9dbf8a8c142a38d4",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "82798b49c25cdb67262a2875f20f851b8563a3d3c68d749117bce90d51c26ff5",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2537,
+        390
+      ],
+      "n_atoms": 3279,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 11,
+      "n_tokens": 390,
+      "opaque_target_id": "T04",
+      "puid": "PSEQ_9dbf8a8c142a38d4",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "82798b49c25cdb67262a2875f20f851b8563a3d3c68d749117bce90d51c26ff5",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2307,
+        422
+      ],
+      "n_atoms": 3524,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 11,
+      "n_tokens": 422,
+      "opaque_target_id": "T05",
+      "puid": "PSEQ_9a33602f468ad08b",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "4ac56906451f8015b04bc563d622c537e8beaa9d307fef393d5c00364c201431",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2307,
+        422
+      ],
+      "n_atoms": 3524,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 11,
+      "n_tokens": 422,
+      "opaque_target_id": "T06",
+      "puid": "PSEQ_9a33602f468ad08b",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "4ac56906451f8015b04bc563d622c537e8beaa9d307fef393d5c00364c201431",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2307,
+        422
+      ],
+      "n_atoms": 3526,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 11,
+      "n_tokens": 422,
+      "opaque_target_id": "T07",
+      "puid": "PSEQ_9a33602f468ad08b",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "4ac56906451f8015b04bc563d622c537e8beaa9d307fef393d5c00364c201431",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        2307,
+        423
+      ],
+      "n_atoms": 3544,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 12,
+      "n_tokens": 423,
+      "opaque_target_id": "T08",
+      "puid": "PSEQ_9a33602f468ad08b",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "4ac56906451f8015b04bc563d622c537e8beaa9d307fef393d5c00364c201431",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [
+          2439,
+          2462,
+          2482,
+          2505,
+          2525,
+          2547,
+          2569,
+          2612,
+          2635,
+          2658,
+          2678,
+          2698,
+          2718,
+          2763,
+          2783,
+          2806,
+          2829,
+          2849,
+          2871,
+          3084,
+          3104,
+          3124,
+          3147,
+          3167,
+          3187,
+          3292,
+          3312,
+          3335,
+          3358,
+          3381,
+          3401,
+          3421,
+          3441,
+          3461,
+          3481,
+          3504,
+          3672,
+          3692,
+          3712,
+          3735,
+          3758,
+          3781,
+          3801,
+          3821,
+          3841,
+          3864,
+          3884,
+          3907
+        ],
+        "n_pairs_total": 24,
+        "n_rna_chains": 1,
+        "pair_i": [
+          2439,
+          2462,
+          2482,
+          2505,
+          2525,
+          2547,
+          2569,
+          2612,
+          2635,
+          2658,
+          2678,
+          2698,
+          2718,
+          2763,
+          2783,
+          2806,
+          2829,
+          2849,
+          2871,
+          3421,
+          3441,
+          3461,
+          3481,
+          3504
+        ],
+        "pair_j": [
+          3907,
+          3884,
+          3864,
+          3841,
+          3821,
+          3801,
+          3781,
+          3401,
+          3381,
+          3358,
+          3335,
+          3312,
+          3292,
+          3187,
+          3167,
+          3147,
+          3124,
+          3104,
+          3084,
+          3758,
+          3735,
+          3712,
+          3692,
+          3672
+        ],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": [
+          0.9983,
+          0.9998,
+          0.9999,
+          0.9999,
+          0.9979,
+          0.9942,
+          0.9826,
+          0.6819,
+          0.6867,
+          0.6816,
+          0.6569,
+          0.6475,
+          0.6224,
+          0.658,
+          0.6642,
+          0.6643,
+          0.6626,
+          0.6382,
+          0.5173,
+          0.7617,
+          0.989,
+          0.9912,
+          0.9928,
+          0.9906
+        ]
+      },
+      "msa_shape": [
+        4016,
+        364
+      ],
+      "n_atoms": 3938,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 71,
+      "n_tokens": 364,
+      "opaque_target_id": "T09",
+      "puid": "PSEQ_22d438b08ad09db3",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "063a506516dd3f90059bc4d15983d1716f2275de51290d2914f5f42992d8ae91",
+        "m1_changed_rna_keys": [
+          "deletion_matrix",
+          "deletion_mean",
+          "deletion_value",
+          "has_deletion",
+          "msa",
+          "profile"
+        ],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": true,
+          "deletion_mean": true,
+          "deletion_value": true,
+          "has_deletion": true,
+          "msa": true,
+          "profile": true
+        },
+        "m1_perturbation_status": "M1_EFFECTIVE_PERTURBATION_VERIFIED",
+        "m1_rna_profile_max_abs_diff": 0.89041096,
+        "m1_search_status": "NHMMER_HITS_NONEMPTY",
+        "seq2d_sha256": "b264ac61b9a191ba27611beaae97daf485a2865b059ba2ef4641ece78c9f3e3f",
+        "seq2d_status": "2D_ACTIVE_NONEMPTY",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_SHUFFLE_INFEASIBLE",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [
+          4866,
+          4889,
+          4909,
+          4932,
+          4952,
+          4974,
+          4996,
+          5041,
+          5064,
+          5087,
+          5107,
+          5127,
+          5147,
+          5169,
+          5192,
+          5212,
+          5235,
+          5258,
+          5278,
+          5300,
+          5513,
+          5533,
+          5553,
+          5576,
+          5596,
+          5616,
+          5638,
+          5721,
+          5741,
+          5764,
+          5787,
+          5810,
+          5830,
+          5850,
+          5870,
+          5890,
+          5910,
+          5933,
+          6101,
+          6121,
+          6141,
+          6164,
+          6187,
+          6210,
+          6230,
+          6250,
+          6270,
+          6293,
+          6313,
+          6336
+        ],
+        "n_pairs_total": 25,
+        "n_rna_chains": 1,
+        "pair_i": [
+          4866,
+          4889,
+          4909,
+          4932,
+          4952,
+          4974,
+          4996,
+          5041,
+          5064,
+          5087,
+          5107,
+          5127,
+          5147,
+          5169,
+          5192,
+          5212,
+          5235,
+          5258,
+          5278,
+          5300,
+          5850,
+          5870,
+          5890,
+          5910,
+          5933
+        ],
+        "pair_j": [
+          6336,
+          6313,
+          6293,
+          6270,
+          6250,
+          6230,
+          6210,
+          5830,
+          5810,
+          5787,
+          5764,
+          5741,
+          5721,
+          5638,
+          5616,
+          5596,
+          5576,
+          5553,
+          5533,
+          5513,
+          6187,
+          6164,
+          6141,
+          6121,
+          6101
+        ],
+        "rna_asym_ids": [
+          2
+        ],
+        "weights": [
+          0.9984,
+          0.9999,
+          1.0,
+          1.0,
+          0.9983,
+          0.9959,
+          0.9877,
+          0.7759,
+          0.7796,
+          0.7734,
+          0.7454,
+          0.7347,
+          0.7062,
+          0.5605,
+          0.7449,
+          0.7519,
+          0.752,
+          0.7501,
+          0.7224,
+          0.5856,
+          0.98,
+          0.9984,
+          0.9989,
+          0.9992,
+          0.9971
+        ]
+      },
+      "msa_shape": [
+        4016,
+        657
+      ],
+      "n_atoms": 6367,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 71,
+      "n_tokens": 657,
+      "opaque_target_id": "T10",
+      "puid": "PSEQ_22d438b08ad09db3",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "1ca108446ead0d5aae52abfe7e0ecd1d64ef39f76e2f8d426b75a41b2bfa819a",
+        "m1_changed_rna_keys": [
+          "deletion_matrix",
+          "deletion_mean",
+          "deletion_value",
+          "has_deletion",
+          "msa",
+          "profile"
+        ],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": true,
+          "deletion_mean": true,
+          "deletion_value": true,
+          "has_deletion": true,
+          "msa": true,
+          "profile": true
+        },
+        "m1_perturbation_status": "M1_EFFECTIVE_PERTURBATION_VERIFIED",
+        "m1_rna_profile_max_abs_diff": 0.98275864,
+        "m1_search_status": "NHMMER_HITS_NONEMPTY",
+        "seq2d_sha256": "aa5c802f678c9ffd5aa1f173da252fa6f03476e8c0bd27557c3f475c48e0c653",
+        "seq2d_status": "2D_ACTIVE_NONEMPTY",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_SHUFFLE_INFEASIBLE",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        7256,
+        875
+      ],
+      "n_atoms": 7116,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 5,
+      "n_tokens": 875,
+      "opaque_target_id": "T11",
+      "puid": "PSEQ_96cf0731e03a5d45",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "e25accb6f66d84a98a92ba0e2d7d4da98e516ab18265c8e6d4e5ba8f690283c3",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    },
+    {
+      "adapter_v3_init_verified": true,
+      "c1_restraint_plan": {
+        "constrained_atoms_sorted": [],
+        "n_pairs_total": 0,
+        "n_rna_chains": 1,
+        "pair_i": [],
+        "pair_j": [],
+        "rna_asym_ids": [
+          1
+        ],
+        "weights": []
+      },
+      "msa_shape": [
+        7256,
+        876
+      ],
+      "n_atoms": 7138,
+      "n_extra_non_msa_keys_bit_identical": 34,
+      "n_rna_tokens": 6,
+      "n_tokens": 876,
+      "opaque_target_id": "T12",
+      "puid": "PSEQ_96cf0731e03a5d45",
+      "six_arm_audit": {
+        "all_6_arms_protein_msa_and_del_sha256": "e25accb6f66d84a98a92ba0e2d7d4da98e516ab18265c8e6d4e5ba8f690283c3",
+        "m1_changed_rna_keys": [],
+        "m1_per_key_rna_bytes_changed": {
+          "deletion_matrix": false,
+          "deletion_mean": false,
+          "deletion_value": false,
+          "has_deletion": false,
+          "msa": false,
+          "profile": false
+        },
+        "m1_perturbation_status": "M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION",
+        "m1_rna_profile_max_abs_diff": 0.0,
+        "m1_search_status": "RAW_ZERO_HITS",
+        "seq2d_sha256": null,
+        "seq2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "shuffled2d_sha256": null,
+        "shuffled2d_status": "2D_UNAVAILABLE_NO_VALID_2D",
+        "single_switch_verified": true
+      }
+    }
+  ]
+}

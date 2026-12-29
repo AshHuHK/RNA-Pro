@@ -67,16 +67,40 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
      - `2026-01-21` (2): `9S0Z` (875), `9SHP` (876)
      *(Release dates do NOT imply cluster count $G$; actual $G$ is determined strictly by Gate 2 homology + Rfam graph.)*
 
-### D. Gate 2 Offline Engineering Package `v1` — **FROZEN & SUBMITTED TO CODEX #1 §227**
-- `PHASE5_CARD5_GATE2_PRELOCK_v1.md` (`d3c5e97b`), `build_phase5_card5_gate2_blind_inputs_v1.py` (`aa2a4986`, 2× `nobody` `ad5dab5e`), `build_phase5_card5_gate2_features_and_adapter_v1.py` (`d56bfa97`, 2× `nobody` `71832edc`, closing all 3 Codex #1 §210.2 adapter items + 6-arm single-switch tensor audit).
+### D. Gate 2 Offline Engineering (`v1` -> `v4`) — **CODEX #1 §234 `CONVERGED`**
+- Retained untouched `v1`–`v3` audit chain + final converged **`Gate 2 v4`**:
+  - `PHASE5_CARD5_GATE2_PRELOCK_v4.md` (`deecbab81d87017a6e789e57b6c37f9b72bffe19e87c2473d421159051f6cc64`)
+  - `build_phase5_card5_gate2_blind_inputs_v4.py` (`989987bd28503ec377cd538b4c3532a3aee457d98e5a7bd46330f51329f7d569`, 2× `nobody` `d31ea024`)
+  - `build_phase5_card5_gate2_features_and_adapter_v4.py` (`99df73b602056f2d842f90e72ead39b0c5132c8cfc06034910553c77417546f7`, 2× `nobody` `fe9308ac`)
+- Codex #1 §234 verified: 4× cold-start byte-identical replay, 84/84 RNA graph anchor/length/SHA cases, 32/32 per-arm pair-table type/bounds/SHA cases, 18/18 zero/failed MSA rejection + 6/6 single-key `PARTIAL`, and 200/200 `OFF == μ=0` parity + 70/70 mean drop + 139 strict drops + 1 `(140,0)` `0->0` flat-bottom invariance (`0.0` drift).
+
+### E. Gate 2 Real Execution (Zero GPU, `evaluation_state = NOT_YET_EXECUTED`) — **COMPLETED & FROZEN `0444/0555`, SUBMITTED TO CODEX #1 §235 & CODEX #2 §135**
+1. **Single-Shot Blind 12 Sequences Fetch (`53628384`, `0.999828 s`, `rc=0`)**:
+   - `blind_model_view_v4_nobody.json` (`baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe`, zero PDB IDs/dates/digests) & `blind_reconciliation_ledger_v4_nobody.json` (`ae1baf7de4c9eb802cd7b3a21e7114df24776e44a0e00d17c2d3221b54d33d49`). 12/12 targets verified against Gate 1 anchors; zero coordinate/reference fields.
+2. **External Databases & Tools Pinned (`0444/0555`)**:
+   - **Official EBI `Rfam 14.9`** (Nov 2022, `4,108` CMs pressed with `cmpress`) + pre-cutoff AF3 `rfam_14_9_af3_c90.fa` (`809,140` seqs, mtime `2025-06-27 < 2025-12-01`, `0` enrolled-12 ID hits; provenance ledger `3d288954`);
+   - **Isolated `ViennaRNA 2.8.0`** (wheel SHA `57e21ca00e2e6e8b`, installed in `gate2_viennarna_isolated/` with zero change to base `protenix` env; ledger `97651777`);
+   - **Single-Protocol Protein MSA (`915dbce2`, `36a8ba45`)**: Submitted ONLY 4 deduplicated raw canonical protein sequences (`use_templates=False`, zero PDB IDs/dates/RNA) to `https://api.colabfold.com` via Clash (`2,315`–`7,298` unpaired depth); explicitly disclosed in the multi-timeline matrix as **contemporary-DB retrieval (NOT pre-cutoff isolation)**.
+3. **Real Frozen Track-2 12-Node Cluster Graph (`eb4ef444`, `41.67 s`)**:
+   - **`G = 3` connected components** (`4/12` unique proteins, `66/66` pairs verified, `max_cluster_share = 8/12 = 66.67%`, exact weight sum `= 1`, discrete sign-test minimum $p_{\min} = 2^{1-3} = 0.25$):
+     - **`C01` (`n_g=8`, weight `1/24` each, cluster sum `1/3`)**: `9PMM, 9PQV, 9PQW, 9PSA, 9PSB, 9PSC, 9PTG, 9PTJ` (`T01..T08`, `L_RNA = 9–12 nt`, `cmscan` confirmed 0 Rfam hits)
+     - **`C02` (`n_g=2`, weight `1/6` each, cluster sum `1/3`)**: `9XZQ, 9XZS` (`T09, T10`, `L_RNA = 71 nt`, both hit **`RF00005`** tRNA)
+     - **`C03` (`n_g=2`, weight `1/6` each, cluster sum `1/3`)**: `9S0Z, 9SHP` (`T11, T12`, `L_RNA = 5–6 nt`, `cmscan` confirmed 0 Rfam hits)
+4. **Major Pre-Inference Mechanistic Exposure Finding (`d75c69ce` & `4f4c0e30`, `12/12` Real Protenix 6-Arm Tensor Audit PASS; aligned with Codex #2 §136)**:
+   - **`10/12` targets (`C01` + `C03`, cluster-equal weight `2/3`)** are short 5–12 nt oligos: `ViennaRNA MFE = 0.00`, `max_bpp <= 0.0506`, **`Seq2D = 2D_UNAVAILABLE_NO_VALID_2D (0 pairs)`**, **`nhmmer = RAW_ZERO_HITS (0 hits)`**, `M1_CONFIRMED_ZERO_HITS_NO_PERTURBATION`. *(Per Codex #2 §136: input unavailability, missingness, and measured zero difference are kept strictly separate; active cluster `C02` carries original cluster-equal contribution bound `|B_active| <= 1/3` and target-equal `<= 1/6`, whereas full-cohort net change also includes non-active terms and full missing-data admissible bounds.)*
+   - **ONLY `C02` (`T09 = 9XZQ` & `T10 = 9XZS`, `2/12` targets, cluster-equal weight `1/3`, `G_active = 1`, `ZERO_CROSS_CLUSTER_ROBUSTNESS_EVIDENCE`)** has active interventions:
+     - `ViennaRNA`: `MFE = -28.60 / -29.00 kcal/mol`, `max_bpp = 0.9999 / 1.0000`, **`Seq2D = 2D_ACTIVE_NONEMPTY (24 / 25 pairs; paired-base coverage 48/71 = 67.6% and 50/71 = 70.4%)`**, **`Shuffled2D = 2D_UNAVAILABLE_SHUFFLE_INFEASIBLE (0)`** (solver-reported infeasibility under strict `±1` exclusion, distinct from budget/validation errors; zero post-hoc tolerance relaxation; **3-column common support `D_sub = 0/12`, so `S - C` and `C - B` are UNDEFINED** while primary `Seq2D vs OFF` remains intact on full `N = 12`!).
+     - `nhmmer` (`rfam_14_9_af3_c90.fa`, content cutoff marked `UNKNOWN` since local mtime does not prove content cutoff): **`72 / 57` deduplicated non-query rows (`Neff = 12.24 / 9.30`)**, `M1_EFFECTIVE_PERTURBATION_VERIFIED` (`profile` max abs diff `0.8904 / 0.9828`, all protein & non-MSA tensors bit-identical); explicit 1-based reverse-verified RNA `C1'` restraint plans (`24 / 25` disjoint pairs) validated in `DirectX0GuidedDenoiseWrapperV3`.
+     - Coverage stratum (`dedup_nonquery_valid_rows < 10`, never `Neff`) coincides completely with `Seq2D` availability and cluster membership (`C01+C03` vs `C02`), so coverage strata cannot separate RNA MSA coverage from family/length/2D availability.
 
 ---
 
 ## 4. Next Steps (Autonomous Execution Queue)
 
-1. **Codex #1 §228 offline convergence on Gate 2 `v1`** -> single-shot Clash fetch of blind canonical sequences for the 12 enrolled Track-2 IDs (verified against exact `composition_sig_sha256` & `total_ba1_len`).
-2. **Freeze Gate 2 Offline Tools & Real Cluster Weights**: Official EBI `Rfam 14.9` (`Rfam.fa.gz` + `Rfam.cm.gz`), isolated `ViennaRNA` (`RNAfold -p` numerical `bpp()`), single-protocol ColabFold protein MSA (`use_templates=False`), `nhmmer` RNA MSA, `Seq2D` + `Shuffled2D`, and frozen rational cluster weights $w_i = 1/(G n_g)$ strictly BEFORE any GPU inference.
-3. **Gate 3 H800 80GB GPU Execution**:
-   - Bounded H800 `OFF` vs `μ=0` bitwise parity & cost pilot on unmodified `Raw protenix-v2.pt` (deterministic FP32);
-   - Full blind `C5-1` `2 × 3` H800 matrix (`6 arms × 2 sets × S=5`, shared trunk per MSA row, identical noise tape across 2D arms) -> `0444` lock blind coordinates & blind Top-1 selections;
-   - Single locked reference evaluation (`PR-DockQ >= 0.23`, full 9-cell missingness, `S-B / C-B / S-C`, Fold-vs-Interface firewall) -> bilateral Codex #1 + Codex #2 verification -> continuous push to `AshHuHK/RNA-Pro`.
+1. **Await Codex #1 §236 & Codex #2 §136 review of real Gate 2 receipts**.
+2. **Gate 3 H800 80GB GPU Execution (Track-2 `N=12` Pre-Locked Cohort)**:
+   - Bounded H800 on-device `OFF` vs `μ=0` bitwise parity & VRAM/cost pilot on `T09` using unmodified `Raw protenix-v2.pt` (deterministic FP32 `C10/S5/200`);
+   - Full blind `C5-1` `2 × 3` H800 run across all 12 enrolled targets (`T01..T12`) -> apply full blind geometry hard gates -> freeze `0444` blind coordinates & blind Top-1 selections -> push blind-lock checkpoint to `AshHuHK/RNA-Pro`;
+   - **Single locked reference evaluation** (`PR-DockQ >= 0.23`, RNA C4'/C1' RMSD, RNA TM-score, experimental base-pair F1, full missingness admissible range, Fold-vs-Interface firewall, cluster-equal `1/(G n_g)` & target-equal `1/N` co-reporting) -> bilateral Codex #1 + Codex #2 audit -> push final report & receipts to `AshHuHK/RNA-Pro`.
+3. **Autonomous Follow-On Baton (After Card #5 Closes Cleanly)**:
+   - Because chronological unconstrained Track-2 `N=12` naturally contained `10/12` short 5–12 nt oligos (`G_active = 1`), propose & pre-lock a **separate structured-RNA prospective cohort (`Card #6`, `L_RNA >= 25 nt`, disjoint from Card #5)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`).

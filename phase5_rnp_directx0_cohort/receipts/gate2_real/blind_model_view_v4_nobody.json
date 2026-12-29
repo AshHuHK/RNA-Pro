@@ -1,0 +1,260 @@
+{
+  "contains_source_pdb_ids_or_dates": false,
+  "n_targets": 12,
+  "schema": "phase5_card5_gate2_blind_model_view_v4",
+  "targets": [
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 379
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUGAAUA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 9
+        }
+      ],
+      "opaque_target_id": "T01",
+      "total_ba1_len": 388
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SAVRLIDLENNASFSKSLNSTTRSHKCTLPIWAGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 411
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUACUAUA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 10
+        }
+      ],
+      "opaque_target_id": "T02",
+      "total_ba1_len": 421
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 379
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "UGUCAAAUGA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 10
+        }
+      ],
+      "opaque_target_id": "T03",
+      "total_ba1_len": 389
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 379
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUCAAAAUG",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 11
+        }
+      ],
+      "opaque_target_id": "T04",
+      "total_ba1_len": 390
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SAVRLIDLENNASFSKSLNSTTRSHKCTLPIWAGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 411
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUAUAUUAU",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 11
+        }
+      ],
+      "opaque_target_id": "T05",
+      "total_ba1_len": 422
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SAVRLIDLENNASFSKSLNSTTRSHKCTLPIWAGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 411
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUAUUAUAU",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 11
+        }
+      ],
+      "opaque_target_id": "T06",
+      "total_ba1_len": 422
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SAVRLIDLENNASFSKSLNSTTRSHKCTLPIWAGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 411
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUAUAAUAU",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 11
+        }
+      ],
+      "opaque_target_id": "T07",
+      "total_ba1_len": 422
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "SAVRLIDLENNASFSKSLNSTTRSHKCTLPIWAGDGEGNVSDSVTLQDVLANDALVEFATDKNGCRFLQEHYPTENDNDVHQKLFRKLVEDRAIFLSLCSNMFGNFFVQRVLECSNTEEQEILTEHLATDLYNLCLDKSACRVIQLAIQKLDVHLATRLSLELRDTHLVRLSIDQNGNHVIQKIVKTLPVSSWTFLVDFFADDDNLIHVCQDKYGCRVIQSTVETLSTDQYAQCYQHRVILLRSLMAGVTRNCTQLASNEFANYVVQHVIKCGDALAVYRDIIIEQCLLQNLLSMSQEKYASHVVEVAFECAPYRLVAEMMNEIFEGYIPHPDTNRDALDILLFHQYGNYVVQQMIQTCVLGQNARDQKQSEMYGMWLEKIHGRVMRNAHRLERFSSGKKIIEALQSMSLY",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 411
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "CUGUAUCUUAUA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 12
+        }
+      ],
+      "opaque_target_id": "T08",
+      "total_ba1_len": 423
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "MSNDEINQNEEKVKRTPPLPPVPEGMSKKQWKKMCKRQRWEENKAKYNAERRVKKKRLRHERSAKIQEYIDRGEEVPQELIREPRINVNQTDSGIEIILDCSFDELMNDKEIVSLSNQVTRAYSANRRANHFAEIKVAPFDKRLKQRFETTLKNTNYENWNHFKFLPDDKIMFGDEHISKDKIVYLTADTEEKLEKLEPGMRYIVGGIVDKNRYKELCLKKAQKMGIPTRRLPIDEYINLEGRRVLTTTHVVQLMLKYFDDHNWKNAFESVLPPRKLDAEAKSASSSPAPKDT",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 293
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "GCGCAAGUGGUUUAGUGGUAAAAUCCAACGUUGCCAUCGUUGGGCCCCCGGUUCGAUUCCGGGCUUGCGCA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 71
+        }
+      ],
+      "opaque_target_id": "T09",
+      "total_ba1_len": 364
+    },
+    {
+      "ba1_total_instances": 3,
+      "entities": [
+        {
+          "ba1_copies": 2,
+          "canonical_seq": "MSNDEINQNEEKVKRTPPLPPVPEGMSKKQWKKMCKRQRWEENKAKYNAERRVKKKRLRHERSAKIQEYIDRGEEVPQELIREPRINVNQTDSGIEIILDCSFDELMNDKEIVSLSNQVTRAYSANRRANHFAEIKVAPFDKRLKQRFETTLKNTNYENWNHFKFLPDDKIMFGDEHISKDKIVYLTADTEEKLEKLEPGMRYIVGGIVDKNRYKELCLKKAQKMGIPTRRLPIDEYINLEGRRVLTTTHVVQLMLKYFDDHNWKNAFESVLPPRKLDAEAKSASSSPAPKDT",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 293
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "GCGCAAGAGGUUUAGUGGUAAAAUCCAACGUUGCCAUCGUUGGGCCCCCGGUUCGAUUCCGGGCUUGCGCA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 71
+        }
+      ],
+      "opaque_target_id": "T10",
+      "total_ba1_len": 657
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "MTGRARARARGRARGQETVQHVGAAASQQPGYIPPRPQQSPTEGDLVGRGRQWSHPQFEKRGMVVGATSKSQELQISAGFQELSLAERGGRRRDFHDLGVNTRQNLDHVKESKTGSSGIIVKLSTNHFRLTSRPQWALYQYHIDYNPLMEARRLRSALLFQHEDLIGRCHAFDGTILFLPKRLQHKVTEVFSQTRNGEHVRITITLTNELPPTSPTCLQFYNIIFRRLLKIMNLQQIGRNYYNPSDPIDIPNHRLVIWPGFTTSILQYENNIMLCTDVSHKVLRSETVLDFMFNLYQQTEEHKFQEQVSKELIGLIVLTKYNNKTYRVDDIDWDQNPKSTFKKADGSEVSFLEYYRKQYNQEITDLKQPVLVSQPKRRRGPGGTLPGPAMLIPELCYLTGLTDKMRNDFNVMKDLAVHTRLTPEQRQREVGRLIDYIHKDDNVQRELRDWGLSFDSNLLSFSGRILQSEKIHQGGKTFDYNPQFADWSKETRGAPLISVKPLDNWLLIYTRRNYEAANSLIQNLFKVTPAMGIQMKKAIMIEVDDRTEAYLRALQQKVTSDTQIVVCLLSSNRKDKYDAIKKYLCTDCPTPSQCVVARTLGKQQTVMAIATKIALQMNCKMGGELWRVDMPLKLAMIVGIDCYHDTTAGRRSIAGFVASINEGMTRWFSRCVFQDRGQELVDGLKVCLQAALRAWSGCNEYMPSRVIVYRDGVGDGQLKTLVNYEVPQFLDCLKSVGRGYNPRLTVIVVKKRVNARFFAQSGGRLQNPLPGTVIDVEVTRPEWYDFFIVSQAVRSGSVSPTHYNVIYDSSGLKPDHIQRLTYKLCHVYYNWPGVIRVPAPCQYAHKLAFLVGQSIHREPNLSLSNRLYYL",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 870
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "UUACC",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 5
+        }
+      ],
+      "opaque_target_id": "T11",
+      "total_ba1_len": 875
+    },
+    {
+      "ba1_total_instances": 2,
+      "entities": [
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "MTGRARARARGRARGQETVQHVGAAASQQPGYIPPRPQQSPTEGDLVGRGRQWSHPQFEKRGMVVGATSKSQELQISAGFQELSLAERGGRRRDFHDLGVNTRQNLDHVKESKTGSSGIIVKLSTNHFRLTSRPQWALYQYHIDYNPLMEARRLRSALLFQHEDLIGRCHAFDGTILFLPKRLQHKVTEVFSQTRNGEHVRITITLTNELPPTSPTCLQFYNIIFRRLLKIMNLQQIGRNYYNPSDPIDIPNHRLVIWPGFTTSILQYENNIMLCTDVSHKVLRSETVLDFMFNLYQQTEEHKFQEQVSKELIGLIVLTKYNNKTYRVDDIDWDQNPKSTFKKADGSEVSFLEYYRKQYNQEITDLKQPVLVSQPKRRRGPGGTLPGPAMLIPELCYLTGLTDKMRNDFNVMKDLAVHTRLTPEQRQREVGRLIDYIHKDDNVQRELRDWGLSFDSNLLSFSGRILQSEKIHQGGKTFDYNPQFADWSKETRGAPLISVKPLDNWLLIYTRRNYEAANSLIQNLFKVTPAMGIQMKKAIMIEVDDRTEAYLRALQQKVTSDTQIVVCLLSSNRKDKYDAIKKYLCTDCPTPSQCVVARTLGKQQTVMAIATKIALQMNCKMGGELWRVDMPLKLAMIVGIDCYHDTTAGRRSIAGFVASINEGMTRWFSRCVFQDRGQELVDGLKVCLQAALRAWSGCNEYMPSRVIVYRDGVGDGQLKTLVNYEVPQFLDCLKSVGRGYNPRLTVIVVKKRVNARFFAQSGGRLQNPLPGTVIDVEVTRPEWYDFFIVSQAVRSGSVSPTHYNVIYDSSGLKPDHIQRLTYKLCHVYYNWPGVIRVPAPCQYAHKLAFLVGQSIHREPNLSLSNRLYYL",
+          "local_entity_idx": 1,
+          "norm_poly_type": "proteinChain",
+          "seq_len": 870
+        },
+        {
+          "ba1_copies": 1,
+          "canonical_seq": "UUACCA",
+          "local_entity_idx": 2,
+          "norm_poly_type": "rnaSequence",
+          "seq_len": 6
+        }
+      ],
+      "opaque_target_id": "T12",
+      "total_ba1_len": 876
+    }
+  ],
+  "track_name": "track2_ledger56_desc"
+}

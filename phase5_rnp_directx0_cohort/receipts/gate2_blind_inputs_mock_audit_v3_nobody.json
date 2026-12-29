@@ -1,0 +1,43 @@
+{
+  "ALL_TESTS_PASS": true,
+  "codex1_230_2_model_view_and_transactional_publish": {
+    "model_view_zero_digests": true,
+    "transactional_second_file_eexist_rollback": "ERR_OUTPUT_PATH_ALREADY_EXISTS",
+    "trusted_anchor_binding_guards": {
+      "edit_ba1_copies_rejected": "ERR_MODEL_VIEW_ANCHOR_COMP_SIG_MISMATCH",
+      "empty_targets_rejected": "ERR_MODEL_VIEW_ANCHOR_COUNT_MISMATCH",
+      "swap_t01_t02_rejected": "ERR_MODEL_VIEW_ANCHOR_COMP_SIG_MISMATCH",
+      "wrong_disk_sha_rejected": "ERR_MODEL_VIEW_EXTERNAL_SHA_MISMATCH"
+    },
+    "write_started_present_on_ok_and_fail": [
+      true,
+      true
+    ]
+  },
+  "codex1_230_3_anchor_bound_formal_graph_freeze": {
+    "formal_G_components": 9,
+    "formal_n_pairs": 66,
+    "guards": {
+      "bare_ok_without_stdout_query_proof_rejected": "ERR_CMSCAN_MISSING_PER_QUERY_EXECUTION_EVIDENCE",
+      "data_after_ok_footer_rejected": "ERR_CMSCAN_TBLOUT_DATA_AFTER_OK_FOOTER",
+      "mutated_seq_vs_anchor_rejected": "ERR_GRAPH_TARGET_SEQUENCE_ANCHOR_MISMATCH",
+      "nan_score_rejected": "ERR_CMSCAN_TBLOUT_INVALID_SCORE_OR_EVALUE",
+      "negative_evalue_rejected": "ERR_CMSCAN_TBLOUT_INVALID_SCORE_OR_EVALUE",
+      "stale_mmseqs_mapping_rejected": "ERR_MMSEQS_PROTEIN_SEQ_MAPPING_STALE",
+      "subset_11_nodes_rejected": "ERR_GRAPH_ENROLLED_SET_MISMATCH"
+    }
+  },
+  "in_process_verified_gate1_anchors": {
+    "enrich56_receipt_sha256": "79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f",
+    "gate1_receipt_sha256": "b6ff10614c8324234cab3f1bda1e1668bbf7bde043f90509ba45451d454c6cff",
+    "taxonomy_nodes_dmp_sha256_cross_matched": "8730c6884e1264b128b9b6c273a0529e0dea4483a150a105d5c662497988ea96",
+    "taxonomy_provenance_ledger_sha256": "e0bb336274d2f3b6251b609d1183d64ee8022203bd3655d271b67552d378d9c5"
+  },
+  "runtime": {
+    "gid": 65534,
+    "network_hard_blocked": true,
+    "python": "3.11.14",
+    "uid": 65534
+  },
+  "schema": "phase5_card5_gate2_blind_inputs_mock_audit_v3"
+}

@@ -1,0 +1,3432 @@
+{
+  "blind_model_view_sha256": "baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe",
+  "blind_reconciliation_ledger_sha256": "ae1baf7de4c9eb802cd7b3a21e7114df24776e44a0e00d17c2d3221b54d33d49",
+  "cmscan_evidence": {
+    "cmscan_exit_code": 0,
+    "cmscan_sha256": "e66dfff14a8398ff5c9c358984a31f45d673ffd469a7db79799e244f49755b23",
+    "cmscan_stdout_sha256": "c61e2c8cefe8ebd95e429e69d3ed80745ad32f72824760d68df1fa2eeae5aa0a",
+    "cmscan_tblout_sha256": "f2a3dbeeda70eebdb183986e643a211b7b51253eebc1efe880efec107359176e",
+    "query_fasta_sha256": "88e735a13895859d1da639172c327344f046fea352867e75f513d6315e87f3ec",
+    "rfam_by_rna_key": {
+      "9PMM|E2": {
+        "query_seq_sha256": "ace581d089babc6aea8b7aed50360ea0217d6d20bde050c6f7ce4291578257f9",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 9
+      },
+      "9PQV|E2": {
+        "query_seq_sha256": "53f4a34b7dc2e41b110944c1eeb0c0ea3cf18d2ef003d46e236ea9a6839513e8",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 10
+      },
+      "9PQW|E2": {
+        "query_seq_sha256": "9b7da197f51efdd6b7218d432bc60379c03ce4ab141db0a7036d519038ffc702",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 10
+      },
+      "9PSA|E2": {
+        "query_seq_sha256": "f60aa91e9dc87e78d16ef0c4cd50d76b34a86a6d1e34315b4ef078843a0c831e",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 11
+      },
+      "9PSB|E2": {
+        "query_seq_sha256": "5a0e1365822dfa45836b2af81b6c54768952437403a85e0eaf70b2c9c6c11fcd",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 11
+      },
+      "9PSC|E2": {
+        "query_seq_sha256": "762faddcd1f7e785965cd49ef0cbf8d4125e6904cd93b4d066c8d1fcdfcb4c64",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 11
+      },
+      "9PTG|E2": {
+        "query_seq_sha256": "fd9eba5417e06e0a51afad63f9f011a2b943c17df1cacee48afd58b06da6f8ad",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 11
+      },
+      "9PTJ|E2": {
+        "query_seq_sha256": "e880b15ff3ca294915c92b16efd923aa633b67f30418bc397b38a65a37e174e2",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 12
+      },
+      "9S0Z|E2": {
+        "query_seq_sha256": "01a2609b30d5484360bb5d3337f9ef36e445f2c63c7dd0cff35fdfd344bc9d4c",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 5
+      },
+      "9SHP|E2": {
+        "query_seq_sha256": "08a95584085fa5a13f414f35ab56d1b385883e06eb817de335917fb95fac2921",
+        "rfam_accessions": [],
+        "status": "RFAM_CONFIRMED_ZERO_HITS",
+        "stdout_query_len_verified": 6
+      },
+      "9XZQ|E1": {
+        "query_seq_sha256": "7bdecd4c66a3881a4eadbfcf1202f53219d6f74123f568ae3d7f8d4ec67cb689",
+        "rfam_accessions": [
+          "RF00005"
+        ],
+        "status": "RFAM_HIT_NONEMPTY",
+        "stdout_query_len_verified": 71
+      },
+      "9XZS|E1": {
+        "query_seq_sha256": "66c27c28115206592d863b9e317702690640a8784523e1fab1bd132fc07c2470",
+        "rfam_accessions": [
+          "RF00005"
+        ],
+        "status": "RFAM_HIT_NONEMPTY",
+        "stdout_query_len_verified": 71
+      }
+    }
+  },
+  "frozen_cluster_graph": {
+    "G_components": 3,
+    "components": [
+      {
+        "cluster_weight_sum_rational": "1/3",
+        "component_id": "C01",
+        "member_pdb_ids": [
+          "9PMM",
+          "9PQV",
+          "9PQW",
+          "9PSA",
+          "9PSB",
+          "9PSC",
+          "9PTG",
+          "9PTJ"
+        ],
+        "representative_pdb_id": "9PMM",
+        "representative_release_utc": "2025-12-17T00:00:00Z",
+        "size_ng": 8
+      },
+      {
+        "cluster_weight_sum_rational": "1/3",
+        "component_id": "C02",
+        "member_pdb_ids": [
+          "9XZQ",
+          "9XZS"
+        ],
+        "representative_pdb_id": "9XZQ",
+        "representative_release_utc": "2026-01-14T00:00:00Z",
+        "size_ng": 2
+      },
+      {
+        "cluster_weight_sum_rational": "1/3",
+        "component_id": "C03",
+        "member_pdb_ids": [
+          "9S0Z",
+          "9SHP"
+        ],
+        "representative_pdb_id": "9S0Z",
+        "representative_release_utc": "2026-01-21T00:00:00Z",
+        "size_ng": 2
+      }
+    ],
+    "cross_cluster_robustness_status": "MULTI_CLUSTER_COMPONENT_GRAPH_NOT_PROVEN_INDEPENDENCE",
+    "estimand_status": "CLUSTER_WEIGHTS_FROZEN_PENDING_GATE3",
+    "graph_complete": true,
+    "historical_cross_edge_ledger": {
+      "never_bridges_main_cohort_graph": true,
+      "out_of_scope_homology_status": "UNKNOWN",
+      "within_56_homology_status": "HOMOLOGY_UNKNOWN_HASH_ONLY_IN_ENRICH56"
+    },
+    "max_cluster_share_float64": 0.66666667,
+    "max_cluster_share_rational": "8/12",
+    "n_enrolled": 12,
+    "n_pairs": 66,
+    "pair_evidence": [
+      {
+        "pair": [
+          "9PMM",
+          "9PQV"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PMM|E1",
+              "9PQV|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 10,
+            "cov_1": 1.0,
+            "cov_2": 0.9,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.7,
+            "pair": [
+              "9PMM|E2",
+              "9PQV|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 8
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PQW"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PMM|E1",
+              "9PQW|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 3.282e-265,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9dbf8a8c142a38d4"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.88888889,
+            "cov_2": 0.8,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.54545455,
+            "pair": [
+              "9PMM|E2",
+              "9PQW|E2"
+            ],
+            "paired_nongap_cols": 8,
+            "score": 1
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PSA"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PMM|E1",
+              "9PSA|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 3.282e-265,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9dbf8a8c142a38d4"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.81818182,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.63636364,
+            "pair": [
+              "9PMM|E2",
+              "9PSA|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PSB"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PMM|E1",
+              "9PSB|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.81818182,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.54545455,
+            "pair": [
+              "9PMM|E2",
+              "9PSB|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PSC"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PMM|E1",
+              "9PSC|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.81818182,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.63636364,
+            "pair": [
+              "9PMM|E2",
+              "9PSC|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PMM|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.81818182,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.72727273,
+            "pair": [
+              "9PMM|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PMM|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.75,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.58333333,
+            "pair": [
+              "9PMM|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 6
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PMM|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.12676056,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PMM|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 9,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PMM|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.12676056,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PMM|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 9,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PMM|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 9,
+            "cov_1": 0.55555556,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 2,
+            "identity_with_gaps": 0.22222222,
+            "pair": [
+              "9PMM|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -6
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PMM",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PMM|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 9,
+            "cov_1": 0.66666667,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.33333333,
+            "pair": [
+              "9PMM|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -3
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PQW"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "b_to_a": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "pair": [
+              "9PQV|E1",
+              "9PQW|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9dbf8a8c142a38d4"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.9,
+            "cov_2": 0.9,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.54545455,
+            "pair": [
+              "9PQV|E2",
+              "9PQW|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": 1
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PSA"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "b_to_a": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "pair": [
+              "9PQV|E1",
+              "9PSA|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9dbf8a8c142a38d4"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.63636364,
+            "pair": [
+              "9PQV|E2",
+              "9PSA|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PSB"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PQV|E1",
+              "9PSB|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.63636364,
+            "pair": [
+              "9PQV|E2",
+              "9PSB|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PSC"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PQV|E1",
+              "9PSC|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": true,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.81818182,
+            "pair": [
+              "9PQV|E2",
+              "9PSC|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 13
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PQV|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.72727273,
+            "pair": [
+              "9PQV|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 10
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PQV|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.83333333,
+            "edge_qualifies": false,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.75,
+            "pair": [
+              "9PQV|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 12
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQV|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.14084507,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PQV|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 10,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQV|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.14084507,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PQV|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 10,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQV|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 10,
+            "cov_1": 0.5,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 2,
+            "identity_with_gaps": 0.2,
+            "pair": [
+              "9PQV|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQV",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQV|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 10,
+            "cov_1": 0.6,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 4,
+            "identity_with_gaps": 0.4,
+            "pair": [
+              "9PQV|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9PSA"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PQW|E1",
+              "9PSA|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 3.282e-265,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9dbf8a8c142a38d4"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.63636364,
+            "pair": [
+              "9PQW|E2",
+              "9PSA|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9PSB"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PQW|E1",
+              "9PSB|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.45454545,
+            "pair": [
+              "9PQW|E2",
+              "9PSB|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 1
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9PSC"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PQW|E1",
+              "9PSC|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.45454545,
+            "pair": [
+              "9PQW|E2",
+              "9PSC|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 1
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PQW|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 0.90909091,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.54545455,
+            "pair": [
+              "9PQW|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 10,
+            "score": 4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PQW|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 13,
+            "cov_1": 0.9,
+            "cov_2": 0.75,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.46153846,
+            "pair": [
+              "9PQW|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 9,
+            "score": -1
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQW|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.14084507,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PQW|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 10,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQW|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.14084507,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PQW|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 10,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQW|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 10,
+            "cov_1": 0.5,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 2,
+            "identity_with_gaps": 0.2,
+            "pair": [
+              "9PQW|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PQW",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PQW|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 10,
+            "cov_1": 0.6,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.3,
+            "pair": [
+              "9PQW|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9PSB"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PSA|E1",
+              "9PSB|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.45454545,
+            "pair": [
+              "9PSA|E2",
+              "9PSB|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9PSC"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PSA|E1",
+              "9PSC|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.45454545,
+            "pair": [
+              "9PSA|E2",
+              "9PSC|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 4
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PSA|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.54545455,
+            "pair": [
+              "9PSA|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 7
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": {
+              "alnlen": 378,
+              "bits": 778.0,
+              "evalue": 9.125e-265,
+              "fident": 1.0,
+              "qcov": 0.99736148,
+              "qualifies": true,
+              "tcov": 0.91970803
+            },
+            "b_to_a": {
+              "alnlen": 379,
+              "bits": 779.0,
+              "evalue": 1.441e-264,
+              "fident": 0.997,
+              "qcov": 0.92214112,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "pair": [
+              "9PSA|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.91666667,
+            "edge_qualifies": false,
+            "exact_matches": 6,
+            "identity_with_gaps": 0.5,
+            "pair": [
+              "9PSA|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 3
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSA|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PSA|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSA|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PSA|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSA|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.45454545,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 2,
+            "identity_with_gaps": 0.18181818,
+            "pair": [
+              "9PSA|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -8
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSA",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSA|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9dbf8a8c142a38d4",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.54545455,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.27272727,
+            "pair": [
+              "9PSA|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -5
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9PSC"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PSB|E1",
+              "9PSC|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": true,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.81818182,
+            "pair": [
+              "9PSB|E2",
+              "9PSC|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 16
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PSB|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": true,
+            "exact_matches": 10,
+            "identity_with_gaps": 0.90909091,
+            "pair": [
+              "9PSB|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 19
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PSB|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.91666667,
+            "edge_qualifies": true,
+            "exact_matches": 10,
+            "identity_with_gaps": 0.83333333,
+            "pair": [
+              "9PSB|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 15
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSB|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.11267606,
+            "pair": [
+              "9PSB|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSB|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.11267606,
+            "pair": [
+              "9PSB|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSB|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 0.36363636,
+            "cov_2": 0.8,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.25,
+            "pair": [
+              "9PSB|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 4,
+            "score": -9
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSB",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSB|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.54545455,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.27272727,
+            "pair": [
+              "9PSB|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -8
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9PTG"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PSC|E1",
+              "9PTG|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": true,
+            "exact_matches": 10,
+            "identity_with_gaps": 0.90909091,
+            "pair": [
+              "9PSC|E2",
+              "9PTG|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 19
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PSC|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.91666667,
+            "edge_qualifies": false,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.75,
+            "pair": [
+              "9PSC|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 12
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSC|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PSC|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSC|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 7,
+            "identity_with_gaps": 0.09859155,
+            "pair": [
+              "9PSC|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -59
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSC|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.45454545,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.27272727,
+            "pair": [
+              "9PSC|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -8
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PSC",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PSC|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.54545455,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.27272727,
+            "pair": [
+              "9PSC|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -5
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTG",
+          "9PTJ"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9PTG|E1",
+              "9PTJ|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 411,
+              "bits": 842.0,
+              "evalue": 1.759e-288,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_9a33602f468ad08b"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 1.0,
+            "cov_2": 0.91666667,
+            "edge_qualifies": false,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.75,
+            "pair": [
+              "9PTG|E2",
+              "9PTJ|E2"
+            ],
+            "paired_nongap_cols": 11,
+            "score": 12
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9PTG",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTG|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.11267606,
+            "pair": [
+              "9PTG|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTG",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTG|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.15492958,
+            "edge_qualifies": false,
+            "exact_matches": 8,
+            "identity_with_gaps": 0.11267606,
+            "pair": [
+              "9PTG|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 11,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTG",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTG|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.45454545,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 1,
+            "identity_with_gaps": 0.09090909,
+            "pair": [
+              "9PTG|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -11
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTG",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTG|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 11,
+            "cov_1": 0.54545455,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 2,
+            "identity_with_gaps": 0.18181818,
+            "pair": [
+              "9PTG|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -8
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTJ",
+          "9XZQ"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTJ|E1",
+              "9XZQ|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.16901408,
+            "edge_qualifies": false,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.12676056,
+            "pair": [
+              "9PTJ|E2",
+              "9XZQ|E1"
+            ],
+            "paired_nongap_cols": 12,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTJ",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTJ|E1",
+              "9XZS|E2"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 0.16901408,
+            "edge_qualifies": false,
+            "exact_matches": 9,
+            "identity_with_gaps": 0.12676056,
+            "pair": [
+              "9PTJ|E2",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 12,
+            "score": -56
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTJ",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTJ|E1",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 0.41666667,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 3,
+            "identity_with_gaps": 0.25,
+            "pair": [
+              "9PTJ|E2",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -6
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9PTJ",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9PTJ|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_9a33602f468ad08b",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 12,
+            "cov_1": 0.5,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 4,
+            "identity_with_gaps": 0.33333333,
+            "pair": [
+              "9PTJ|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -6
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9XZQ",
+          "9XZS"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9XZQ|E2",
+              "9XZS|E2"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 293,
+              "bits": 584.0,
+              "evalue": 5.103e-195,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_22d438b08ad09db3",
+              "PSEQ_22d438b08ad09db3"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": true,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 1.0,
+            "cov_2": 1.0,
+            "edge_qualifies": true,
+            "exact_matches": 70,
+            "identity_with_gaps": 0.98591549,
+            "pair": [
+              "9XZQ|E1",
+              "9XZS|E1"
+            ],
+            "paired_nongap_cols": 71,
+            "score": 139
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [
+          "RF00005"
+        ],
+        "union_edge": true
+      },
+      {
+        "pair": [
+          "9XZQ",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9XZQ|E2",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_22d438b08ad09db3",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 0.07042254,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 4,
+            "identity_with_gaps": 0.05633803,
+            "pair": [
+              "9XZQ|E1",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -65
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9XZQ",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9XZQ|E2",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_22d438b08ad09db3",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 0.08450704,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.07042254,
+            "pair": [
+              "9XZQ|E1",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -62
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9XZS",
+          "9S0Z"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9XZS|E2",
+              "9S0Z|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_22d438b08ad09db3",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 0.07042254,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 4,
+            "identity_with_gaps": 0.05633803,
+            "pair": [
+              "9XZS|E1",
+              "9S0Z|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": -65
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9XZS",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "a_to_b": null,
+            "b_to_a": null,
+            "pair": [
+              "9XZS|E2",
+              "9SHP|E1"
+            ],
+            "qualifies": false,
+            "unique_ids": [
+              "PSEQ_22d438b08ad09db3",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": false,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 71,
+            "cov_1": 0.08450704,
+            "cov_2": 1.0,
+            "edge_qualifies": false,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.07042254,
+            "pair": [
+              "9XZS|E1",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 6,
+            "score": -62
+          }
+        ],
+        "rna_nw_edge": false,
+        "shared_rfam_accessions": [],
+        "union_edge": false
+      },
+      {
+        "pair": [
+          "9S0Z",
+          "9SHP"
+        ],
+        "protein_details": [
+          {
+            "identical_unique_prot_id": true,
+            "pair": [
+              "9S0Z|E1",
+              "9SHP|E1"
+            ],
+            "qualifies": true,
+            "self_hit": {
+              "alnlen": 870,
+              "bits": 1801.0,
+              "evalue": 0.0,
+              "fident": 1.0,
+              "qcov": 1.0,
+              "qualifies": true,
+              "tcov": 1.0
+            },
+            "unique_ids": [
+              "PSEQ_96cf0731e03a5d45",
+              "PSEQ_96cf0731e03a5d45"
+            ]
+          }
+        ],
+        "protein_edge": true,
+        "rfam_family_edge": false,
+        "rna_nw_details": [
+          {
+            "aln_cols_with_gaps": 6,
+            "cov_1": 1.0,
+            "cov_2": 0.83333333,
+            "edge_qualifies": true,
+            "exact_matches": 5,
+            "identity_with_gaps": 0.83333333,
+            "pair": [
+              "9S0Z|E2",
+              "9SHP|E2"
+            ],
+            "paired_nongap_cols": 5,
+            "score": 6
+          }
+        ],
+        "rna_nw_edge": true,
+        "shared_rfam_accessions": [],
+        "union_edge": true
+      }
+    ],
+    "track_name": "track2_ledger56_desc",
+    "weight_sum_check_exact_one": true,
+    "weights_by_pdb_id": {
+      "9PMM": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T01",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PQV": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T02",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PQW": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T03",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PSA": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T04",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PSB": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T05",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PSC": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T06",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PTG": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T07",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9PTJ": {
+        "G_components": 3,
+        "component_id": "C01",
+        "component_size_ng": 8,
+        "opaque_target_id": "T08",
+        "weight_den": 24,
+        "weight_float64": 0.041666666666666664,
+        "weight_num": 1,
+        "weight_rational": "1/24"
+      },
+      "9S0Z": {
+        "G_components": 3,
+        "component_id": "C03",
+        "component_size_ng": 2,
+        "opaque_target_id": "T11",
+        "weight_den": 6,
+        "weight_float64": 0.16666666666666666,
+        "weight_num": 1,
+        "weight_rational": "1/6"
+      },
+      "9SHP": {
+        "G_components": 3,
+        "component_id": "C03",
+        "component_size_ng": 2,
+        "opaque_target_id": "T12",
+        "weight_den": 6,
+        "weight_float64": 0.16666666666666666,
+        "weight_num": 1,
+        "weight_rational": "1/6"
+      },
+      "9XZQ": {
+        "G_components": 3,
+        "component_id": "C02",
+        "component_size_ng": 2,
+        "opaque_target_id": "T09",
+        "weight_den": 6,
+        "weight_float64": 0.16666666666666666,
+        "weight_num": 1,
+        "weight_rational": "1/6"
+      },
+      "9XZS": {
+        "G_components": 3,
+        "component_id": "C02",
+        "component_size_ng": 2,
+        "opaque_target_id": "T10",
+        "weight_den": 6,
+        "weight_float64": 0.16666666666666666,
+        "weight_num": 1,
+        "weight_rational": "1/6"
+      }
+    }
+  },
+  "mmseqs_summary": {
+    "entity_to_unique_prot_id": {
+      "9PMM|E1": "PSEQ_9dbf8a8c142a38d4",
+      "9PQV|E1": "PSEQ_9a33602f468ad08b",
+      "9PQW|E1": "PSEQ_9dbf8a8c142a38d4",
+      "9PSA|E1": "PSEQ_9dbf8a8c142a38d4",
+      "9PSB|E1": "PSEQ_9a33602f468ad08b",
+      "9PSC|E1": "PSEQ_9a33602f468ad08b",
+      "9PTG|E1": "PSEQ_9a33602f468ad08b",
+      "9PTJ|E1": "PSEQ_9a33602f468ad08b",
+      "9S0Z|E1": "PSEQ_96cf0731e03a5d45",
+      "9SHP|E1": "PSEQ_96cf0731e03a5d45",
+      "9XZQ|E2": "PSEQ_22d438b08ad09db3",
+      "9XZS|E2": "PSEQ_22d438b08ad09db3"
+    },
+    "mmseqs_sha256": "d6d1bf1b50c095eb0cb66f685a7fb1d9b8b69497e1e88416fd48f28e313cc773",
+    "n_entity_keys": 12,
+    "n_unique_proteins": 4,
+    "unique_prot_seq_sha256": {
+      "PSEQ_22d438b08ad09db3": "22d438b08ad09db3da87a588aa5db4930e8c97971dc2ac54598d34680fdb04af",
+      "PSEQ_96cf0731e03a5d45": "96cf0731e03a5d45c88e2663d0c370616da05082b90913e569658adaf6121f28",
+      "PSEQ_9a33602f468ad08b": "9a33602f468ad08bca2d986ac9594a873515f68fdac41f3c44d97067127dc0d6",
+      "PSEQ_9dbf8a8c142a38d4": "9dbf8a8c142a38d41b33884f1bbd8340454352f34641991667e599908a79e2df"
+    }
+  },
+  "rfam_provenance_ledger_sha256": "3d2889549d36d41ce2d37f988f07a5a6adfa9f6d6c5c46a0d9acee0a74039a92",
+  "schema": "phase5_card5_gate2_real_track2_12node_cluster_weights_v3"
+}

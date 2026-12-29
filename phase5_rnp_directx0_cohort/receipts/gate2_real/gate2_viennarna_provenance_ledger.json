@@ -1,0 +1,28 @@
+{
+  "base_protenix_env_modified": false,
+  "created_utc": "2026-12-29T22:07:29Z",
+  "isolated_install_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate2_viennarna_isolated",
+  "locked_default_model_details": {
+    "dangles": 2,
+    "single_sequence_only": true,
+    "temperature_C": 37.0,
+    "threads": 1
+  },
+  "native_extensions": {
+    "RNA/_RNA.cpython-311-x86_64-linux-gnu.so": {
+      "bytes": 54869793,
+      "sha256": "6f7bb71dd54bde0e604153d035f5a0ba3eff49e2afdcdc59caab83a0fdd4873d"
+    },
+    "viennarna.libs/libgomp-6a29c32d.so.1.0.0": {
+      "bytes": 2114857,
+      "sha256": "2aa037784caec5079de4f23a7d526a62bcc03a3fb98ac94031345daabe21c465"
+    }
+  },
+  "package": "ViennaRNA",
+  "proxy_used": "http://127.0.0.1:7890",
+  "schema": "phase5_card5_gate2_viennarna_provenance_ledger_v1",
+  "version": "2.8.0",
+  "wheel_bytes": 13926105,
+  "wheel_name": "viennarna-2.8.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "wheel_sha256": "57e21ca00e2e6e8b3d32b8108c69f36e6ff759c4a0485e274d97a066d7629e7b"
+}

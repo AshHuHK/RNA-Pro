@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 41.314617,
+  "finished_utc": "2026-12-29T22:18:57Z",
+  "output_bytes": 21533,
+  "output_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate2_real_protenix_6arm_audit_v3_out/gate2_real_protenix_6arm_tensor_audit_v3_nobody.json",
+  "output_sha256": "4f4c0e304a0eed7f6db6cc0233cb2564e09977698ed5eb665ddf9e2aa923d666",
+  "returncode": 0,
+  "schema": "phase5_card5_gate2_real_protenix_6arm_audit_v3_external_ledger",
+  "script_sha256": "cd5d92896c8747589826f905137751f5b2471a860fcca182efcab054005388f1",
+  "started_utc": "2026-12-29T22:18:16Z"
+}

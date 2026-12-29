@@ -1,0 +1,19 @@
+{
+  "blind_rna_receipt": {
+    "bytes": 23657,
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate2_real_graph_and_rna_v3_out/gate2_real_blind_rna_2d_and_msa_v3_nobody.json",
+    "sha256": "d75c69cede42b40cd90f4c0f2a4a9e0bea4922bc9954e4eb1ee55a15eb304dd7"
+  },
+  "elapsed_s": 41.668842,
+  "finished_utc": "2026-12-29T22:12:45Z",
+  "graph_receipt": {
+    "bytes": 87818,
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate2_real_graph_and_rna_v3_out/gate2_real_track2_12node_cluster_weights_v3_nobody.json",
+    "sha256": "eb4ef44436b5b433679543b5160ea38be3f572fe5d70961341cfe41c6b9f1ac6"
+  },
+  "returncode": 0,
+  "schema": "phase5_card5_gate2_real_graph_and_rna_v3_external_ledger",
+  "script_sha256": "19c3019b3ef996c8de54b009022f967a0d7905c5051ea8a92c42a58e9250d599",
+  "started_utc": "2026-12-29T22:12:03Z",
+  "stdout": "GATE2_REAL_GRAPH_AND_RNA_V3_OK graph_sha=eb4ef44436b5b433679543b5160ea38be3f572fe5d70961341cfe41c6b9f1ac6 rna_sha=d75c69cede42b40cd90f4c0f2a4a9e0bea4922bc9954e4eb1ee55a15eb304dd7"
+}

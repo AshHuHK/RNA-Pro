@@ -1,0 +1,40 @@
+{
+  "elapsed_s": 0.999828,
+  "execution_user": "nobody (65534:65534)",
+  "finished_utc": "2026-12-29T22:02:40Z",
+  "ledger_summary": {
+    "bytes_read": 24042,
+    "enrolled12_bindings_sha256": "6f683e710095d324b12afd83849b8aa194e366cf014801f07e38e0c355a08484",
+    "enrolled12_ids_sha256": "9081973ae535c2e5ee423c74cccb68359831a0edcedc6e7788f9bcd0e4718a68",
+    "http_status": 200,
+    "n_targets": 12,
+    "overall_pass": true,
+    "zero_coordinates_or_refs_in_schema": true
+  },
+  "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate2_blind12_v4_out",
+  "out_dir_mode": "0555",
+  "proxy_policy": "http://127.0.0.1:7890 (NO_PROXY=localhost,127.0.0.1,::1)",
+  "published_files": {
+    "blind_model_view_v4_nobody.json": {
+      "bytes": 11849,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe"
+    },
+    "blind_reconciliation_ledger_v4_nobody.json": {
+      "bytes": 15427,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "ae1baf7de4c9eb802cd7b3a21e7114df24776e44a0e00d17c2d3221b54d33d49"
+    }
+  },
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "returncode": 0,
+  "schema": "phase5_card5_gate2_blind12_live_v4_external_execution_ledger",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/build_phase5_card5_gate2_blind_inputs_v4.py",
+  "script_sha256": "989987bd28503ec377cd538b4c3532a3aee457d98e5a7bd46330f51329f7d569",
+  "started_utc": "2026-12-29T22:02:39Z",
+  "stderr": "",
+  "stdout": "GATE2_BLIND_V4_LIVE_OK ledger_sha256=ae1baf7de4c9eb802cd7b3a21e7114df24776e44a0e00d17c2d3221b54d33d49 model_view_sha256=baca87d8c4d67485e47d3ede2f3571c71e531e787d4e1f8ea7d47fa6ee519fbe"
+}
