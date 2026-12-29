@@ -1,0 +1,2091 @@
+{
+  "split_scope": "STRICT_INNER_TRAIN_ONLY",
+  "oof_rfm_policy": "STRICT_ROUTES_TSV_OOF_ZERO_INSAMPLE_LEAK",
+  "elapsed_seconds": 812.28,
+  "four_way_synergy_table": [
+    {
+      "arm": "RAW_S10 + Native",
+      "top1_rna_lddt": 0.71351,
+      "top1_utility": 0.67319,
+      "oracle10_rna_lddt": 0.72868,
+      "mean10_rna_lddt": 0.70816,
+      "pairwise_c1_rmsd_mean": 1.7252,
+      "top1_clash_gt_0005_frac": 0.46667,
+      "top1_o3p_bad_mean": 0.00202,
+      "top1_o3p_zero_frac": 0.9
+    },
+    {
+      "arm": "RAW_S10 + Phase1b_CV",
+      "top1_rna_lddt": 0.71462,
+      "top1_utility": 0.67402,
+      "oracle10_rna_lddt": 0.72868,
+      "mean10_rna_lddt": 0.70816,
+      "pairwise_c1_rmsd_mean": 1.7252,
+      "top1_clash_gt_0005_frac": 0.46667,
+      "top1_o3p_bad_mean": 0.00083,
+      "top1_o3p_zero_frac": 0.93333
+    },
+    {
+      "arm": "TFG_MultiConf_S10 + Native",
+      "top1_rna_lddt": 0.52331,
+      "top1_utility": 0.49954,
+      "oracle10_rna_lddt": 0.65757,
+      "mean10_rna_lddt": 0.5298,
+      "pairwise_c1_rmsd_mean": 8.0059,
+      "top1_clash_gt_0005_frac": 0.0,
+      "top1_o3p_bad_mean": 0.0,
+      "top1_o3p_zero_frac": 1.0
+    },
+    {
+      "arm": "TFG_MultiConf_S10 + Phase1b_CV",
+      "top1_rna_lddt": 0.62896,
+      "top1_utility": 0.59798,
+      "oracle10_rna_lddt": 0.65757,
+      "mean10_rna_lddt": 0.5298,
+      "pairwise_c1_rmsd_mean": 8.0059,
+      "top1_clash_gt_0005_frac": 0.0,
+      "top1_o3p_bad_mean": 0.0,
+      "top1_o3p_zero_frac": 1.0
+    }
+  ],
+  "synergy_bootstrap_comp_id": {
+    "RAW_P1b_vs_RAW_Native": {
+      "rna_lddt": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.00111,
+        "ci95_lo": -0.00431,
+        "ci95_hi": 0.00631,
+        "p_gt_0": 0.6675,
+        "n_wins": 15,
+        "n_ties": 5,
+        "n_losses": 10
+      },
+      "utility": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.00083,
+        "ci95_lo": -0.0052,
+        "ci95_hi": 0.00724,
+        "p_gt_0": 0.6045,
+        "n_wins": 13,
+        "n_ties": 5,
+        "n_losses": 12
+      },
+      "clash_gt_0005": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.0,
+        "ci95_lo": -0.1,
+        "ci95_hi": 0.1,
+        "p_gt_0": 0.356,
+        "n_wins": 1,
+        "n_ties": 28,
+        "n_losses": 1
+      }
+    },
+    "TFG_P1b_vs_RAW_Native": {
+      "rna_lddt": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.08455,
+        "ci95_lo": -0.12108,
+        "ci95_hi": -0.05408,
+        "p_gt_0": 0.0,
+        "n_wins": 4,
+        "n_ties": 0,
+        "n_losses": 26
+      },
+      "utility": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.07521,
+        "ci95_lo": -0.11093,
+        "ci95_hi": -0.04683,
+        "p_gt_0": 0.0,
+        "n_wins": 4,
+        "n_ties": 0,
+        "n_losses": 26
+      },
+      "clash_gt_0005": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.46667,
+        "ci95_lo": -0.65517,
+        "ci95_hi": -0.29032,
+        "p_gt_0": 0.0,
+        "n_wins": 0,
+        "n_ties": 16,
+        "n_losses": 14
+      }
+    },
+    "TFG_P1b_vs_RAW_P1b": {
+      "rna_lddt": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.08566,
+        "ci95_lo": -0.12211,
+        "ci95_hi": -0.05666,
+        "p_gt_0": 0.0,
+        "n_wins": 5,
+        "n_ties": 0,
+        "n_losses": 25
+      },
+      "utility": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.07604,
+        "ci95_lo": -0.1116,
+        "ci95_hi": -0.04827,
+        "p_gt_0": 0.0,
+        "n_wins": 5,
+        "n_ties": 0,
+        "n_losses": 25
+      },
+      "clash_gt_0005": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": -0.46667,
+        "ci95_lo": -0.65517,
+        "ci95_hi": -0.3,
+        "p_gt_0": 0.0,
+        "n_wins": 0,
+        "n_ties": 16,
+        "n_losses": 14
+      }
+    },
+    "TFG_P1b_vs_TFG_Native": {
+      "rna_lddt": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.10566,
+        "ci95_lo": 0.06124,
+        "ci95_hi": 0.15064,
+        "p_gt_0": 1.0,
+        "n_wins": 24,
+        "n_ties": 3,
+        "n_losses": 3
+      },
+      "utility": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.09845,
+        "ci95_lo": 0.0563,
+        "ci95_hi": 0.14352,
+        "p_gt_0": 1.0,
+        "n_wins": 24,
+        "n_ties": 3,
+        "n_losses": 3
+      },
+      "clash_gt_0005": {
+        "n_targets": 30,
+        "n_components": 29,
+        "delta_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "p_gt_0": 0.0,
+        "n_wins": 0,
+        "n_ties": 30,
+        "n_losses": 0
+      }
+    },
+    "Oracle10_RNA_TFG_vs_RAW": {
+      "n_targets": 30,
+      "n_components": 29,
+      "delta_mean": -0.07111,
+      "ci95_lo": -0.10049,
+      "ci95_hi": -0.04575,
+      "p_gt_0": 0.0,
+      "n_wins": 7,
+      "n_ties": 0,
+      "n_losses": 23
+    }
+  },
+  "pools": {
+    "RAW_S10": {
+      "n_targets": 30,
+      "n_components": 29,
+      "rfm2d_prior_sources": {
+        "rfmv3_nomsa_chain_v3_train_full": 9,
+        "rfmv3_nomsa_asm_v3_train_full": 3,
+        "rfmv3_nomsa_chain_v3_fold1": 8,
+        "rfmv3_nomsa_chain_v3_fold0": 5,
+        "rfmv3_nomsa_asm_v3_fold1": 3,
+        "multichain_no_split_bypass": 1,
+        "rfmv3_nomsa_asm_v3_fold0": 1
+      },
+      "pairwise_c1_rmsd_mean": 1.7252,
+      "pairwise_c1_rmsd_median": 0.8466,
+      "oracle10_rna_lddt": 0.72868,
+      "mean10_rna_lddt": 0.70816,
+      "oracle10_utility": 0.68797,
+      "best_learned_spec": {
+        "family": "gbdt_pairwise",
+        "clash_mode": "none",
+        "feature_set": "all_4_families",
+        "top1_utility": 0.674023,
+        "native_top1_utility": 0.673189,
+        "delta_utility_vs_native": 0.000834,
+        "mean_utility": 0.667197,
+        "oracle_utility": 0.687967,
+        "top1_rna_lddt": 0.71462,
+        "pairAcc_301": 0.591966,
+        "top1_clash_gt_0005": 0.466667,
+        "top1_o3p_bad": 0.000831,
+        "by_domain": {
+          "RNA": {
+            "n": 16,
+            "top1_utility": 0.632715,
+            "delta_vs_native": 0.001678,
+            "top1_rna_lddt": 0.632715,
+            "pairAcc_301": 0.502024,
+            "clash_gt_0005": 0.5
+          },
+          "RNP": {
+            "n": 9,
+            "top1_utility": 0.611714,
+            "delta_vs_native": -0.00125,
+            "top1_rna_lddt": 0.747037,
+            "pairAcc_301": 0.678457,
+            "clash_gt_0005": 0.444444
+          },
+          "MIXED": {
+            "n": 5,
+            "top1_utility": 0.918362,
+            "delta_vs_native": 0.001886,
+            "top1_rna_lddt": 0.918362,
+            "pairAcc_301": 0.716312,
+            "clash_gt_0005": 0.4
+          }
+        }
+      },
+      "best_learned_s5_eval": {
+        "n_targets": 30,
+        "n_scored": 30,
+        "top1_utility": 0.67263,
+        "native_top1_utility": 0.671742,
+        "delta_vs_native_top1": 0.000889,
+        "meanS_utility": 0.669264,
+        "oracleS_utility": 0.684728,
+        "regret": 0.012097,
+        "top1_rna_lddt": 0.712013,
+        "top1_iface_lddt": 0.47581,
+        "pairAcc_301_micro": 0.522388,
+        "pairAcc_301_macro": 0.536686,
+        "informative_pairs_total": 201,
+        "informative_pairs_ties": 0,
+        "top1_clash_lt2_mean": 0.022512,
+        "top1_clash_gt_0005_frac": 0.566667,
+        "native_clash_gt_0005_frac": 0.533333,
+        "top1_o3p_bad_frac": 0.001127
+      },
+      "sweep_4x4": [
+        {
+          "family": "native_baseline",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.673189,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 0.0,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.713509,
+          "pairAcc_301": 0.540169,
+          "top1_clash_gt_0005": 0.466667,
+          "top1_o3p_bad": 0.002021,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.631038,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.631038,
+              "pairAcc_301": 0.421053,
+              "clash_gt_0005": 0.5
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.612964,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.747366,
+              "pairAcc_301": 0.675241,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.916477,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.916477,
+              "pairAcc_301": 0.659574,
+              "clash_gt_0005": 0.6
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.671691,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.001498,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.712335,
+          "pairAcc_301": 0.561311,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.002021,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.633694,
+              "delta_vs_native": 0.002656,
+              "top1_rna_lddt": 0.633694,
+              "pairAcc_301": 0.497976,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.600801,
+              "delta_vs_native": -0.012163,
+              "top1_rna_lddt": 0.73628,
+              "pairAcc_301": 0.649518,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.920884,
+              "delta_vs_native": 0.004407,
+              "top1_rna_lddt": 0.920884,
+              "pairAcc_301": 0.588652,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.673772,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 0.000583,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.714093,
+          "pairAcc_301": 0.526427,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.002021,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.632149,
+              "delta_vs_native": 0.001111,
+              "top1_rna_lddt": 0.632149,
+              "pairAcc_301": 0.41498,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.612964,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.747366,
+              "pairAcc_301": 0.655949,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.916422,
+              "delta_vs_native": -5.5e-05,
+              "top1_rna_lddt": 0.916422,
+              "pairAcc_301": 0.631206,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.673772,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 0.000583,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.714093,
+          "pairAcc_301": 0.53277,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.002021,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.632149,
+              "delta_vs_native": 0.001111,
+              "top1_rna_lddt": 0.632149,
+              "pairAcc_301": 0.427126,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.612964,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.747366,
+              "pairAcc_301": 0.655949,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.916422,
+              "delta_vs_native": -5.5e-05,
+              "top1_rna_lddt": 0.916422,
+              "pairAcc_301": 0.631206,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.671409,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.00178,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.713952,
+          "pairAcc_301": 0.551797,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.630938,
+              "delta_vs_native": -9.9e-05,
+              "top1_rna_lddt": 0.630938,
+              "pairAcc_301": 0.479757,
+              "clash_gt_0005": 0.5625
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.606898,
+              "delta_vs_native": -0.006067,
+              "top1_rna_lddt": 0.748708,
+              "pairAcc_301": 0.655949,
+              "clash_gt_0005": 0.444444
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.917035,
+              "delta_vs_native": 0.000558,
+              "top1_rna_lddt": 0.917035,
+              "pairAcc_301": 0.574468,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.672325,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.000864,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.714991,
+          "pairAcc_301": 0.545455,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.632133,
+              "delta_vs_native": 0.001095,
+              "top1_rna_lddt": 0.632133,
+              "pairAcc_301": 0.502024,
+              "clash_gt_0005": 0.5625
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.606802,
+              "delta_vs_native": -0.006162,
+              "top1_rna_lddt": 0.749024,
+              "pairAcc_301": 0.614148,
+              "clash_gt_0005": 0.444444
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918881,
+              "delta_vs_native": 0.002404,
+              "top1_rna_lddt": 0.918881,
+              "pairAcc_301": 0.546099,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.666711,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.006477,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.708713,
+          "pairAcc_301": 0.548626,
+          "top1_clash_gt_0005": 0.433333,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.620656,
+              "delta_vs_native": -0.010381,
+              "top1_rna_lddt": 0.620656,
+              "pairAcc_301": 0.469636,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.608357,
+              "delta_vs_native": -0.004607,
+              "top1_rna_lddt": 0.748361,
+              "pairAcc_301": 0.66881,
+              "clash_gt_0005": 0.444444
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.919125,
+              "delta_vs_native": 0.002648,
+              "top1_rna_lddt": 0.919125,
+              "pairAcc_301": 0.560284,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.666043,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.007146,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.709059,
+          "pairAcc_301": 0.530655,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.621197,
+              "delta_vs_native": -0.009841,
+              "top1_rna_lddt": 0.621197,
+              "pairAcc_301": 0.439271,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.603679,
+              "delta_vs_native": -0.009285,
+              "top1_rna_lddt": 0.747066,
+              "pairAcc_301": 0.639871,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.921805,
+              "delta_vs_native": 0.005328,
+              "top1_rna_lddt": 0.921805,
+              "pairAcc_301": 0.609929,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.66986,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.003329,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.710009,
+          "pairAcc_301": 0.542283,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.628723,
+              "delta_vs_native": -0.002315,
+              "top1_rna_lddt": 0.628723,
+              "pairAcc_301": 0.497976,
+              "clash_gt_0005": 0.5625
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.60494,
+              "delta_vs_native": -0.008024,
+              "top1_rna_lddt": 0.738772,
+              "pairAcc_301": 0.66881,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918354,
+              "delta_vs_native": 0.001877,
+              "top1_rna_lddt": 0.918354,
+              "pairAcc_301": 0.41844,
+              "clash_gt_0005": 0.6
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.671345,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.001843,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.712126,
+          "pairAcc_301": 0.536998,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000333,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.628723,
+              "delta_vs_native": -0.002315,
+              "top1_rna_lddt": 0.628723,
+              "pairAcc_301": 0.491903,
+              "clash_gt_0005": 0.5625
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.609892,
+              "delta_vs_native": -0.003072,
+              "top1_rna_lddt": 0.745828,
+              "pairAcc_301": 0.672026,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918354,
+              "delta_vs_native": 0.001877,
+              "top1_rna_lddt": 0.918354,
+              "pairAcc_301": 0.397163,
+              "clash_gt_0005": 0.6
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.67169,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.001498,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.711292,
+          "pairAcc_301": 0.547569,
+          "top1_clash_gt_0005": 0.466667,
+          "top1_o3p_bad": 0.002182,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.627854,
+              "delta_vs_native": -0.003184,
+              "top1_rna_lddt": 0.627854,
+              "pairAcc_301": 0.487854,
+              "clash_gt_0005": 0.5
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.611479,
+              "delta_vs_native": -0.001485,
+              "top1_rna_lddt": 0.743483,
+              "pairAcc_301": 0.646302,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.920349,
+              "delta_vs_native": 0.003872,
+              "top1_rna_lddt": 0.920349,
+              "pairAcc_301": 0.539007,
+              "clash_gt_0005": 0.6
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.672021,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.001168,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.711623,
+          "pairAcc_301": 0.540169,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.002182,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.629174,
+              "delta_vs_native": -0.001864,
+              "top1_rna_lddt": 0.629174,
+              "pairAcc_301": 0.489879,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.611479,
+              "delta_vs_native": -0.001485,
+              "top1_rna_lddt": 0.743483,
+              "pairAcc_301": 0.633441,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918109,
+              "delta_vs_native": 0.001633,
+              "top1_rna_lddt": 0.918109,
+              "pairAcc_301": 0.510638,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.674023,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 0.000834,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.71462,
+          "pairAcc_301": 0.591966,
+          "top1_clash_gt_0005": 0.466667,
+          "top1_o3p_bad": 0.000831,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.632715,
+              "delta_vs_native": 0.001678,
+              "top1_rna_lddt": 0.632715,
+              "pairAcc_301": 0.502024,
+              "clash_gt_0005": 0.5
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.611714,
+              "delta_vs_native": -0.00125,
+              "top1_rna_lddt": 0.747037,
+              "pairAcc_301": 0.678457,
+              "clash_gt_0005": 0.444444
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918362,
+              "delta_vs_native": 0.001886,
+              "top1_rna_lddt": 0.918362,
+              "pairAcc_301": 0.716312,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.673447,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 0.000258,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.712106,
+          "pairAcc_301": 0.582452,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000831,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.633619,
+              "delta_vs_native": 0.002581,
+              "top1_rna_lddt": 0.633619,
+              "pairAcc_301": 0.508097,
+              "clash_gt_0005": 0.5625
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.608652,
+              "delta_vs_native": -0.004312,
+              "top1_rna_lddt": 0.737516,
+              "pairAcc_301": 0.659164,
+              "clash_gt_0005": 0.444444
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.917526,
+              "delta_vs_native": 0.001049,
+              "top1_rna_lddt": 0.917526,
+              "pairAcc_301": 0.673759,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.673269,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": 8e-05,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.715115,
+          "pairAcc_301": 0.572939,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.000831,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.633476,
+              "delta_vs_native": 0.002438,
+              "top1_rna_lddt": 0.633476,
+              "pairAcc_301": 0.477733,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.607848,
+              "delta_vs_native": -0.005116,
+              "top1_rna_lddt": 0.747337,
+              "pairAcc_301": 0.662379,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918362,
+              "delta_vs_native": 0.001886,
+              "top1_rna_lddt": 0.918362,
+              "pairAcc_301": 0.70922,
+              "clash_gt_0005": 0.4
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.672943,
+          "native_top1_utility": 0.673189,
+          "delta_utility_vs_native": -0.000246,
+          "mean_utility": 0.667197,
+          "oracle_utility": 0.687967,
+          "top1_rna_lddt": 0.714554,
+          "pairAcc_301": 0.567653,
+          "top1_clash_gt_0005": 0.4,
+          "top1_o3p_bad": 0.000831,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.633321,
+              "delta_vs_native": 0.002284,
+              "top1_rna_lddt": 0.633321,
+              "pairAcc_301": 0.487854,
+              "clash_gt_0005": 0.4375
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.607036,
+              "delta_vs_native": -0.005928,
+              "top1_rna_lddt": 0.745742,
+              "pairAcc_301": 0.636656,
+              "clash_gt_0005": 0.333333
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.918362,
+              "delta_vs_native": 0.001886,
+              "top1_rna_lddt": 0.918362,
+              "pairAcc_301": 0.695035,
+              "clash_gt_0005": 0.4
+            }
+          }
+        }
+      ],
+      "ablation_cumulative": {
+        "linear_bt": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.669694,
+            "delta_utility_vs_native": -0.003495,
+            "top1_rna_lddt": 0.711147,
+            "pairAcc_301": 0.496829,
+            "top1_clash_gt_0005": 0.466667
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.669723,
+            "delta_utility_vs_native": -0.003465,
+            "top1_rna_lddt": 0.712169,
+            "pairAcc_301": 0.519027,
+            "top1_clash_gt_0005": 0.5
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.672218,
+            "delta_utility_vs_native": -0.00097,
+            "top1_rna_lddt": 0.715235,
+            "pairAcc_301": 0.562368,
+            "top1_clash_gt_0005": 0.533333
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.671409,
+            "delta_utility_vs_native": -0.00178,
+            "top1_rna_lddt": 0.713952,
+            "pairAcc_301": 0.551797,
+            "top1_clash_gt_0005": 0.5
+          }
+        ],
+        "gbdt_pairwise": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.664572,
+            "delta_utility_vs_native": -0.008616,
+            "top1_rna_lddt": 0.7065,
+            "pairAcc_301": 0.51797,
+            "top1_clash_gt_0005": 0.533333
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.665942,
+            "delta_utility_vs_native": -0.007247,
+            "top1_rna_lddt": 0.705847,
+            "pairAcc_301": 0.523256,
+            "top1_clash_gt_0005": 0.466667
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.672975,
+            "delta_utility_vs_native": -0.000214,
+            "top1_rna_lddt": 0.715393,
+            "pairAcc_301": 0.58351,
+            "top1_clash_gt_0005": 0.433333
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.674023,
+            "delta_utility_vs_native": 0.000834,
+            "top1_rna_lddt": 0.71462,
+            "pairAcc_301": 0.591966,
+            "top1_clash_gt_0005": 0.466667
+          }
+        ],
+        "mlp_ranknet": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.662759,
+            "delta_utility_vs_native": -0.01043,
+            "top1_rna_lddt": 0.707157,
+            "pairAcc_301": 0.51797,
+            "top1_clash_gt_0005": 0.466667
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.667382,
+            "delta_utility_vs_native": -0.005807,
+            "top1_rna_lddt": 0.709367,
+            "pairAcc_301": 0.549683,
+            "top1_clash_gt_0005": 0.5
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.673408,
+            "delta_utility_vs_native": 0.000219,
+            "top1_rna_lddt": 0.712929,
+            "pairAcc_301": 0.526427,
+            "top1_clash_gt_0005": 0.6
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.66986,
+            "delta_utility_vs_native": -0.003329,
+            "top1_rna_lddt": 0.710009,
+            "pairAcc_301": 0.542283,
+            "top1_clash_gt_0005": 0.5
+          }
+        ]
+      },
+      "ablation_single_family": [
+        {
+          "subset": "only_native",
+          "groups": [
+            "native"
+          ],
+          "n_active_features": 19,
+          "top1_utility": 0.664572,
+          "delta_utility_vs_native": -0.008616,
+          "top1_rna_lddt": 0.7065,
+          "pairAcc_301": 0.51797,
+          "top1_clash_gt_0005": 0.533333,
+          "top1_o3p_bad": 0.000673
+        },
+        {
+          "subset": "only_geometry",
+          "groups": [
+            "geometry"
+          ],
+          "n_active_features": 14,
+          "top1_utility": 0.67174,
+          "delta_utility_vs_native": -0.001449,
+          "top1_rna_lddt": 0.713794,
+          "pairAcc_301": 0.527484,
+          "top1_clash_gt_0005": 0.433333,
+          "top1_o3p_bad": 0.000333
+        },
+        {
+          "subset": "only_consensus",
+          "groups": [
+            "consensus"
+          ],
+          "n_active_features": 12,
+          "top1_utility": 0.673775,
+          "delta_utility_vs_native": 0.000586,
+          "top1_rna_lddt": 0.715479,
+          "pairAcc_301": 0.599894,
+          "top1_clash_gt_0005": 0.5,
+          "top1_o3p_bad": 0.000831
+        },
+        {
+          "subset": "only_rfm2d",
+          "groups": [
+            "rfm2d"
+          ],
+          "n_active_features": 10,
+          "top1_utility": 0.66689,
+          "delta_utility_vs_native": -0.006299,
+          "top1_rna_lddt": 0.708896,
+          "pairAcc_301": 0.498943,
+          "top1_clash_gt_0005": 0.466667,
+          "top1_o3p_bad": 0.002189
+        }
+      ],
+      "ablation_leave_one_out": [
+        {
+          "subset": "drop_native",
+          "groups": [
+            "geometry",
+            "consensus",
+            "rfm2d"
+          ],
+          "n_active_features": 36,
+          "top1_utility": 0.674312,
+          "delta_utility_vs_native": 0.001123,
+          "top1_rna_lddt": 0.716068,
+          "pairAcc_301": 0.573996,
+          "top1_clash_gt_0005": 0.533333,
+          "top1_o3p_bad": 0.000831
+        },
+        {
+          "subset": "drop_geometry",
+          "groups": [
+            "native",
+            "consensus",
+            "rfm2d"
+          ],
+          "n_active_features": 41,
+          "top1_utility": 0.674235,
+          "delta_utility_vs_native": 0.001047,
+          "top1_rna_lddt": 0.714451,
+          "pairAcc_301": 0.590381,
+          "top1_clash_gt_0005": 0.466667,
+          "top1_o3p_bad": 0.003861
+        },
+        {
+          "subset": "drop_consensus",
+          "groups": [
+            "native",
+            "geometry",
+            "rfm2d"
+          ],
+          "n_active_features": 43,
+          "top1_utility": 0.661473,
+          "delta_utility_vs_native": -0.011716,
+          "top1_rna_lddt": 0.704034,
+          "pairAcc_301": 0.530655,
+          "top1_clash_gt_0005": 0.533333,
+          "top1_o3p_bad": 0.000333
+        },
+        {
+          "subset": "drop_rfm2d",
+          "groups": [
+            "native",
+            "geometry",
+            "consensus"
+          ],
+          "n_active_features": 45,
+          "top1_utility": 0.672975,
+          "delta_utility_vs_native": -0.000214,
+          "top1_rna_lddt": 0.715393,
+          "pairAcc_301": 0.58351,
+          "top1_clash_gt_0005": 0.433333,
+          "top1_o3p_bad": 0.000831
+        }
+      ]
+    },
+    "TFG_MULTICONF_S10": {
+      "n_targets": 30,
+      "n_components": 29,
+      "rfm2d_prior_sources": {
+        "rfmv3_nomsa_chain_v3_train_full": 9,
+        "rfmv3_nomsa_asm_v3_train_full": 3,
+        "rfmv3_nomsa_chain_v3_fold1": 8,
+        "rfmv3_nomsa_chain_v3_fold0": 5,
+        "rfmv3_nomsa_asm_v3_fold1": 3,
+        "multichain_no_split_bypass": 1,
+        "rfmv3_nomsa_asm_v3_fold0": 1
+      },
+      "pairwise_c1_rmsd_mean": 8.0059,
+      "pairwise_c1_rmsd_median": 7.6043,
+      "oracle10_rna_lddt": 0.65757,
+      "mean10_rna_lddt": 0.5298,
+      "oracle10_utility": 0.62658,
+      "best_learned_spec": {
+        "family": "gbdt_pairwise",
+        "clash_mode": "none",
+        "feature_set": "all_4_families",
+        "top1_utility": 0.597983,
+        "native_top1_utility": 0.499537,
+        "delta_utility_vs_native": 0.098446,
+        "mean_utility": 0.502549,
+        "oracle_utility": 0.626579,
+        "top1_rna_lddt": 0.628963,
+        "pairAcc_301": 0.704853,
+        "top1_clash_gt_0005": 0.0,
+        "top1_o3p_bad": 0.0,
+        "by_domain": {
+          "RNA": {
+            "n": 16,
+            "top1_utility": 0.570309,
+            "delta_vs_native": 0.043262,
+            "top1_rna_lddt": 0.570309,
+            "pairAcc_301": 0.692661,
+            "clash_gt_0005": 0.0
+          },
+          "RNP": {
+            "n": 9,
+            "top1_utility": 0.54906,
+            "delta_vs_native": 0.125883,
+            "top1_rna_lddt": 0.652325,
+            "pairAcc_301": 0.703125,
+            "clash_gt_0005": 0.0
+          },
+          "MIXED": {
+            "n": 5,
+            "top1_utility": 0.774602,
+            "delta_vs_native": 0.22565,
+            "top1_rna_lddt": 0.774602,
+            "pairAcc_301": 0.744292,
+            "clash_gt_0005": 0.0
+          }
+        }
+      },
+      "best_learned_s5_eval": {
+        "n_targets": 30,
+        "n_scored": 30,
+        "top1_utility": 0.530604,
+        "native_top1_utility": 0.512609,
+        "delta_vs_native_top1": 0.017995,
+        "meanS_utility": 0.497619,
+        "oracleS_utility": 0.571001,
+        "regret": 0.040397,
+        "top1_rna_lddt": 0.560438,
+        "top1_iface_lddt": 0.399553,
+        "pairAcc_301_micro": 0.610909,
+        "pairAcc_301_macro": 0.591852,
+        "informative_pairs_total": 275,
+        "informative_pairs_ties": 0,
+        "top1_clash_lt2_mean": 6.1e-05,
+        "top1_clash_gt_0005_frac": 0.0,
+        "native_clash_gt_0005_frac": 0.0,
+        "top1_o3p_bad_frac": 0.0
+      },
+      "sweep_4x4": [
+        {
+          "family": "native_baseline",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.499537,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.0,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.523306,
+          "pairAcc_301": 0.530231,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.527047,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.527047,
+              "pairAcc_301": 0.49159,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.423177,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.502409,
+              "pairAcc_301": 0.59375,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.548952,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.548952,
+              "pairAcc_301": 0.534247,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.499537,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.0,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.523306,
+          "pairAcc_301": 0.530231,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.527047,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.527047,
+              "pairAcc_301": 0.49159,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.423177,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.502409,
+              "pairAcc_301": 0.59375,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.548952,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.548952,
+              "pairAcc_301": 0.534247,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.499537,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.0,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.523306,
+          "pairAcc_301": 0.530231,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.527047,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.527047,
+              "pairAcc_301": 0.49159,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.423177,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.502409,
+              "pairAcc_301": 0.59375,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.548952,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.548952,
+              "pairAcc_301": 0.534247,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "native_baseline",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.499537,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.0,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.523306,
+          "pairAcc_301": 0.530231,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.527047,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.527047,
+              "pairAcc_301": 0.49159,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.423177,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.502409,
+              "pairAcc_301": 0.59375,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.548952,
+              "delta_vs_native": 0.0,
+              "top1_rna_lddt": 0.548952,
+              "pairAcc_301": 0.534247,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.593715,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.094179,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.625862,
+          "pairAcc_301": 0.719968,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.56281,
+              "delta_vs_native": 0.035763,
+              "top1_rna_lddt": 0.56281,
+              "pairAcc_301": 0.671254,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.548166,
+              "delta_vs_native": 0.124989,
+              "top1_rna_lddt": 0.655322,
+              "pairAcc_301": 0.770833,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.776256,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.593715,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.094179,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.625862,
+          "pairAcc_301": 0.719968,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.56281,
+              "delta_vs_native": 0.035763,
+              "top1_rna_lddt": 0.56281,
+              "pairAcc_301": 0.671254,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.548166,
+              "delta_vs_native": 0.124989,
+              "top1_rna_lddt": 0.655322,
+              "pairAcc_301": 0.770833,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.776256,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.593715,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.094179,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.625862,
+          "pairAcc_301": 0.719968,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.56281,
+              "delta_vs_native": 0.035763,
+              "top1_rna_lddt": 0.56281,
+              "pairAcc_301": 0.671254,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.548166,
+              "delta_vs_native": 0.124989,
+              "top1_rna_lddt": 0.655322,
+              "pairAcc_301": 0.770833,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.776256,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "linear_bt",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.593715,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.094179,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.625862,
+          "pairAcc_301": 0.719968,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.56281,
+              "delta_vs_native": 0.035763,
+              "top1_rna_lddt": 0.56281,
+              "pairAcc_301": 0.671254,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.548166,
+              "delta_vs_native": 0.124989,
+              "top1_rna_lddt": 0.655322,
+              "pairAcc_301": 0.770833,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.776256,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.557038,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.057502,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.588708,
+          "pairAcc_301": 0.677804,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.550855,
+              "delta_vs_native": 0.023808,
+              "top1_rna_lddt": 0.550855,
+              "pairAcc_301": 0.629969,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.470267,
+              "delta_vs_native": 0.04709,
+              "top1_rna_lddt": 0.575831,
+              "pairAcc_301": 0.721354,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.733014,
+              "delta_vs_native": 0.184062,
+              "top1_rna_lddt": 0.733014,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.557038,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.057502,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.588708,
+          "pairAcc_301": 0.677804,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.550855,
+              "delta_vs_native": 0.023808,
+              "top1_rna_lddt": 0.550855,
+              "pairAcc_301": 0.629969,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.470267,
+              "delta_vs_native": 0.04709,
+              "top1_rna_lddt": 0.575831,
+              "pairAcc_301": 0.721354,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.733014,
+              "delta_vs_native": 0.184062,
+              "top1_rna_lddt": 0.733014,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.557038,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.057502,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.588708,
+          "pairAcc_301": 0.677804,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.550855,
+              "delta_vs_native": 0.023808,
+              "top1_rna_lddt": 0.550855,
+              "pairAcc_301": 0.629969,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.470267,
+              "delta_vs_native": 0.04709,
+              "top1_rna_lddt": 0.575831,
+              "pairAcc_301": 0.721354,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.733014,
+              "delta_vs_native": 0.184062,
+              "top1_rna_lddt": 0.733014,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "mlp_ranknet",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.557038,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.057502,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.588708,
+          "pairAcc_301": 0.677804,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.550855,
+              "delta_vs_native": 0.023808,
+              "top1_rna_lddt": 0.550855,
+              "pairAcc_301": 0.629969,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.470267,
+              "delta_vs_native": 0.04709,
+              "top1_rna_lddt": 0.575831,
+              "pairAcc_301": 0.721354,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.733014,
+              "delta_vs_native": 0.184062,
+              "top1_rna_lddt": 0.733014,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "none",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.597983,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.098446,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.628963,
+          "pairAcc_301": 0.704853,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.570309,
+              "delta_vs_native": 0.043262,
+              "top1_rna_lddt": 0.570309,
+              "pairAcc_301": 0.692661,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.54906,
+              "delta_vs_native": 0.125883,
+              "top1_rna_lddt": 0.652325,
+              "pairAcc_301": 0.703125,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "soft_linear",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.597983,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.098446,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.628963,
+          "pairAcc_301": 0.704853,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.570309,
+              "delta_vs_native": 0.043262,
+              "top1_rna_lddt": 0.570309,
+              "pairAcc_301": 0.692661,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.54906,
+              "delta_vs_native": 0.125883,
+              "top1_rna_lddt": 0.652325,
+              "pairAcc_301": 0.703125,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "soft_step",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.597983,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.098446,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.628963,
+          "pairAcc_301": 0.704853,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.570309,
+              "delta_vs_native": 0.043262,
+              "top1_rna_lddt": 0.570309,
+              "pairAcc_301": 0.692661,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.54906,
+              "delta_vs_native": 0.125883,
+              "top1_rna_lddt": 0.652325,
+              "pairAcc_301": 0.703125,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        },
+        {
+          "family": "gbdt_pairwise",
+          "clash_mode": "hard_lexicographic",
+          "feature_set": "all_4_families",
+          "top1_utility": 0.597983,
+          "native_top1_utility": 0.499537,
+          "delta_utility_vs_native": 0.098446,
+          "mean_utility": 0.502549,
+          "oracle_utility": 0.626579,
+          "top1_rna_lddt": 0.628963,
+          "pairAcc_301": 0.704853,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0,
+          "by_domain": {
+            "RNA": {
+              "n": 16,
+              "top1_utility": 0.570309,
+              "delta_vs_native": 0.043262,
+              "top1_rna_lddt": 0.570309,
+              "pairAcc_301": 0.692661,
+              "clash_gt_0005": 0.0
+            },
+            "RNP": {
+              "n": 9,
+              "top1_utility": 0.54906,
+              "delta_vs_native": 0.125883,
+              "top1_rna_lddt": 0.652325,
+              "pairAcc_301": 0.703125,
+              "clash_gt_0005": 0.0
+            },
+            "MIXED": {
+              "n": 5,
+              "top1_utility": 0.774602,
+              "delta_vs_native": 0.22565,
+              "top1_rna_lddt": 0.774602,
+              "pairAcc_301": 0.744292,
+              "clash_gt_0005": 0.0
+            }
+          }
+        }
+      ],
+      "ablation_cumulative": {
+        "linear_bt": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.514116,
+            "delta_utility_vs_native": 0.014579,
+            "top1_rna_lddt": 0.540673,
+            "pairAcc_301": 0.560859,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.58784,
+            "delta_utility_vs_native": 0.088303,
+            "top1_rna_lddt": 0.616622,
+            "pairAcc_301": 0.654733,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.59531,
+            "delta_utility_vs_native": 0.095773,
+            "top1_rna_lddt": 0.626158,
+            "pairAcc_301": 0.724741,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.593715,
+            "delta_utility_vs_native": 0.094179,
+            "top1_rna_lddt": 0.625862,
+            "pairAcc_301": 0.719968,
+            "top1_clash_gt_0005": 0.0
+          }
+        ],
+        "gbdt_pairwise": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.503274,
+            "delta_utility_vs_native": 0.003737,
+            "top1_rna_lddt": 0.522298,
+            "pairAcc_301": 0.542562,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.594724,
+            "delta_utility_vs_native": 0.095187,
+            "top1_rna_lddt": 0.623966,
+            "pairAcc_301": 0.633254,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.597983,
+            "delta_utility_vs_native": 0.098446,
+            "top1_rna_lddt": 0.628963,
+            "pairAcc_301": 0.712013,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.597983,
+            "delta_utility_vs_native": 0.098446,
+            "top1_rna_lddt": 0.628963,
+            "pairAcc_301": 0.704853,
+            "top1_clash_gt_0005": 0.0
+          }
+        ],
+        "mlp_ranknet": [
+          {
+            "feature_set": "native_only",
+            "top1_utility": 0.524405,
+            "delta_utility_vs_native": 0.024869,
+            "top1_rna_lddt": 0.553902,
+            "pairAcc_301": 0.577566,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom",
+            "top1_utility": 0.559262,
+            "delta_utility_vs_native": 0.059725,
+            "top1_rna_lddt": 0.583962,
+            "pairAcc_301": 0.633254,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "native_geom_cons",
+            "top1_utility": 0.565017,
+            "delta_utility_vs_native": 0.06548,
+            "top1_rna_lddt": 0.595654,
+            "pairAcc_301": 0.665871,
+            "top1_clash_gt_0005": 0.0
+          },
+          {
+            "feature_set": "all_4_families",
+            "top1_utility": 0.557038,
+            "delta_utility_vs_native": 0.057502,
+            "top1_rna_lddt": 0.588708,
+            "pairAcc_301": 0.677804,
+            "top1_clash_gt_0005": 0.0
+          }
+        ]
+      },
+      "ablation_single_family": [
+        {
+          "subset": "only_native",
+          "groups": [
+            "native"
+          ],
+          "n_active_features": 19,
+          "top1_utility": 0.503274,
+          "delta_utility_vs_native": 0.003737,
+          "top1_rna_lddt": 0.522298,
+          "pairAcc_301": 0.542562,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "only_geometry",
+          "groups": [
+            "geometry"
+          ],
+          "n_active_features": 14,
+          "top1_utility": 0.569907,
+          "delta_utility_vs_native": 0.07037,
+          "top1_rna_lddt": 0.601074,
+          "pairAcc_301": 0.609785,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "only_consensus",
+          "groups": [
+            "consensus"
+          ],
+          "n_active_features": 12,
+          "top1_utility": 0.579797,
+          "delta_utility_vs_native": 0.08026,
+          "top1_rna_lddt": 0.610139,
+          "pairAcc_301": 0.694909,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "only_rfm2d",
+          "groups": [
+            "rfm2d"
+          ],
+          "n_active_features": 10,
+          "top1_utility": 0.515582,
+          "delta_utility_vs_native": 0.016045,
+          "top1_rna_lddt": 0.544547,
+          "pairAcc_301": 0.564041,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        }
+      ],
+      "ablation_leave_one_out": [
+        {
+          "subset": "drop_native",
+          "groups": [
+            "geometry",
+            "consensus",
+            "rfm2d"
+          ],
+          "n_active_features": 36,
+          "top1_utility": 0.593962,
+          "delta_utility_vs_native": 0.094425,
+          "top1_rna_lddt": 0.625287,
+          "pairAcc_301": 0.699284,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "drop_geometry",
+          "groups": [
+            "native",
+            "consensus",
+            "rfm2d"
+          ],
+          "n_active_features": 41,
+          "top1_utility": 0.587637,
+          "delta_utility_vs_native": 0.0881,
+          "top1_rna_lddt": 0.615047,
+          "pairAcc_301": 0.698886,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "drop_consensus",
+          "groups": [
+            "native",
+            "geometry",
+            "rfm2d"
+          ],
+          "n_active_features": 43,
+          "top1_utility": 0.58298,
+          "delta_utility_vs_native": 0.083443,
+          "top1_rna_lddt": 0.614139,
+          "pairAcc_301": 0.645187,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        },
+        {
+          "subset": "drop_rfm2d",
+          "groups": [
+            "native",
+            "geometry",
+            "consensus"
+          ],
+          "n_active_features": 45,
+          "top1_utility": 0.597983,
+          "delta_utility_vs_native": 0.098446,
+          "top1_rna_lddt": 0.628963,
+          "pairAcc_301": 0.712013,
+          "top1_clash_gt_0005": 0.0,
+          "top1_o3p_bad": 0.0
+        }
+      ]
+    }
+  },
+  "phase1b_edge_case_audit": [
+    "phase1b_ranking/contracts.py::ALLOWED_SPLITS currently permits only `f0_dev_screen` & `f2_rank_fit` in CLI `fit-cv`; direct Python API (`load_inference_bank` + `extract_features_for_target` + `nested_cv`) ingested real `inner_train` 30x10 banks cleanly with ZERO modifications to `phase1b_ranking/`.",
+    "phase1b_ranking/features.py::build_rfm_v3_provider defaults to `mode='eval_train_full'` (correct for f0/f2); for strict inner_train benchmarking we instantiated `RFMv3PriorProvider(mode='train_oof')` strictly following `routes.tsv` (18 targets via held-out OOF `v3_fold0/v3_fold1`, 12 out-of-RFM-corpus targets via `v3_train_full` verified 0 PDB & 0 seq overlap with `v3_train_full.jsonl`).",
+    "On `eval_f0_v3` bank format (5 native columns exported), optional extended native columns ['nat_rna_plddt', 'nat_mean_pae', 'nat_iface_pae'] are cleanly masked False in `X_present` (zero NaN pollution)."
+  ]
+}

@@ -1,3 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model weights, caches, and binary artifacts (publish via HF / GitHub Releases)
 *.pt
 *.pth
 *.ckpt
@@ -5,8 +12,17 @@
 *.npy
 *.pkl
 *.pkl.gz
+*.bin
+*.onnx
+*.h5
+*.hdf5
 *.so
-*.o
-__pycache__/
-*.pyc
-.DS_Store
+*.zip
+*.tar.gz
+
+# Local data & logs
+data/
+rnapro_hub/
+rnapro_workspace/
+*.log
+.env

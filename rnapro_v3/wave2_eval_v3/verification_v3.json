@@ -1,0 +1,282 @@
+{
+  "eval_version": "wave2_eval_v3.0",
+  "mode": "full_release_verification",
+  "t1_real_step250_ema_parity_24": {
+    "n_cases": 24,
+    "ckpt_step250_ema_shas": {
+      "A": "69aacbac2dd92629842aa039cbc46848140592ad5b64c971543cd7b195ffa253",
+      "D": "7c2dbc5de7b461228feb150387a246733fd50017c2faa21d23a1477d57e41b6f",
+      "C": "107f414dc24edb4f6d914feaaca9e968898a5e503b469472009ec6f261a01dea"
+    },
+    "protein_gates_g": {
+      "A": 0.501977,
+      "D": 0.501894,
+      "C": 0.501826
+    },
+    "max_fixed_prediff_diff": 4.76837158203125e-07,
+    "max_rfm12_diff": 4.76837158203125e-07,
+    "max_rnet2_diff": 0.0,
+    "max_outside_rna_diff": 0.0,
+    "explicit_g_required": true,
+    "prepare_cache_5_chunk_rel_err": {
+      "1": 0.0,
+      "7": 0.0,
+      "16": 0.0,
+      "47": 0.0,
+      "67": 0.0
+    }
+  },
+  "t2_guard315_bank317_suite_locks": {
+    "guard315_rejected": 32,
+    "guard315_positive": 5,
+    "bank317_attacks_rejected": [
+      "run",
+      "step",
+      "tape",
+      "path",
+      "native",
+      "auxiliary",
+      "new template",
+      "secondary count",
+      "nan_auxiliary_gpde"
+    ],
+    "exact_raw_rows_rejected": [
+      "raw_duplicate_uid",
+      "raw_extra_6th_draw_before_slice"
+    ],
+    "suite_full99_valid_draws": 495,
+    "suite_full99_mutations_rejected": 15,
+    "cross_arm_ok_pass": true,
+    "cross_arm_dup_and_tape_rejected": true,
+    "split_cache_mode_locks_rejected": [
+      "f0_reject_s10",
+      "f2_reject_s5",
+      "f0_reject_f2_rnet2_cache",
+      "f2_reject_unauth_score",
+      "f2_reject_unauth_both",
+      "forbid_f1_locked_confirm",
+      "forbid_dev_2025h2",
+      "forbid_e2026_test",
+      "forbid_sealed71",
+      "forbid_lockbox",
+      "forbid_mc_blindtest"
+    ],
+    "f2_default_stage": "infer",
+    "f2_manifest_n": 81,
+    "f2_only_rnet2_chain_verified": "0036912744b4",
+    "targets_first_verified": [
+      "7u5d",
+      "7u5e"
+    ]
+  },
+  "t3_offload317_and_fresh_gpu_l4104": {
+    "offload317_lifetime": [
+      {
+        "n": 5,
+        "forced_long": false,
+        "live_during_diffusion": [
+          true
+        ],
+        "conf_batch": [
+          5
+        ],
+        "order_preserved": true
+      },
+      {
+        "n": 5,
+        "forced_long": true,
+        "live_during_diffusion": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "conf_batch": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "order_preserved": true
+      },
+      {
+        "n": 10,
+        "forced_long": false,
+        "live_during_diffusion": [
+          true
+        ],
+        "conf_batch": [
+          10
+        ],
+        "order_preserved": true
+      },
+      {
+        "n": 10,
+        "forced_long": true,
+        "live_during_diffusion": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "conf_batch": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "order_preserved": true
+      }
+    ],
+    "invalid_owner_rejected": true,
+    "fresh_gpu_l4104_row_chunk_256": {
+      "L": 4104,
+      "row_chunk": 256,
+      "max_tile_numel": 268959744,
+      "overflow_repro_bad_before_2p32": 0,
+      "overflow_repro_bad_after_2p32": 16793600,
+      "safe_layer_norm_bad": 0,
+      "fp32_prepare_cache_bad_count": 0,
+      "fp32_prepare_cache_absmax": 6.1936,
+      "fp32_prepare_cache_tail_abs_diff": 5.245208740234375e-06,
+      "fp32_prepare_cache_peak_vram_gib": 18.115,
+      "fp32_prepare_cache_seconds": 1.65
+    }
+  },
+  "t4_live_step250_ema_vs_native_e2e": {
+    "ckpt_used": "$RNAPRO_HUB_DIR/nodeA/run_1a_v2a_rnet2_1050/ckpt_step_0250/ema_eval.pt",
+    "smoke_pdbs": [
+      "4xw7",
+      "1biv",
+      "5z9x",
+      "6vrc"
+    ],
+    "native_parity_pdbs": [
+      "4xw7",
+      "1biv",
+      "5z9x"
+    ],
+    "elapsed_seconds": 848.2,
+    "verified_skip_count": 4,
+    "live_cross_arm_score_rejected": true,
+    "live_formal_step_lock_rejected": true,
+    "parity_vs_native_T001ModelWithRNet2": {
+      "4xw7": {
+        "domain": "RNA",
+        "n_tokens": 127,
+        "protein_gate_g": 1.0,
+        "top1_rna_lddt": 0.97149,
+        "top1_prot_lddt": null,
+        "top1_complex_lddt": 0.92223,
+        "top1_iface_lddt": null,
+        "top1_ranking_score": 0.56833,
+        "n_tpl_selected": 0,
+        "peak_vram_gib": 1.921,
+        "native_parity_tested": true,
+        "xyz_max_abs_diff": 0.0,
+        "ranking_score_max_abs_diff": 0.0,
+        "aux_4col_max_abs_diff": 0.0
+      },
+      "1biv": {
+        "domain": "RNP",
+        "n_tokens": 45,
+        "protein_gate_g": 0.501977,
+        "top1_rna_lddt": 0.56336,
+        "top1_prot_lddt": 0.39731,
+        "top1_complex_lddt": 0.46086,
+        "top1_iface_lddt": 0.22532,
+        "top1_ranking_score": 0.39769,
+        "n_tpl_selected": 0,
+        "peak_vram_gib": 1.653,
+        "native_parity_tested": true,
+        "xyz_max_abs_diff": 0.0,
+        "ranking_score_max_abs_diff": 0.0,
+        "aux_4col_max_abs_diff": 0.0
+      },
+      "5z9x": {
+        "domain": "RNP",
+        "n_tokens": 421,
+        "protein_gate_g": 0.501977,
+        "top1_rna_lddt": 0.79951,
+        "top1_prot_lddt": 0.79199,
+        "top1_complex_lddt": 0.78854,
+        "top1_iface_lddt": 0.80339,
+        "top1_ranking_score": 0.89288,
+        "n_tpl_selected": 4,
+        "peak_vram_gib": 5.592,
+        "native_parity_tested": true,
+        "xyz_max_abs_diff": 0.0,
+        "ranking_score_max_abs_diff": 0.0,
+        "aux_4col_max_abs_diff": 0.0
+      },
+      "6vrc": {
+        "domain": "RNP",
+        "n_tokens": 1186,
+        "protein_gate_g": 0.501977,
+        "top1_rna_lddt": 0.63432,
+        "top1_prot_lddt": 0.76842,
+        "top1_complex_lddt": 0.73599,
+        "top1_iface_lddt": 0.61538,
+        "top1_ranking_score": 0.72843,
+        "n_tpl_selected": 2,
+        "peak_vram_gib": 16.228,
+        "native_parity_tested": false,
+        "native_note": "Native T001ModelWithRNet2 precompute_block_deltas (8.05 GiB) OOMs 24GB 4090 at L=1186; wave2_eval_v3 succeeds cleanly!"
+      }
+    },
+    "forced_long_offload_rnp_1biv_vs_native": {
+      "pdb_id": "1biv",
+      "protein_gate_g": 0.501977,
+      "xyz_max_abs_diff_vs_native": 0.000771,
+      "ranking_score_max_abs_diff_vs_native": 1.7881393432617188e-07,
+      "top1_rna_lddt_forced_long": 0.56337,
+      "top1_rna_lddt_native_dense": 0.56336,
+      "top1_prot_lddt_forced_long": 0.39731,
+      "top1_prot_lddt_native_dense": 0.39731,
+      "top1_idx_match": true
+    },
+    "suite_v3_gate_pass": true,
+    "phase1b_ingestion": {
+      "1biv": {
+        "n_draws": 5,
+        "n_features": 55,
+        "n_present_features": 46,
+        "all_5_native_present": true
+      },
+      "4xw7": {
+        "n_draws": 5,
+        "n_features": 55,
+        "n_present_features": 45,
+        "all_5_native_present": true
+      },
+      "5z9x": {
+        "n_draws": 5,
+        "n_features": 55,
+        "n_present_features": 46,
+        "all_5_native_present": true
+      },
+      "6vrc": {
+        "n_draws": 5,
+        "n_features": 55,
+        "n_present_features": 46,
+        "all_5_native_present": true
+      }
+    }
+  },
+  "all_pass": true,
+  "elapsed_seconds": 990.29
+}

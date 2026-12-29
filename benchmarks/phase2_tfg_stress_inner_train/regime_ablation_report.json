@@ -1,0 +1,769 @@
+{
+  "elapsed_seconds": 474.72,
+  "polish_o3p_fix": [
+    {
+      "pdb_id": "6u7z",
+      "RAW": {
+        "rna_lddt": 0.98067,
+        "c1_lddt": 0.9833,
+        "rna_tm": 0.87835,
+        "c1_rmsd": 0.40899,
+        "clash": 0.041835,
+        "clash_gt_0005_frac": 1.0,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.34411,
+        "pairwise_c1_rmsd_mean": 0.1903,
+        "pairwise_c1_rmsd_max": 0.2535
+      },
+      "StrongO3P_Polish": {
+        "rna_lddt": 0.97839,
+        "c1_lddt": 0.97826,
+        "rna_tm": 0.86427,
+        "c1_rmsd": 0.45931,
+        "clash": 0.002699,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.030303,
+        "o3p_zero_frac": 0.2,
+        "rfm2d_soft_f1": 0.34326,
+        "pairwise_c1_rmsd_mean": 0.1915,
+        "pairwise_c1_rmsd_max": 0.2548
+      }
+    },
+    {
+      "pdb_id": "6c27",
+      "RAW": {
+        "rna_lddt": 0.86138,
+        "c1_lddt": 0.87902,
+        "rna_tm": 0.72495,
+        "c1_rmsd": 1.18433,
+        "clash": 0.036329,
+        "clash_gt_0005_frac": 1.0,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.33653,
+        "pairwise_c1_rmsd_mean": 0.7326,
+        "pairwise_c1_rmsd_max": 1.1704
+      },
+      "StrongO3P_Polish": {
+        "rna_lddt": 0.86136,
+        "c1_lddt": 0.87981,
+        "rna_tm": 0.72366,
+        "c1_rmsd": 1.18723,
+        "clash": 0.000956,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.3388,
+        "pairwise_c1_rmsd_mean": 0.7329,
+        "pairwise_c1_rmsd_max": 1.1703
+      }
+    }
+  ],
+  "part2_active_summary": {
+    "n_targets": 6,
+    "RAW": {
+      "mean_rna_lddt": 0.4505,
+      "mean_rna_tm": 0.30456,
+      "mean_c1_rmsd": 17.1746,
+      "mean_clash": 0.003718,
+      "clash_zero_draw_frac": 0.2333,
+      "o3p_zero_draw_frac": 1.0,
+      "delta_rna_lddt_vs_RAW": 0.0,
+      "delta_rna_tm_vs_RAW": 0.0
+    },
+    "Mod1_NMR_NOE_Active": {
+      "mean_rna_lddt": 0.43021,
+      "mean_rna_tm": 0.2843,
+      "mean_c1_rmsd": 15.6077,
+      "mean_clash": 0.00013,
+      "clash_zero_draw_frac": 0.9667,
+      "o3p_zero_draw_frac": 0.8667,
+      "delta_rna_lddt_vs_RAW": -0.02029,
+      "delta_rna_tm_vs_RAW": -0.02026
+    },
+    "Mod2_SAXS_Rg_Active": {
+      "mean_rna_lddt": 0.43379,
+      "mean_rna_tm": 0.28143,
+      "mean_c1_rmsd": 16.6673,
+      "mean_clash": 0.0,
+      "clash_zero_draw_frac": 1.0,
+      "o3p_zero_draw_frac": 1.0,
+      "delta_rna_lddt_vs_RAW": -0.01671,
+      "delta_rna_tm_vs_RAW": -0.02313
+    },
+    "Mod3_CryoEM_8A_Active": {
+      "mean_rna_lddt": 0.45049,
+      "mean_rna_tm": 0.30421,
+      "mean_c1_rmsd": 17.1058,
+      "mean_clash": 0.0,
+      "clash_zero_draw_frac": 1.0,
+      "o3p_zero_draw_frac": 1.0,
+      "delta_rna_lddt_vs_RAW": -1e-05,
+      "delta_rna_tm_vs_RAW": -0.00035
+    },
+    "Mod4_SHAPE_DMS_Active": {
+      "mean_rna_lddt": 0.44963,
+      "mean_rna_tm": 0.30165,
+      "mean_c1_rmsd": 17.0043,
+      "mean_clash": 0.0,
+      "clash_zero_draw_frac": 1.0,
+      "o3p_zero_draw_frac": 1.0,
+      "delta_rna_lddt_vs_RAW": -0.00087,
+      "delta_rna_tm_vs_RAW": -0.00291
+    }
+  },
+  "part2_active_per_target": [
+    {
+      "pdb_id": "8x0s",
+      "RAW": {
+        "rna_lddt": 0.39124,
+        "c1_lddt": 0.35318,
+        "rna_tm": 0.22791,
+        "c1_rmsd": 14.66551,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00113,
+        "pairwise_c1_rmsd_mean": 0.7325,
+        "pairwise_c1_rmsd_max": 1.2183
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.31574,
+        "c1_lddt": 0.2887,
+        "rna_tm": 0.19442,
+        "c1_rmsd": 13.73606,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.02,
+        "o3p_zero_frac": 0.4,
+        "rfm2d_soft_f1": 0.00278,
+        "pairwise_c1_rmsd_mean": 2.2697,
+        "pairwise_c1_rmsd_max": 2.8563
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.39123,
+        "c1_lddt": 0.35312,
+        "rna_tm": 0.2279,
+        "c1_rmsd": 14.66567,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00113,
+        "pairwise_c1_rmsd_mean": 0.7325,
+        "pairwise_c1_rmsd_max": 1.2183
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.39202,
+        "c1_lddt": 0.35339,
+        "rna_tm": 0.22955,
+        "c1_rmsd": 14.64711,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00118,
+        "pairwise_c1_rmsd_mean": 0.7453,
+        "pairwise_c1_rmsd_max": 1.2535
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.39211,
+        "c1_lddt": 0.35221,
+        "rna_tm": 0.22848,
+        "c1_rmsd": 14.61518,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00147,
+        "pairwise_c1_rmsd_mean": 0.5719,
+        "pairwise_c1_rmsd_max": 0.8695
+      }
+    },
+    {
+      "pdb_id": "6mxq",
+      "RAW": {
+        "rna_lddt": 0.44165,
+        "c1_lddt": 0.423,
+        "rna_tm": 0.3484,
+        "c1_rmsd": 16.10122,
+        "clash": 0.005078,
+        "clash_gt_0005_frac": 0.4,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.64217,
+        "pairwise_c1_rmsd_mean": 3.9298,
+        "pairwise_c1_rmsd_max": 4.8009
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.45079,
+        "c1_lddt": 0.43223,
+        "rna_tm": 0.36016,
+        "c1_rmsd": 12.38418,
+        "clash": 0.000781,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 0.8,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.54172,
+        "pairwise_c1_rmsd_mean": 5.6279,
+        "pairwise_c1_rmsd_max": 7.1066
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.38624,
+        "c1_lddt": 0.35135,
+        "rna_tm": 0.26133,
+        "c1_rmsd": 17.2283,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.65682,
+        "pairwise_c1_rmsd_mean": 3.7019,
+        "pairwise_c1_rmsd_max": 4.8459
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.44318,
+        "c1_lddt": 0.4259,
+        "rna_tm": 0.34642,
+        "c1_rmsd": 15.83922,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.63505,
+        "pairwise_c1_rmsd_mean": 5.1876,
+        "pairwise_c1_rmsd_max": 6.8655
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.44072,
+        "c1_lddt": 0.42209,
+        "rna_tm": 0.34653,
+        "c1_rmsd": 15.46954,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.51082,
+        "pairwise_c1_rmsd_mean": 4.1764,
+        "pairwise_c1_rmsd_max": 4.9674
+      }
+    },
+    {
+      "pdb_id": "8uye",
+      "RAW": {
+        "rna_lddt": 0.46805,
+        "c1_lddt": 0.43025,
+        "rna_tm": 0.3439,
+        "c1_rmsd": 25.60183,
+        "clash": 0.00521,
+        "clash_gt_0005_frac": 0.4,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.50999,
+        "pairwise_c1_rmsd_mean": 15.0435,
+        "pairwise_c1_rmsd_max": 22.5394
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.48187,
+        "c1_lddt": 0.44802,
+        "rna_tm": 0.35017,
+        "c1_rmsd": 25.67254,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.49794,
+        "pairwise_c1_rmsd_mean": 14.6542,
+        "pairwise_c1_rmsd_max": 22.4534
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.46741,
+        "c1_lddt": 0.42991,
+        "rna_tm": 0.34409,
+        "c1_rmsd": 25.29292,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.50827,
+        "pairwise_c1_rmsd_mean": 13.9922,
+        "pairwise_c1_rmsd_max": 21.0007
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.46903,
+        "c1_lddt": 0.43311,
+        "rna_tm": 0.34472,
+        "c1_rmsd": 25.51137,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.51031,
+        "pairwise_c1_rmsd_mean": 15.1823,
+        "pairwise_c1_rmsd_max": 22.4397
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.46912,
+        "c1_lddt": 0.4372,
+        "rna_tm": 0.34406,
+        "c1_rmsd": 25.43747,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.47473,
+        "pairwise_c1_rmsd_mean": 14.877,
+        "pairwise_c1_rmsd_max": 22.4856
+      }
+    },
+    {
+      "pdb_id": "4rne",
+      "RAW": {
+        "rna_lddt": 0.39877,
+        "c1_lddt": 0.38426,
+        "rna_tm": 0.25668,
+        "c1_rmsd": 14.9993,
+        "clash": 0.004406,
+        "clash_gt_0005_frac": 0.2,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00226,
+        "pairwise_c1_rmsd_mean": 2.7194,
+        "pairwise_c1_rmsd_max": 6.4709
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.31401,
+        "c1_lddt": 0.30246,
+        "rna_tm": 0.16405,
+        "c1_rmsd": 13.02644,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.005,
+        "o3p_zero_frac": 0.8,
+        "rfm2d_soft_f1": 0.00266,
+        "pairwise_c1_rmsd_mean": 5.0782,
+        "pairwise_c1_rmsd_max": 9.7276
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.39878,
+        "c1_lddt": 0.38426,
+        "rna_tm": 0.25667,
+        "c1_rmsd": 14.99896,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00226,
+        "pairwise_c1_rmsd_mean": 2.7194,
+        "pairwise_c1_rmsd_max": 6.47
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.39962,
+        "c1_lddt": 0.38581,
+        "rna_tm": 0.25726,
+        "c1_rmsd": 14.98605,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00229,
+        "pairwise_c1_rmsd_mean": 2.7141,
+        "pairwise_c1_rmsd_max": 6.4712
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.39333,
+        "c1_lddt": 0.37349,
+        "rna_tm": 0.24931,
+        "c1_rmsd": 14.92061,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.00264,
+        "pairwise_c1_rmsd_mean": 2.6073,
+        "pairwise_c1_rmsd_max": 6.1864
+      }
+    },
+    {
+      "pdb_id": "2kzl",
+      "RAW": {
+        "rna_lddt": 0.49944,
+        "c1_lddt": 0.51699,
+        "rna_tm": 0.20034,
+        "c1_rmsd": 13.68631,
+        "clash": 0.001021,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 0.4,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.61301,
+        "pairwise_c1_rmsd_mean": 1.3399,
+        "pairwise_c1_rmsd_max": 1.8372
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.50202,
+        "c1_lddt": 0.52205,
+        "rna_tm": 0.20285,
+        "c1_rmsd": 13.71903,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.60932,
+        "pairwise_c1_rmsd_mean": 1.433,
+        "pairwise_c1_rmsd_max": 1.9255
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.46556,
+        "c1_lddt": 0.44549,
+        "rna_tm": 0.1504,
+        "c1_rmsd": 10.21664,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.6107,
+        "pairwise_c1_rmsd_mean": 2.211,
+        "pairwise_c1_rmsd_max": 2.8382
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.50018,
+        "c1_lddt": 0.51775,
+        "rna_tm": 0.20043,
+        "c1_rmsd": 13.52983,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.61082,
+        "pairwise_c1_rmsd_mean": 1.2913,
+        "pairwise_c1_rmsd_max": 1.7352
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.50145,
+        "c1_lddt": 0.52122,
+        "rna_tm": 0.19708,
+        "c1_rmsd": 13.65927,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.59932,
+        "pairwise_c1_rmsd_mean": 1.3985,
+        "pairwise_c1_rmsd_max": 1.8942
+      }
+    },
+    {
+      "pdb_id": "6uet",
+      "RAW": {
+        "rna_lddt": 0.50384,
+        "c1_lddt": 0.47264,
+        "rna_tm": 0.45012,
+        "c1_rmsd": 17.99357,
+        "clash": 0.006594,
+        "clash_gt_0005_frac": 0.8,
+        "clash_zero_frac": 0.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.19398,
+        "pairwise_c1_rmsd_mean": 14.5376,
+        "pairwise_c1_rmsd_max": 19.7116
+      },
+      "Mod1_NMR_NOE_Active": {
+        "rna_lddt": 0.51682,
+        "c1_lddt": 0.49043,
+        "rna_tm": 0.43412,
+        "c1_rmsd": 15.10784,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.19039,
+        "pairwise_c1_rmsd_mean": 13.296,
+        "pairwise_c1_rmsd_max": 19.5605
+      },
+      "Mod2_SAXS_Rg_Active": {
+        "rna_lddt": 0.49352,
+        "c1_lddt": 0.46159,
+        "rna_tm": 0.44821,
+        "c1_rmsd": 17.60142,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.19394,
+        "pairwise_c1_rmsd_mean": 14.15,
+        "pairwise_c1_rmsd_max": 19.0935
+      },
+      "Mod3_CryoEM_8A_Active": {
+        "rna_lddt": 0.4989,
+        "c1_lddt": 0.46822,
+        "rna_tm": 0.44691,
+        "c1_rmsd": 18.12112,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.19109,
+        "pairwise_c1_rmsd_mean": 14.3308,
+        "pairwise_c1_rmsd_max": 19.6024
+      },
+      "Mod4_SHAPE_DMS_Active": {
+        "rna_lddt": 0.50104,
+        "c1_lddt": 0.47315,
+        "rna_tm": 0.44445,
+        "c1_rmsd": 17.92388,
+        "clash": 0.0,
+        "clash_gt_0005_frac": 0.0,
+        "clash_zero_frac": 1.0,
+        "o3p_bad": 0.0,
+        "o3p_zero_frac": 1.0,
+        "rfm2d_soft_f1": 0.18473,
+        "pairwise_c1_rmsd_mean": 14.4742,
+        "pairwise_c1_rmsd_max": 18.9869
+      }
+    }
+  ],
+  "part3_active_summary": {
+    "n_targets": 4,
+    "RAW": {
+      "mean_pairwise_c1_rmsd": 3.8352,
+      "mean_pairwise_c1_rmsd_max": 7.3015,
+      "clash_zero_draw_frac": 0.45,
+      "o3p_zero_draw_frac": 1.0,
+      "mean5_rna_lddt": 0.59223,
+      "oracle5_rna_lddt": 0.60299
+    },
+    "Active_MultiConf_Repel": {
+      "mean_pairwise_c1_rmsd": 10.4968,
+      "mean_pairwise_c1_rmsd_max": 14.6669,
+      "clash_zero_draw_frac": 0.75,
+      "o3p_zero_draw_frac": 0.8,
+      "mean5_rna_lddt": 0.4921,
+      "oracle5_rna_lddt": 0.61433
+    }
+  },
+  "part3_active_per_target": [
+    {
+      "pdb_id": "6u7z",
+      "RAW": {
+        "mean5": {
+          "rna_lddt": 0.98067,
+          "c1_lddt": 0.9833,
+          "rna_tm": 0.87835,
+          "c1_rmsd": 0.40899,
+          "clash": 0.041835,
+          "clash_gt_0005_frac": 1.0,
+          "clash_zero_frac": 0.0,
+          "o3p_bad": 0.0,
+          "o3p_zero_frac": 1.0,
+          "rfm2d_soft_f1": 0.34411,
+          "pairwise_c1_rmsd_mean": 0.1903,
+          "pairwise_c1_rmsd_max": 0.2535
+        },
+        "oracle5": {
+          "rna_lddt": 0.98495,
+          "c1_lddt": 0.99199,
+          "rna_tm": 0.89726,
+          "c1_rmsd": 0.37403
+        }
+      },
+      "Active_MultiConf_Repel": {
+        "mean5": {
+          "rna_lddt": 0.67741,
+          "c1_lddt": 0.66327,
+          "rna_tm": 0.54816,
+          "c1_rmsd": 4.65868,
+          "clash": 0.002699,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 0.0,
+          "o3p_bad": 0.018182,
+          "o3p_zero_frac": 0.6,
+          "rfm2d_soft_f1": 0.28455,
+          "pairwise_c1_rmsd_mean": 7.4378,
+          "pairwise_c1_rmsd_max": 10.0664
+        },
+        "oracle5": {
+          "rna_lddt": 0.97679,
+          "c1_lddt": 0.9754,
+          "rna_tm": 0.84889,
+          "c1_rmsd": 0.47856
+        }
+      }
+    },
+    {
+      "pdb_id": "8x0s",
+      "RAW": {
+        "mean5": {
+          "rna_lddt": 0.39124,
+          "c1_lddt": 0.35318,
+          "rna_tm": 0.22791,
+          "c1_rmsd": 14.66551,
+          "clash": 0.0,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 1.0,
+          "o3p_bad": 0.0,
+          "o3p_zero_frac": 1.0,
+          "rfm2d_soft_f1": 0.00113,
+          "pairwise_c1_rmsd_mean": 0.7325,
+          "pairwise_c1_rmsd_max": 1.2183
+        },
+        "oracle5": {
+          "rna_lddt": 0.39722,
+          "c1_lddt": 0.35657,
+          "rna_tm": 0.23186,
+          "c1_rmsd": 14.64304
+        }
+      },
+      "Active_MultiConf_Repel": {
+        "mean5": {
+          "rna_lddt": 0.37148,
+          "c1_lddt": 0.35301,
+          "rna_tm": 0.22249,
+          "c1_rmsd": 14.80693,
+          "clash": 0.0,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 1.0,
+          "o3p_bad": 0.005,
+          "o3p_zero_frac": 0.8,
+          "rfm2d_soft_f1": 0.00136,
+          "pairwise_c1_rmsd_mean": 10.785,
+          "pairwise_c1_rmsd_max": 14.1798
+        },
+        "oracle5": {
+          "rna_lddt": 0.49078,
+          "c1_lddt": 0.47282,
+          "rna_tm": 0.33054,
+          "c1_rmsd": 13.30237
+        }
+      }
+    },
+    {
+      "pdb_id": "4rne",
+      "RAW": {
+        "mean5": {
+          "rna_lddt": 0.39877,
+          "c1_lddt": 0.38426,
+          "rna_tm": 0.25668,
+          "c1_rmsd": 14.9993,
+          "clash": 0.004406,
+          "clash_gt_0005_frac": 0.2,
+          "clash_zero_frac": 0.0,
+          "o3p_bad": 0.0,
+          "o3p_zero_frac": 1.0,
+          "rfm2d_soft_f1": 0.00226,
+          "pairwise_c1_rmsd_mean": 2.7194,
+          "pairwise_c1_rmsd_max": 6.4709
+        },
+        "oracle5": {
+          "rna_lddt": 0.42337,
+          "c1_lddt": 0.39895,
+          "rna_tm": 0.26104,
+          "c1_rmsd": 14.33943
+        }
+      },
+      "Active_MultiConf_Repel": {
+        "mean5": {
+          "rna_lddt": 0.33844,
+          "c1_lddt": 0.32176,
+          "rna_tm": 0.20831,
+          "c1_rmsd": 15.01556,
+          "clash": 0.0,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 1.0,
+          "o3p_bad": 0.01,
+          "o3p_zero_frac": 0.8,
+          "rfm2d_soft_f1": 0.00186,
+          "pairwise_c1_rmsd_mean": 9.7634,
+          "pairwise_c1_rmsd_max": 12.7999
+        },
+        "oracle5": {
+          "rna_lddt": 0.38876,
+          "c1_lddt": 0.36314,
+          "rna_tm": 0.24707,
+          "c1_rmsd": 13.53155
+        }
+      }
+    },
+    {
+      "pdb_id": "7eag",
+      "RAW": {
+        "mean5": {
+          "rna_lddt": 0.59823,
+          "c1_lddt": 0.58061,
+          "rna_tm": 0.38869,
+          "c1_rmsd": 23.29638,
+          "clash": 0.00049,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 0.8,
+          "o3p_bad": 0.0,
+          "o3p_zero_frac": 1.0,
+          "rfm2d_soft_f1": 0.00036,
+          "pairwise_c1_rmsd_mean": 11.6985,
+          "pairwise_c1_rmsd_max": 21.2631
+        },
+        "oracle5": {
+          "rna_lddt": 0.60642,
+          "c1_lddt": 0.59187,
+          "rna_tm": 0.39107,
+          "c1_rmsd": 22.56952
+        }
+      },
+      "Active_MultiConf_Repel": {
+        "mean5": {
+          "rna_lddt": 0.58106,
+          "c1_lddt": 0.56197,
+          "rna_tm": 0.37704,
+          "c1_rmsd": 23.57239,
+          "clash": 0.0,
+          "clash_gt_0005_frac": 0.0,
+          "clash_zero_frac": 1.0,
+          "o3p_bad": 0.0,
+          "o3p_zero_frac": 1.0,
+          "rfm2d_soft_f1": 0.00035,
+          "pairwise_c1_rmsd_mean": 14.0009,
+          "pairwise_c1_rmsd_max": 21.6213
+        },
+        "oracle5": {
+          "rna_lddt": 0.60098,
+          "c1_lddt": 0.59187,
+          "rna_tm": 0.39103,
+          "c1_rmsd": 22.51111
+        }
+      }
+    }
+  ]
+}

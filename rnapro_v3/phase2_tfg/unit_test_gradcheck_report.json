@@ -1,0 +1,29 @@
+{
+  "E_clash_gradcheck_pass": true,
+  "E_clash_init": 1.44003,
+  "E_cryoem_map_gradcheck_pass": true,
+  "E_cryoem_map_init": 0.481093,
+  "E_nmr_dist_gradcheck_pass": true,
+  "E_nmr_dist_init": 32.357323,
+  "E_o3p_gradcheck_pass": true,
+  "E_o3p_init": 13.309324,
+  "E_reactivity_hint_gradcheck_pass": true,
+  "E_reactivity_hint_init": 0.300425,
+  "E_repel_multi_gradcheck_pass": true,
+  "E_repel_multi_init": 7.686405,
+  "E_rfm2d_gradcheck_pass": true,
+  "E_rfm2d_init": 157.634367,
+  "E_saxs_rg_gradcheck_pass": true,
+  "E_saxs_rg_init": 4.327369,
+  "elapsed_s": 0.92,
+  "multiconf_runner_verified": {
+    "n_certified": 2,
+    "n_total": 2
+  },
+  "overall_status": "ALL_8_KERNELS_GRADCHECK_AND_UNIT_TESTS_PASSED",
+  "sigma_window_and_clip_verified": true,
+  "toy_clash_reduction": {
+    "after_25_steps": 0.0,
+    "before": 1.44003
+  }
+}

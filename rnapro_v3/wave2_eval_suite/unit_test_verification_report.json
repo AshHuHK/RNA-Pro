@@ -1,0 +1,103 @@
+{
+  "ban_1692_sha256": "5c735cfeba49211b547d13dd47ccfe786fe4df2b02f6ce0ac0f7363d3d7c0f81",
+  "bootstrap_determinism_verified": true,
+  "elapsed_s": 2.21,
+  "f0_slice_counts": {
+    "ALL": {
+      "n_comps": 39,
+      "n_targets": 99
+    },
+    "domain:MIXED": {
+      "n_comps": 5,
+      "n_targets": 14
+    },
+    "domain:RNA": {
+      "n_comps": 25,
+      "n_targets": 69
+    },
+    "domain:RNP": {
+      "n_comps": 9,
+      "n_targets": 16
+    },
+    "len:L_385_1024": {
+      "n_comps": 3,
+      "n_targets": 3
+    },
+    "len:L_gt_1024": {
+      "n_comps": 3,
+      "n_targets": 5
+    },
+    "len:L_le_384": {
+      "n_comps": 33,
+      "n_targets": 91
+    },
+    "rfm:rfm_mc": {
+      "n_comps": 7,
+      "n_targets": 12
+    },
+    "rfm:rfm_off": {
+      "n_comps": 0,
+      "n_targets": 0
+    },
+    "rfm:rfm_sc": {
+      "n_comps": 32,
+      "n_targets": 87
+    },
+    "rna_type:regular_rna": {
+      "n_comps": 11,
+      "n_targets": 38
+    },
+    "rna_type:short_nmr_rna": {
+      "n_comps": 15,
+      "n_targets": 31
+    },
+    "rnet2:rnet2_hit": {
+      "n_comps": 39,
+      "n_targets": 99
+    },
+    "rnet2:rnet2_miss": {
+      "n_comps": 0,
+      "n_targets": 0
+    }
+  },
+  "negative_hard_gate_detection_verified": true,
+  "overall_status": "ALL_WAVE2_EVAL_SUITE_TESTS_PASSED",
+  "panel_meta": {
+    "manifest_path": "$RNAPRO_WORKSPACE_DIR/work_node4090_rnapro_v2/inner_val_v3/f0_dev_screen.jsonl",
+    "manifest_sha256": "a0e562ffba6e2a7c49c915780ad199ab30594ce0c1700180595920b48d87f37c",
+    "n_components": 39,
+    "n_targets": 99
+  },
+  "phase1b_ranker_override_verified": true,
+  "real_nodeC_4xw7_draw0_metrics": {
+    "c1_lddt": 0.98121,
+    "clash_lt2_per_atom": 0.009015,
+    "o3p_covalent_bad_frac": 0.0,
+    "rg_ratio": 0.98679,
+    "rna_lddt": 0.96889,
+    "rna_tm_score": 0.92184
+  },
+  "synthetic_4arm_bootstrap_1aV2ARNet2_vs_RAW": {
+    "ci95_cluster_eq": [
+      0.05717,
+      0.07045
+    ],
+    "ci95_pooled": [
+      0.05678,
+      0.06501
+    ],
+    "cluster_eq_delta": 0.06359,
+    "cluster_win_tie_loss": [
+      39,
+      0,
+      0
+    ],
+    "delta_B_minus_A": 0.06077,
+    "lcb95_pooled": 0.05678,
+    "mean_A": 0.75087,
+    "mean_B": 0.81165,
+    "n_clusters_paired": 39,
+    "n_targets_paired": 99,
+    "p_boot_B_gt_A": 1.0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "tests": {
+    "t1_layernorm_uint32_overflow_repro_and_fix": {
+      "status": "PASS",
+      "kernels": {
+        "float32": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+        "bfloat16": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float>(int, float, c10::BFloat16 const*, c10::BFloat16 const*, c10::BFloat16 const*, float*, float*, c10::BFloat16*)",
+        "float16": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::Half, float>(int, float, c10::Half const*, c10::Half const*, c10::Half const*, float*, float*, c10::Half*)"
+      },
+      "bug_bad_before_2p32": 0,
+      "bug_bad_at_after_2p32": 16793600,
+      "expected_excess_numel": 16793600,
+      "safe_layer_norm_bad": 0,
+      "safe_layer_norm_tail_diff": 0.0
+    },
+    "t2_prepare_cache_safe_fp32_l4104": {
+      "status": "PASS",
+      "l256_fast_path_diff": 0.0,
+      "l256_chunked_max_abs_diff": 0.000518798828125,
+      "l256_chunked_rel_diff": 8.196781384318728e-07,
+      "l4104_fp32_bad_count": 0,
+      "l4104_fp32_absmax": 655.4235229492188,
+      "l4104_fp32_tail_abs_diff": 0.00042724609375,
+      "l4104_fp32_peak_vram_gib": 18.115
+    },
+    "t3_sparse_parity_contiguous_rna_in_mixed": {
+      "status": "PASS",
+      "rnet2_gpu_max_diff": 1.6689300537109375e-06,
+      "rnet2_cpu_offload_max_diff": 1.6689300537109375e-06,
+      "rfm_12blocks_max_diff": 2.1457672119140625e-06,
+      "prediff_max_diff": 1.9073486328125e-06,
+      "prediff_non_rna_diff": 0.0
+    },
+    "t3_sparse_parity_scattered_two_chains_in_mixed": {
+      "status": "PASS",
+      "rnet2_gpu_max_diff": 1.9073486328125e-06,
+      "rnet2_cpu_offload_max_diff": 1.9073486328125e-06,
+      "rfm_12blocks_max_diff": 1.9073486328125e-06,
+      "prediff_max_diff": 1.3113021850585938e-06,
+      "prediff_non_rna_diff": 0.0
+    },
+    "t4_fail_fast_nan_guard": {
+      "status": "PASS",
+      "caught_injected_nan": true
+    }
+  },
+  "all_pass": true,
+  "elapsed_seconds": 26.5
+}

@@ -1,46 +1,97 @@
-# RNA-Pro: High-Capacity Protenix V1-0630 RNA & RNP Co-Folding, Certified TBM, Dual-Track Distillation & Multimodal TFG
+# RNA-Pro: RNA & RNP All-Atom Structure Prediction with Zero-MSA 2D Priors, Calibrated Pairwise Ranking, and Training-Free Guided Diffusion
+
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
+[![Wave-2 Status](https://img.shields.io/badge/Wave--2_6xH800-Step_584--680%2F1050_(Zero_Warnings)-blue.svg)](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)
+[![Evaluator](https://img.shields.io/badge/Wave--2_Evaluator-wave2__eval__v3_(Dual--Codex_GO)-brightgreen.svg)](rnapro_v3/wave2_eval_v3/VERIFICATION_REPORT_V3.md)
 
 > **Strict Scientific Discipline & Zero-Leakage Firewall**:
-> - Base checkpoint: `protenix_base_20250630_v1.0.0.pt` (strict pre-cutoff `<= 2025-06-30` training corpus `train_abc_clean_v2.jsonl`, `7,413` bioassemblies + audited `<5Å` hub-capped `onehop_5A_clean_pool_v1.jsonl`, `1,873` non-RNA RBP assemblies).
-> - All development evaluations use strict deterministic FP32 (`TF32=False`, `C10/S5/200`), identical `MSADrawTape` + `DiffusionTape`, dual O3'-P denominators (`1,613` legacy / `1,622` covalent), and cryptographic SHA-256 receipts (`SHA256SUMS`).
-> - **`E=2026` (`>= 2026-01-01`), `Sealed71`, `Lockbox`, and `MC-BlindTest` remain 100% SEALED and UNTOUCHED.**
+> - Base checkpoint: `protenix_base_20250630_v1.0.0.pt` (`e850a6b1...`, strict pre-cutoff `<= 2025-06-30` + verified `1,692`-PDB template ban `5c735cfe...`).
+> - All formal evaluations enforce pure deterministic FP32 (`TF32=False`, Math SDPA, `LAYERNORM_TYPE=torch`), `C10/S5/200` (`f0`) / `C10/S10/200` (`f2` blind `infer`), and cryptographic `SHA256SUMS` verification.
+> - **`f1_locked_confirm`, `D_2025H2_Untouched70`, `E=2026`, `Sealed71`, `Lockbox`, `MC-BlindTest`, and `Rfam 15.1` remain strictly sealed/excluded.**
+> - *(Model checkpoints `.pt`, raw coordinate `.npz`, and sealed evaluation data are intentionally excluded via `.gitignore`.)*
 
 ---
 
-## 1. Repository Map
+## Live Update (`2026-12-29 21:28 UTC`) — RNA-Pro V3 Full Progress & Reports
+
+See the full live Chinese & technical report: **[`docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md`](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)**
+
+### 1. Wave-2 3-Node 6×H800 Controlled Training (`step 250` & `step 500` Dual-Codex Zero-Warning Pass)
+- **Live Steps**: `Node A (1a-V2A + RibonanzaNet2)` **`664/1050`** (`63.2%`) · `Node D (1a-V2A, pure zero-MSA)` **`680/1050`** (`64.8%`) · `Node C (1a-Ctrl, w_clash=0.10)` **`584/1050`** (`55.6%`) — `0` NaN, peak VRAM `36–37 GiB`, `review315(250/500)` **`warnings = []`** (receipts in [`docs/wave2_convergence_receipts/`](docs/wave2_convergence_receipts/review_500.json)).
+- **Halfway Matched-Slot Signals (`251..500`, `2,000` slots / `272` independent `comp_id`)**:
+  - `A (1a-V2A + RNet2)` vs `D (1a-V2A)`: beats `D` in **5/5** 50-step blocks (`ΔQ = -0.00168`, `166/250` steps; `272`-comp equal-weighted `ΔQ = -0.00281`, `162/272`; uncropped full-chain slots `-0.00249` vs cropped `-0.00023`; survives trimming top-3 slots & 1% two-sided winsorization).
+  - `D (w_clash=5.0)` vs `C (w_clash=0.10)`: lower training `raw_clash` in **5/5** blocks (`D/C = 0.9833`, zero `Q` or `bond` regression). Final selection waits for unified `step 1,050` EMA evaluation on `f0_dev_screen (99/39)`.
+
+### 2. Verified Engineering & Research Breakthroughs (All Included in This Repo)
+1. **Long-Complex `L > 4096` (`7u5d/7u5e`) Root-Cause & Dual-Codex-Approved Safe Evaluator ([`rnapro_v3/wave2_eval_v3/`](rnapro_v3/wave2_eval_v3/VERIFICATION_REPORT_V3.md), [`diagnostics/long_conf_7u5d/`](diagnostics/long_conf_7u5d/DIAG_REPORT_7U5D.md))**:
+   - Identified PyTorch `2.7.1+cu126` CUDA `vectorized_layer_norm_kernel` `uint32` index wrap-around at `[4104, 4104, 256] = 2^32 + 16,793,600` causing exactly `16,793,600` deterministic tail `NaN`s in `DiffusionConditioning.prepare_cache`.
+   - `wave2_eval_v3` (`GO_EVAL_WAVE2_V3`) delivers `prepare_cache_safe(row_chunk=256)` (`0 NaN`, `18.115 GiB` on `L=4104`), sparse RNA-only injection (`96.4 GiB -> <5 MiB`), protein-gated `PreDiff` (`ctx["g"]`, real `step-250` EMA `24/24` `max=4.77e-7` & bitwise `0.0` parity on `4xw7/1biv/5z9x`), single-owner `z_diff` CPU offload (`8.03 GiB` freed), and full `guard315 (32+5)` + `bank317 (9/9)` locks.
+2. **Zero-MSA `RFMcoFold-v3` Sliding-Window `L > 512` Prototype ([`rnapro_v3/rfm_v3_long_window/`](rnapro_v3/rfm_v3_long_window/REPORT_RFM_LONG_WINDOW.md))**:
+   - On `20` `578..1,530 nt` `inner_train` long RNAs (`0/0/0` zero-MSA guard, `2.54 GiB` VRAM): **`+0.195 ~ +0.202` 2D F1** over `[:512]` truncation and **`14/14 (100%)` wins over full-length ViennaRNA 2.7.2 on long RNPs (`+0.0695` F1)**, while transparently isolating the `6/6` naked long-RNA closing-stem boundary (`W=512`).
+3. **Phase 1b `Native + Pairwise` Reranker Real 30-Target `S=10` Stress Test ([`rnapro_v3/phase1b_ranking/`](rnapro_v3/phase1b_ranking/README.md), [`benchmarks/phase1b_real_inner30/`](benchmarks/phase1b_real_inner30/REPORT_PHASE1B_REAL30.md))**:
+   - Strict 5×4 `comp_id`-grouped nested CV on `300 + 300` real FP32 structures (`29` independent components): **`+0.1057` RNA lDDT rescue** (`P=1.000`, `pairAcc = 0.7049`) on high-diversity pools, `consensus + OOF RFM-v3 2D` boosting `RAW S=10` `pairAcc` from `0.5402 → 0.5920–0.5999` with `soft_step` clash reduction (`46.7% → 40.0%`).
+4. **Phase 2 Zero-Mutation Training-Free Guided Diffusion ([`rnapro_v3/phase2_tfg/`](rnapro_v3/phase2_tfg/REPORT_4XW7_TFG_BENCH.md), [`rnapro_v3/phase2_tfg_v2_fixes/`](rnapro_v3/phase2_tfg_v2_fixes/REPORT_TFG_V2_FIXES.md), [`benchmarks/phase2_tfg_stress_inner_train/`](benchmarks/phase2_tfg_stress_inner_train/REPORT_PHASE2_TFG_STRESS.md))**:
+   - 8 autograd-verified kernels (0 bytes modified in `Protenix_v3`); 16-target `inner_train` stress suite cuts `Clash > 0.005` **`41.2% → 0.0%`** (`80/80` pass, zero lDDT drop); `PermutationInvariantNMRDistEnergy` rescues homomer swaps (`8x0s +0.0750`, `4rne +0.0846`, 6-target NMR **`+0.0061`**); `rigid_push_and_shake_polish` achieves **`100% (20/20)` `Clash < 0.005` & `O3'-P == 0`** on extreme-clash complexes (`6u7z O3'-P: 3.03% → 0.00%`, `+0.0150` lDDT over post-hoc polish).
+
+---
+
+## Repository Map
 
 | Directory | Contents |
 | :--- | :--- |
-| `docs/` | Complete Master Reports, 3-party (`AGY × Codex #1 × Codex #2`) converged architecture & V2/V3 Master Plan blueprints, TBM Search3D v2 integration report, TFG bridge & anti-rigidity report, RiNALMo Gate 0/1 falsification report, and RNA MSA acceleration analysis. |
-| `flagship_v1_0630/` | Flagship V1-0630 Final (`Option β`, `2,500 × 8 = 20,000` crops on 2× H800, `36/47/12/5`, `IndClip`, explicit global-denominator DDP sync): full training/dataset/audit/Stage-2 scripts, `onehop_audit/` receipts, 5/5 2×H800 smoke receipt, Stage-1 same-tape 3-arm `D=2025H2 (23/23)` eval JSONs, Stage-2 same-coordinate `frozen_v1` vs `nat125` eval JSONs, and `SHA256SUMS_LAUNCH` / `SHA256SUMS_STAGE12`. |
-| `big_lever_ablations/` | Complete paired ablation scripts & verified eval JSONs for `T001@2000` (`U-NoRFM` vs `U-CleanRFM` on `D=2025H2` & clean `Inner-Val v2`), `T002` (`NativeRNATemplateEmbedder`), `T003` (`IndClip` + `t3>=0.25` inference-only falsification), and `T004` (`ConfidenceHead` 5-head zero-variance comparison). |
-| `tbm_search3d_v2_adapter/` | Newly refreshed `P0 Unbounded GPU Search3D v2 (tm_mode=1)` audit summaries + sealed H800 certified template adapter (`h800_tbm_adapter/`: `H3` physical `ledger/` vs `accepted/<build_id>/` split + `attach_verified`, `H2` 111-col `V2RNATemplateBridge` vs 108-col `NativeRNATemplateEmbedder` contract suite, `H1a` shadow reranker). |
-| `tfg_v1_0630_bridge/` | Verified `V1-0630` Training-Free Guidance (`v3_tfg_core.py`: PCGrad + Dead-Zone + Ensemble W2 + RNA-only `Hpolish`) bridge (`0.000e+00 Å` zero-guidance parity, `~40×` startup acceleration, `2.78×–2.86×` anti-rigidity pass) and evaluation artifacts. |
-
-*(Model checkpoints `.pt`, raw coordinate `.npz`, and sealed evaluation data are intentionally excluded via `.gitignore`.)*
+| `rnapro_v3/core/` | Unified 3-arm DDP trainer (`train_rnapro_v3_ddp.py`), König `84×100` schedule builder, zero-MSA `RFM-v3` provider, clean multi-chain exporter, atomic cross-node resume (`ddp_resume_state.py`), fast MSA & bounded prefetch workers. |
+| `rnapro_v3/rnet2/` | `RibonanzaNet2 (w0..46)` residual branch (`rnet2_branch.py`) and deterministic per-chain cache extractors. |
+| `rnapro_v3/wave2_eval_v3/` | Dual-Codex-approved (`GO_EVAL_WAVE2_V3`) safe FP32 evaluator (`eval_f0_v3_safe.py`), `long_target_safe_eval_v3.py`, `guard315_v3.py`, hardened `suite/`, and full `test_wave2_eval_v3.py`. |
+| `rnapro_v3/phase1b_ranking/` | 55-feature inference-only `Native + Pairwise` reranker (`linear_bt` / `mlp_ranknet` / `gbdt_pairwise`), 4 clash ablations, and 5×4 `comp_id` nested CV engine. |
+| `rnapro_v3/rfm_v3_long_window/` | Zero-MSA `L > 512` overlapping sliding-window `RFMcoFold-v3` inference prototype & 20-chain (`578..1,530 nt`) benchmark report. |
+| `rnapro_v3/phase2_tfg/` & `phase2_tfg_v2_fixes/` | 8 differentiable TFG energy kernels (`Clash`, `O3'-P`, `RFM-v3 2D`, `NMR NOE`, `SAXS Rg`, `Cryo-EM`, `SHAPE/DMS`, `MultiConformerRepulsion`), `PermutationInvariantNMRDistEnergy`, and `rigid_push_and_shake_polish`. |
+| `diagnostics/long_conf_7u5d/` | PyTorch `2.7.1` CUDA `LayerNorm` `uint32` `2^32` overflow reproduction, root-cause report, and `prepare_cache_safe` verification suite. |
+| `benchmarks/` | `inner_train`-only Phase 1b 30-target real `S=10` stress benchmark & Phase 2 16-target TFG + experimental-hint benchmark reports. |
+| `docs/` | Live V3 progress & Flagship blueprint (`RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md`), convergence receipts, and historical V1/V2 3-party converged Master Plans. |
+| `flagship_v1_0630/`, `big_lever_ablations/`, `tbm_search3d_v2_adapter/`, `tfg_v1_0630_bridge/` | Preserved V1-0630 Flagship Stage-1/2 (`11/20` gates on `D=2025H2 (23)`, RNP Interface `+0.0351 p=0.0322`, `0/1,622` O3'-P), T001–T004 ablations, Search3D v2 certified TBM adapter, and V1-0630 TFG bridge. |
+| `phase5_rnp_directx0_cohort/` | Phase 5 Card #5 independent post-cutoff RNP cohort (`[2025-12-01, 2026-12-01)`) & Zero-VJP Direct-`x_0` RNA 2D × RNA MSA pre-locks (`v1.0` + `Errata v1.1–v1.5`), audited Gate 0–2 code, frozen Gate 1 live receipts, and Gate 2 offline `v1` package. See [`docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md`](docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md). |
 
 ---
 
-## 2. Verified Milestone Results — `Flagship V1-0630 Final` (`D=2025H2`, 23 Unseen Post-Cutoff Structures)
+## Wave-2 `f0_dev_screen (99/39)` Formal Evaluation Tracker (Populated Upon `step 1,050` Completion)
 
-All three arms evaluated under the **exact same `eval_t001.py` `D2025H2|RNA_MSA_ON` random tape** (`FP32`, `C10/S5/200`, independently re-scored by Codex #1 & Codex #2 to `< 1e-14` max lDDT diff):
+| Arm | Top-1 RNA lDDT | Top-1 Complex lDDT | Top-1 Interface lDDT | Clash `>0.005` Rate | O3'-P Bad Frac | Paired Bootstrap Δ vs RAW |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `RAW V1-0630` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | — |
+| `1a-Ctrl (w_clash=0.10)` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` |
+| `1a-V2A (RFM-v3, w_clash=5.0)` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` |
+| `1a-V2A + RibonanzaNet2` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` | `[TBD_AFTER_WAVE2]` |
 
-| Metric (`D=2025H2`, 23 targets) | `M = Raw+MSA` (same tape) | `C = T001@2000` (same tape) | **`F = Flagship@2500`** (pre-registered endpoint) | `F − M` Delta |
+---
+
+## Quickstart & Portable Environment
+
+```bash
+export RNAPRO_HUB_DIR=/path/to/rnapro_hub
+export RNAPRO_WORKSPACE_DIR=/path/to/rnapro_workspace
+export PROTENIX_V3_DIR=/path/to/Protenix_v3
+export PROTENIX_ROOT_DIR=/path/to/protenix_v1_dataset
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export LAYERNORM_TYPE=torch
+export NVIDIA_TF32_OVERRIDE=0
+
+# Verification Suites
+python rnapro_v3/wave2_eval_v3/tests/test_wave2_eval_v3.py
+python rnapro_v3/phase1b_ranking/tests/test_phase1b_ranking.py
+python rnapro_v3/phase2_tfg/tests/test_phase2_tfg.py
+```
+
+## Historical Baseline Record — `Flagship V1-0630 Final` (`D=2025H2`, 23 Unseen Post-Cutoff Structures)
+
+| Metric (`D=2025H2`, 23 targets) | `M = Raw+MSA` | `C = T001@2000` | **`F = Flagship@2500`** | `F − M` Delta |
 | :--- | :---: | :---: | :---: | :---: |
 | **Pure RNA (12)** T1 / M5 / O5 | `0.5742 / 0.5705 / 0.5793` | `0.5716 / 0.5763 / 0.5887` | **`0.5864 / 0.5882 / 0.6040`** | `+0.0122 / +0.0177 / +0.0247` |
 | **Pure RNA Novel-6** T1 / M5 / O5 | `0.4472 / 0.4435 / 0.4517` | `0.4449 / 0.4538 / 0.4725` | **`0.4759 / 0.4779 / 0.5013`** | `+0.0286 / +0.0344 / +0.0496` |
-| **RNP RNA (11)** T1 / M5 / O5 | `0.6258 / 0.6356 / 0.6681` | `0.6356 / 0.6570 / 0.6931` | **`0.6555 / 0.6705 / 0.6965`** | **`+0.0297 / +0.0349`** (`9/11W`, `wLOO +0.0046/+0.0106`) |
-| **RNP Interface (11)** T1 / M5 / O5 | `0.4288 / 0.4288 / 0.4471` | `0.4105 / 0.4394 / 0.4719` | **`0.4640 / 0.4575 / 0.4910`** | **`+0.0351 / +0.0286`** (**`9/11W`, `p=0.0322`, `LCB95=+0.0085`, 6/6 subgates PASS**) |
-| **RNP Protein (11)** T1 / M5 | `0.8287 / 0.8285` | `0.8267 / 0.8276` | **`0.8298 / 0.8309`** | **`+0.0011 / +0.0024`** (5% clean 1-Hop RBP prevents forgetting) |
-| **RNP Complex (11)** T1 / M5 | `0.7639 / 0.7638` | `0.7606 / 0.7652` | **`0.7706 / 0.7704`** | `+0.0067 / +0.0065` |
-| **Top-1 O3'-P Covalent Breaks** (RNA/RNP) | `0.0000 / 0.0053` | `0.0000 / 0.0114` | **`0.0000 / 0.0000` (`0/1,622`)** | **4/4 O3'-P gates PASS** |
-| **Formal 20-Gate Pass Count (vs `M`)** | — | `8/20` (`T1 3/10, M5 5/10`) | **`11/20` (`T1 6/10, M5 5/10`)** | `+3` Top-1 gates over `C` |
-| **Stage-2 `ConfidenceHead` (`nat125`)** | — | — | **`RETAIN_FROZEN_V1`** | `0/23` Top-1 switches (`0.00e+00` frozen parity) |
+| **RNP RNA (11)** T1 / M5 / O5 | `0.6258 / 0.6356 / 0.6681` | `0.6356 / 0.6570 / 0.6931` | **`0.6555 / 0.6705 / 0.6965`** | **`+0.0297 / +0.0349`** (`9/11W`) |
+| **RNP Interface (11)** T1 / M5 / O5 | `0.4288 / 0.4288 / 0.4471` | `0.4105 / 0.4394 / 0.4719` | **`0.4640 / 0.4575 / 0.4910`** | **`+0.0351 / +0.0286`** (`p=0.0322`, `6/6` subgates) |
+| **RNP Protein (11)** T1 / M5 | `0.8287 / 0.8285` | `0.8267 / 0.8276` | **`0.8298 / 0.8309`** | **`+0.0011 / +0.0024`** |
+| **Top-1 O3'-P Covalent Breaks** | `0.0000 / 0.0053` | `0.0000 / 0.0114` | **`0.0000 / 0.0000` (`0/1,622`)** | **4/4 O3'-P gates PASS** |
 
-### Key Open Limitations & 3-Party Converged Master Plan (`docs/`)
-See the complete multi-round converged Master Plan [`docs/RNA_Pro_终极升级总方案_V2底座_Search3Dv2_TFG回灌蒸馏与全栈优化_20261229.md`](docs/RNA_Pro_终极升级总方案_V2底座_Search3Dv2_TFG回灌蒸馏与全栈优化_20261229.md) (signed off by `AGY × Codex #1 §275 × Codex #2 §287`):
-1. **Phase 0 (`0.9–2.0h` GPU + CPU split)**: Rebuild strict super-component `Inner-Val v3` (mega 6,044-PDB component locked in Train; exact feasible matched-exposure step cap solved after graph closure) + 32-step `crop_size=512` VRAM/throughput probe (`<70 GiB`, fixed `diff_bs`) + same-coord clash/noise decomposition.
-2. **Phase 1a/1b (`26.9–34.8h` matched-exposure core mainline)**: V2 clean base (clash loss reweighting, Pure RNA cluster-uniform sampling, decoupled `new_2d` schedule `floor 30% / rfm_drop 0.15`, selective long-RNP `crop_size=512`, `F3` large-RNP truth) + out-of-component `Native + Pairwise` ranking head (fixing `pairAcc 0.42` & `S1 > S5` inversion before evaluating `S5 -> S15`).
-3. **Phase 2 (`H4 -> H3 -> H2` Certified TBM Plugin, `10.7–23.9h`)**: Strict per-fold full-pool re-search + `accepted/<build_id>/` + frozen-trunk 111-col `V2RNATemplateBridge` (only triggered if `>=32` independent supported pure-RNA components pass real-weight preflight; `Search3D v2` restricted to unseen inference shadow / audited non-PDB covariates).
-4. **Phase 3 (Dual-Track Zero-Leakage Distillation — D1 High-Throughput Filtered Self-Distillation & D2 Privileged Experimental/Multi-Conformer TFG Fed Back Into Protenix)**: Strict `C − B` (+ `C − J`, `C − A`, separate `C+Hpolish vs C`) and Generation-vs-Reranking (`G − U > 0`, `G − J > 0`, beating same-pool reranking & equal-time unguided resampling) gates before scaling into `V3`.
-5. **Phase 4 (`E=2026` Single Sealed Blind Test)**: Unlocked ONLY after all hard gates + repeat-seed confirmation + single frozen release candidate + explicit user approval.
+## License
+
+Apache 2.0 (code). Pretrained base weights follow their respective upstream licenses (`Protenix` Apache 2.0, `RibonanzaNet2`).

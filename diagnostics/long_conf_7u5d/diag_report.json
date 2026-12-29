@@ -1,0 +1,103 @@
+{
+  "task": "Task A — Root-Cause Diagnosis of Node C 7u5d/7u5e (L=4104) Failure & Preventive Audit of shared_code/eval_f0_v3.py",
+  "node": "agy_4090 (2x RTX 4090 24GB + 834 GiB RAM)",
+  "environment": {
+    "python": "3.12.9",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "fp32_no_tf32": true,
+    "deterministic_algorithms": true,
+    "math_sdpa_only": true,
+    "layernorm_type": "torch"
+  },
+  "root_cause_verified": {
+    "status": "PROVEN_100PCT_REPRODUCED",
+    "summary": "PyTorch 2.7.1+cu126 CUDA vectorized_layer_norm_kernel<T, float>(int N, ...) 32-bit unsigned row-offset wraparound (blockIdx.x * N mod 2^32) triggered inside DiffusionConditioning.prepare_cache on [4104, 4104, 256] (numel = 4,311,760,896 = 2^32 + 16,793,600).",
+    "failing_location": "Protenix_v3/protenix/model/modules/diffusion.py:86-94 (DiffusionConditioning.prepare_cache -> self.layernorm_z(pair_z))",
+    "exact_threshold": "L > 4096 (where L * L * 256 > 2^32 = 4,294,967,296)",
+    "f0_affected_targets": ["7u5d (L=4104, A=36286, MIXED)", "7u5e (L=4104, A=36286, MIXED)"],
+    "next_longest_f0_target": "8ves (L=1760, well below 4096)",
+    "cuda_kernel_dispatched_all_dtypes": {
+      "float32": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<float, float>(int, float, float const*, float const*, float const*, float*, float*, float*)",
+      "bfloat16": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float>(int, float, c10::BFloat16 const*, c10::BFloat16 const*, c10::BFloat16 const*, float*, float*, c10::BFloat16*)",
+      "float16": "void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::Half, float>(int, float, c10::Half const*, c10::Half const*, c10::Half const*, float*, float*, c10::Half*)"
+    },
+    "reproduction_evidence": {
+      "L_4096_exact_numel_2p32_bad_count": 0,
+      "L_4104_numel_4311760896_bad_before_2p32": 0,
+      "L_4104_numel_4311760896_bad_at_after_2p32": 16793600,
+      "exact_excess_formula_match": "4104*4104*256 - 2^32 == 16,793,600 (65,600 rows, token rows 4088..4103)",
+      "wraparound_proof_mean_rstd_row_2p24_equals_row_0": true,
+      "deterministic_fill_uninitialized_memory_nan_explanation": "With torch.use_deterministic_algorithms(True), PyTorch pre-fills torch.empty output buffers with NaN; wrapped blocks write to row 0..65599 leaving rows 16,777,216..16,842,815 untouched as NaN.",
+      "non_vectorized_N255_above_2p32_bad_count": 0,
+      "causal_chain_to_nodeC_error": "prepare_cache NaN tail in pair_z -> DiffusionTransformer AttentionPairBias spreads NaN across all 4104 tokens -> all 10 diffusion draws produce NaN xyz (no intermediate isfinite check in export_raw_s10_bank.py) -> ConfidenceHead cdist(NaN, NaN) -> pae_logits=NaN -> ptm/iptm/ranking_score=NaN -> RuntimeError at export_raw_s10_bank.py:736"
+    },
+    "fix_verification": {
+      "helper": "long_target_safe_eval.py::prepare_cache_safe(row_chunk=512)",
+      "live_l4104_fp32_e850a6b1_bad_count": 0,
+      "live_l4104_fp32_e850a6b1_tail_diff": 0.0004272,
+      "live_l4104_fp32_e850a6b1_peak_vram_gib": 18.11,
+      "native_l4104_fp32_peak_vram_gib_estimate": 48.2
+    }
+  },
+  "ruled_out_hypotheses": [
+    "7u5d/7u5e input_feature_dict NaN/Inf or metadata anomaly (all tensors 100% finite, has_frame=all 1, is_ligand=all 0, 13 chains: 1 RNA[60] + 2 DNA[232] + 10 Prot[3812])",
+    "10-cycle trunk norm divergence or offload_large logic bug (verified on real 6vrc L=1186 RNP with prot MSA + 4 templates: s_max=3454..3494, z_max=2604..2702, ranking_score=0.7875)",
+    "INT32_MAX (>2^31, <2^32) overflow in Pairformer/ConfidenceHead/TriMul/TriAtt/MSAPairWeightedAveraging/sample_confidence at L=4104 (all tested directly at L=4104 -> bad=0, tail_diff=0.0)",
+    "Host e850a6b1 parameter corruption (0 non-finite parameters; max |w|>20 only confidence_head.{upper,lower}_bins)"
+  ],
+  "eval_f0_v3_preventive_audit_defects": [
+    {
+      "id": "B1",
+      "severity": "CRITICAL_NAN_AND_VRAM",
+      "location": "shared_code/eval_f0_v3.py:230",
+      "issue": "Calls native DiffusionConditioning.prepare_cache on [4104,4104,256] -> triggers PyTorch 2.7.1 LayerNorm uint32 overflow (16,793,600 NaNs) and 48.2 GiB peak VRAM",
+      "fix": "prepare_cache_safe(row_chunk=512)"
+    },
+    {
+      "id": "B2",
+      "severity": "CRITICAL_OOM_80GB_H800",
+      "location": "nodeA/code/rnet2_branch.py:318-406",
+      "issue": "UnifiedRNAProV3Model.forward_trunk hard-codes inplace_safe=False without offloading relp/z_init/template_* (already proven to OOM 80GB H800 at 75.56 GiB in f0_raw_l2_diag)",
+      "fix": "forward_trunk_long_safe (inplace_safe=True + CPU offload for L>2000)"
+    },
+    {
+      "id": "B3",
+      "severity": "CRITICAL_OOM_80GB_H800",
+      "location": "omniv21_work/omniv21_modules.py:160",
+      "issue": "OmniV21MultiDepthAdapter.precompute_block_deltas allocates 12 dense [4104,4104,128] tensors = 96.4 GiB (instant OOM on 1a-V2A and 1a-V2A+RNet2 despite only 60x60 RNA pairs active)",
+      "fix": "sparse_encode_2d_context + sparse_rfm_inject_block_ (96.4 GiB -> <2 MiB, max_diff <= 2.15e-6)"
+    },
+    {
+      "id": "B4",
+      "severity": "CRITICAL_OOM_80GB_H800",
+      "location": "omniv21_work/omniv22_diffusion_modules.py:155",
+      "issue": "PreDiffusionRNAPairRefiner runs dense SwiGLU + einsum over [4104,4104,128] (>50 GiB) despite strict RNA-RNA mask (60x60)",
+      "fix": "sparse_prediff_refine (>50 GiB -> <5 MiB, max_diff <= 1.91e-6, non-RNA diff == 0.0)"
+    },
+    {
+      "id": "B5",
+      "severity": "HIGH_OOM_RISK",
+      "location": "nodeA/code/rnet2_branch.py:264 & shared_code/eval_f0_v3.py:203",
+      "issue": "Keeps dense fp16 z_rnet [4104,4104,128] (4.0 GiB) on GPU and runs dense MLP+LayerNorm over all 16.84M pairs (24+ GiB) despite only 3,600 active RNA pairs",
+      "fix": "sparse_rnet2_inject (28+ GiB -> <2 MiB, max_diff <= 1.91e-6, non-RNA diff == 0.0)"
+    },
+    {
+      "id": "B6",
+      "severity": "HIGH_OOM_AND_SILENT_NAN",
+      "location": "shared_code/eval_f0_v3.py:237-257",
+      "issue": "Docstring claims draw_bs=1 on L>2000 but code runs draw_bs=5; keeps pair_z/p_lm/c_l alive during run_confidence_head(inplace_safe=False); no np.isfinite(rscores) assertion before np.argmax",
+      "fix": "run_diffusion_and_confidence_long_safe (true draw_bs=1, frees pair_z/p_lm/c_l before confidence, chunked per-stage finiteness assertions + hard np.isfinite(rscores) gate)"
+    }
+  ],
+  "deliverables": [
+    "DIAG_REPORT_7U5D.md",
+    "diag_report.json",
+    "long_target_safe_eval.py",
+    "proposed_eval_f0_v3_and_nodeC.patch",
+    "tests/test_long_safe_eval.py",
+    "unit_test_results.json",
+    "SHA256SUMS"
+  ]
+}
