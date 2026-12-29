@@ -1,0 +1,11 @@
+{
+  "ALL_SELFTESTS_V2_PASS": true,
+  "inj1_pt_topology_tamper_caught": true,
+  "inj2_geom_clash_tamper_caught": true,
+  "inj3_unavail_missing_v_set_caught": true,
+  "inj4_u_eq_v_rng_caught": true,
+  "inj5_bad_seed_formula_caught": true,
+  "inj6_num_gt_den_bounds_caught": true,
+  "positive_control_pass": true,
+  "schema": "phase5_card5_gate3b_blind_lock_auditor_selftest_v2"
+}

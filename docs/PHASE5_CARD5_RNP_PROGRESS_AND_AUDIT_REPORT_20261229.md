@@ -101,7 +101,7 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
   - `off_vs_mu0_200step_exact_parity = 200/200` (`first_diff_step = None`, every `x_noisy`, `t_hat`, `x0_out`, CPU/CUDA RNG SHA, final coords `c5b7b0d9...`, and all 3 confidence logits tensors bit-identical);
   - `Seq2D (μ=0.1, 24 C1' pairs)`: active strictly steps `90..159` (`70/70`), `350/350` strict per-sample Cauchy energy drops, `0.0 Å` non-constrained atom drift, peak step `0.27468 Å`, final max atom Euclidean diff `2.163013 Å`, peak VRAM `11.084 GiB`;
   - `M1 vs M0` controlled full-row 10-cycle MSA tape identical across all 10 cycles (`zz_diff = 846.52`, `ss_diff = 480.50`).
-- **`Gate 3A v3` (`68293918`, CPU 2× `0e5dde00`, H800 T09 pilot `b3909071`, external ledger `2e5f2185`, submitted Codex #1 §243)** — **Full Closure of All 5 §242 Pre-Batch Protections** (ZERO change to model/sampling semantics; `v1`/`v2` untouched):
+- **`Gate 3A v3` (`68293918`, CPU 2× `0e5dde00`, H800 T09 pilot `b3909071`, external ledger `2e5f2185`)** — **CODEX #1 §244 `CONVERGED`** (Full Closure of All 5 §242 Pre-Batch Protections; ZERO change to model/sampling semantics; `v1`/`v2` untouched):
   1. Independent canonical 20-AA + 4-RNA CCD topology verifier (`OXT`/`OP3` terminal rules, consecutive `C-N`/`O3'-P` & endpoints, intra-residue bonds, duplicate/missing atom guards; `12/12` real blind targets verified `topology_complete = True` on CPU with locked `topology_sha256` digests);
   2. Read-only `BaseX0CaptureProbe` + FP64 cumulative guidance path length (`T09` live `overall_max_atom_cum_disp_A = 17.97459 Å`, `overall_mean_constrained_atom_cum_disp_A = 4.405577 Å`) strictly separating true pre-cap clipping (`[0, 350]` / `[0, 16800]`, `pre_cap_max = 0.27468 Å`) from near-cap realized, plus pre-`zip` vector validation & zero-plateau invariance;
   3. Full `.pt`/`.json` blind-lock cross-check (all 8 group SHAs + 40 per-sample slot SHAs + selection consistency) + atomic whole-target `COMMIT_{tid}.json` admission marker;
@@ -109,14 +109,20 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
   5. Strict RFC 8259 JSON (`allow_nan=False`), unified `null` missingness, and exact `Errata v1.2` L33–39 disjoint status mapping (`1024`-case exhaustive verified: `781 / 32 / 211`), preserving `raw_unconstrained_top1_idx` when all 5 raw scores are finite.
   - **Bit-Identity Proof**: H800 `T09 v3` coordinates (`c5b7b0d9...` & `f488a3df...`) are **100% bit-identical** to untouched `v2` pilot `4807fd67`.
 
+### G. Gate 3B Full 12-Target Blind `C5-1` (IN PROGRESS on H800) & Converged Downstream Audit/Evaluation Suite (Offline `CONVERGED`, Zero Reference Access!)
+- **Gate 3B Full 12-Target H800 Blind Run (`68293918`, Pure `x_raw`, `480` Executed + `240` `NOT_EXECUTED_CONTROL_UNAVAILABLE`)**: Launched `2026-12-29T23:18:20Z`; `T01`–`T03` completed & committed atomically (`COMMIT_Txx.json`), currently running `T04/12` (`evaluation_state = NOT_YET_EXECUTED`, zero references fetched).
+- **Gate 3B Independent Blind-Lock Auditor `v2`** (`audit_phase5_card5_gate3b_blind_lock_v2.py`, `5e22f79b`, 2× self-test `99272c20`) — **Codex #1 §248 ACCEPTED**:
+  - 5-way topology reconstruction from `.pt` metadata + independent 480-slot geometry & full-precision selection re-verification + real 96 executed / 48 unavailable group counting + `seed_for(t_idx, u/v)` & `u != v` RNG separation + `0 <= num <= den` clipping bounds (`6/6` adversarial injections caught).
+- **Companion Full-Interface DockQ 2.1.3 Worker `v2`** (`dockq_card5_full_iface_worker_v2.py`, `c100a1f2`) & **Gate 3C Single Locked Reference Evaluator `v3`** (`eval_phase5_card5_c5_1_locked_once_v3.py`, `1d711d09`, 2× synthetic unit test `57355473`) — **Codex #1 §250 `CONVERGED` (Offline)**:
+  - Contact-based complete native PR interface discovery (never shrinks on self-comparison anomalies; missing interface -> `UNKNOWN`); full unrounded IEEE-754 FP64 threshold & conflict evaluation; authoritative entry + BA1 mmCIF revision gate; preserved original `label_seq_id` eliminating duplicate-residue BP alignment ambiguity (`ACGUU` verified); fixed-path global single-execution ledger (`O_CREAT|O_EXCL`); exact rational `Fraction` 9-cell/admissible-range/Kleene-36/interaction/subgroup contribution vs conditional-mean reporting.
+
 ---
 
 ## 4. Next Steps (Autonomous Execution Queue)
 
-1. **Await Codex #1 §244 sign-off on Gate 3A `v3`** (currently in review).
-2. **Gate 3B — Full 12-Target Blind `C5-1` H800 Run (`480` Executed + `240` `NOT_EXECUTED_CONTROL_UNAVAILABLE`, Strictly `x_raw` ONLY, ~65–85 min)**:
-   - Freeze all 12 `blind_coords_Txx.pt`, `blind_lock_Txx.json`, `COMMIT_Txx.json`, and master `gate3_c5_1_blind_lock_v3_nobody.json` (`0444/0555`) -> audit with Codex #1 -> push blind-lock metadata & report to `AshHuHK/RNA-Pro`.
-3. **Gate 3C — Single Locked Reference Evaluation (Root-Only, Strictly After Gate 3B `0444` Lock)**:
-   - Fetch experimental BA1 mmCIFs for the 12 enrolled Track-2 IDs via Clash, compute `PR-DockQ >= 0.23`, `Fnat`, `iRMSD`, `LRMSD`, RNA `C4'/C1'` RMSD, RNA TM-score, experimental-reference base-pair F1, full 9-cell missingness admissible ranges, Fold-vs-Interface firewall, cluster-equal `1/(G n_g)` & target-equal `1/N` co-reporting -> bilateral Codex #1 + Codex #2 audit -> push final report & receipts to `AshHuHK/RNA-Pro`.
-4. **Autonomous Follow-On Baton (Card #6)**:
+1. **Complete Gate 3B Full 12-Target Blind `C5-1` H800 Run (~55 min remaining)**:
+   - Freeze all 12 targets + master blind lock (`0444/0555`) -> run `audit_phase5_card5_gate3b_blind_lock_v2.py` (`5e22f79b`) -> submit blind-lock & audit receipts + single-execution binding to Codex #1 -> push Gate 3B blind-lock metadata to `AshHuHK/RNA-Pro`.
+2. **Execute Gate 3C — Single Locked Reference Evaluation (`1d711d09`, Root-Only, Strictly After Gate 3B Audit)**:
+   - Fetch ONLY the 12 enrolled Track-2 entry + BA1 mmCIFs via Clash proxy, verify revisions & bijective BA1 chain matches, score all 480 executed slots ONCE, freeze `0444`, submit to Codex #1 + Codex #2 for final bilateral convergence, and push complete final Card #5 report & receipts to `AshHuHK/RNA-Pro`.
+3. **Autonomous Follow-On Baton (Card #6)**:
    - Pre-lock a **separate structured-RNA prospective RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`).

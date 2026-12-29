@@ -1,0 +1,111 @@
+{
+  "ALL_EVAL_V3_SYNTHETIC_UNIT_TESTS_PASS": true,
+  "acguu_duplicate_u_label_seq_bp_tests_v3": {
+    "ambiguous_label_seq_status": [
+      "UNKNOWN_AMBIGUOUS_CANONICAL_POS",
+      null
+    ],
+    "omit_pos3_bp1_f1": [
+      1,
+      1.0
+    ],
+    "omit_pos4_bp0_status": [
+      0,
+      "UNDEFINED_ZERO_NATIVE_BP"
+    ]
+  },
+  "codex2_sec120_boundary_exact": {
+    "cluster_equal": {
+      "A": "3/8",
+      "A_over_D": "3/5",
+      "D": "5/8",
+      "range": [
+        "0",
+        "3/8"
+      ]
+    },
+    "target_equal": {
+      "A": "0",
+      "D": "2/5",
+      "range": [
+        "-3/5",
+        "0"
+      ]
+    }
+  },
+  "companion_dockq_v2_two_iface_and_self_nan_tests": {
+    "dropped_chain_complete_flag_and_status": [
+      false,
+      null,
+      "UNEXECUTED_OR_EVAL_FAILED",
+      null
+    ],
+    "expected_ifaces": [
+      "AB",
+      "BC"
+    ],
+    "perturbed_unequal_ab_bc_mean": [
+      0.9999999999999969,
+      0.3571530173826798,
+      0.6785765086913383
+    ],
+    "self_complete_dq": 0.9999999999999984,
+    "stub_self_nan_expected_unshrunk_and_unknown": [
+      false,
+      [
+        "AB",
+        "BC"
+      ],
+      false,
+      "NATIVE_SELF_INTERFACE_ANOMALY",
+      "UNEXECUTED_OR_EVAL_FAILED",
+      null
+    ]
+  },
+  "production_aggregation_e2e_subgroup_contrib_vs_cond": {
+    "high_cov_cond_cluster_A": "1",
+    "high_cov_orig_cluster_contrib_A": "1/3"
+  },
+  "real_frozen_cohort_metadata_loaded_and_verified": {
+    "G_components": 3,
+    "comp_sizes": {
+      "C01": 8,
+      "C02": 2,
+      "C03": 2
+    },
+    "high_cov_tids_dedup_ge10": [
+      "T09",
+      "T10"
+    ],
+    "n_low_cov_tids_dedup_lt10": 10
+  },
+  "revision_gate_tests_v3": {
+    "exact_match_pass": true,
+    "minor_drift_rejected": true,
+    "missing_history_rejected": true
+  },
+  "schema": "phase5_card5_gate3c_eval_synthetic_unit_test_v3",
+  "unrounded_fp64_threshold_guards": {
+    "0_2299996_fail": [
+      "DELIVERED_FAIL_SCORE",
+      0
+    ],
+    "exact_0_23_pass": [
+      "DELIVERED_PASS",
+      1
+    ],
+    "incomplete_iface_unknown": [
+      "UNEXECUTED_OR_EVAL_FAILED",
+      null
+    ],
+    "nan_unknown": [
+      "UNEXECUTED_OR_EVAL_FAILED",
+      null
+    ],
+    "nextafter_0_23_fail": [
+      "DELIVERED_FAIL_SCORE",
+      0
+    ]
+  },
+  "weights_only_true_pt_load_pass": true
+}
