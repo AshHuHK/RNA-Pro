@@ -1,0 +1,22 @@
+{
+  "elapsed_s": 41.149001,
+  "files": {
+    "gate2_blind_inference_delivery_manifest_v1_nobody.json": {
+      "bytes": 12071,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "b18b4e01e5c8d66bc61f7a0025d4977fa73b23388459de5e8eb7587d3ea96edd"
+    },
+    "gate2_supplemental_fullkey_rawbyte_and_atommap_v1_nobody.json": {
+      "bytes": 476358,
+      "mode": "0444",
+      "owner": "65534:65534",
+      "sha256": "3240254bae6cbefd58110da9b8070fb1cb3a38a7214188ed657adc36b355bde7"
+    }
+  },
+  "finished_utc": "2026-12-29T22:27:57Z",
+  "returncode": 0,
+  "schema": "phase5_card5_gate2_supplemental_audit_v1_external_ledger",
+  "script_sha256": "307216c1ba1ad2f9f9849bec716675ef8054e597b0b7642c9f48e5a0aaa25d96",
+  "started_utc": "2026-12-29T22:27:16Z"
+}

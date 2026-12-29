@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 227.186697,
+  "finished_utc": "2026-12-29T22:38:37Z",
+  "output_bytes": 5754,
+  "output_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3_h800_parity_pilot_v1_out/gate3_h800_parity_pilot_T09_v1_nobody.json",
+  "output_sha256": "f77bb23bcefe1741eb1ea6c8c6f38c6298eb5f5c0c7c88fbf0e93dfb4aec0257",
+  "returncode": 0,
+  "schema": "phase5_card5_gate3_h800_parity_pilot_v1_external_ledger",
+  "script_sha256": "3ca7398cb2c6ff32fe797b44437437ed330fe31713009c07ffed552689e12014",
+  "started_utc": "2026-12-29T22:34:50Z"
+}
