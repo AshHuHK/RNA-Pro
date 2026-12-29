@@ -63,14 +63,15 @@
 - 在 `20` 条 `578..1,530 nt` 超长 RNA（`0` 泄漏、`0/0/0` 零 MSA 守卫，峰显存仅 `2.54 GiB`）上实测 `W=512, stride=256` 滑窗拼接：
   - 相对旧版 `[:512]` 截断暴涨 **`+0.195 ~ +0.202` 2D F1**（AUPRC `+0.232 ~ +0.237`，切缝熵跳变 `2.61x → 1.26x`）；
   - 在 **`14/14 (100%)` 长链 RNP** 上完胜全长 ViennaRNA 2.7.2（`0.5574` vs `0.4879`，**`+0.0695` F1**）；
-  - 诚实定位 `6/6` 纯裸长 RNA 落后于全长 ViennaRNA（`0.5887` vs `0.7323`）源于局域 512 窗切断跨端闭合茎，正在验证**全局 ViennaRNA 裁切 `ens_pair_full[s:e, s:e]` 喂入滑窗**方案。
+  - 诚实定位 `6/6` 纯裸长 RNA 落后于全长 ViennaRNA（`0.5887` vs `0.7323`）源于局域 512 窗切断跨端闭合茎；**最新实测（[`REPORT_LONG_GLOBAL_VIENNA.md`](../rnapro_v3/rfm_v3_long_window/REPORT_LONG_GLOBAL_VIENNA.md)）证实**：将全长 ViennaRNA `ens_pair_full[s:e, s:e]` 裁切喂入滑窗把 `pure` 长 RNA 的 `Mid 256..511` F1 暴拉近 3 倍（`0.0509 → 0.1479`）、622 nt 单链涨 `+0.021~+0.069`、Hann 切缝跳变降至 `1.19×`，但 `RNP` 略降 `-0.010`（`14/14 → 12/14`），直接锁定 **「RNP 局域窗 + pure 全局裁切 + 3k 旗舰补原生 `L=1024` 微调」** 的零歧义分域路由！
 
-### 突破 C：Phase 1b `Pairwise Ranking Head` 真实 30 靶 `S=10` 实战与特征消融
-详见 [`benchmarks/phase1b_real_inner30/REPORT_PHASE1B_REAL30.md`](../benchmarks/phase1b_real_inner30/REPORT_PHASE1B_REAL30.md)：
-- 在 30 条真实 `inner_train` 多域靶标（29 独立 `comp_id`，`300 + 300` 条真实 FP32 结构）上无修改跑通 5×4 嵌套 CV：
-  - 高多样性 `TFG_MultiConf_S10` 池（`pwRMSD=8.01 Å`）上，Phase 1b 将 Top-1 RNA lDDT 从原生 `0.5233` 暴拉至 **`0.6290 (+0.1057, P=1.000, pairAcc=0.7049)`**，收回 79% Oracle 缺口；
-  - `RAW_S10` 池上，**`consensus`（池内自洽）+ `RFM-v3 2D`** 为头号驱动力，将 `pairAcc_301` 从 `0.5402` 提至 **`0.5920–0.5999`**，`soft_step` 同步把 `Clash>0.005` 从 `46.7%` 压至 `40.0%` 且不降反升 lDDT；
-  - 诚实记录全 10 抽激进 `margin=5.0` 排斥会拉低单晶 `Oracle-10`（`-0.0711`），正在追加验证 **`TFG_Physics_S10`（无排斥）** 与 **`Hybrid 5+5` 分裂池**。
+### 突破 C：Phase 1b `Pairwise Ranking Head` 真实 30 靶 `S=10` 四池八路压测——成功破解「零碰撞 × 高多样性 × 无损精度」三难！
+详见 [`benchmarks/phase1b_real_inner30/REPORT_PHASE1B_REAL30.md`](../benchmarks/phase1b_real_inner30/REPORT_PHASE1B_REAL30.md) 与最新 [`benchmarks/phase1b_hybrid_s10/REPORT_HYBRID_S10.md`](../benchmarks/phase1b_hybrid_s10/REPORT_HYBRID_S10.md)：
+- **`TFG_Physics_S10`（无排斥）正式认证为 Phase 2 无碰撞洁净蒸馏教师**：`Clash > 0.005` 从 **`46.7% → 0.0%`**、`O3'-P == 0` 从 **`90.0% → 100.0%`**，同时 `Top-1 RNA lDDT = 0.7112` vs 脏 `RAW 0.7135`（`Δ = -0.0023`，95% CI `[-0.0086, +0.0030]` 跨零，`17 胜 / 13 负`）！
+- **`Hybrid_Split_S10 (5 Physics + 5 MultiConf) + Phase 1b` 一举破解三难（论文级核心亮点）**：
+  - 实现 **`0.0%` `Clash>0.005` + `100.0%` `O3'-P==0` + `5.54 Å`（`3.2×` 多样性）+ 完全零损伤 `Oracle-10 = 0.7287 (+0.0000)`**！
+  - 原生置信头在混合池上彻底失明（`19/30` 误选 `MultiConf` 且 `0/19` 胜，Top-1 跌至 `0.5993`）；而 **Phase 1b (`gbdt_pairwise`) 暴救 `+0.1094` RNA lDDT 至 `0.7087`**（`P=1.000`, `26 胜 / 1 平 / 3 负`, **`pairAcc_301 = 0.8239`**, `29/30` 稳选 `Physics` + `1/1 (100%)` 精准抓取 `MultiConf` 真胜构象！）。
+  - `RAW_S10` 特征消融：`consensus` + `OOF RFM-v3 2D` 将 `pairAcc_301` 从 `0.5402` 推至 `0.5920–0.5999`，`soft_step` 同步把 `Clash>0.005` 压至 `40.0%` 且不降反升 lDDT。
 
 ### 突破 D：Phase 2 零改动 `Protenix_v3` 可微 TFG 物理/实验约束/多构象引擎
 详见 [`benchmarks/phase2_tfg_stress_inner_train/REPORT_PHASE2_TFG_STRESS.md`](../benchmarks/phase2_tfg_stress_inner_train/REPORT_PHASE2_TFG_STRESS.md) 与 [`rnapro_v3/phase2_tfg_v2_fixes/REPORT_TFG_V2_FIXES.md`](../rnapro_v3/phase2_tfg_v2_fixes/REPORT_TFG_V2_FIXES.md)：
