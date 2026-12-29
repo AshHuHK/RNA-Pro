@@ -1,7 +1,7 @@
 # RNA-Pro: RNA & RNP All-Atom Structure Prediction with Zero-MSA 2D Priors, Calibrated Pairwise Ranking, and Training-Free Guided Diffusion
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
-[![Wave-2 Status](https://img.shields.io/badge/Wave--2_6xH800-Step_584--680%2F1050_(Zero_Warnings)-blue.svg)](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)
+[![Wave-2 Status](https://img.shields.io/badge/Wave--2_6xH800-Step_757--864%2F1050_(3x_Zero_Warnings)-blue.svg)](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)
 [![Evaluator](https://img.shields.io/badge/Wave--2_Evaluator-wave2__eval__v3_(Dual--Codex_GO)-brightgreen.svg)](rnapro_v3/wave2_eval_v3/VERIFICATION_REPORT_V3.md)
 
 > **Strict Scientific Discipline & Zero-Leakage Firewall**:
@@ -12,15 +12,15 @@
 
 ---
 
-## Live Update (`2026-12-29 21:28 UTC`) — RNA-Pro V3 Full Progress & Reports
+## Live Update (`2026-12-29 23:07 UTC`) — RNA-Pro V3 Full Progress & Reports
 
 See the full live Chinese & technical report: **[`docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md`](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)**
 
-### 1. Wave-2 3-Node 6×H800 Controlled Training (`step 250` & `step 500` Dual-Codex Zero-Warning Pass)
-- **Live Steps**: `Node A (1a-V2A + RibonanzaNet2)` **`664/1050`** (`63.2%`) · `Node D (1a-V2A, pure zero-MSA)` **`680/1050`** (`64.8%`) · `Node C (1a-Ctrl, w_clash=0.10)` **`584/1050`** (`55.6%`) — `0` NaN, peak VRAM `36–37 GiB`, `review315(250/500)` **`warnings = []`** (receipts in [`docs/wave2_convergence_receipts/`](docs/wave2_convergence_receipts/review_500.json)).
-- **Halfway Matched-Slot Signals (`251..500`, `2,000` slots / `272` independent `comp_id`)**:
-  - `A (1a-V2A + RNet2)` vs `D (1a-V2A)`: beats `D` in **5/5** 50-step blocks (`ΔQ = -0.00168`, `166/250` steps; `272`-comp equal-weighted `ΔQ = -0.00281`, `162/272`; uncropped full-chain slots `-0.00249` vs cropped `-0.00023`; survives trimming top-3 slots & 1% two-sided winsorization).
-  - `D (w_clash=5.0)` vs `C (w_clash=0.10)`: lower training `raw_clash` in **5/5** blocks (`D/C = 0.9833`, zero `Q` or `bond` regression). Final selection waits for unified `step 1,050` EMA evaluation on `f0_dev_screen (99/39)`.
+### 1. Wave-2 3-Node 6×H800 Controlled Training (`step 250 / 500 / 750` Dual-Codex Triple Zero-Warning Pass)
+- **Live Steps**: `Node A (1a-V2A + RibonanzaNet2)` **`840/1050`** (`80.0%`) · `Node D (1a-V2A, pure zero-MSA)` **`864/1050`** (`82.3%`) · `Node C (1a-Ctrl, w_clash=0.10)` **`757/1050`** (`72.1%`) — `0` NaN, peak VRAM `36–37 GiB`, `review315(250/500/750)` **`warnings = []`** (receipts in [`docs/wave2_convergence_receipts/`](docs/wave2_convergence_receipts/review_750.json)).
+- **75%-Mark Matched-Slot Signals (`501..750`, `2,000` slots / `266` independent `comp_id`)**:
+  - `A (1a-V2A + RNet2)` vs `D (1a-V2A)`: `ΔQ = -0.00133` (median `-0.00100`, **`171/250 = 68.4%`** steps; `266`-comp equal-weighted `ΔLoss = -0.00232`, `156/266`); latest `751..840` hits **`63/90 = 70.0%`** (median `-0.00110`, `Q = 2.508`); EMA/live drift tightened cleanly (`host 0.000265`, `rnet2 0.00368`, 12 RFM heads `min cosine ≥ 0.996`).
+  - `D (w_clash=5.0)` vs `C (w_clash=0.10)`: training `raw_clash` ratio tightened across all 3 quarters (`0.9924 → 0.9833 →` **`0.9650 [-3.50%]`**, `701..750: -4.06%`). Final selection waits for unified `step 1,050` EMA evaluation on `f0_dev_screen (99/39)`.
 
 ### 2. Verified Engineering & Research Breakthroughs (All Included in This Repo)
 1. **Long-Complex `L > 4096` (`7u5d/7u5e`) Root-Cause & Dual-Codex-Approved Safe Evaluator ([`rnapro_v3/wave2_eval_v3/`](rnapro_v3/wave2_eval_v3/VERIFICATION_REPORT_V3.md), [`diagnostics/long_conf_7u5d/`](diagnostics/long_conf_7u5d/DIAG_REPORT_7U5D.md))**:
