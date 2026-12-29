@@ -1,0 +1,27 @@
+{
+  "end_utc": "2026-12-29T21:09:27Z",
+  "md5_verified": true,
+  "nodes_dmp_bytes": 268716389,
+  "nodes_dmp_lines": 3473629,
+  "nodes_dmp_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate1_ncbi_taxonomy_ref/nodes.dmp",
+  "nodes_dmp_sha256": "8730c6884e1264b128b9b6c273a0529e0dea4483a150a105d5c662497988ea96",
+  "official_md5_line": "90f14ab56da11de985fbedd093a9f980  taxdump.tar.gz",
+  "proxy": "http://127.0.0.1:7890",
+  "resolver_sanity_checks": {
+    "e_coli_562_viral": false,
+    "homo_sapiens_9606_viral": false,
+    "sars_cov2_2697049_viral": true,
+    "synthetic_32630_viral": null,
+    "viruses_root_10239_viral": true
+  },
+  "schema": "phase5_card5_gate1_ncbi_taxonomy_provenance_ledger",
+  "source_urls": {
+    "taxdump_md5": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz.md5",
+    "taxdump_tgz": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz"
+  },
+  "start_utc": "2026-12-29T21:09:16Z",
+  "taxdump_md5_sha256": "e8193b569b0d6fdaf352a2f1616a06bc5815d72d843a83b747bba2f73dddec84",
+  "taxdump_tgz_bytes": 89487901,
+  "taxdump_tgz_sha256": "c39b23a5115ef6f180fa5db062452f0931472961a2fde6fad49efad3bceadd19",
+  "wall_s": 11.572054
+}

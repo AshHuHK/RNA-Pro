@@ -1,0 +1,66 @@
+{
+  "all_byte_identical_2x_cold_start": true,
+  "blind_inputs_2x_runs": [
+    {
+      "bytes": 1993,
+      "rc": 0,
+      "run": 1,
+      "sha256": "ad5dab5e1f3249b63ccf2eab603c662d73921e26a22b0418fc154fac5b4d6e31",
+      "stdout": "GATE2_BLIND_V1_MOCK_OK sha256=ad5dab5e1f3249b63ccf2eab603c662d73921e26a22b0418fc154fac5b4d6e31",
+      "wall_s": 4.091726
+    },
+    {
+      "bytes": 1993,
+      "rc": 0,
+      "run": 2,
+      "sha256": "ad5dab5e1f3249b63ccf2eab603c662d73921e26a22b0418fc154fac5b4d6e31",
+      "stdout": "GATE2_BLIND_V1_MOCK_OK sha256=ad5dab5e1f3249b63ccf2eab603c662d73921e26a22b0418fc154fac5b4d6e31",
+      "wall_s": 3.841314
+    }
+  ],
+  "blind_inputs_audit_sha256": "ad5dab5e1f3249b63ccf2eab603c662d73921e26a22b0418fc154fac5b4d6e31",
+  "blind_inputs_guards": {
+    "invalid_arg": {
+      "rc": 2,
+      "stderr": "GATE2_BLIND_V1_ERROR:ERR_INVALID_CLI_ARGS"
+    },
+    "live_no_confirm": {
+      "rc": 2,
+      "stderr": "GATE2_BLIND_V1_ERROR:ERR_LIVE_CONFIRMATION_FLAGS_REQUIRED"
+    },
+    "live_wrong_sha": {
+      "rc": 2,
+      "stderr": "GATE2_BLIND_V1_ERROR:ERR_SCRIPT_SELF_SHA_MISMATCH"
+    },
+    "nonempty_cuda": {
+      "rc": 2,
+      "stderr": "GATE2_BLIND_V1_ERROR:ERR_CUDA_VISIBLE_DEVICES_MUST_BE_EMPTY"
+    }
+  },
+  "blind_inputs_script_sha256": "aa2a49867165f64a8e9f22119e7ad9516b1c09d0f73115ed74a8fc952f6bce3a",
+  "features_adapter_2x_runs": [
+    {
+      "bytes": 2953,
+      "rc": 0,
+      "run": 1,
+      "sha256": "71832edc82bf3ab632b8f5d19e7037e1d044e32232c81c6be3eaf35bc93d7516",
+      "stdout": "GATE2_FEAT_V1_MOCK_OK sha256=71832edc82bf3ab632b8f5d19e7037e1d044e32232c81c6be3eaf35bc93d7516",
+      "wall_s": 3.075758
+    },
+    {
+      "bytes": 2953,
+      "rc": 0,
+      "run": 2,
+      "sha256": "71832edc82bf3ab632b8f5d19e7037e1d044e32232c81c6be3eaf35bc93d7516",
+      "stdout": "GATE2_FEAT_V1_MOCK_OK sha256=71832edc82bf3ab632b8f5d19e7037e1d044e32232c81c6be3eaf35bc93d7516",
+      "wall_s": 2.811764
+    }
+  ],
+  "features_adapter_audit_sha256": "71832edc82bf3ab632b8f5d19e7037e1d044e32232c81c6be3eaf35bc93d7516",
+  "features_adapter_script_sha256": "d56bfa979cd02a9ad77eed76415976db85fa3c0bb12055ab3be60415c17de996",
+  "prelock_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/PHASE5_CARD5_GATE2_PRELOCK_v1.md",
+  "prelock_sha256": "d3c5e97b50d74efce60f24a9d6176721cd6c8237e03903c75fa328ef7e88b6de",
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "schema": "phase5_card5_gate2_offline_v1_external_timing"
+}

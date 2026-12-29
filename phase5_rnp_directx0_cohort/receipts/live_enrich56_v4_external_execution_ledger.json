@@ -1,0 +1,21 @@
+{
+  "authorization_note": "Direct user outbound authorization 2026-12-29T20:02:33Z + Codex #1 \u00a7224 CONVERGED + Codex #2 \u00a7130 CONVERGED; Clash-only http://127.0.0.1:7890",
+  "base_ledger_sha256": "097b3dce1144168b55a51f60a5acdef963f1268d1b64f6889b47bdfdfbba2f0a",
+  "end_utc": "2026-12-29T21:08:58Z",
+  "out_bytes": 104722,
+  "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_enrich56_v4_out",
+  "out_exists": true,
+  "out_json": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_enrich56_v4_out/exposed56_enrichment_live_v4_nobody.json",
+  "out_sha256": "79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f",
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "rc": 0,
+  "schema": "phase5_card5_live_enrich56_v4_external_execution_ledger",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/enrich_phase5_card5_exposed56_v4.py",
+  "script_sha256": "de47d524253cd2bbdb44415ecb406581c3f664d1a9f9eb0616ccc3671eef8091",
+  "single_shot_zero_retry": true,
+  "start_utc": "2026-12-29T21:08:55Z",
+  "stderr": "",
+  "stdout": "ENRICH56_V4_LIVE_OK sha256=79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f",
+  "wall_s": 2.168655
+}

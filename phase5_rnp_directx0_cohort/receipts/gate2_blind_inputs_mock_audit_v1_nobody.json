@@ -1,0 +1,59 @@
+{
+  "ALL_TESTS_PASS": true,
+  "blind_fetch_negative_tests": {
+    "ba1_dna_nonzero": "ERR_GATE2_BA1_UNPROVEN_OR_INVALID",
+    "comp_sig_mismatch": "ERR_GATE2_COMPOSITION_SIG_MISMATCH",
+    "forbidden_key": "ERR_FORBIDDEN_KEY_IN_PAYLOAD",
+    "missing_id": "ERR_GATE2_ID_SET_MISMATCH",
+    "noncanonical_seq": "ERR_GATE2_NONCANONICAL_OR_MISSING_SEQ",
+    "revision_drift": "ERR_GATE2_REVISION_DRIFT",
+    "weighted_len_mismatch": "ERR_GATE2_TOTAL_LEN_MISMATCH"
+  },
+  "blind_fetch_positive_multicopy_test": {
+    "multicopy_2p_3r_weighted_len": 152,
+    "n_targets": 12,
+    "raw_http_response_persisted": false
+  },
+  "graph_and_rational_weight_tests": {
+    "g0_estimand": "NO_ESTIMAND",
+    "g12_n_pairs": 66,
+    "g12_same_date_no_edge_G": 12,
+    "g1_robustness_status": "ZERO_CROSS_CLUSTER_ROBUSTNESS_EVIDENCE",
+    "g3_max_share": "8/12",
+    "g3_sizes": [
+      8,
+      2,
+      2
+    ],
+    "g3_weights_sample": [
+      "1/24",
+      "1/6",
+      "1/6"
+    ]
+  },
+  "mmseqs2_real_binary_smoke": {
+    "mmseqs_sha256": "d6d1bf1b50c095eb0cb66f685a7fb1d9b8b69497e1e88416fd48f28e313cc773",
+    "p1_p2_fident": 0.969,
+    "p1_p2_qualifies": true,
+    "p1_p3_qualifies": false
+  },
+  "pinned_gate1_anchors_verified": {
+    "enrich56_sha256": "79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f",
+    "enrolled12_bindings_sha256": "6f683e710095d324b12afd83849b8aa194e366cf014801f07e38e0c355a08484",
+    "enrolled12_ids_sha256": "9081973ae535c2e5ee423c74cccb68359831a0edcedc6e7788f9bcd0e4718a68",
+    "frozen_query_sha256": "8f15cf2058fdd55bcd786c307a096f8790d7fea22d67c74a6065d99d8fbc6324",
+    "gate1_sha256": "b6ff10614c8324234cab3f1bda1e1668bbf7bde043f90509ba45451d454c6cff"
+  },
+  "rna_nw_exact_tests": {
+    "above_80_qualifies": true,
+    "below_80_qualifies": false,
+    "sym_equal": true
+  },
+  "runtime": {
+    "gid": 65534,
+    "network_hard_blocked": true,
+    "python": "3.11.14",
+    "uid": 65534
+  },
+  "schema": "phase5_card5_gate2_blind_inputs_mock_audit_v1"
+}

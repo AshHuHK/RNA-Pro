@@ -1,0 +1,982 @@
+{
+  "authorization_receipts": {
+    "card3_stage1c_required_cocitation": "4786b982",
+    "codex1_authorization_section": 198,
+    "codex1_scope198_tsv_sha256": "9dae9ea0dabda43fd41a9893df6ed05c93c631bb684fba57ae2aecccdc255ac9",
+    "manifest_sha256": "97074627ee080440b7e081b811b3e0c09aeec9181945b735a7fd808ff477683a"
+  },
+  "coverage_and_limitations": {
+    "composition_coverage": "NONE_FROM_ID_ONLY_PROJECTION",
+    "explicit_obsolete_alias_coverage": "PARTIAL_REPORT_STATED_ONLY_UNVERIFIED_ALIASES_UNKNOWN",
+    "remaining_pending_or_permanent_gaps": [
+      "EXECUTION_REPORT_DAY1_AND_G_STAGE1_2.md (SHA mismatch vs f87402d6; NOT parsed, remains PENDING)",
+      "Unlisted Phase 1-3 raw inventories & unapproved extra trials (PENDING)",
+      "Unrecorded manual candidate views & unverified obsolete PDB aliases (PERMANENT_UNKNOWN)",
+      "Historical whole-complex composition signatures (NOT recoverable from 3-field ID projection; requires separate approved source if needed)"
+    ],
+    "sources_pending_not_parsed": [
+      "SCOPE198_01_EXECUTION_REPORT_DAY1_AND_G_STAGE1_2"
+    ],
+    "sources_projected_ok": 15,
+    "sources_total_in_scope": 16,
+    "union_unique_pdb_id_count": 56
+  },
+  "runtime": {
+    "gid": 65534,
+    "network_hard_blocked": true,
+    "python": "3.11.14",
+    "uid": 65534
+  },
+  "schema": "phase5_card5_gate1_public_exposure_ledger_v1",
+  "source_audit": [
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "minimal_exclusion_flag"
+      ],
+      "exported_id_count": 16,
+      "exported_ids": [
+        "2ERR",
+        "4ZT0",
+        "5AFI",
+        "6FDF",
+        "8FZR",
+        "8VZ6",
+        "8W2S",
+        "8Y9L",
+        "8ZMI",
+        "8ZQ9",
+        "8ZQB",
+        "8ZZE",
+        "9A0D",
+        "9AA8",
+        "9N9C",
+        "9ZIF"
+      ],
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/day0_gate_20261227/DAY0_GATE_AUDIT_REPORT.md",
+      "source_id": "EXP_SRC_DAY0_GATE_AUDIT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "7473f04157787bb37c99aa2068a1d9d54d76508788e49760b8c431b058d1a6e9",
+        "size_bytes": 8619,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "minimal_exclusion_flag"
+      ],
+      "exported_id_count": 46,
+      "exported_ids": [
+        "1B7F",
+        "1Q2R",
+        "1Q2S",
+        "1SDS",
+        "1UN6",
+        "2ATW",
+        "2GJE",
+        "2PY9",
+        "2W2H",
+        "3O3I",
+        "3O6E",
+        "3O7V",
+        "3QJJ",
+        "3R2D",
+        "4NGB",
+        "4NGC",
+        "4NGD",
+        "4NGG",
+        "4NH3",
+        "4NH5",
+        "4NH6",
+        "4QQB",
+        "4YCP",
+        "4Z7L",
+        "5E08",
+        "5I9G",
+        "5KL1",
+        "6FQ3",
+        "6FQL",
+        "6YYM",
+        "7ZLQ",
+        "8CBO",
+        "8UAU",
+        "8VUO",
+        "8VZ6",
+        "8Y9L",
+        "8Z1F",
+        "8ZQ9",
+        "8ZQB",
+        "9C3I",
+        "9CY7",
+        "9GBZ",
+        "9H1K",
+        "9J8P",
+        "9N9C",
+        "9ZIF"
+      ],
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card4_zero_vjp_guidance/stage0a_decomp_audit_v2_nobody.json",
+      "source_id": "EXP_SRC_CARD4_STAGE0A_UNION46",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 65534,
+        "mode": "0o444",
+        "sha256": "ec8656e8f26c493e8ffbc728a2fae402ad9ce10170f2eab46e75fe6ed7635208",
+        "size_bytes": 243492,
+        "uid": 65534
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "minimal_exclusion_flag"
+      ],
+      "exported_id_count": 0,
+      "exported_ids": [],
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card4_zero_vjp_guidance/PHASE5_CARD4_STAGE0_CLOSURE_NOTE_v1.md",
+      "source_id": "EXP_SRC_CARD4_STAGE0_CLOSURE",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "56ff0c313b822e662af2ad151307ab3ebb36fb44db9445abe208c9c1222d3ed9",
+        "size_bytes": 6997,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "minimal_exclusion_flag"
+      ],
+      "exported_id_count": 3,
+      "exported_ids": [
+        "9H1K",
+        "9N9C",
+        "9ZIF"
+      ],
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card4_zero_vjp_guidance/PHASE5_CARD4_STAGE1B_CLOSURE_NOTE_v1.md",
+      "source_id": "EXP_SRC_CARD4_STAGE1B_CLOSURE",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "4a92044f64e4297ae5145e05e74766081354cef27e033c236a74a69ff3a46942",
+        "size_bytes": 7577,
+        "uid": 0
+      }
+    },
+    {
+      "actual_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "2d1c116359c378639fca2d3f3da106d4637203fe62ad039182ca72e9f1e0b680",
+        "size_bytes": 16994,
+        "uid": 0
+      },
+      "expected_sha256": "f87402d63021dc24b5d51ce88df6ea23183184d19f09154d81b122c2bcb26959",
+      "exported_id_count": 0,
+      "exported_ids": [],
+      "relative_path": "EXECUTION_REPORT_DAY1_AND_G_STAGE1_2.md",
+      "source_id": "SCOPE198_01_EXECUTION_REPORT_DAY1_AND_G_STAGE1_2",
+      "status": "PENDING_SHA_MISMATCH_NOT_PARSED"
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "1081",
+      "explicit_aliases_found": {},
+      "exported_id_count": 9,
+      "exported_ids": [
+        "8CBO",
+        "8UAU",
+        "8VZ6",
+        "8Z1F",
+        "9C3I",
+        "9GBZ",
+        "9H1K",
+        "9J8P",
+        "9ZIF"
+      ],
+      "relative_path": "phase5_rnamsa_and_local/card1_run/PHASE5_CARD1_MULTIFAM_REPORT.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "8b147273c5ab44b30cb189ce122584d07acbdb20e8d5f3a2722ea032bdd17f0a",
+        "size_bytes": 17547,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "1134",
+      "explicit_aliases_found": {},
+      "exported_id_count": 6,
+      "exported_ids": [
+        "8CBO",
+        "8VZ6",
+        "8Z1F",
+        "9C3I",
+        "9GBZ",
+        "9H1K"
+      ],
+      "relative_path": "phase5_rnamsa_and_local/card1_run/PHASE5_CARD1_ERRATA_v1.1.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "ce139263eef2fe2167c100cc04e4cde3b36bded80add2b98bf8ea48f851c3213",
+        "size_bytes": 7934,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "1317",
+      "explicit_aliases_found": {},
+      "exported_id_count": 5,
+      "exported_ids": [
+        "8CBO",
+        "8UAU",
+        "8VZ6",
+        "8Z1F",
+        "9GBZ"
+      ],
+      "relative_path": "phase5_card2a_local_em/card2a_run_locked/PHASE5_CARD2A_LOCAL_EM_REPORT.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "9369911a50e2920ab18351d896303727358edbc9f5e5940d9dd2aca048f4927b",
+        "size_bytes": 24515,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "1398",
+      "explicit_aliases_found": {},
+      "exported_id_count": 5,
+      "exported_ids": [
+        "8CBO",
+        "8UAU",
+        "8VZ6",
+        "8Z1F",
+        "9GBZ"
+      ],
+      "relative_path": "phase5_card2a_local_em/card2a_run_locked/PHASE5_CARD2A_ERRATA_v1.1.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o644",
+        "sha256": "027d37325d8f2e63ed0acb8b1130224d287de19c6779dad283aa3b8e2c8091f4",
+        "size_bytes": 11173,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "1742",
+      "explicit_aliases_found": {},
+      "exported_id_count": 3,
+      "exported_ids": [
+        "8CBO",
+        "8ZQ9",
+        "9N9C"
+      ],
+      "relative_path": "phase5_card2b_sparse_tfg/stage1_run_locked/PHASE5_CARD2B_STAGE1_REPORT.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_06_PHASE5_CARD2B_STAGE1_REPORT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "77a0610aa70d1ea86a63514e19ffa7e7d6b2e7f725c65ec66fc639eb1f16d157",
+        "size_bytes": 20965,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "2178-2179",
+      "explicit_aliases_found": {},
+      "exported_id_count": 3,
+      "exported_ids": [
+        "8CBO",
+        "8ZQ9",
+        "9N9C"
+      ],
+      "relative_path": "phase5_card2b_sparse_tfg/stage1b_diag_f003_locked/PHASE5_CARD2B_STAGE1B_REPORT.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_07_PHASE5_CARD2B_STAGE1B_REPORT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "49b533b85e2a74b8ed971b2dc265f67da531b229b68fbd3338638de98e000469",
+        "size_bytes": 13152,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "2473",
+      "explicit_aliases_found": {},
+      "exported_id_count": 2,
+      "exported_ids": [
+        "8CBO",
+        "9N9C"
+      ],
+      "relative_path": "phase5_card2b_sparse_tfg/stage1c_tail_w160_locked/PHASE5_CARD2B_STAGE1C_REPORT.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_08_PHASE5_CARD2B_STAGE1C_REPORT",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "86d492e14007660d81c3f8d015b43a468a5cf26f394a81bc3cba477a8f1b7cc2",
+        "size_bytes": 18633,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "3479",
+      "explicit_aliases_found": {},
+      "exported_id_count": 2,
+      "exported_ids": [
+        "8CBO",
+        "9N9C"
+      ],
+      "relative_path": "phase5_card2c_trunk_path/PHASE5_CARD2C_STAGE1B_CLOSURE_REPORT_v1.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_09_PHASE5_CARD2C_STAGE1B_CLOSURE_REPORT_v1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "94dd6324899be2072c698d4c6e4352a31b2f0cf121e402e58d46edaaa83be4bf",
+        "size_bytes": 8179,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "3874-3875",
+      "explicit_aliases_found": {},
+      "exported_id_count": 1,
+      "exported_ids": [
+        "9N9C"
+      ],
+      "relative_path": "phase5_card3_native_constraint/PHASE5_CARD3_STAGE1_CLOSURE_REPORT_v1.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_10_PHASE5_CARD3_STAGE1_CLOSURE_REPORT_v1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "3fc70c08b49f9db675dc54ced50957e96d4294697b0de62ad882a3a2762f4a3f",
+        "size_bytes": 12766,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "4202-4203",
+      "explicit_aliases_found": {},
+      "exported_id_count": 1,
+      "exported_ids": [
+        "9N9C"
+      ],
+      "relative_path": "phase5_card3_native_constraint/PHASE5_CARD3_STAGE1B_CLOSURE_REPORT_v1.md",
+      "required_cocitations": [],
+      "source_id": "SCOPE198_11_PHASE5_CARD3_STAGE1B_CLOSURE_REPORT_v1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "a77159bd6e36500ad67d41c9be5632a05f22a9e414233d3cdc287ab04ab0fe01",
+        "size_bytes": 17587,
+        "uid": 0
+      }
+    },
+    {
+      "allowed_fields": [
+        "canonical_pdb_id",
+        "public_obsolete_aliases",
+        "minimal_exclusion_flag"
+      ],
+      "codex1_log_lines": "4776-4777",
+      "explicit_aliases_found": {},
+      "exported_id_count": 3,
+      "exported_ids": [
+        "8CBO",
+        "8ZQ9",
+        "9N9C"
+      ],
+      "relative_path": "phase5_card3_native_constraint/PHASE5_CARD3_STAGE1C_CLOSURE_REPORT_v1.md",
+      "required_cocitations": [
+        "4786b982"
+      ],
+      "source_id": "SCOPE198_12_PHASE5_CARD3_STAGE1C_CLOSURE_REPORT_v1",
+      "status": "PROJECTED_OK",
+      "verified_meta": {
+        "gid": 0,
+        "mode": "0o444",
+        "sha256": "9ebcdde23518b14eff757101d38e12d3651642f85672b74e82cc17b208a4d7f1",
+        "size_bytes": 23290,
+        "uid": 0
+      }
+    }
+  ],
+  "union_exposed_ids": [
+    {
+      "canonical_pdb_id": "1B7F",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "1Q2R",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "1Q2S",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "1SDS",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "1UN6",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "2ATW",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "2ERR",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "2GJE",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "2PY9",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "2W2H",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "3O3I",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "3O6E",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "3O7V",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "3QJJ",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "3R2D",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NGB",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NGC",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NGD",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NGG",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NH3",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NH5",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4NH6",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4QQB",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4YCP",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4Z7L",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "4ZT0",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "5AFI",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "5E08",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "5I9G",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "5KL1",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "6FDF",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "6FQ3",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "6FQL",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "6YYM",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "7ZLQ",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8CBO",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1",
+        "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+        "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1",
+        "SCOPE198_06_PHASE5_CARD2B_STAGE1_REPORT",
+        "SCOPE198_07_PHASE5_CARD2B_STAGE1B_REPORT",
+        "SCOPE198_08_PHASE5_CARD2B_STAGE1C_REPORT",
+        "SCOPE198_09_PHASE5_CARD2C_STAGE1B_CLOSURE_REPORT_v1",
+        "SCOPE198_12_PHASE5_CARD3_STAGE1C_CLOSURE_REPORT_v1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8FZR",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8UAU",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+        "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8VUO",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8VZ6",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_DAY0_GATE_AUDIT",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1",
+        "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+        "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8W2S",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8Y9L",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8Z1F",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1",
+        "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+        "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8ZMI",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8ZQ9",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_DAY0_GATE_AUDIT",
+        "SCOPE198_06_PHASE5_CARD2B_STAGE1_REPORT",
+        "SCOPE198_07_PHASE5_CARD2B_STAGE1B_REPORT",
+        "SCOPE198_12_PHASE5_CARD3_STAGE1C_CLOSURE_REPORT_v1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8ZQB",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "8ZZE",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9A0D",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9AA8",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_DAY0_GATE_AUDIT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9C3I",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9CY7",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9GBZ",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1",
+        "SCOPE198_04_PHASE5_CARD2A_LOCAL_EM_REPORT",
+        "SCOPE198_05_PHASE5_CARD2A_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9H1K",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_CARD4_STAGE1B_CLOSURE",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT",
+        "SCOPE198_03_PHASE5_CARD1_ERRATA_v1.1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9J8P",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9N9C",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_CARD4_STAGE1B_CLOSURE",
+        "EXP_SRC_DAY0_GATE_AUDIT",
+        "SCOPE198_06_PHASE5_CARD2B_STAGE1_REPORT",
+        "SCOPE198_07_PHASE5_CARD2B_STAGE1B_REPORT",
+        "SCOPE198_08_PHASE5_CARD2B_STAGE1C_REPORT",
+        "SCOPE198_09_PHASE5_CARD2C_STAGE1B_CLOSURE_REPORT_v1",
+        "SCOPE198_10_PHASE5_CARD3_STAGE1_CLOSURE_REPORT_v1",
+        "SCOPE198_11_PHASE5_CARD3_STAGE1B_CLOSURE_REPORT_v1",
+        "SCOPE198_12_PHASE5_CARD3_STAGE1C_CLOSURE_REPORT_v1"
+      ]
+    },
+    {
+      "canonical_pdb_id": "9ZIF",
+      "minimal_exclusion_flag": true,
+      "public_obsolete_aliases": [],
+      "source_ids": [
+        "EXP_SRC_CARD4_STAGE0A_UNION46",
+        "EXP_SRC_CARD4_STAGE1B_CLOSURE",
+        "EXP_SRC_DAY0_GATE_AUDIT",
+        "SCOPE198_02_PHASE5_CARD1_MULTIFAM_REPORT"
+      ]
+    }
+  ]
+}

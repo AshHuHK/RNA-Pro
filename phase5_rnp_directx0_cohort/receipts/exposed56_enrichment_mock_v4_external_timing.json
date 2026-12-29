@@ -1,0 +1,58 @@
+{
+  "byte_identical_2x_cold_start": true,
+  "cold_start_runs": [
+    {
+      "bytes": 3716,
+      "rc": 0,
+      "run": 1,
+      "sha256": "968d13c579fa21970c1e983fabfe08d72cfd844b64b8bb7c65010f5acd4ed741",
+      "stderr": "",
+      "stdout": "ENRICH56_V4_MOCK_OK sha256=968d13c579fa21970c1e983fabfe08d72cfd844b64b8bb7c65010f5acd4ed741",
+      "wall_s": 0.707646
+    },
+    {
+      "bytes": 3716,
+      "rc": 0,
+      "run": 2,
+      "sha256": "968d13c579fa21970c1e983fabfe08d72cfd844b64b8bb7c65010f5acd4ed741",
+      "stderr": "",
+      "stdout": "ENRICH56_V4_MOCK_OK sha256=968d13c579fa21970c1e983fabfe08d72cfd844b64b8bb7c65010f5acd4ed741",
+      "wall_s": 0.712223
+    }
+  ],
+  "live_guard_refusal_tests": {
+    "invalid_cli_arg": {
+      "out_created": false,
+      "rc": 2,
+      "stderr": "ENRICH56_V4_ERROR:ERR_INVALID_CLI_ARGS"
+    },
+    "live_no_confirm": {
+      "out_created": false,
+      "rc": 2,
+      "stderr": "ENRICH56_V4_ERROR:ERR_LIVE_CONFIRMATION_FLAGS_REQUIRED"
+    },
+    "live_wrong_ledger_sha": {
+      "out_created": false,
+      "rc": 2,
+      "stderr": "ENRICH56_V4_ERROR:ERR_LIVE_OUTPUT_DIR_NOT_EMPTY_OR_MISSING"
+    },
+    "live_wrong_script_sha": {
+      "out_created": false,
+      "rc": 2,
+      "stderr": "ENRICH56_V4_ERROR:ERR_SCRIPT_SELF_SHA_MISMATCH"
+    },
+    "nonempty_cuda": {
+      "out_created": false,
+      "rc": 2,
+      "stderr": "ENRICH56_V4_ERROR:ERR_CUDA_VISIBLE_DEVICES_MUST_BE_EMPTY"
+    }
+  },
+  "mock_audit_bytes": 3716,
+  "mock_audit_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/exposed56_enrichment_mock_audit_v4_nobody.json",
+  "mock_audit_sha256": "968d13c579fa21970c1e983fabfe08d72cfd844b64b8bb7c65010f5acd4ed741",
+  "python_bin": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+  "python_sha256": "43750da46499b05ee42a200ffb3436306a138b231c070acd2e2aa8603eb5ed72",
+  "schema": "phase5_card5_exposed56_enrichment_mock_v4_external_timing",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/enrich_phase5_card5_exposed56_v4.py",
+  "script_sha256": "de47d524253cd2bbdb44415ecb406581c3f664d1a9f9eb0616ccc3671eef8091"
+}

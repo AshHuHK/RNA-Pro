@@ -1,0 +1,2781 @@
+{
+  "alias_chasing_performed": false,
+  "attempts": 3,
+  "base_exposure_ledger_sha256": "097b3dce1144168b55a51f60a5acdef963f1268d1b64f6889b47bdfdfbba2f0a",
+  "base_ledger_aliases_merged_count": 0,
+  "batches": [
+    {
+      "batch_index": 1,
+      "canonical_json_sha256": "1186c4fcdabf0ee0373fc575695cb2b013fe6eb382e24b9c70a5c5a4b588eba3",
+      "error_code": "OK",
+      "http_status": 200,
+      "pass_ok": true,
+      "post_sent": true,
+      "raw_bytes_len": 40576,
+      "raw_bytes_sha256": "681a1205e2705a2b80a5b23c3e1376559d733184487680121afdde7491dee943",
+      "request_bytes_len": 1300,
+      "request_sha256": "957a926009f57d358d984782ca71ff538c322442dfa72309354e90d9b41e62e4",
+      "requested_count": 25,
+      "requested_ids_sha256": "f1193ae54cf30b81a86488a58f9c25d82487ad0cc52168830d71a82c8ee45f73",
+      "returned_count": 25,
+      "write_started": true
+    },
+    {
+      "batch_index": 2,
+      "canonical_json_sha256": "bcc54576b569b2c072b18d10bc513405082189a8f8f6a48a33ec12368d0a6046",
+      "error_code": "OK",
+      "http_status": 200,
+      "pass_ok": true,
+      "post_sent": true,
+      "raw_bytes_len": 73651,
+      "raw_bytes_sha256": "911b1ee7c30b365277f03f2e49fcdd20ffdd34abcf0243ffc5d5452579e7936b",
+      "request_bytes_len": 1300,
+      "request_sha256": "96964b160ff0664cfca33bd37b2791204ccd3b8ef278e65b73b92150719b516f",
+      "requested_count": 25,
+      "requested_ids_sha256": "d5d1ceebd16578c05202dd32628b958068e4de846bd29a274e94df2c0a2b161a",
+      "returned_count": 25,
+      "write_started": true
+    },
+    {
+      "batch_index": 3,
+      "canonical_json_sha256": "c324d07a318e59ea3cbba8ed31fc9511d2164f3d5e98f204b6f2d644b8a0777b",
+      "error_code": "OK",
+      "http_status": 200,
+      "pass_ok": true,
+      "post_sent": true,
+      "raw_bytes_len": 10325,
+      "raw_bytes_sha256": "94b2e3d712b8832f8d8ea129f3d91371a6d1c7991e60f6bf937c370f5f58adb1",
+      "request_bytes_len": 1167,
+      "request_sha256": "f09af6d534240201caadcb3b3651e484bade34275333b73a9710a59c5cd5b871",
+      "requested_count": 6,
+      "requested_ids_sha256": "d970368684a0e711b6483378676750634a075ad563a00896569c437316da8696",
+      "returned_count": 6,
+      "write_started": true
+    }
+  ],
+  "canonical_sequence_equivalence_field": "entity_poly.pdbx_seq_one_letter_code_can",
+  "enriched_entries": [
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "ec057a73111240ecd17faf9683a17e5ef7038cc51df8747f9fd96a6d2429c8c3",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "1B7F",
+      "initial_release_date": "1999-05-03T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "8f118f9e8c91afddd96917a7a39d0d63fa88a04d790198d7bb3e8db546793256"
+          ],
+          [
+            "rnaSequence",
+            "2740817d9dfc6b83d9164bcfb4de0f8894d54d9f5d0304ac11f801122f54b895"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 180
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-12-27T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "7ed511b105b2cee8af1684a0c8469ba30ea17db052ce5e5a97e33c30089ae85d",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "1Q2R",
+      "initial_release_date": "2003-09-09T00:00:00Z",
+      "major_revision": 2,
+      "minor_revision": 0,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "8ee77a4afad1cc818572e47605f2fa28e391ed1471c245db74a4b1570e6484e0"
+          ],
+          [
+            "rnaSequence",
+            "ade52fb6344efaca2afd422e1f6c49b94167f251d69909600829ada0f9a899b0"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 406
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-08-16T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "1Q2S",
+      "initial_release_date": "2003-09-09T00:00:00Z",
+      "major_revision": 2,
+      "minor_revision": 0,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "8ee77a4afad1cc818572e47605f2fa28e391ed1471c245db74a4b1570e6484e0"
+          ],
+          [
+            "rnaSequence",
+            "ade52fb6344efaca2afd422e1f6c49b94167f251d69909600829ada0f9a899b0"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 406
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-08-16T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "9143827c7a272b78cc70c0203ad1912d3986ca3b76fda0cbb84c7ba8bd9b7a6a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "1SDS",
+      "initial_release_date": "2004-05-18T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 3,
+        "ba1_rna_instances": 3,
+        "ba1_total_instances": 6,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "13f1def738554d32a7abe65f2ed92332319c17381929e7e5cbe89e59d5ead3e5"
+          ],
+          [
+            "rnaSequence",
+            "50eca25481f90436a70d15119136e38deb5e2c707fee2ab94f5cce6e614f64da"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 396
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-02-14T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "f98f4b4ef4708ebb9b046fd3449734578ff5739991fe28720bc17e9377a29d19",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "1UN6",
+      "initial_release_date": "2003-11-20T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "008e0a78cba74e50de159c3b9318dd7254b34b15ac7583b19997eafdf57792ef"
+          ],
+          [
+            "rnaSequence",
+            "8b1d2f0ff960be1afe45347cb71a3dbd876d43a71aed3e3bbff0b370c7e3e88b"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 148
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-05-08T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "c04edc71e0acb816e095644a9d6feafffc809e7633e2b8bf582af514a70908d5",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "2ATW",
+      "initial_release_date": "2005-10-11T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "332b9ff90fc549b9d909613435c74dca0d1f16800fe188720b6d9cc282fe8654"
+          ],
+          [
+            "rnaSequence",
+            "e1f863bcc2769485b68b5f924add7101c7b0944f8eb13e268099c8e62a2a4f2a"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 263
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-08-23T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "3cec3b8fa2ca9d2283dbdac9b00914423d33618449f366276b2cf8f3eee50894",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "2ERR",
+      "initial_release_date": "2006-01-10T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ac36200013ca7751fed8abcff11f0828362cd7ca2592279a40e6a87775e293fd"
+          ],
+          [
+            "rnaSequence",
+            "5ddc16bc652e312e84e7decb03e39c34fc5a8199398ed85b9e63e405b83b99f4"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 116
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-05-22T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "2GJE",
+      "initial_release_date": "2006-09-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 4,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "cc6a247a10d2a9df2d551a5e537dc7100cdae1198f851db7ec523eca78124879"
+          ],
+          [
+            "proteinChain",
+            "f8b2089b504ec5405e04f69f0501b344ad6fc1f35056de50a3e7079360855c5b"
+          ],
+          [
+            "rnaSequence",
+            "33d162384d69c12c977199b12503148e3f90d6d5a65e9a7e27dec3757e79cc6d"
+          ],
+          [
+            "rnaSequence",
+            "88a645245e0def73fab4db9d36df244c6eb15a3e8e42ad4ffee82043cb5c6e33"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 4,
+        "observed_ba1_monomer_count_not_for_contrapositive": 426
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-11-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "e52c6b7337ab7371977e60fa62b2fd11d816aab2ff3c35540b42f6d41d9b912a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "2PY9",
+      "initial_release_date": "2007-06-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "9267a7cd1c5268e45154215a9e7258f0e778d0a27a1a0c6ddbfa7ac42af363a9"
+          ],
+          [
+            "rnaSequence",
+            "9515c17f889c5324f5928e2db942b10e577e2b1fd3faeb4d3855572ae72b1745"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 158
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-10-16T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "2W2H",
+      "initial_release_date": "2008-12-09T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "71634f64ef6f8e45140055e55b6d6cfe3e7098733189253590a3c74dc26f419d"
+          ],
+          [
+            "proteinChain",
+            "c38b23982781f608a5582deeafa37abe43e8078ff8b622b5ea08ad3a4cb8f85d"
+          ],
+          [
+            "rnaSequence",
+            "bfa63b2daf7ea4c2082228a6c6aef0cd81fa8a7af0b9d95997953e5713cf54a2"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 315
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-12-13T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "76b65d10abd6858bed7893d0ed31c9548d9fb2af992a1f888935fb1d04ceedb9",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "3O3I",
+      "initial_release_date": "2011-01-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "fe06bead84db144b70c03c341ff62093c6575e316be93721001eaeea24be4614"
+          ],
+          [
+            "rnaSequence",
+            "c5ef6c5871f0c5fa467fc35d87cd23a42fbaacc1cefacaec3b425c1bc819b386"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 276
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-04-03T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "76b65d10abd6858bed7893d0ed31c9548d9fb2af992a1f888935fb1d04ceedb9",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "3O6E",
+      "initial_release_date": "2011-01-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "fe06bead84db144b70c03c341ff62093c6575e316be93721001eaeea24be4614"
+          ],
+          [
+            "rnaSequence",
+            "c5ef6c5871f0c5fa467fc35d87cd23a42fbaacc1cefacaec3b425c1bc819b386"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 276
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-11-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "33b3792470f64e3c7042f48399941e304c57ca8b6b90eecb83956c658201b8d2",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "3O7V",
+      "initial_release_date": "2011-01-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "54651ee4fe0c05fd7509696654728ea27bb1a4c46e38e11f13496ba5967d6db1"
+          ],
+          [
+            "rnaSequence",
+            "c5ef6c5871f0c5fa467fc35d87cd23a42fbaacc1cefacaec3b425c1bc819b386"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 276
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-11-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "1c81d1ddc4e8475a650e6863d5360a88d98c2a3dfe5f1ba62f35b17e0393cb55",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "3QJJ",
+      "initial_release_date": "2012-02-08T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "8e372e73d141d0def2cf309fa0312a64388603b6f8935d797f925acb89fc2114"
+          ],
+          [
+            "rnaSequence",
+            "203adc514c76b6fd5b45550438c51a3c462026a84174c73f27479e2b73cfe1c7"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 255
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-02-21T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "3R2D",
+      "initial_release_date": "2011-06-22T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 6,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "76458abcd0eea7d6b5d331be09a3142823dbc6ada76cf391b19690e19976cb1d"
+          ],
+          [
+            "proteinChain",
+            "f6d0a66ae07775b4da950a728bdaaccf890231a3113b5643ea927e1187f964f5"
+          ],
+          [
+            "rnaSequence",
+            "41fc6d003ad096ffcb2a8882539a1dd08fc700e51e6009b09618132cdcb0f678"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 257
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-13T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "7f498590fb9e61cb7f5ceb19df91df77cb7b2b66f8099877d3eeed8220f1a15d",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NGB",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "4c156db8e462feba42f0690eb93a90978b672025daa48312694d9f84facbec5a"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 326
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "a4b3fd6ed5867218bd1fbce09f71a6ddc7d67b5ee4cd0327fd8705a2848e7c6a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NGC",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "d0b04a3e27ffb4d61fe457f63433b498cfbe0bc011fd9beff8c55c39b2b557fd"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 326
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "7f498590fb9e61cb7f5ceb19df91df77cb7b2b66f8099877d3eeed8220f1a15d",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NGD",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "4c156db8e462feba42f0690eb93a90978b672025daa48312694d9f84facbec5a"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 326
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "3c1fcdad860f2c3121a5c9af9b4e8855e3e44f6f7469b26897b3dccab787fd89",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NGG",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "be7203db71b97ee8befaaa2c67e8b0c9a94d9f0de8bdf2bed80f7457d9348580"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 328
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "3def59a9bc208e14943e28f6634023d9fc06e5c3ddba3f09fc95fa3204cf2706",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NH3",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "b524270ea38a0fab9ecd2f353f73e4c61cd00a0d7910c929e8e0dd2ae0d5174d"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 328
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "0c834d9391783f636f7d4a154c37e87595235e03fce43491ca252b42f2f530c3",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NH5",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "59b6695452903aff2ff120954dfad85480fe12a9a2122bdab5af35cbad454c1b"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 330
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "b7b1d146ad978717b60da8838f240a49d454d1863b8b3a64ef45bb3f69d88158",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4NH6",
+      "initial_release_date": "2014-03-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ff8517c64b65275523436823758cc6203084c1e04b992bd66937ebb4d54a30d3"
+          ],
+          [
+            "rnaSequence",
+            "efb491aeefdc7accf1d8b37badbe61cd85fe91208c34423845771a51f43849c9"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 332
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "4QQB",
+      "initial_release_date": "2014-09-03T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "65dd53d6d3df1e4dac6a51563e185c5dac7f3597871cb8aa0b004e26d4d488f2"
+          ],
+          [
+            "proteinChain",
+            "d17b279eb36905b97674c7a9715ccbc161f059a10654cfdcdc45ccf9d5e94564"
+          ],
+          [
+            "rnaSequence",
+            "e34679240e7121a501cd295cec27769ab672ed8caf8417dbece3d4754b5c6133"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 266
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "ce805086b310fa8af52e4f722ba5c63b661c596e616caa058e5ada86bdc65bfc",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4YCP",
+      "initial_release_date": "2015-04-22T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "d5dc172fb5023d39241cd96c679b0b66735777b5cd950253fb9ebf4e302630eb"
+          ],
+          [
+            "rnaSequence",
+            "7d48180483ca28b9162a8b751e8fba115912a175b47f1ddafd4777f93607314a"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 397
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-01-10T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "20be2fa47d4fd92d1a0d2f4698dab360e2b439028fd7ea9f48e5e411bb78c4ee",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4Z7L",
+      "initial_release_date": "2016-04-13T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "ea061f2bd1be9f425923b3b7476c4e9ab2051904f71489ed319db004bc26544e"
+          ],
+          [
+            "rnaSequence",
+            "8f5d74b47de8f6ddbad74f5c112015dc8f94dccc5edf9381e5dbe88f61fed73f"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 450
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-03-06T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "f325b697b85ecc7ed0790b1797eb5f01ed8f510428115d19f60d4fe61a20e607",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "4ZT0",
+      "initial_release_date": "2015-07-08T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "e2424ac54420f01eeb1552a5efaacbca33085feb1f8114e2dd52d400c06d41e3"
+          ],
+          [
+            "rnaSequence",
+            "975394a367877c236eacd2937e3e4c2c64c1228dfb5c5fc29191ab67e22f5068"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 1454
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-11-06T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "5AFI",
+      "initial_release_date": "2015-03-11T00:00:00Z",
+      "major_revision": 4,
+      "minor_revision": 0,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 58,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 52,
+        "ba1_rna_instances": 7,
+        "ba1_total_instances": 59,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "001624eb8a88b84d51d9cc2b03b01c1e399d51bce4395086cf915e11ed44cc0e"
+          ],
+          [
+            "proteinChain",
+            "05f88acabc78be5931d267c630aa8ed6c80d0e9d5bacc292dd4fa591fd422e06"
+          ],
+          [
+            "proteinChain",
+            "0ec949d0e1b1c2b2c66b74e760c2e651185b14b6b09a564c88f4b23c0a3e11a8"
+          ],
+          [
+            "proteinChain",
+            "0efa35fd0cb180475358c23ba7b37eca3956398641205ffec92109b24778b6e9"
+          ],
+          [
+            "proteinChain",
+            "0fd55ac9d9b1c68c11586a42b2796981d23b4c389bf62b6dee651bbd3acf3389"
+          ],
+          [
+            "proteinChain",
+            "24e1c7591a6f72236e8313d325f25ff1bf1b80f8c535639cb0257b89008a1f28"
+          ],
+          [
+            "proteinChain",
+            "26c4dd14b2fcc8813235c477ade31bd01dfc8e55550e73884f071b2ef3f9923a"
+          ],
+          [
+            "proteinChain",
+            "28b0c1fb7c8669ccfac0beb75e76d4d36176b11143e58521c9a2234e76394930"
+          ],
+          [
+            "proteinChain",
+            "2d8089077d3aafa2cd55d3c47ccefddb166970971dba8148dc376ee20efd1230"
+          ],
+          [
+            "proteinChain",
+            "397ccfcb461bd6ca611a8aa2b56bc45b6a83a82fd7a39514cf54b3e017e38f3f"
+          ],
+          [
+            "proteinChain",
+            "3cbc63762d9ec7e9559eee68dc29dd3a388403c2cd97a7c0298657bfad52f6a2"
+          ],
+          [
+            "proteinChain",
+            "4537df04cd87c680484fced74bd1ec6ae4d6d7d8fe1e90477a518c6ba1999467"
+          ],
+          [
+            "proteinChain",
+            "4a70a00b9c7a332dffaef069ef8365122b01bd1df7ea91d20c6a5c8181096e8a"
+          ],
+          [
+            "proteinChain",
+            "4bd6cf9b4729071d65392ea933516b764078356b3775172eb8699bb0ac181df9"
+          ],
+          [
+            "proteinChain",
+            "4cb959318d35440f0403a2ad57febd9bc0e24fa74786f001617d40095b7745fe"
+          ],
+          [
+            "proteinChain",
+            "57397de7dfcf170dd7eab07d68feec78db19876620bdb5800cda021525e4ab82"
+          ],
+          [
+            "proteinChain",
+            "5a69cef7f22dd04eb942e746d36f129d6b14b9392b3533b5d9faa626390beccd"
+          ],
+          [
+            "proteinChain",
+            "6065256b40b1ab573c9bcf6563ec2e52bf6a5f6ca32d338471016214e5012f5d"
+          ],
+          [
+            "proteinChain",
+            "6b0cd539f108c2ec954ab3e508b2977a2ea14f939685807c4ee052c289111a50"
+          ],
+          [
+            "proteinChain",
+            "6d2b5fc4624e523302098563ed83d026449ae02610ca176f420f91fae4539712"
+          ],
+          [
+            "proteinChain",
+            "75713712022a52f1f679a471932a2a685d48cf4b63352ae59ca465fd9a7e193d"
+          ],
+          [
+            "proteinChain",
+            "78666b74a7631d61c26f69d743a353db6db6d435d5b1a82ebd706a6b398d6e5a"
+          ],
+          [
+            "proteinChain",
+            "7e1294cfcf42c45eac23d0756ff4cf651748bbda318185bf1831e51b11c86f0e"
+          ],
+          [
+            "proteinChain",
+            "841a632015c38d2876589f130833c35622c0b3b2aef040628aa9e9078ac83018"
+          ],
+          [
+            "proteinChain",
+            "89e8cfbcb35fba78a1a2f01960aee4d359e3a4defbe1dc9d23557dd4fdc0bc71"
+          ],
+          [
+            "proteinChain",
+            "9124119ce721c22d1c27d922b58585ea77b0ab1ff82b878ebcc2294884fa846f"
+          ],
+          [
+            "proteinChain",
+            "974bf023085d2bed2ca9099cff2fe40c8e370d0d457431bbc3734abfc032a6bf"
+          ],
+          [
+            "proteinChain",
+            "9ab189ad7e593488e030eb51c89bf61a8c780b9b3bc0343714c5b5aa4270bf8a"
+          ],
+          [
+            "proteinChain",
+            "9cdc54ea0e30867de913f8883da62d1cffa5178476fc8c144aea637f8ddb9b41"
+          ],
+          [
+            "proteinChain",
+            "a1bfa269f80b03ebf6f2276dbc5042fa67392423c5e2cfdc2f25de1c03fe0196"
+          ],
+          [
+            "proteinChain",
+            "a4791c00a10be8ff3a03bbc7940e740003b2398b6a1695e3a20435b7bf26ef27"
+          ],
+          [
+            "proteinChain",
+            "a4b218de52c24b4f4ca86f29bf66ec3d4601f246a51b982d245839c19bdc8c1d"
+          ],
+          [
+            "proteinChain",
+            "a5b53f55241c523acf654dc69b4e8780f8362937327ade895240f180ff110b77"
+          ],
+          [
+            "proteinChain",
+            "a6444db4cc594249cd423340bf0f9f651cfd187f461981d0f36186851acce553"
+          ],
+          [
+            "proteinChain",
+            "aac67b4b166fa8ddd2615649107abccd18131a68f320ee67d08b343bd5ae0e2b"
+          ],
+          [
+            "proteinChain",
+            "ad330c422c0907ba9a59276d90187df119452806658f33f907f821ddcfa16fd3"
+          ],
+          [
+            "proteinChain",
+            "ae81bb230064105607d4ddfad53785f8b5a4eb96ab62be30e3f0b31205759b38"
+          ],
+          [
+            "proteinChain",
+            "ae91f4464adc3f7d394de8b4d96e5cbdce239a5bc438d674b117dc8f19772322"
+          ],
+          [
+            "proteinChain",
+            "b0e8c0a88e4de13dd9baaa09291d4be6896cc9d4895986235140bfc999359da0"
+          ],
+          [
+            "proteinChain",
+            "b6b3c1b3136a3f49909a093187cc7fadcfa80a7b48a66ed801a10686ba9961d7"
+          ],
+          [
+            "proteinChain",
+            "bb0d74e3bb606b6db8e3e1c0a6653af84f812c30f99478e1cd73affd5b87bf7a"
+          ],
+          [
+            "proteinChain",
+            "bb87652d86179e9191288aa7e4b2c1b3e550e66433aa766ff594f188ce6c92b0"
+          ],
+          [
+            "proteinChain",
+            "bfcc45c5a56b73daaf08a4ecfe4a8103e7d1d3695c9f84cdad0610bcc3422cc3"
+          ],
+          [
+            "proteinChain",
+            "cb30dc5bc4906c8e0a0e56e98808808526cec41a52f89ab31eae71af1fd69d6b"
+          ],
+          [
+            "proteinChain",
+            "d3f83928ec80cee97faef95926e2d6da5d7effc4a3172e627c2e518adcaaca8b"
+          ],
+          [
+            "proteinChain",
+            "d913d81af9248866da247499504f09b373c93207aad608074fca1d6dbc7437f8"
+          ],
+          [
+            "proteinChain",
+            "dd5b6db59f8c637b102c26a0e6da347b53442efb775e1f21d50391684cdab8c2"
+          ],
+          [
+            "proteinChain",
+            "e6df9b004929d95df0fe17c1ffab887c5d6d80ee9352ce905fd597fc8cb2ace7"
+          ],
+          [
+            "proteinChain",
+            "ee6ec52e6e0b19ca1dca5e88a590aedf6dbd24d04e7469c2c19568f19d0fe545"
+          ],
+          [
+            "proteinChain",
+            "f3b37e4059e572bd55efe49c7ff2832ce0848e3145a1789a1f2dce6b163e8632"
+          ],
+          [
+            "proteinChain",
+            "f6a938c2f1aca10406e579da659f1d38d535281abd3935bd4f5b06775225b65a"
+          ],
+          [
+            "proteinChain",
+            "ff955a403a651256361b055d0c70e52e4ee8c06f906a14e11d2aa96c17dacee2"
+          ],
+          [
+            "rnaSequence",
+            "84babca4e4add8972c5b91f588dbce9c5e46c597e37c4c2d83d5361838b88cc9"
+          ],
+          [
+            "rnaSequence",
+            "9d380e69e5baddacd1f88b769b2ea9b97d102488a3ab70c95d8e9699c1c22d66"
+          ],
+          [
+            "rnaSequence",
+            "a8b8c93e525d95e16a5b1685e97066cbf9d3d9dac8f6d354619db950ffa108e0"
+          ],
+          [
+            "rnaSequence",
+            "ac6e6f95eb4a7269017ff3266d4c7eaf83d9365ad7243ea36d69ab4f20b49cf0"
+          ],
+          [
+            "rnaSequence",
+            "f5573b37fe89c1a7f215de294b61adfdaed519390ce0c9ebdc17f1ae155966a4"
+          ],
+          [
+            "rnaSequence",
+            "facc8c81dbb460ac99bb04c5524b5be60c2836c8a282fc17368badedbdd844cd"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 58,
+        "observed_ba1_monomer_count_not_for_contrapositive": 11417
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-06-24T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "5E08",
+      "initial_release_date": "2016-09-21T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "3a37a8c959bc774cfef26b296edbed5c639dcc58a0bc99a4a0498c939ce5a605"
+          ],
+          [
+            "proteinChain",
+            "ced07e528a9b4bf2e4e646783139a1a2ecd9d921b741cc7ac7ab3b030c3f4471"
+          ],
+          [
+            "rnaSequence",
+            "fb07cf7d4143ec423f6a5d0de3010ec09910a59bde2f269254a8b71e9baa3799"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 460
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-10-30T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "79add3fdc43870fa19f60b656db44ee2f42a3fb8c988c44451a87ff7f820923d",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "5I9G",
+      "initial_release_date": "2016-04-27T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "402dea5b214ac7e757378827b44db146fb452ec4ee329bdf33c3090f2efa0292"
+          ],
+          [
+            "rnaSequence",
+            "c3c271f3dafc6aca01f2d02e5cd5db8a5cb4d753132edae5f33d8b371cc05199"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 478
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-03-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "5KL1",
+      "initial_release_date": "2016-08-17T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "49a7f8cdaa36cee2060231fc8f5de3d14fb3f2f00637104a33588ded00131c85"
+          ],
+          [
+            "proteinChain",
+            "ec5b54e3b2652570dc5d5f31911906195451ad760c096a787edad1b162abd3b9"
+          ],
+          [
+            "rnaSequence",
+            "8268dc1ad7967f15f03d5e3eb09a116df3f56e01c375e579b56e114ee09bfcb4"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 467
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2023-09-27T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "N1_PROVEN_5COUNT_NON_PR_OR_MISSING_PROT_OR_RNA",
+      "ba1_status": "NON_PROTEIN_RNA_ONLY_BA1",
+      "canonical_pdb_id": "6FDF",
+      "initial_release_date": "2018-06-20T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 1,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": true,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 0,
+        "ba1_total_instances": 1,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "b497ec2cb9e98fcf734a32dee5cb833520c41f3de0ab5edbe8a11f7fc33fbd2e"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 1,
+        "observed_ba1_monomer_count_not_for_contrapositive": 334
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-12-10T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "ae7b5069301644b8da9145ba1a4775ce5cee1c989c0efe8d1b7b9f90f1463ac2",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "6FQ3",
+      "initial_release_date": "2018-05-09T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "7eb4a36ed4c0350e549c2eb73b4ef8d7f901642d957aa0fcfc5cf3da67ac1655"
+          ],
+          [
+            "rnaSequence",
+            "0da8850cefce106c55139aabebb542d392f1e00229555376120cf5aa90d84e10"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 422
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-01-17T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "eebd740c0db9c1c4d7579987f5c91580f59d2ae8dc71df819941938845245f20",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "6FQL",
+      "initial_release_date": "2018-05-09T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "7eb4a36ed4c0350e549c2eb73b4ef8d7f901642d957aa0fcfc5cf3da67ac1655"
+          ],
+          [
+            "rnaSequence",
+            "a40360f24cc3a7126b64fb84d99da145d8e30b9e67d031898a92d685b81d1f32"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 422
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-01-17T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "893eaa1bf7a8a2caf526a680b2aa1f0d20edaf56bbaee0c0cd01e2932eab70c9",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "6YYM",
+      "initial_release_date": "2020-12-23T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "653a87fe7f01042f60dd3d79cd9bf5409481e0a22f9aa2c3569349ea552a9772"
+          ],
+          [
+            "rnaSequence",
+            "359875ab1a618315096f87c8387be0ea6e6f6311c6b078ebfd8327e93be60f97"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 194
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-01-24T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "0235758a82d2ed7d46e930f05657d29dd281a6fbd7d71f431ae3f6753f71e81a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "7ZLQ",
+      "initial_release_date": "2023-10-25T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 4,
+        "ba1_total_instances": 6,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "06840a8a463950c96c9be1df7eb2ecaa9094544632e120ae3b48fb55cd7bae8d"
+          ],
+          [
+            "rnaSequence",
+            "66bb22d4a49053cfa00132953bb95948dce758648b32a7641502cbab1b036b08"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 224
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-03-04T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "8CBO",
+      "initial_release_date": "2024-06-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 5,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 6,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "6cefdb0498e72110464cd1f5bcd477a3d8ef06eb92c97e122122baca86c85e9b"
+          ],
+          [
+            "proteinChain",
+            "c882642d2bd85675bf36f9ee8c326c0442cb554bfa3932c132259d1d6698bc19"
+          ],
+          [
+            "rnaSequence",
+            "3b77086a91b35d45144d237b56bcf49954cff6533510648ddf923b4269770692"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 1309
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-12-10T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "0648940ed6f03ab1dbce98aef26dbe547ce18f68fde1f10e0c5f26f68dd15493",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8FZR",
+      "initial_release_date": "2023-04-26T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "20f4fb9c39fe66e86a9f1ac6e3163725a1cf2f9a52bbf06922c5fcc5a8c7fdf9"
+          ],
+          [
+            "rnaSequence",
+            "d00e74605124be7522150a8b0e9a4decde7bf8a65d276495a66ca6cfc21d5635"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 580
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-05-28T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "8UAU",
+      "initial_release_date": "2024-08-14T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "59d37054b0e19267684402483c899be6ad6066e952965d74e15a50dccbb11535"
+          ],
+          [
+            "proteinChain",
+            "d1679b34c54f42ce8cf23cfaa8dc9161942aee272ca1e75771518afcc065dd87"
+          ],
+          [
+            "rnaSequence",
+            "a5caeeb8eb98e8fd49a79d1036a6eef5c2f139e30ddc0aaab9db5aa764282f7b"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 607
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-06-04T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "8VUO",
+      "initial_release_date": "2025-02-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 3,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 4,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 6,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "57e0b785f373146d1f5702d683b67dde831d40d36a7543f09ea707d19dcd69bb"
+          ],
+          [
+            "proteinChain",
+            "7f9a875b470cda01e7e99a07c8b87b19e39c87b8f41b47211cd8afa0db343eb0"
+          ],
+          [
+            "rnaSequence",
+            "60681dc8c666c4c9a311a6465d0dc3305a40bb4244711d64568ac09783845943"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 3,
+        "observed_ba1_monomer_count_not_for_contrapositive": 894
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-02-18T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "fa5f0682ad168495a514c48b53c6b080282e437caf4d5dc0c1138a26a954d85f",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8VZ6",
+      "initial_release_date": "2025-02-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "2ecf7b90e70340d87e549a76fce4c9351c922a5b23ec842a227609207a75a094"
+          ],
+          [
+            "rnaSequence",
+            "93dbf685a3f93430cc90471730502e3f9e16eda82c55a4dc3fbe913719d23c88"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 700
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-08-26T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "0e0a9352d246f85af841768e80e4b884599e7dc70f06615f4ae70dd1144d762c",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8W2S",
+      "initial_release_date": "2025-01-15T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "038f2018e4bb95e670d7e48f8588d575ce917acb083ad055975375fcc701ee56"
+          ],
+          [
+            "rnaSequence",
+            "53cd7dab61855889d2daee58dc453c500c849605a054e40c6774a8120f6dac73"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 1100
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-06-04T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "71fa6e5a8acc77e7d14fe7f9d6211c930ec757bee645f6f794494ac19e13e96a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8Y9L",
+      "initial_release_date": "2025-02-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "0277d90aad2a0f4e6daaa14c79edeba7b04eb1c43c8071dbb40d51059204e994"
+          ],
+          [
+            "rnaSequence",
+            "3f286f1627aef10d696d4ac69f8f8b522d4706832a1b4df849a60f13c1627600"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 932
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-03-19T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "440dc1a719952ead4fc89635ae6f0d89ae130c58ca793474a15a11906f74488b",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8Z1F",
+      "initial_release_date": "2024-12-18T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "0472c97bb97cb6d93f1317b068853a630d463a61ae3a0a2638091defdfe4c614"
+          ],
+          [
+            "rnaSequence",
+            "9067f2ee3ddebde606b987864952e72ef33a9c97079f6d64baa692bee72ba657"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 912
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-06-25T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "8976608b8758d1c357bf55064274fccd39e95734b6d2e586aacd34fb955acf19",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8ZMI",
+      "initial_release_date": "2025-03-12T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "77dcabc5ad624263273d1cdd87cb2cbdffb8b87fcf1022c67cf02e4ff5f1cbf5"
+          ],
+          [
+            "rnaSequence",
+            "a37bdbef25fbe06bdd491a07b0de3218ff3054b37d65f66ce25a007c25cbd680"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 927
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-07-23T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "28dafa06b5c06855882249cd83e3f91b128b2ec129b62dc1f922371f57f29aa7",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8ZQ9",
+      "initial_release_date": "2025-02-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "8e2ba7d4e692cb1e3912e6cd52077cfa8f9c04e90b2777588f2e1599fe31973e"
+          ],
+          [
+            "rnaSequence",
+            "010c5aff0028664d6d1dc47f99b0c32a3a26f2ddd4e8503c72a21e3d3f14edc4"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 906
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-08-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "4c40ff74e8966b3499356d6a9f84d6187c7463e97838ac5973ffc262dfbfc448",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "8ZQB",
+      "initial_release_date": "2025-06-04T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "018519809ff296fcba47dae46ea09252b360b96bc191391e3c943bf7a3874d5a"
+          ],
+          [
+            "rnaSequence",
+            "6da25d6e465e4533354bea666a4a9b2294c9835cdefac780223a618a8acb5886"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 974
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-07-16T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "NO_UNIQUE_ASSEMBLY_1",
+      "ba1_status": "MISSING_BA1",
+      "canonical_pdb_id": "8ZZE",
+      "initial_release_date": "2018-02-09T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "missing_field_reasons": [
+        "NO_UNIQUE_ASSEMBLY_1"
+      ],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": null,
+        "ba1_na_hybrid_instances": null,
+        "ba1_non_prot_rna_positive": null,
+        "ba1_protein_instances": null,
+        "ba1_rna_instances": null,
+        "ba1_total_instances": null,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "fd135409c337129dd871b2f86ae89cba73ba65631727d0e512438b2b98d6b0f1"
+          ],
+          [
+            "rnaSequence",
+            "428aa18f1232aabe0aad7c9d8d459a2ba858769940c930fdcf488e2dbef3d203"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": false,
+        "n1_evidence_available": false,
+        "observed_ba1_entity_count_not_for_contrapositive": null,
+        "observed_ba1_monomer_count_not_for_contrapositive": null
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2018-02-09T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "NO_UNIQUE_ASSEMBLY_1",
+      "ba1_status": "MISSING_BA1",
+      "canonical_pdb_id": "9A0D",
+      "initial_release_date": "2020-07-30T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "missing_field_reasons": [
+        "NO_UNIQUE_ASSEMBLY_1"
+      ],
+      "n_polymer_entities_observed": 30,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": null,
+        "ba1_na_hybrid_instances": null,
+        "ba1_non_prot_rna_positive": null,
+        "ba1_protein_instances": null,
+        "ba1_rna_instances": null,
+        "ba1_total_instances": null,
+        "complete_entry_canonical_entity_set": [
+          [
+            "dnaSequence",
+            "133341c434d2394829427e97199a54565306962565c7f7036aa5a7fc17292757"
+          ],
+          [
+            "dnaSequence",
+            "8ad2f1cdd71e0f1f78e57b53f3a0ae5f2b6219d5cc01f9bdb2fffea30f83c8e1"
+          ],
+          [
+            "proteinChain",
+            "1192699c9a1dafe507add21e5c98131c7c20d3ad9bccbcafda1ebab576e1e35f"
+          ],
+          [
+            "proteinChain",
+            "1dbbbbba0da6c0f19762f24b5ef83f924e42e2f201f9aef3de0e417275320a8f"
+          ],
+          [
+            "proteinChain",
+            "23f1c2ddadf33c8d8c90f3c2006ebf7d9a9848034440bef6304f4c3abcae620e"
+          ],
+          [
+            "proteinChain",
+            "2686c6385065090cc8b53ac4e545e9212b43d0964e83ab2e48c76bf1ec316699"
+          ],
+          [
+            "proteinChain",
+            "2dac480e343677045861c175666414c41396f1b0dbccb9566008aa48f8c60090"
+          ],
+          [
+            "proteinChain",
+            "3cd25f6054db31412e3aed92354e6580833ec4cf81fbab243537c9bc7cce9ed6"
+          ],
+          [
+            "proteinChain",
+            "3f3c8107c259c2ce0b2aa5e9acf0f92207ce2d0c88286b8e06925adc98d2720d"
+          ],
+          [
+            "proteinChain",
+            "5eef1505c653aaef6fa38bc5c73f1a4e7bb708062d1d94290067f1ca99a98ce7"
+          ],
+          [
+            "proteinChain",
+            "61c893e5a2de465fdf13c83a2d7a78f1b7b7544f8fa84983758e476fe7b086aa"
+          ],
+          [
+            "proteinChain",
+            "6879e62b3deba3c1e903938059ebac394954c25aa362ace5095359e4516546c5"
+          ],
+          [
+            "proteinChain",
+            "73971e7d2f3fe5b5b6e1490713dbb38016a3787c5d54d74b175194283e4c9230"
+          ],
+          [
+            "proteinChain",
+            "73c679df6649979572b749df55daf269926d5a40effb2b690ea8fbb0af6ac502"
+          ],
+          [
+            "proteinChain",
+            "789e33bad5185d0ed244e4ecebd2a497c493a6057c754eeb684f86e667825fc3"
+          ],
+          [
+            "proteinChain",
+            "87babde9e21518ec202df47edf35328eb08ca90d5f2954bd957f0374a48eeec4"
+          ],
+          [
+            "proteinChain",
+            "8d7a8482c93ac43ea38e69a2e58cef0b6816b3270406ef47d539268065c835ce"
+          ],
+          [
+            "proteinChain",
+            "8ef3b1590fc63ad79316dd5b939fd83dc05eedb1b7f9ba9950f32b99462ec52f"
+          ],
+          [
+            "proteinChain",
+            "944a9aaaea2f85cf105b75c0ba540a2b5809aa15d15924997eaf4ee3e572cd23"
+          ],
+          [
+            "proteinChain",
+            "a1f1fe7c86fce1d538eb90044d05c1428c18649dd15c9ed075d7752f93d88a99"
+          ],
+          [
+            "proteinChain",
+            "a6cf62d13b612a2b94da2a5091263e665561e61d05153baf890c1e27b40437e4"
+          ],
+          [
+            "proteinChain",
+            "a78d172428ace12f8295a80e01c6cb3299ca4d82c1319cf63472392d08992522"
+          ],
+          [
+            "proteinChain",
+            "b6b42dde56cb4c68305e5539266bfe238ddb5545387165bf445ce12784983248"
+          ],
+          [
+            "proteinChain",
+            "bd79107fedc8738f9ed603ca02fd2f5d1461ab32c6d9d4db977bb1d117fdf07f"
+          ],
+          [
+            "proteinChain",
+            "be040d1260de47c0ca7bb53f3a7ece1c607cf09dea05e879149495ddfbebe423"
+          ],
+          [
+            "proteinChain",
+            "bffba5c4dafd0e50e0ca734748f9c05e0d98c81c8df296c9b8571fc6270a706b"
+          ],
+          [
+            "proteinChain",
+            "d7ec9d099560aa8753783097731b45a45ef3bd0b59c0bdeccdaf31c956874401"
+          ],
+          [
+            "rnaSequence",
+            "9e87a384722b74100f858bb3b691384616788e65686db2769bf200ae8dce5a6e"
+          ],
+          [
+            "rnaSequence",
+            "d968023c402e3a48bd80f6b1accecc2588575d05ada7df946afaf886d23fbc3e"
+          ],
+          [
+            "rnaSequence",
+            "e684aa1c21a35224cb481bccc9ce5606d46e441ab9fac873604bd429eba117c5"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": false,
+        "n1_evidence_available": false,
+        "observed_ba1_entity_count_not_for_contrapositive": null,
+        "observed_ba1_monomer_count_not_for_contrapositive": null
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2020-07-30T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "NO_UNIQUE_ASSEMBLY_1",
+      "ba1_status": "MISSING_BA1",
+      "canonical_pdb_id": "9AA8",
+      "initial_release_date": "2026-07-01T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "missing_field_reasons": [
+        "NO_UNIQUE_ASSEMBLY_1"
+      ],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": null,
+        "ba1_na_hybrid_instances": null,
+        "ba1_non_prot_rna_positive": null,
+        "ba1_protein_instances": null,
+        "ba1_rna_instances": null,
+        "ba1_total_instances": null,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "299a9da16daa4a2904f3d6bc558564fc978e195abbfd5638f6eeb6fe9798f587"
+          ],
+          [
+            "rnaSequence",
+            "f2e08365167e9e0ecebcaaa22930e33b9a7d1aaa3aecec10f30fee6f69b74d08"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": false,
+        "n1_evidence_available": false,
+        "observed_ba1_entity_count_not_for_contrapositive": null,
+        "observed_ba1_monomer_count_not_for_contrapositive": null
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-07-01T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "d6a68a23ce30c17470842d615024211452da83a8fc8f093b1aa0d1c487fc6567",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9C3I",
+      "initial_release_date": "2024-12-04T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "cafa7d4c540f236a53bfad16c1447c687d1ff138252d3ef2ee2724ceb6044f3d"
+          ],
+          [
+            "rnaSequence",
+            "d7014ca95ff072fa341943c5253cfc0751b636ddca15c3bfcc3d62f9980104be"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 695
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2024-12-04T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "5a2bee772a6d584a6235aca604991dc480aeeb6d39e7fd50160079eeab2e0ad6",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9CY7",
+      "initial_release_date": "2025-08-06T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "01f9c691b096403e5fb3dc78199ae02a98fb65c1a2952039ff21ba6b7fe77aaf"
+          ],
+          [
+            "rnaSequence",
+            "449bd43e5672020e0814d1c0566da2022758ec5f31cc1012ce6cb9934ca3bf97"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 773
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-12-03T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": null,
+      "ba1_reason": "MULTI_ENTITY_OR_UNPROVEN_BA1_COPIES",
+      "ba1_status": "UNPROVEN_BA1",
+      "canonical_pdb_id": "9GBZ",
+      "initial_release_date": "2025-02-05T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 4,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 2,
+        "ba1_total_instances": 4,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "7a0894975e03e298fcc56a119fd60c0fa654269dd664a8cc842fa95aba402a02"
+          ],
+          [
+            "proteinChain",
+            "fd432e81630d29a73b4c5457af04964ec893875e1388d528fc2bce766511c981"
+          ],
+          [
+            "rnaSequence",
+            "5236b829a94d3ccbde3e6307968e003463e38b14d168f57a8945c784b89646e3"
+          ],
+          [
+            "rnaSequence",
+            "869c060c4e15bbb40db0d599353fef4a65b1a09e40186ee68bd24fb975fc4285"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 4,
+        "observed_ba1_monomer_count_not_for_contrapositive": 524
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-02-19T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "dc4420564ab1137b8f971b3bb86aabade58b15ed8cd95a0529fbb4f3f7bfb1e7",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9H1K",
+      "initial_release_date": "2025-04-23T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "d75b9c4046f94a31479c5dfe0ad2da40f1fa95b7b400bb2e634e404ec38ea5ad"
+          ],
+          [
+            "rnaSequence",
+            "fcd7cb181184f81dcbb486bfde4ff683245ffec36fd5b4e8292fdf56a7f4fc8c"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 619
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-06-18T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "a959a1db1f76e19f3d2d96ce389d461b2e2c74886dfe1886d045b581b3e7d006",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9J8P",
+      "initial_release_date": "2025-01-01T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "64bae3634a226b000d57ed77705c6bb55ca4dc7f10a189852a27a364ddc58ede"
+          ],
+          [
+            "rnaSequence",
+            "013a2cfcdf41ad18643d7bc453de31a486ae4bf70909afc1356c281fd42c797d"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 988
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2025-02-05T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "c1badffd327e73b8b869c528a1cca6c24f3605c95d53716c1b4f41680c0f781a",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9N9C",
+      "initial_release_date": "2025-12-24T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 2,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 3,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "6fdc57cef749870bf580e7db68104be4c2d3a44a5a7000c00905ca936d419753"
+          ],
+          [
+            "rnaSequence",
+            "7cfa2e16028a0d521f9a4e4ad77eeb77ef9fa021545f3660e1d85aa3af7426d5"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 823
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-05-20T00:00:00Z",
+      "status_code": "REL"
+    },
+    {
+      "alias_metadata_resolved": true,
+      "alias_source_status": "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED",
+      "ba1_composition_sig_sha256": "a5617dcf75728f4de71bf06003d9438eda31f216307d5004edf284a2c2cf5f37",
+      "ba1_reason": "PROVEN_UNIQUE_1P_1R_CANONICAL_MULTISET",
+      "ba1_status": "PROVEN_BA1",
+      "canonical_pdb_id": "9ZIF",
+      "initial_release_date": "2026-05-13T00:00:00Z",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "missing_field_reasons": [],
+      "n_polymer_entities_observed": 2,
+      "necessary_incompatibility_profile": {
+        "ba1_conflict_reasons": [],
+        "ba1_dna_instances": 0,
+        "ba1_na_hybrid_instances": 0,
+        "ba1_non_prot_rna_positive": false,
+        "ba1_protein_instances": 1,
+        "ba1_rna_instances": 1,
+        "ba1_total_instances": 2,
+        "complete_entry_canonical_entity_set": [
+          [
+            "proteinChain",
+            "26cfeb4e23845ff5f7d59176551852fbb37a6ec622a122b212ec7a58b8d579f0"
+          ],
+          [
+            "rnaSequence",
+            "426faa79f76f3831a12197d1f537f3610be8b5813983811c72a7bcf8bd0e893a"
+          ]
+        ],
+        "entry_entity_enumeration_proven_complete": true,
+        "has_unique_ba1_info": true,
+        "n1_evidence_available": true,
+        "observed_ba1_entity_count_not_for_contrapositive": 2,
+        "observed_ba1_monomer_count_not_for_contrapositive": 533
+      },
+      "obs_spr_alias_edges": [],
+      "obs_spr_records_meta": [],
+      "revision_date": "2026-12-16T00:00:00Z",
+      "status_code": "REL"
+    }
+  ],
+  "error_code": "OK",
+  "frozen_query_sha256": "4bfe8b96ba5dc307058f3650dd04dbf0fec72e635b79388ee519a7483e639846",
+  "live_execution_metadata": {
+    "gid": 65534,
+    "proxy_host": "127.0.0.1",
+    "proxy_port": 7890,
+    "python": "3.11.14",
+    "script_sha256": "de47d524253cd2bbdb44415ecb406581c3f664d1a9f9eb0616ccc3671eef8091",
+    "tls_ca_certs_loaded": 143,
+    "uid": 65534
+  },
+  "max_requests": 3,
+  "overall_pass": true,
+  "posts_sent": 3,
+  "posts_sent_semantics": "COUNT_OF_CONN_REQUEST_NORMAL_RETURNS_WRITE_INTERRUPT_DELIVERY_UNKNOWN",
+  "public_sequence_source_access_state": "PARSED_IN_MEMORY_ALL_56_ENTRIES",
+  "query_field_inventory_layers": {
+    "1_existing_base_ledger": "097b3dce (56 canonical PDB IDs + public_obsolete_aliases)",
+    "2_structural_count_fields": "rcsb_id, rcsb_entry_container_identifiers(entry_id/assembly_ids/polymer_entity_ids), pdbx_database_status.status_code, rcsb_accession_info, assemblies.rcsb_assembly_info(7 ints), polymer_entities(entity_id/entity_poly.type)",
+    "3_newly_added_public_fields_beyond_9zif": "pdbx_database_PDB_obs_spr(id/pdb_id/replace_pdb_id), entity_poly.pdbx_seq_one_letter_code_can",
+    "4_still_absent_or_out_of_scope_evidence": "GAP_DAY1_SHA_MISMATCH, GAP_UNPROJECTED_PHASE1_3, GAP_MANUAL_VIEWS_OFFLINE, GAP_UNCHASED_INTERMEDIATE_ALIAS_HOPS, unproven multi-entity per-entity BA1 copies"
+  },
+  "raw_sequences_emitted_to_output": false,
+  "receipt_validity": "VALID_ENRICHED_56ID_SUPPLEMENT_ONLY",
+  "schema": "phase5_card5_exposed56_enrichment_result_v4",
+  "snapshot_mode": "SINGLE_PASS_3_BATCH_NO_REVISION_RECHECK_NOT_TRANSACTIONAL_SNAPSHOT",
+  "sorted_56_ids_sha256": "c59244ff38ed24e27f930256e490030765281d01ef47eed57dba07bb02b6acee",
+  "summary_counts": {
+    "alias_source_status_counts": {
+      "RCSB_OBS_SPR_NULL_EXTERNAL_EMPTY_SEMANTICS_ASSUMED": 56
+    },
+    "ba1_status_counts": {
+      "MISSING_BA1": 3,
+      "NON_PROTEIN_RNA_ONLY_BA1": 1,
+      "PROVEN_BA1": 40,
+      "UNPROVEN_BA1": 12
+    },
+    "enriched_entries_count": 56,
+    "total_obs_spr_alias_edges": 0
+  }
+}
