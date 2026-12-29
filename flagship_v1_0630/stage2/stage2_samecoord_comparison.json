@@ -1,0 +1,2424 @@
+{
+  "version": "flagship_stage2_samecoord_comparison_v1",
+  "max_frozen_rk_diff": 0.0,
+  "n_top1_switches": 0,
+  "switches": [],
+  "concordance_and_top1": {
+    "PureRNA": {
+      "frozen_v1_top1": 0.58643,
+      "nat125_top1": 0.58643,
+      "delta_top1": 0.0,
+      "frozen_v1_pairAcc": 0.4235,
+      "nat125_pairAcc": 0.4235,
+      "n_pairs": 85
+    },
+    "RNP_RNA": {
+      "frozen_v1_top1": 0.65547,
+      "nat125_top1": 0.65547,
+      "delta_top1": 0.0,
+      "frozen_v1_pairAcc": 0.4318,
+      "nat125_pairAcc": 0.4318,
+      "n_pairs": 88
+    },
+    "RNP_IF": {
+      "frozen_v1_top1": 0.46396,
+      "nat125_top1": 0.46396,
+      "delta_top1": 0.0,
+      "frozen_v1_pairAcc": 0.5402,
+      "nat125_pairAcc": 0.5402,
+      "n_pairs": 87
+    },
+    "RNP_Prot": {
+      "frozen_v1_top1": 0.8298,
+      "nat125_top1": 0.8298,
+      "delta_top1": 0.0,
+      "frozen_v1_pairAcc": 0.4324,
+      "nat125_pairAcc": 0.4324,
+      "n_pairs": 37
+    },
+    "RNP_Cplx": {
+      "frozen_v1_top1": 0.77056,
+      "nat125_top1": 0.77056,
+      "delta_top1": 0.0,
+      "frozen_v1_pairAcc": 0.4898,
+      "nat125_pairAcc": 0.4898,
+      "n_pairs": 49
+    }
+  },
+  "gates_F1_vs_M": "11/20",
+  "gates_F2_vs_M": "11/20",
+  "gates_F2_vs_C": "10/20",
+  "verdict": "RETAIN_FROZEN_V1",
+  "comparisons": {
+    "F1-M": {
+      "comp": "F1-M",
+      "top1_passed": "6/10",
+      "mean5_passed": "5/10",
+      "total_passed": "11/20",
+      "gates": [
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.0122,
+            "minLOO": -0.00657,
+            "wins": "5/12",
+            "wilcoxon_p": 0.79102,
+            "flip_p": 0.77832
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "wins>=4|minLOO>0",
+          "info": {
+            "mean": 0.02864,
+            "minLOO": -0.00935,
+            "wins": "3/6",
+            "wilcoxon_p": 0.84375,
+            "flip_p": 0.71875
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "old_RNA",
+          "passed": 0,
+          "failed": "mean>=0|minLOO>-.005",
+          "info": {
+            "mean": -0.00425,
+            "minLOO": -0.00829,
+            "wins": "2/6"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNP_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.02971,
+            "new": 0.01829,
+            "old": 0.08113,
+            "minLOO": 0.00455,
+            "wins": "9/11",
+            "wilcoxon_p": 0.14746,
+            "flip_p": 0.44141
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "IF",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.03513,
+            "LCB95": 0.00849,
+            "med3": 0.00273,
+            "minLOO": 0.02546,
+            "min": -0.0262,
+            "min_pdb": "9kfx",
+            "wins": "9/11",
+            "wilcoxon_p": 0.03223,
+            "flip_p": 0.03516
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.00107,
+            "cplx_mean": 0.00665
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.0,
+            "max": 0.0,
+            "max_pdb": "9i9w"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.005348,
+            "max": 0.0,
+            "max_pdb": "9w2k"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.004396,
+            "max": 0.035063,
+            "max_pdb": "9i9w"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "top1",
+          "gate": "RNP_clash",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -9.5e-05,
+            "max": 0.00342,
+            "max_pdb": "9n9c"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.01765,
+            "minLOO": -0.00024,
+            "wins": "5/12",
+            "wilcoxon_p": 0.96973,
+            "flip_p": 0.52734
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "wins>=4|minLOO>0",
+          "info": {
+            "mean": 0.03441,
+            "minLOO": -0.00159,
+            "wins": "2/6",
+            "wilcoxon_p": 1.0,
+            "flip_p": 0.59375
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "old_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.00088,
+            "minLOO": -0.00046,
+            "wins": "3/6"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNP_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.03488,
+            "new": 0.03238,
+            "old": 0.04611,
+            "minLOO": 0.01063,
+            "wins": "7/11",
+            "wilcoxon_p": 0.24023,
+            "flip_p": 0.16113
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "IF",
+          "passed": 0,
+          "failed": "med3>-.010|min>=-.030",
+          "info": {
+            "mean": 0.02861,
+            "LCB95": 0.00213,
+            "med3": -0.01574,
+            "minLOO": 0.01866,
+            "min": -0.03786,
+            "min_pdb": "9kfx",
+            "wins": "8/11",
+            "wilcoxon_p": 0.08301,
+            "flip_p": 0.07324
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.00242,
+            "cplx_mean": 0.00653
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.00042,
+            "max": 0.000806,
+            "max_pdb": "9m79"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.005438,
+            "max": 0.011765,
+            "max_pdb": "9kfx"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.0018,
+            "max": 0.009064,
+            "max_pdb": "9g4r"
+          }
+        },
+        {
+          "comp": "F1-M",
+          "stat": "mean5",
+          "gate": "RNP_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005",
+          "info": {
+            "mean": 0.000739,
+            "max": 0.004394,
+            "max_pdb": "9n9c"
+          }
+        }
+      ],
+      "details": {
+        "top1": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5666,
+              "v_rna": 0.5809,
+              "d_rna": -0.0142,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2373,
+              "v_rna": 0.1854,
+              "d_rna": 0.0519,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.5194,
+              "d_rna": -0.0455,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5911,
+              "v_rna": 0.3724,
+              "d_rna": 0.2186,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4638,
+              "v_rna": 0.5096,
+              "d_rna": -0.0457,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5225,
+              "v_rna": 0.5157,
+              "d_rna": 0.0069,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.76,
+              "v_rna": 0.7441,
+              "d_rna": 0.016,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3434,
+              "v_rna": 0.3675,
+              "d_rna": -0.0241,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8705,
+              "v_rna": 0.87,
+              "d_rna": 0.0005,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7814,
+              "v_rna": 0.7867,
+              "d_rna": -0.0053,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7581,
+              "v_rna": 0.7696,
+              "d_rna": -0.0115,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6684,
+              "v_rna": 0.6695,
+              "d_rna": -0.0011,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.871,
+              "v_rna": 0.8645,
+              "d_rna": 0.0064,
+              "u_if": 0.7657,
+              "v_if": 0.7624,
+              "d_if": 0.0032
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.5457,
+              "v_rna": 0.489,
+              "d_rna": 0.0567,
+              "u_if": 0.1941,
+              "v_if": 0.1145,
+              "d_if": 0.0796
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9125,
+              "v_rna": 0.8978,
+              "d_rna": 0.0147,
+              "u_if": 0.91,
+              "v_if": 0.9047,
+              "d_if": 0.0054
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7378,
+              "v_rna": 0.7355,
+              "d_rna": 0.0023,
+              "u_if": 0.7459,
+              "v_if": 0.7432,
+              "d_if": 0.0027
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.652,
+              "v_rna": 0.3707,
+              "d_rna": 0.2813,
+              "u_if": 0.2938,
+              "v_if": 0.3167,
+              "d_if": -0.0229
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.619,
+              "v_rna": 0.6456,
+              "d_rna": -0.0267,
+              "u_if": 0.6717,
+              "v_if": 0.6979,
+              "d_if": -0.0262
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8358,
+              "v_rna": 0.8338,
+              "d_rna": 0.0021,
+              "u_if": 0.0549,
+              "v_if": 0.0111,
+              "d_if": 0.0438
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.2718,
+              "v_rna": 0.2624,
+              "d_rna": 0.0094,
+              "u_if": 0.0602,
+              "v_if": 0.0227,
+              "d_if": 0.0375
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.3035,
+              "v_rna": 0.4852,
+              "d_rna": -0.1817,
+              "u_if": 0.0799,
+              "v_if": 0.0,
+              "d_if": 0.0799
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9499,
+              "v_rna": 0.8915,
+              "d_rna": 0.0585,
+              "u_if": 0.9235,
+              "v_if": 0.8719,
+              "d_if": 0.0516
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.511,
+              "v_rna": 0.4072,
+              "d_rna": 0.1038,
+              "u_if": 0.4039,
+              "v_if": 0.272,
+              "d_if": 0.1318
+            }
+          ]
+        },
+        "mean5": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.571,
+              "v_rna": 0.5799,
+              "d_rna": -0.0089,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2224,
+              "v_rna": 0.1833,
+              "d_rna": 0.0391,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.5036,
+              "d_rna": -0.0298,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5886,
+              "v_rna": 0.3741,
+              "d_rna": 0.2144,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4934,
+              "v_rna": 0.4994,
+              "d_rna": -0.006,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5182,
+              "v_rna": 0.5206,
+              "d_rna": -0.0024,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7553,
+              "d_rna": 0.0061,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3481,
+              "v_rna": 0.3546,
+              "d_rna": -0.0065,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8695,
+              "v_rna": 0.8708,
+              "d_rna": -0.0013,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7826,
+              "v_rna": 0.787,
+              "d_rna": -0.0044,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7575,
+              "d_rna": 0.0039,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6679,
+              "v_rna": 0.6603,
+              "d_rna": 0.0076,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.875,
+              "v_rna": 0.8647,
+              "d_rna": 0.0103,
+              "u_if": 0.7714,
+              "v_if": 0.7658,
+              "d_if": 0.0057
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4964,
+              "v_rna": 0.491,
+              "d_rna": 0.0054,
+              "u_if": 0.1084,
+              "v_if": 0.0826,
+              "d_if": 0.0258
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9305,
+              "v_rna": 0.9075,
+              "d_rna": 0.023,
+              "u_if": 0.9291,
+              "v_if": 0.9069,
+              "d_if": 0.0222
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7949,
+              "v_rna": 0.7555,
+              "d_rna": 0.0394,
+              "u_if": 0.7827,
+              "v_if": 0.7274,
+              "d_if": 0.0554
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6458,
+              "v_rna": 0.3684,
+              "d_rna": 0.2774,
+              "u_if": 0.2826,
+              "v_if": 0.3038,
+              "d_if": -0.0212
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6296,
+              "v_rna": 0.6487,
+              "d_rna": -0.0191,
+              "u_if": 0.6671,
+              "v_if": 0.7049,
+              "d_if": -0.0379
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8104,
+              "v_rna": 0.8264,
+              "d_rna": -0.016,
+              "u_if": 0.0663,
+              "v_if": 0.0131,
+              "d_if": 0.0532
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.275,
+              "v_rna": 0.2912,
+              "d_rna": -0.0162,
+              "u_if": 0.035,
+              "v_if": 0.0508,
+              "d_if": -0.0157
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4714,
+              "v_rna": 0.4841,
+              "d_rna": -0.0127,
+              "u_if": 0.0807,
+              "v_if": 0.0001,
+              "d_if": 0.0806
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9511,
+              "v_rna": 0.9347,
+              "d_rna": 0.0163,
+              "u_if": 0.9254,
+              "v_if": 0.9069,
+              "d_if": 0.0185
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.4955,
+              "v_rna": 0.4196,
+              "d_rna": 0.0759,
+              "u_if": 0.3832,
+              "v_if": 0.255,
+              "d_if": 0.1281
+            }
+          ]
+        }
+      }
+    },
+    "F2-M": {
+      "comp": "F2-M",
+      "top1_passed": "6/10",
+      "mean5_passed": "5/10",
+      "total_passed": "11/20",
+      "gates": [
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.0122,
+            "minLOO": -0.00657,
+            "wins": "5/12",
+            "wilcoxon_p": 0.79102,
+            "flip_p": 0.77832
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "wins>=4|minLOO>0",
+          "info": {
+            "mean": 0.02864,
+            "minLOO": -0.00935,
+            "wins": "3/6",
+            "wilcoxon_p": 0.84375,
+            "flip_p": 0.71875
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "old_RNA",
+          "passed": 0,
+          "failed": "mean>=0|minLOO>-.005",
+          "info": {
+            "mean": -0.00425,
+            "minLOO": -0.00829,
+            "wins": "2/6"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNP_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.02971,
+            "new": 0.01829,
+            "old": 0.08113,
+            "minLOO": 0.00455,
+            "wins": "9/11",
+            "wilcoxon_p": 0.14746,
+            "flip_p": 0.44141
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "IF",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.03513,
+            "LCB95": 0.00849,
+            "med3": 0.00273,
+            "minLOO": 0.02546,
+            "min": -0.0262,
+            "min_pdb": "9kfx",
+            "wins": "9/11",
+            "wilcoxon_p": 0.03223,
+            "flip_p": 0.03516
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.00107,
+            "cplx_mean": 0.00665
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.0,
+            "max": 0.0,
+            "max_pdb": "9i9w"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.005348,
+            "max": 0.0,
+            "max_pdb": "9w2k"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.004396,
+            "max": 0.035063,
+            "max_pdb": "9i9w"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "top1",
+          "gate": "RNP_clash",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -9.5e-05,
+            "max": 0.00342,
+            "max_pdb": "9n9c"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.01765,
+            "minLOO": -0.00024,
+            "wins": "5/12",
+            "wilcoxon_p": 0.96973,
+            "flip_p": 0.52734
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "wins>=4|minLOO>0",
+          "info": {
+            "mean": 0.03441,
+            "minLOO": -0.00159,
+            "wins": "2/6",
+            "wilcoxon_p": 1.0,
+            "flip_p": 0.59375
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "old_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.00088,
+            "minLOO": -0.00046,
+            "wins": "3/6"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNP_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.03488,
+            "new": 0.03238,
+            "old": 0.04611,
+            "minLOO": 0.01063,
+            "wins": "7/11",
+            "wilcoxon_p": 0.24023,
+            "flip_p": 0.16113
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "IF",
+          "passed": 0,
+          "failed": "med3>-.010|min>=-.030",
+          "info": {
+            "mean": 0.02861,
+            "LCB95": 0.00213,
+            "med3": -0.01574,
+            "minLOO": 0.01866,
+            "min": -0.03786,
+            "min_pdb": "9kfx",
+            "wins": "8/11",
+            "wilcoxon_p": 0.08301,
+            "flip_p": 0.07324
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.00242,
+            "cplx_mean": 0.00653
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.00042,
+            "max": 0.000806,
+            "max_pdb": "9m79"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.005438,
+            "max": 0.011765,
+            "max_pdb": "9kfx"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.0018,
+            "max": 0.009064,
+            "max_pdb": "9g4r"
+          }
+        },
+        {
+          "comp": "F2-M",
+          "stat": "mean5",
+          "gate": "RNP_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005",
+          "info": {
+            "mean": 0.000739,
+            "max": 0.004394,
+            "max_pdb": "9n9c"
+          }
+        }
+      ],
+      "details": {
+        "top1": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5666,
+              "v_rna": 0.5809,
+              "d_rna": -0.0142,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2373,
+              "v_rna": 0.1854,
+              "d_rna": 0.0519,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.5194,
+              "d_rna": -0.0455,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5911,
+              "v_rna": 0.3724,
+              "d_rna": 0.2186,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4638,
+              "v_rna": 0.5096,
+              "d_rna": -0.0457,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5225,
+              "v_rna": 0.5157,
+              "d_rna": 0.0069,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.76,
+              "v_rna": 0.7441,
+              "d_rna": 0.016,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3434,
+              "v_rna": 0.3675,
+              "d_rna": -0.0241,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8705,
+              "v_rna": 0.87,
+              "d_rna": 0.0005,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7814,
+              "v_rna": 0.7867,
+              "d_rna": -0.0053,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7581,
+              "v_rna": 0.7696,
+              "d_rna": -0.0115,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6684,
+              "v_rna": 0.6695,
+              "d_rna": -0.0011,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.871,
+              "v_rna": 0.8645,
+              "d_rna": 0.0064,
+              "u_if": 0.7657,
+              "v_if": 0.7624,
+              "d_if": 0.0032
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.5457,
+              "v_rna": 0.489,
+              "d_rna": 0.0567,
+              "u_if": 0.1941,
+              "v_if": 0.1145,
+              "d_if": 0.0796
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9125,
+              "v_rna": 0.8978,
+              "d_rna": 0.0147,
+              "u_if": 0.91,
+              "v_if": 0.9047,
+              "d_if": 0.0054
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7378,
+              "v_rna": 0.7355,
+              "d_rna": 0.0023,
+              "u_if": 0.7459,
+              "v_if": 0.7432,
+              "d_if": 0.0027
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.652,
+              "v_rna": 0.3707,
+              "d_rna": 0.2813,
+              "u_if": 0.2938,
+              "v_if": 0.3167,
+              "d_if": -0.0229
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.619,
+              "v_rna": 0.6456,
+              "d_rna": -0.0267,
+              "u_if": 0.6717,
+              "v_if": 0.6979,
+              "d_if": -0.0262
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8358,
+              "v_rna": 0.8338,
+              "d_rna": 0.0021,
+              "u_if": 0.0549,
+              "v_if": 0.0111,
+              "d_if": 0.0438
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.2718,
+              "v_rna": 0.2624,
+              "d_rna": 0.0094,
+              "u_if": 0.0602,
+              "v_if": 0.0227,
+              "d_if": 0.0375
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.3035,
+              "v_rna": 0.4852,
+              "d_rna": -0.1817,
+              "u_if": 0.0799,
+              "v_if": 0.0,
+              "d_if": 0.0799
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9499,
+              "v_rna": 0.8915,
+              "d_rna": 0.0585,
+              "u_if": 0.9235,
+              "v_if": 0.8719,
+              "d_if": 0.0516
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.511,
+              "v_rna": 0.4072,
+              "d_rna": 0.1038,
+              "u_if": 0.4039,
+              "v_if": 0.272,
+              "d_if": 0.1318
+            }
+          ]
+        },
+        "mean5": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.571,
+              "v_rna": 0.5799,
+              "d_rna": -0.0089,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2224,
+              "v_rna": 0.1833,
+              "d_rna": 0.0391,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.5036,
+              "d_rna": -0.0298,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5886,
+              "v_rna": 0.3741,
+              "d_rna": 0.2144,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4934,
+              "v_rna": 0.4994,
+              "d_rna": -0.006,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5182,
+              "v_rna": 0.5206,
+              "d_rna": -0.0024,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7553,
+              "d_rna": 0.0061,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3481,
+              "v_rna": 0.3546,
+              "d_rna": -0.0065,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8695,
+              "v_rna": 0.8708,
+              "d_rna": -0.0013,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7826,
+              "v_rna": 0.787,
+              "d_rna": -0.0044,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7575,
+              "d_rna": 0.0039,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6679,
+              "v_rna": 0.6603,
+              "d_rna": 0.0076,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.875,
+              "v_rna": 0.8647,
+              "d_rna": 0.0103,
+              "u_if": 0.7714,
+              "v_if": 0.7658,
+              "d_if": 0.0057
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4964,
+              "v_rna": 0.491,
+              "d_rna": 0.0054,
+              "u_if": 0.1084,
+              "v_if": 0.0826,
+              "d_if": 0.0258
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9305,
+              "v_rna": 0.9075,
+              "d_rna": 0.023,
+              "u_if": 0.9291,
+              "v_if": 0.9069,
+              "d_if": 0.0222
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7949,
+              "v_rna": 0.7555,
+              "d_rna": 0.0394,
+              "u_if": 0.7827,
+              "v_if": 0.7274,
+              "d_if": 0.0554
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6458,
+              "v_rna": 0.3684,
+              "d_rna": 0.2774,
+              "u_if": 0.2826,
+              "v_if": 0.3038,
+              "d_if": -0.0212
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6296,
+              "v_rna": 0.6487,
+              "d_rna": -0.0191,
+              "u_if": 0.6671,
+              "v_if": 0.7049,
+              "d_if": -0.0379
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8104,
+              "v_rna": 0.8264,
+              "d_rna": -0.016,
+              "u_if": 0.0663,
+              "v_if": 0.0131,
+              "d_if": 0.0532
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.275,
+              "v_rna": 0.2912,
+              "d_rna": -0.0162,
+              "u_if": 0.035,
+              "v_if": 0.0508,
+              "d_if": -0.0157
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4714,
+              "v_rna": 0.4841,
+              "d_rna": -0.0127,
+              "u_if": 0.0807,
+              "v_if": 0.0001,
+              "d_if": 0.0806
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9511,
+              "v_rna": 0.9347,
+              "d_rna": 0.0163,
+              "u_if": 0.9254,
+              "v_if": 0.9069,
+              "d_if": 0.0185
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.4955,
+              "v_rna": 0.4196,
+              "d_rna": 0.0759,
+              "u_if": 0.3832,
+              "v_if": 0.255,
+              "d_if": 0.1281
+            }
+          ]
+        }
+      }
+    },
+    "F2-C": {
+      "comp": "F2-C",
+      "top1_passed": "5/10",
+      "mean5_passed": "5/10",
+      "total_passed": "10/20",
+      "gates": [
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.01478,
+            "minLOO": -0.00419,
+            "wins": "5/12",
+            "wilcoxon_p": 0.96973,
+            "flip_p": 0.68799
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "wins>=4|minLOO>0",
+          "info": {
+            "mean": 0.03096,
+            "minLOO": -0.00756,
+            "wins": "3/6",
+            "wilcoxon_p": 0.84375,
+            "flip_p": 0.6875
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "old_RNA",
+          "passed": 0,
+          "failed": "mean>=0",
+          "info": {
+            "mean": -0.00139,
+            "minLOO": -0.00256,
+            "wins": "2/6"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNP_RNA",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.0199,
+            "new": 0.01319,
+            "old": 0.05008,
+            "minLOO": -0.00421,
+            "wins": "8/11",
+            "wilcoxon_p": 0.24023,
+            "flip_p": 0.52734
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "IF",
+          "passed": 0,
+          "failed": "LCB>-.010",
+          "info": {
+            "mean": 0.05348,
+            "LCB95": -0.01076,
+            "med3": -0.00772,
+            "minLOO": 0.02109,
+            "min": -0.02293,
+            "min_pdb": "9psc",
+            "wins": "7/11",
+            "wilcoxon_p": 0.24023,
+            "flip_p": 0.14941
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.0031,
+            "cplx_mean": 0.00999
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.0,
+            "max": 0.0,
+            "max_pdb": "9i9w"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.011364,
+            "max": 0.0,
+            "max_pdb": "9w2k"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.001913,
+            "max": 0.025237,
+            "max_pdb": "9cfn"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "top1",
+          "gate": "RNP_clash",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.000726,
+            "max": 0.001052,
+            "max_pdb": "9n9c"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.01185,
+            "minLOO": -0.00725,
+            "wins": "7/12",
+            "wilcoxon_p": 0.46973,
+            "flip_p": 0.56299
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "new_RNA",
+          "passed": 0,
+          "failed": "minLOO>0",
+          "info": {
+            "mean": 0.02413,
+            "minLOO": -0.01542,
+            "wins": "4/6",
+            "wilcoxon_p": 0.4375,
+            "flip_p": 0.5625
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "old_RNA",
+          "passed": 0,
+          "failed": "mean>=0",
+          "info": {
+            "mean": -0.00044,
+            "minLOO": -0.00118,
+            "wins": "3/6"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNP_RNA",
+          "passed": 0,
+          "failed": "minLOO>-.005",
+          "info": {
+            "mean": 0.01349,
+            "new": 0.01317,
+            "old": 0.01497,
+            "minLOO": -0.01021,
+            "wins": "9/11",
+            "wilcoxon_p": 0.20605,
+            "flip_p": 0.52539
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "IF",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.0181,
+            "LCB95": -0.00104,
+            "med3": -0.00976,
+            "minLOO": 0.01185,
+            "min": -0.0294,
+            "min_pdb": "8vv2",
+            "wins": "7/11",
+            "wilcoxon_p": 0.1748,
+            "flip_p": 0.12109
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "Prot_Cplx",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "prot_mean": 0.0033,
+            "cplx_mean": 0.0052
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNA_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.000175,
+            "max": 0.000403,
+            "max_pdb": "9m79"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNP_o3p_cov1622",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": -0.00484,
+            "max": 0.011765,
+            "max_pdb": "9kfx"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNA_clash",
+          "passed": 0,
+          "failed": "mean<=0.0005|max<=0.005",
+          "info": {
+            "mean": 0.00149,
+            "max": 0.012145,
+            "max_pdb": "9cfn"
+          }
+        },
+        {
+          "comp": "F2-C",
+          "stat": "mean5",
+          "gate": "RNP_clash",
+          "passed": 1,
+          "failed": "",
+          "info": {
+            "mean": 0.000337,
+            "max": 0.003236,
+            "max_pdb": "9n9c"
+          }
+        }
+      ],
+      "details": {
+        "top1": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5666,
+              "v_rna": 0.5736,
+              "d_rna": -0.0069,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2373,
+              "v_rna": 0.188,
+              "d_rna": 0.0493,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.4757,
+              "d_rna": -0.0019,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5911,
+              "v_rna": 0.3675,
+              "d_rna": 0.2235,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4638,
+              "v_rna": 0.5486,
+              "d_rna": -0.0847,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5225,
+              "v_rna": 0.5161,
+              "d_rna": 0.0065,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.76,
+              "v_rna": 0.7632,
+              "d_rna": -0.0032,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3434,
+              "v_rna": 0.3508,
+              "d_rna": -0.0074,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8705,
+              "v_rna": 0.876,
+              "d_rna": -0.0055,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7814,
+              "v_rna": 0.7825,
+              "d_rna": -0.0011,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7581,
+              "v_rna": 0.7537,
+              "d_rna": 0.0043,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6684,
+              "v_rna": 0.664,
+              "d_rna": 0.0045,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.871,
+              "v_rna": 0.8591,
+              "d_rna": 0.0119,
+              "u_if": 0.7657,
+              "v_if": 0.7734,
+              "d_if": -0.0077
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.5457,
+              "v_rna": 0.5451,
+              "d_rna": 0.0006,
+              "u_if": 0.1941,
+              "v_if": 0.1868,
+              "d_if": 0.0073
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9125,
+              "v_rna": 0.9003,
+              "d_rna": 0.0122,
+              "u_if": 0.91,
+              "v_if": 0.8998,
+              "d_if": 0.0102
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7378,
+              "v_rna": 0.7553,
+              "d_rna": -0.0175,
+              "u_if": 0.7459,
+              "v_if": 0.7688,
+              "d_if": -0.0229
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.652,
+              "v_rna": 0.391,
+              "d_rna": 0.261,
+              "u_if": 0.2938,
+              "v_if": 0.2978,
+              "d_if": -0.004
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.619,
+              "v_rna": 0.5751,
+              "d_rna": 0.0439,
+              "u_if": 0.6717,
+              "v_if": 0.2944,
+              "d_if": 0.3773
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8358,
+              "v_rna": 0.8213,
+              "d_rna": 0.0145,
+              "u_if": 0.0549,
+              "v_if": 0.0704,
+              "d_if": -0.0155
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.2718,
+              "v_rna": 0.2777,
+              "d_rna": -0.0059,
+              "u_if": 0.0602,
+              "v_if": 0.0448,
+              "d_if": 0.0154
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.3035,
+              "v_rna": 0.5055,
+              "d_rna": -0.202,
+              "u_if": 0.0799,
+              "v_if": 0.0,
+              "d_if": 0.0799
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9499,
+              "v_rna": 0.9413,
+              "d_rna": 0.0086,
+              "u_if": 0.9235,
+              "v_if": 0.9151,
+              "d_if": 0.0084
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.511,
+              "v_rna": 0.4195,
+              "d_rna": 0.0916,
+              "u_if": 0.4039,
+              "v_if": 0.264,
+              "d_if": 0.1399
+            }
+          ]
+        },
+        "mean5": {
+          "per_target": [
+            {
+              "pdb": "9i9w",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.571,
+              "v_rna": 0.5737,
+              "d_rna": -0.0027,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4q",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.2224,
+              "v_rna": 0.2034,
+              "d_rna": 0.019,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4r",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4739,
+              "v_rna": 0.4687,
+              "d_rna": 0.0051,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9g4p",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5886,
+              "v_rna": 0.3667,
+              "d_rna": 0.2219,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9cfn",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.4934,
+              "v_rna": 0.6113,
+              "d_rna": -0.1179,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e75",
+              "domain": "RNA",
+              "novel": true,
+              "u_rna": 0.5182,
+              "v_rna": 0.4989,
+              "d_rna": 0.0193,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9e5q",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7646,
+              "d_rna": -0.0032,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9m79",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.3481,
+              "v_rna": 0.348,
+              "d_rna": 0.0001,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9uw0",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.8695,
+              "v_rna": 0.8736,
+              "d_rna": -0.0041,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9lke",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7826,
+              "v_rna": 0.7808,
+              "d_rna": 0.0018,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9j4o",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.7614,
+              "v_rna": 0.7619,
+              "d_rna": -0.0005,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9ebv",
+              "domain": "RNA",
+              "novel": false,
+              "u_rna": 0.6679,
+              "v_rna": 0.6646,
+              "d_rna": 0.0033,
+              "u_if": null,
+              "v_if": null,
+              "d_if": null
+            },
+            {
+              "pdb": "9w2k",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.875,
+              "v_rna": 0.8678,
+              "d_rna": 0.0072,
+              "u_if": 0.7714,
+              "v_if": 0.7768,
+              "d_if": -0.0054
+            },
+            {
+              "pdb": "9rvp",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4964,
+              "v_rna": 0.5135,
+              "d_rna": -0.0171,
+              "u_if": 0.1084,
+              "v_if": 0.1296,
+              "d_if": -0.0211
+            },
+            {
+              "pdb": "9pmm",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.9305,
+              "v_rna": 0.9208,
+              "d_rna": 0.0097,
+              "u_if": 0.9291,
+              "v_if": 0.9173,
+              "d_if": 0.0118
+            },
+            {
+              "pdb": "9psc",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.7949,
+              "v_rna": 0.7813,
+              "d_rna": 0.0136,
+              "u_if": 0.7827,
+              "v_if": 0.7639,
+              "d_if": 0.0188
+            },
+            {
+              "pdb": "8vv2",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6458,
+              "v_rna": 0.3952,
+              "d_rna": 0.2506,
+              "u_if": 0.2826,
+              "v_if": 0.312,
+              "d_if": -0.0294
+            },
+            {
+              "pdb": "9kfx",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.6296,
+              "v_rna": 0.6252,
+              "d_rna": 0.0044,
+              "u_if": 0.6671,
+              "v_if": 0.6046,
+              "d_if": 0.0625
+            },
+            {
+              "pdb": "9ojv",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.8104,
+              "v_rna": 0.7995,
+              "d_rna": 0.0109,
+              "u_if": 0.0663,
+              "v_if": 0.0389,
+              "d_if": 0.0274
+            },
+            {
+              "pdb": "9n9c",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.275,
+              "v_rna": 0.2731,
+              "d_rna": 0.0019,
+              "u_if": 0.035,
+              "v_if": 0.0448,
+              "d_if": -0.0098
+            },
+            {
+              "pdb": "9l5y",
+              "domain": "RNP",
+              "novel": true,
+              "u_rna": 0.4714,
+              "v_rna": 0.634,
+              "d_rna": -0.1626,
+              "u_if": 0.0807,
+              "v_if": 0.0,
+              "d_if": 0.0807
+            },
+            {
+              "pdb": "9nm3",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.9511,
+              "v_rna": 0.9442,
+              "d_rna": 0.0069,
+              "u_if": 0.9254,
+              "v_if": 0.9132,
+              "d_if": 0.0122
+            },
+            {
+              "pdb": "9ebu",
+              "domain": "RNP",
+              "novel": false,
+              "u_rna": 0.4955,
+              "v_rna": 0.4725,
+              "d_rna": 0.023,
+              "u_if": 0.3832,
+              "v_if": 0.3318,
+              "d_if": 0.0514
+            }
+          ]
+        }
+      }
+    }
+  }
+}

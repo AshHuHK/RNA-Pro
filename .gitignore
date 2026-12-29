@@ -1,0 +1,12 @@
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.pkl.gz
+*.so
+*.o
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETED",
+  "steps": 125,
+  "elapsed_min": 52.7,
+  "peak_alloc_gib": 19.04,
+  "frozen_gen_sha256": "ad287ccc635aa02b177b71a8fdb6278cd995922690cbc3cedd51d16d18d6e9f0",
+  "frozen_gen_intact": true,
+  "forbidden_rfm_reads": 0,
+  "ckpt_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_protenix_v1_0630_20261226/v2_clean/dev_post_waveB/flagship_v1_0630_ddp/runs/flagship_stage2_conf_nat125_s20261229/conf_step_0125.pt",
+  "ckpt_sha256": "c70ae6d7b3c77f33fd504cb35a2bb0b6e3a7c2727e20d3ed6cd2a393f3c83484",
+  "weight_deltas": {
+    "linear_no_bias_pae.weight": 0.001604333519935608,
+    "linear_no_bias_d.weight": 0.0015401914715766907,
+    "plddt_weight": 0.0018600010080263019,
+    "pairformer_stack.blocks.0.attention_pair_bias.attention.linear_o.weight": 0.0017263061599805951
+  }
+}

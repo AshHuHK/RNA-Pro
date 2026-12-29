@@ -1,0 +1,164 @@
+{
+  "init_sha": "ef5b961d55c962c1",
+  "case1_single_rank_2d_parity": {
+    "pass": true,
+    "sync_ddp": {
+      "gn_host_pre": 1.67271,
+      "gn_new_pre": 0.00983,
+      "host_clipped": true,
+      "new_clipped": false,
+      "n_host_part": 3729,
+      "n_host_total": 3729,
+      "n_new_part": 90,
+      "n_new_total": 90
+    },
+    "sync_ref": {
+      "gn_host_pre": 1.67271,
+      "gn_new_pre": 0.00983,
+      "host_clipped": true,
+      "new_clipped": false,
+      "n_host_part": 3729,
+      "n_host_total": 3729,
+      "n_new_part": 90,
+      "n_new_total": 90
+    },
+    "max_abs_grad_diffs": {
+      "a": 0.0,
+      "host.msa_module.linear_no_bias_m.weight": 1.0128132998943329e-08,
+      "host.pairformer_stack.blocks.47.tri_mul_out.linear_z.weight": 4.6566128730773926e-09,
+      "adapter.rfm_mlp1.weight": 0.0,
+      "prediff.rfm_fuse.weight": 8.076312951743603e-10
+    },
+    "rel_l2_grad_diffs": {
+      "a": 0.0,
+      "host.msa_module.linear_no_bias_m.weight": 6.24166242469773e-06,
+      "host.pairformer_stack.blocks.47.tri_mul_out.linear_z.weight": 6.380266424236748e-06,
+      "adapter.rfm_mlp1.weight": 0.0,
+      "prediff.rfm_fuse.weight": 4.309605694987389e-06
+    }
+  },
+  "case2_all_empty_zero_drift_and_case4_onehop": {
+    "pass": true,
+    "sync": {
+      "gn_host_pre": 1.13986,
+      "gn_new_pre": 0.0,
+      "host_clipped": true,
+      "new_clipped": false,
+      "n_host_part": 3729,
+      "n_host_total": 3729,
+      "n_new_part": 0,
+      "n_new_total": 90
+    },
+    "max_w_drift": 0.0,
+    "max_m_drift": 0.0,
+    "step_drift": 0,
+    "rank0_short_1hop": {
+      "slot_idx": 99001,
+      "pdb": "1hus",
+      "domain": "ONEHOP_RBP",
+      "L": 155,
+      "n_atoms": 1259,
+      "n_cycle": 1,
+      "eff_bs": 4,
+      "crop_method": "onehop_no_crop",
+      "input_sha256": "413178e54324044a",
+      "req_rna_msa": false,
+      "rna_nonq_depth": 0,
+      "depth_feat": 0.0,
+      "msa_rows": 14973,
+      "n_train_o3p": 0,
+      "prior": "onehop_nonrna_bypass",
+      "rfm_used": false,
+      "corrupted": false,
+      "loss": 2.31639,
+      "mse": 0.09162,
+      "slddt": 0.23783,
+      "dist": 0.99857,
+      "clash": 0.0,
+      "bond": 0.0,
+      "rg": 0.0,
+      "g": 0.5
+    },
+    "rank1_long_1hop": {
+      "slot_idx": 99002,
+      "pdb": "4toi",
+      "domain": "ONEHOP_RBP",
+      "L": 384,
+      "n_atoms": 2960,
+      "n_cycle": 1,
+      "eff_bs": 4,
+      "crop_method": "onehop_spatial_rbp",
+      "input_sha256": "f46dc9e5cb5f7fe7",
+      "req_rna_msa": false,
+      "rna_nonq_depth": 0,
+      "depth_feat": 0.0,
+      "msa_rows": 16384,
+      "n_train_o3p": 0,
+      "prior": "onehop_nonrna_bypass",
+      "rfm_used": false,
+      "corrupted": false,
+      "loss": 1.71015,
+      "mse": 0.01907,
+      "slddt": 0.26809,
+      "dist": 0.56149,
+      "clash": 0.0,
+      "bond": 0.0,
+      "rg": 0.0,
+      "g": 0.5
+    }
+  },
+  "case3_pure_rna_gate_a_none_zero_drift": {
+    "pass": true,
+    "sync": {
+      "gn_host_pre": 4.42667,
+      "gn_new_pre": 0.26793,
+      "host_clipped": true,
+      "new_clipped": false,
+      "n_host_part": 3729,
+      "n_host_total": 3729,
+      "n_new_part": 89,
+      "n_new_total": 90
+    },
+    "a_drift": 0.0,
+    "a_mdrift": 0.0,
+    "a_sdrift": 0,
+    "adapter_delta": 0.000186
+  },
+  "case5_6step_throughput_and_resume": {
+    "pass": true,
+    "step_times_s": [
+      20.26,
+      31.6,
+      23.46,
+      23.28,
+      15.06
+    ],
+    "mean_step_s": 22.73,
+    "est_2500_steps_hours": 15.79,
+    "live_step6_sha": [
+      "53d14f3526d32087",
+      "99abccf715a79043"
+    ],
+    "resumed_step6_sha": [
+      "f9da47d08592ac95",
+      "c35760991f68292f"
+    ],
+    "cross_rank_bit_exact_all_steps": true,
+    "resume_lr_exact": true,
+    "resume_lrs": [
+      9.600000000000001e-07,
+      1.2e-05
+    ],
+    "resume_loss6_live": 2.61388,
+    "resume_loss6_resumed": 2.61366,
+    "resume_loss6_abs_diff": 0.0002175,
+    "resume_max_param_abs_diff": 1.35e-06,
+    "resume_max_ema_abs_diff": 7.6e-07,
+    "frozen_intact": true,
+    "forbidden_rfm_reads": 0,
+    "peak_vram_gib_by_rank": [
+      25.88,
+      32.26
+    ]
+  }
+}

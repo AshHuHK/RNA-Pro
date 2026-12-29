@@ -1,0 +1,41 @@
+{
+  "version": "flagship_v1_0630_beta_ddp_v1",
+  "seed": 20261228,
+  "world_size": 2,
+  "local_grad_accum": 4,
+  "total_steps": 2500,
+  "schedule_sha256": "d043fb29ab09f330600983544308b3a216e21c552c9b404d2cfd8a5cae845642",
+  "plan_sha256": "b9e6897cb610bca3bc73f4d661469f983efe0b7dabf60d6fa636ae7546312e24",
+  "lr_host": 2e-05,
+  "lr_new": 0.00025,
+  "warmup_steps": 125,
+  "ema_decay": 0.995,
+  "rna_msa_drop_prob": 0.5,
+  "rfm_drop_prob": 0.25,
+  "rfm_corrupt_prob": 0.2,
+  "frozen_sha256": "8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e",
+  "source_sha256s": {
+    "build_flagship_schedule.py": "39944fa1a37706a8d0b9b06a9eaf55ae9d1a7d7e205aba9334d9b1250672d38e",
+    "build_onehop_5A_pool.py": "53d602135e3a1921933601769e8e5ddf2dd4806849343b6b5f8879bea6cd1e7a",
+    "flagship_dataset.py": "42a38fc6100c7531078d064c7232ccc5259648c05c60ed27e71b45cb9bb2fdd0",
+    "train_flagship_ddp.py": "8360c4eea734660b149bdcd51815153e8db9ba5bfa66909a9c264ef87a492efc"
+  },
+  "host_sha": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+  "diags": {
+    "n_msa_stacks_hooked": 3,
+    "msa_blocks_per_ckpt": 1,
+    "msa_train_cutoff": 16384,
+    "msa_test_cutoff": 16384,
+    "msa_chunk_size": 2048,
+    "pf_blocks_per_ckpt": 1,
+    "diff_blocks_per_ckpt": 1,
+    "diff_fine_grained": true,
+    "diff_transformer_blocks_per_ckpt": 1,
+    "atom_enc_blocks_per_ckpt": 1,
+    "atom_dec_blocks_per_ckpt": 1,
+    "n_trainable_host_params": 353658801,
+    "n_trainable_new_params": 623390,
+    "n_frozen_host_params": 14825934,
+    "frozen_sha256": "8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e"
+  }
+}

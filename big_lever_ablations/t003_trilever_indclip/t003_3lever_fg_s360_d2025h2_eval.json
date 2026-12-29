@@ -1,0 +1,2789 @@
+{
+  "version": "t003_eval_v1",
+  "tag": "t003_3lever_fg_s360_d2025h2",
+  "dataset": "d2025h2",
+  "host_sha": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+  "panel_sha256": "4bda99465473448b200a4b91e9b95ca79058ad578579347fc635be1255eb5f11",
+  "ckpt": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_protenix_v1_0630_20261226/v2_clean/dev_post_waveB/t003_trilever_indclip/runs/T003_3Lever_FG_s20261228/step_0360.pt",
+  "ckpt_sha256": "cd9082193c9e0aa12b36a9a3f6d6d480125f1bd40ebef5ca7bcc979d8812c9f3",
+  "zero_geom": false,
+  "enable_rna_tpl": true,
+  "enable_rfm": true,
+  "include_high": false,
+  "enable_rna_msa": true,
+  "n_cycle": 10,
+  "n_sample": 5,
+  "n_step": 200,
+  "records": [
+    {
+      "pdb_id": "9i9w",
+      "domain": "RNA",
+      "block_g": "6478ad442ad6f5a2bda4d182e3794ea5763d8f86fb470bdfbc4ebcf05d6b689e",
+      "novel_vs_abc": true,
+      "n_tokens": 139,
+      "n_rna": 28,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 392.0,
+        "rel_rms": 0.09031734552296014
+      },
+      "paired_mask_sha256": "3c3150a43cb0e89f1bc2bec0473d1f75462d5218d2f28b35cee3bb49e5e10191",
+      "n_o3p_old": 26,
+      "n_o3p_cov1622": 26,
+      "status": "ok",
+      "seconds": 15.84,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.7149620056152344,
+        "rna_c1_rmsd": 6.569856643676758,
+        "complex_lddt": 0.45211751462231276,
+        "rna_lddt": 0.5621239239378029,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.08134642356241234,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.4503200675494973,
+        "rna_lddt": 0.5579713787029035,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 6.071894359588623,
+        "clash_lt2_per_atom": 0.06984572230014026,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.6533817052841187,
+          "rna_c1_rmsd": 5.785763740539551,
+          "complex_lddt": 0.4274364942835844,
+          "rna_lddt": 0.53736536473805,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.06732117812061711,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7149620056152344,
+          "rna_c1_rmsd": 6.569856643676758,
+          "complex_lddt": 0.45211751462231276,
+          "rna_lddt": 0.5621239239378029,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.08134642356241234,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6817420125007629,
+          "rna_c1_rmsd": 6.067266941070557,
+          "complex_lddt": 0.45492310879106107,
+          "rna_lddt": 0.5471498891127257,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.07012622720897616,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6957263946533203,
+          "rna_c1_rmsd": 5.842766761779785,
+          "complex_lddt": 0.45416286863027855,
+          "rna_lddt": 0.5728513282642818,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.06311360448807854,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6922073364257812,
+          "rna_c1_rmsd": 6.093817710876465,
+          "complex_lddt": 0.46296035142025027,
+          "rna_lddt": 0.5703663874616568,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.06732117812061711,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9g4q",
+      "domain": "RNA",
+      "block_g": "136b38f5382c0b48b5d6149f3789cca3eb5553c58877bc4ac4d5d934220cb399",
+      "novel_vs_abc": true,
+      "n_tokens": 150,
+      "n_rna": 144,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 3,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 5202.0,
+        "rel_rms": 0.0887449829653385
+      },
+      "paired_mask_sha256": "cbb1f07855e65ca3e6c4a88c419279403ed5fcc4fab06f52ebbf5afe27b1b585",
+      "n_o3p_old": 100,
+      "n_o3p_cov1622": 102,
+      "status": "ok",
+      "seconds": 17.0,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.2060697078704834,
+        "rna_c1_rmsd": 30.119482040405273,
+        "complex_lddt": 0.19201271341236467,
+        "rna_lddt": 0.1926755881893448,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.01717126073203796,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.20343046689651495,
+        "rna_lddt": 0.20403324243573331,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 36.74361915588379,
+        "clash_lt2_per_atom": 0.016086760054225036,
+        "o3p_bad_frac": 0.002,
+        "o3p_bad_frac_cov1622": 0.00196078431372549
+      },
+      "samples": [
+        {
+          "ranking_score": 0.18069207668304443,
+          "rna_c1_rmsd": 39.55683898925781,
+          "complex_lddt": 0.20402477078255066,
+          "rna_lddt": 0.20464342685417883,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.01717126073203796,
+          "o3p_bad_frac": 0.01,
+          "o3p_bad_frac_cov1622": 0.00980392156862745
+        },
+        {
+          "ranking_score": 0.2060697078704834,
+          "rna_c1_rmsd": 30.119482040405273,
+          "complex_lddt": 0.19201271341236467,
+          "rna_lddt": 0.1926755881893448,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.01717126073203796,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.1821773499250412,
+          "rna_c1_rmsd": 39.851680755615234,
+          "complex_lddt": 0.20967358080991239,
+          "rna_lddt": 0.21034738539942083,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.013556258472661545,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.18186891078948975,
+          "rna_c1_rmsd": 38.938236236572266,
+          "complex_lddt": 0.2147297768445327,
+          "rna_lddt": 0.21536342230035158,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.021238138273836422,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.1964343637228012,
+          "rna_c1_rmsd": 35.25185775756836,
+          "complex_lddt": 0.19671149263321422,
+          "rna_lddt": 0.19713638943537054,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.011296882060551287,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9g4r",
+      "domain": "RNA",
+      "block_g": "cc402d602751f6a6740ef14c4c0f4f819b11b759c89dbc20de393fe6aa44987b",
+      "novel_vs_abc": true,
+      "n_tokens": 68,
+      "n_rna": 67,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 7,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 2137.0,
+        "rel_rms": 0.0886398396960189
+      },
+      "paired_mask_sha256": "35447ceb3bdc31aabd1cd5e78c7a2b5be5af7768c162eb87b0b937550e989649",
+      "n_o3p_old": 45,
+      "n_o3p_cov1622": 46,
+      "status": "ok",
+      "seconds": 14.53,
+      "top1_idx": 2,
+      "top1": {
+        "ranking_score": 0.2593889534473419,
+        "rna_c1_rmsd": 4.097982883453369,
+        "complex_lddt": 0.5764949458550126,
+        "rna_lddt": 0.5774728849091223,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.034482758620689655,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.5031876920094691,
+        "rna_lddt": 0.5038390296590918,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 7.434416580200195,
+        "clash_lt2_per_atom": 0.024039408866995075,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.21896368265151978,
+          "rna_c1_rmsd": 18.279319763183594,
+          "complex_lddt": 0.30620438522554155,
+          "rna_lddt": 0.3064851273197669,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.03152709359605911,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.2407396137714386,
+          "rna_c1_rmsd": 5.0593366622924805,
+          "complex_lddt": 0.5122401137251379,
+          "rna_lddt": 0.5128022072420167,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.013793103448275862,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.2593889534473419,
+          "rna_c1_rmsd": 4.097982883453369,
+          "complex_lddt": 0.5764949458550126,
+          "rna_lddt": 0.5774728849091223,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.034482758620689655,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.23048588633537292,
+          "rna_c1_rmsd": 3.950014591217041,
+          "complex_lddt": 0.5904301564250516,
+          "rna_lddt": 0.5912741672103928,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.023645320197044337,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.22619102895259857,
+          "rna_c1_rmsd": 5.785429000854492,
+          "complex_lddt": 0.5305688588166017,
+          "rna_lddt": 0.5311607616141599,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.016748768472906402,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9g4p",
+      "domain": "RNA",
+      "block_g": "837d8d1948ae331d1781b3fe3f01796eb62654c3ec98a5b23403e60bcfe6c3bf",
+      "novel_vs_abc": true,
+      "n_tokens": 92,
+      "n_rna": 88,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 1852.0,
+        "rel_rms": 0.09153970059192035
+      },
+      "paired_mask_sha256": "500abf32cd1de367205331204f073db79bde8e01c280e84753b13667f6a966a6",
+      "n_o3p_old": 62,
+      "n_o3p_cov1622": 63,
+      "status": "ok",
+      "seconds": 15.71,
+      "top1_idx": 3,
+      "top1": {
+        "ranking_score": 0.6222766041755676,
+        "rna_c1_rmsd": 16.304325103759766,
+        "complex_lddt": 0.3672863373898611,
+        "rna_lddt": 0.369018066923935,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.011307420494699646,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.3636574296264183,
+        "rna_lddt": 0.36520819298120716,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 16.43661575317383,
+        "clash_lt2_per_atom": 0.009187279151943463,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.6195351481437683,
+          "rna_c1_rmsd": 16.236656188964844,
+          "complex_lddt": 0.38190968941771675,
+          "rna_lddt": 0.3836991471488279,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.008480565371024734,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6185616254806519,
+          "rna_c1_rmsd": 15.981729507446289,
+          "complex_lddt": 0.37368985299982604,
+          "rna_lddt": 0.3751299065367991,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.008480565371024734,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6188691258430481,
+          "rna_c1_rmsd": 16.68093490600586,
+          "complex_lddt": 0.3553021468204709,
+          "rna_lddt": 0.356634956819211,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.008480565371024734,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6222766041755676,
+          "rna_c1_rmsd": 16.304325103759766,
+          "complex_lddt": 0.3672863373898611,
+          "rna_lddt": 0.369018066923935,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.011307420494699646,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6155744194984436,
+          "rna_c1_rmsd": 16.979433059692383,
+          "complex_lddt": 0.34009912150421656,
+          "rna_lddt": 0.3415588874772629,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.009187279151943463,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9cfn",
+      "domain": "RNA",
+      "block_g": "66c5f079a4ef386a530eef75aa058b0bc937b1bada429b9e34de94100639f068",
+      "novel_vs_abc": true,
+      "n_tokens": 151,
+      "n_rna": 59,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 2,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 3471.0,
+        "rel_rms": 0.08862659717536782
+      },
+      "paired_mask_sha256": "67b8383f270e1093fe78241533c6d193f4f9959027b469f92dd558d9691aebff",
+      "n_o3p_old": 54,
+      "n_o3p_cov1622": 54,
+      "status": "ok",
+      "seconds": 17.19,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.3368232548236847,
+        "rna_c1_rmsd": 9.150527000427246,
+        "complex_lddt": 0.4308096930987743,
+        "rna_lddt": 0.4820323160151298,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.03785488958990536,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.4051517408791344,
+        "rna_lddt": 0.450078258648379,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 8.770369911193848,
+        "clash_lt2_per_atom": 0.02365930599369085,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.3121933341026306,
+          "rna_c1_rmsd": 8.248562812805176,
+          "complex_lddt": 0.3703458200660904,
+          "rna_lddt": 0.40700948490098054,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.012618296529968454,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.3368232548236847,
+          "rna_c1_rmsd": 9.150527000427246,
+          "complex_lddt": 0.4308096930987743,
+          "rna_lddt": 0.4820323160151298,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.03785488958990536,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.325036883354187,
+          "rna_c1_rmsd": 10.035402297973633,
+          "complex_lddt": 0.4267094535872046,
+          "rna_lddt": 0.4756386982978475,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.016561514195583597,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.3320728838443756,
+          "rna_c1_rmsd": 8.406587600708008,
+          "complex_lddt": 0.4301964554084036,
+          "rna_lddt": 0.4797609174189057,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.026025236593059938,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.33420848846435547,
+          "rna_c1_rmsd": 8.010769844055176,
+          "complex_lddt": 0.3676972822351993,
+          "rna_lddt": 0.4059498766090315,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.025236593059936908,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9e75",
+      "domain": "RNA",
+      "block_g": "f315da529df5ab6e6c93ba7a12bc2c537484515b3f4995aa11d8ac5d98910bea",
+      "novel_vs_abc": true,
+      "n_tokens": 165,
+      "n_rna": 165,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 277,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 25728.0,
+        "rel_rms": 0.09239098263112998
+      },
+      "paired_mask_sha256": "244c063df46686a655757d9eef1e9f9808b50f6302d172f88aa24d314bace33d",
+      "n_o3p_old": 152,
+      "n_o3p_cov1622": 152,
+      "status": "ok",
+      "seconds": 23.56,
+      "top1_idx": 0,
+      "top1": {
+        "ranking_score": 0.08080347627401352,
+        "rna_c1_rmsd": 14.486849784851074,
+        "complex_lddt": 0.5015707830909406,
+        "rna_lddt": 0.5015707830909406,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.008992805755395683,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.5380397867573491,
+        "rna_lddt": 0.5380397867573491,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 13.568172264099122,
+        "clash_lt2_per_atom": 0.009952038369304556,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.08080347627401352,
+          "rna_c1_rmsd": 14.486849784851074,
+          "complex_lddt": 0.5015707830909406,
+          "rna_lddt": 0.5015707830909406,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.008992805755395683,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.08058236539363861,
+          "rna_c1_rmsd": 16.029207229614258,
+          "complex_lddt": 0.5661116555450754,
+          "rna_lddt": 0.5661116555450754,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.006294964028776978,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.07967301458120346,
+          "rna_c1_rmsd": 13.361503601074219,
+          "complex_lddt": 0.5338735159461879,
+          "rna_lddt": 0.5338735159461879,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.01079136690647482,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.08009462803602219,
+          "rna_c1_rmsd": 13.538307189941406,
+          "complex_lddt": 0.5445685423150765,
+          "rna_lddt": 0.5445685423150765,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.010191846522781775,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.0805344358086586,
+          "rna_c1_rmsd": 10.424993515014648,
+          "complex_lddt": 0.5440744368894653,
+          "rna_lddt": 0.5440744368894653,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.013489208633093525,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9e5q",
+      "domain": "RNA",
+      "block_g": "079d9bd432e48d399f8c6d24e28b3ded64abbe6f1ccae62511705eeef11afa40",
+      "novel_vs_abc": false,
+      "n_tokens": 225,
+      "n_rna": 107,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 8,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 5776.0,
+        "rel_rms": 0.0948462649221963
+      },
+      "paired_mask_sha256": "ac6ae692317aacfed114527b30cedadd3be2def37b5c3633fb1d849c96476076",
+      "n_o3p_old": 74,
+      "n_o3p_cov1622": 75,
+      "status": "ok",
+      "seconds": 25.85,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.856593668460846,
+        "rna_c1_rmsd": 2.6261985301971436,
+        "complex_lddt": 0.7542095954411097,
+        "rna_lddt": 0.7671808280146518,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.053469852104664393,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.7520330582124674,
+        "rna_lddt": 0.7656178848372883,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 2.578476810455322,
+        "clash_lt2_per_atom": 0.05426621160409556,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.8562054634094238,
+          "rna_c1_rmsd": 2.6478257179260254,
+          "complex_lddt": 0.7523626028978322,
+          "rna_lddt": 0.767663861676469,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.055176336746302616,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.856593668460846,
+          "rna_c1_rmsd": 2.6261985301971436,
+          "complex_lddt": 0.7542095954411097,
+          "rna_lddt": 0.7671808280146518,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.053469852104664393,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8557329773902893,
+          "rna_c1_rmsd": 2.5850284099578857,
+          "complex_lddt": 0.7530163933423873,
+          "rna_lddt": 0.7662799392935273,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0540386803185438,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.854278564453125,
+          "rna_c1_rmsd": 2.539381265640259,
+          "complex_lddt": 0.7474514643289224,
+          "rna_lddt": 0.7632860154163825,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.05233219567690557,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8553001880645752,
+          "rna_c1_rmsd": 2.493950128555298,
+          "complex_lddt": 0.7531252350520851,
+          "rna_lddt": 0.7636787797854107,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.05631399317406143,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9m79",
+      "domain": "RNA",
+      "block_g": "10dcc971a604e12feec5f85cb6a84973a47ef25006523c6ff9684df57410772e",
+      "novel_vs_abc": false,
+      "n_tokens": 520,
+      "n_rna": 520,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 3,
+      "rfm_used": false,
+      "prior_source": "bypass",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 167973.0,
+        "rel_rms": 0.0922454349263427
+      },
+      "paired_mask_sha256": "186962fde68ae97aa35e880547ea69b986168d43c0f5d0a363181210fdf429bc",
+      "n_o3p_old": 496,
+      "n_o3p_cov1622": 496,
+      "status": "ok",
+      "seconds": 82.89,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.053548283874988556,
+        "rna_c1_rmsd": 43.66400909423828,
+        "complex_lddt": 0.33866174189257925,
+        "rna_lddt": 0.33866174189257925,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.011379667074202952,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.3430531267688256,
+        "rna_lddt": 0.3430531267688256,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 46.834414672851565,
+        "clash_lt2_per_atom": 0.010363961252703845,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.051949143409729004,
+          "rna_c1_rmsd": 41.43932342529297,
+          "complex_lddt": 0.33966861689633193,
+          "rna_lddt": 0.33966861689633193,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.010345151885639049,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.053548283874988556,
+          "rna_c1_rmsd": 43.66400909423828,
+          "complex_lddt": 0.33866174189257925,
+          "rna_lddt": 0.33866174189257925,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.011379667074202952,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.05040302500128746,
+          "rna_c1_rmsd": 45.80869674682617,
+          "complex_lddt": 0.3505566867806154,
+          "rna_lddt": 0.3505566867806154,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.013166556945358789,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.05030817911028862,
+          "rna_c1_rmsd": 54.19852066040039,
+          "complex_lddt": 0.32742506867571347,
+          "rna_lddt": 0.32742506867571347,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.006865418978651368,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.050492603331804276,
+          "rna_c1_rmsd": 49.0615234375,
+          "complex_lddt": 0.35895351959888794,
+          "rna_lddt": 0.35895351959888794,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.010063011379667074,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9uw0",
+      "domain": "RNA",
+      "block_g": "28f7bbcce36cf1c2f20e5ecb66967eb00640974cfc8447ac7c1e8b566cf72400",
+      "novel_vs_abc": false,
+      "n_tokens": 145,
+      "n_rna": 118,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 1,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 4225.0,
+        "rel_rms": 0.09612217902856207
+      },
+      "paired_mask_sha256": "53016478c7fc2ff03a93078ba4ee97d97a06a4dfa98ab4492603cfe81860bf63",
+      "n_o3p_old": 62,
+      "n_o3p_cov1622": 64,
+      "status": "ok",
+      "seconds": 19.22,
+      "top1_idx": 0,
+      "top1": {
+        "ranking_score": 0.8608558177947998,
+        "rna_c1_rmsd": 0.9006385207176208,
+        "complex_lddt": 0.8688169992883347,
+        "rna_lddt": 0.8771463247541034,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.03175723359209598,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.86507043583931,
+        "rna_lddt": 0.8727047863833313,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 0.989742374420166,
+        "clash_lt2_per_atom": 0.028369795342272408,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.8608558177947998,
+          "rna_c1_rmsd": 0.9006385207176208,
+          "complex_lddt": 0.8688169992883347,
+          "rna_lddt": 0.8771463247541034,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.03175723359209598,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8601794242858887,
+          "rna_c1_rmsd": 1.053073763847351,
+          "complex_lddt": 0.8535529397362219,
+          "rna_lddt": 0.8605009997345268,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.028228652081863093,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8578580617904663,
+          "rna_c1_rmsd": 0.9615717530250549,
+          "complex_lddt": 0.8652419652473581,
+          "rna_lddt": 0.8729945502838578,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.028228652081863093,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8576124310493469,
+          "rna_c1_rmsd": 0.9761549234390259,
+          "complex_lddt": 0.8728813557621254,
+          "rna_lddt": 0.8799440310332465,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.02611150317572336,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8567942380905151,
+          "rna_c1_rmsd": 1.0572729110717773,
+          "complex_lddt": 0.8648589191625093,
+          "rna_lddt": 0.8729380261109222,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.027522935779816515,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9lke",
+      "domain": "RNA",
+      "block_g": "05d9de73b3f88379545d5658d6f33d9dfbf9be799998e120ac40766c82f572d5",
+      "novel_vs_abc": false,
+      "n_tokens": 115,
+      "n_rna": 70,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 22,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 4489.0,
+        "rel_rms": 0.09695639103995266
+      },
+      "paired_mask_sha256": "f5c50222424a488d3130e04fc0e4ccd73a32254c84a0be478635268800715595",
+      "n_o3p_old": 69,
+      "n_o3p_cov1622": 69,
+      "status": "ok",
+      "seconds": 15.41,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.8459044098854065,
+        "rna_c1_rmsd": 1.4832344055175781,
+        "complex_lddt": 0.7718947247246022,
+        "rna_lddt": 0.7811525563359185,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.0136986301369863,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.7769983022659319,
+        "rna_lddt": 0.7869490379152705,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 1.4184308052062988,
+        "clash_lt2_per_atom": 0.014220482713633398,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.8455482721328735,
+          "rna_c1_rmsd": 1.415590763092041,
+          "complex_lddt": 0.7755116764276138,
+          "rna_lddt": 0.7874769783826339,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015655577299412915,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8459044098854065,
+          "rna_c1_rmsd": 1.4832344055175781,
+          "complex_lddt": 0.7718947247246022,
+          "rna_lddt": 0.7811525563359185,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0136986301369863,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8402054905891418,
+          "rna_c1_rmsd": 1.4044643640518188,
+          "complex_lddt": 0.7741440776118014,
+          "rna_lddt": 0.7841225826705925,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0136986301369863,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8441972136497498,
+          "rna_c1_rmsd": 1.4137678146362305,
+          "complex_lddt": 0.7766327045963848,
+          "rna_lddt": 0.7857542764884791,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.014350945857795172,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8436382412910461,
+          "rna_c1_rmsd": 1.3750966787338257,
+          "complex_lddt": 0.7868083279692575,
+          "rna_lddt": 0.7962387956987285,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0136986301369863,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9j4o",
+      "domain": "RNA",
+      "block_g": "00092cf31c3c1df0bc45ea2d90f9480831f0d0b9d63c77362c0e57884072b155",
+      "novel_vs_abc": false,
+      "n_tokens": 103,
+      "n_rna": 89,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 5196,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 6694.0,
+        "rel_rms": 0.09764009569559752
+      },
+      "paired_mask_sha256": "f54ce7fa0075cdd393b0223221e25e10acd2814e88238ec6543b41b82e6a58c2",
+      "n_o3p_old": 85,
+      "n_o3p_cov1622": 85,
+      "status": "ok",
+      "seconds": 16.31,
+      "top1_idx": 3,
+      "top1": {
+        "ranking_score": 0.7052475214004517,
+        "rna_c1_rmsd": 3.501703977584839,
+        "complex_lddt": 0.7522206659911369,
+        "rna_lddt": 0.7618974047657647,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.0,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.7556467537039555,
+        "rna_lddt": 0.7663783726818394,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 3.894270896911621,
+        "clash_lt2_per_atom": 0.0003191489361702128,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.6118779182434082,
+          "rna_c1_rmsd": 4.154602527618408,
+          "complex_lddt": 0.7598561149504779,
+          "rna_lddt": 0.7707789092648631,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0005319148936170213,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.6490124464035034,
+          "rna_c1_rmsd": 4.397078037261963,
+          "complex_lddt": 0.7471538449516714,
+          "rna_lddt": 0.7576997396622549,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0005319148936170213,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.4832867980003357,
+          "rna_c1_rmsd": 3.7589190006256104,
+          "complex_lddt": 0.7481628854682947,
+          "rna_lddt": 0.7600997784930954,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0005319148936170213,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7052475214004517,
+          "rna_c1_rmsd": 3.501703977584839,
+          "complex_lddt": 0.7522206659911369,
+          "rna_lddt": 0.7618974047657647,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.628600001335144,
+          "rna_c1_rmsd": 3.659050941467285,
+          "complex_lddt": 0.7708402571581966,
+          "rna_lddt": 0.7814160312232189,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.0,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9ebv",
+      "domain": "RNA",
+      "block_g": "4083d658f9173648e2cd164e8f3b393743f040498ef8bdfa4a7967b60251e350",
+      "novel_vs_abc": false,
+      "n_tokens": 134,
+      "n_rna": 108,
+      "n_prot": 0,
+      "rna_msa_premerge_raw_nonq": 25,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 1.0,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 5817.0,
+        "rel_rms": 0.09535919611235201
+      },
+      "paired_mask_sha256": "af39cf6b041b027217d1846c1d46a3b934fe8031b579fb236fb83afc6651ecb1",
+      "n_o3p_old": 79,
+      "n_o3p_cov1622": 80,
+      "status": "ok",
+      "seconds": 20.38,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.7413659691810608,
+        "rna_c1_rmsd": 4.674160480499268,
+        "complex_lddt": 0.6616918970842917,
+        "rna_lddt": 0.6659517138886285,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "clash_lt2_per_atom": 0.015873015873015872,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.6570864407368353,
+        "rna_lddt": 0.6622803152701149,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 4.369007921218872,
+        "clash_lt2_per_atom": 0.015759637188208615,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.7389571070671082,
+          "rna_c1_rmsd": 4.884744644165039,
+          "complex_lddt": 0.6549155899734703,
+          "rna_lddt": 0.659861181347753,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015306122448979591,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7413659691810608,
+          "rna_c1_rmsd": 4.674160480499268,
+          "complex_lddt": 0.6616918970842917,
+          "rna_lddt": 0.6659517138886285,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015873015873015872,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7377719283103943,
+          "rna_c1_rmsd": 4.651893138885498,
+          "complex_lddt": 0.6404025495456603,
+          "rna_lddt": 0.6453191799466741,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015873015873015872,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7371589541435242,
+          "rna_c1_rmsd": 3.8423869609832764,
+          "complex_lddt": 0.6659652380045831,
+          "rna_lddt": 0.6709280038677021,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015873015873015872,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.740217924118042,
+          "rna_c1_rmsd": 3.7918543815612793,
+          "complex_lddt": 0.6624569290761709,
+          "rna_lddt": 0.6693414972998166,
+          "prot_lddt": null,
+          "iface_lddt": null,
+          "clash_lt2_per_atom": 0.015873015873015872,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9w2k",
+      "domain": "RNP",
+      "block_g": "64af23ddc9092361b1a35fc38c72e7bd310c0d0c30507c8bfd4521572f14114b",
+      "novel_vs_abc": true,
+      "n_tokens": 874,
+      "n_rna": 43,
+      "n_prot": 790,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 233.0,
+        "rel_rms": 0.08961485344873218
+      },
+      "paired_mask_sha256": "278f4f91ff07223e7d3ba841e34d9551833046659ce981cbba785cd2c11f9fd3",
+      "n_o3p_old": 21,
+      "n_o3p_cov1622": 22,
+      "status": "ok",
+      "seconds": 204.09,
+      "top1_idx": 2,
+      "top1": {
+        "ranking_score": 0.9465636610984802,
+        "rna_c1_rmsd": 0.5624110102653503,
+        "complex_lddt": 0.820215938867532,
+        "rna_lddt": 0.8490037160659507,
+        "prot_lddt": 0.8277834671535392,
+        "iface_lddt": 0.7508154543993193,
+        "clash_lt2_per_atom": 0.005393586005830904,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8241693131060416,
+        "rna_lddt": 0.8579342871345151,
+        "prot_lddt": 0.8312427321112319,
+        "iface_lddt": 0.7555946058798255,
+        "rna_c1_rmsd": 0.5238314867019653,
+        "clash_lt2_per_atom": 0.005276967930029155,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.945926308631897,
+          "rna_c1_rmsd": 0.4828929305076599,
+          "complex_lddt": 0.8333552231113553,
+          "rna_lddt": 0.8770203465270691,
+          "prot_lddt": 0.8390096041852819,
+          "iface_lddt": 0.764608852305266,
+          "clash_lt2_per_atom": 0.004810495626822157,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9465141296386719,
+          "rna_c1_rmsd": 0.5325433611869812,
+          "complex_lddt": 0.8252713520149936,
+          "rna_lddt": 0.8516516799846172,
+          "prot_lddt": 0.8333973564339353,
+          "iface_lddt": 0.745899106643994,
+          "clash_lt2_per_atom": 0.0052478134110787176,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9465636610984802,
+          "rna_c1_rmsd": 0.5624110102653503,
+          "complex_lddt": 0.820215938867532,
+          "rna_lddt": 0.8490037160659507,
+          "prot_lddt": 0.8277834671535392,
+          "iface_lddt": 0.7508154543993193,
+          "clash_lt2_per_atom": 0.005393586005830904,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9465228319168091,
+          "rna_c1_rmsd": 0.517686665058136,
+          "complex_lddt": 0.816175536896305,
+          "rna_lddt": 0.8567469875569121,
+          "prot_lddt": 0.8238099387529778,
+          "iface_lddt": 0.7528518341466113,
+          "clash_lt2_per_atom": 0.0055393586005830905,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9464878439903259,
+          "rna_c1_rmsd": 0.5236234664916992,
+          "complex_lddt": 0.8258285146400215,
+          "rna_lddt": 0.855248705538027,
+          "prot_lddt": 0.8322132940304249,
+          "iface_lddt": 0.7637977819039375,
+          "clash_lt2_per_atom": 0.005393586005830904,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9rvp",
+      "domain": "RNP",
+      "block_g": "d396724de6206de8b5c939811d38b774a52c56898e0bbf053e88237634c4b4b3",
+      "novel_vs_abc": true,
+      "n_tokens": 171,
+      "n_rna": 34,
+      "n_prot": 137,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 1079.0,
+        "rel_rms": 0.08778168182956664
+      },
+      "paired_mask_sha256": "62e698a46ce81678fb03c96b0032db12299529bbdfafc9c3a7f049f90208a1b1",
+      "n_o3p_old": 28,
+      "n_o3p_cov1622": 28,
+      "status": "ok",
+      "seconds": 30.22,
+      "top1_idx": 2,
+      "top1": {
+        "ranking_score": 0.5542941093444824,
+        "rna_c1_rmsd": 7.084593296051025,
+        "complex_lddt": 0.65440666055541,
+        "rna_lddt": 0.5359470772261804,
+        "prot_lddt": 0.8384716723987278,
+        "iface_lddt": 0.17781202665204685,
+        "clash_lt2_per_atom": 0.011411411411411412,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.6493880360757911,
+        "rna_lddt": 0.5266360199409749,
+        "prot_lddt": 0.8471541096160555,
+        "iface_lddt": 0.10619093719316142,
+        "rna_c1_rmsd": 9.954880332946777,
+        "clash_lt2_per_atom": 0.005405405405405406,
+        "o3p_bad_frac": 0.007142857142857143,
+        "o3p_bad_frac_cov1622": 0.007142857142857143
+      },
+      "samples": [
+        {
+          "ranking_score": 0.4722428321838379,
+          "rna_c1_rmsd": 14.27933406829834,
+          "complex_lddt": 0.6254308700492114,
+          "rna_lddt": 0.4763984694653748,
+          "prot_lddt": 0.8446796847154343,
+          "iface_lddt": 0.025182646159489588,
+          "clash_lt2_per_atom": 0.004204204204204204,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.531610906124115,
+          "rna_c1_rmsd": 9.842741012573242,
+          "complex_lddt": 0.6551383798283813,
+          "rna_lddt": 0.5274577015107395,
+          "prot_lddt": 0.8444613015014575,
+          "iface_lddt": 0.14113043299304828,
+          "clash_lt2_per_atom": 0.004804804804804805,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5542941093444824,
+          "rna_c1_rmsd": 7.084593296051025,
+          "complex_lddt": 0.65440666055541,
+          "rna_lddt": 0.5359470772261804,
+          "prot_lddt": 0.8384716723987278,
+          "iface_lddt": 0.17781202665204685,
+          "clash_lt2_per_atom": 0.011411411411411412,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5333064198493958,
+          "rna_c1_rmsd": 4.49839448928833,
+          "complex_lddt": 0.6616549373524109,
+          "rna_lddt": 0.591339707042068,
+          "prot_lddt": 0.8453745985592163,
+          "iface_lddt": 0.09145121054234509,
+          "clash_lt2_per_atom": 0.0036036036036036037,
+          "o3p_bad_frac": 0.03571428571428571,
+          "o3p_bad_frac_cov1622": 0.03571428571428571
+        },
+        {
+          "ranking_score": 0.49959346652030945,
+          "rna_c1_rmsd": 14.06933879852295,
+          "complex_lddt": 0.6503093325935415,
+          "rna_lddt": 0.5020371444605117,
+          "prot_lddt": 0.8627832909054426,
+          "iface_lddt": 0.09537836961887723,
+          "clash_lt2_per_atom": 0.003003003003003003,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9pmm",
+      "domain": "RNP",
+      "block_g": "add75322c4f255062bb71863fe78ffa0540f0b33821687717fc5c19a3751d36a",
+      "novel_vs_abc": true,
+      "n_tokens": 388,
+      "n_rna": 9,
+      "n_prot": 379,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 49.0,
+        "rel_rms": 0.08725803237765062
+      },
+      "paired_mask_sha256": "4ed2a104d8b2a55492ef05fea58adbbb138beb5d4cf5fe6c864e003184270194",
+      "n_o3p_old": 8,
+      "n_o3p_cov1622": 8,
+      "status": "ok",
+      "seconds": 45.22,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.9520001411437988,
+        "rna_c1_rmsd": 0.7202353477478027,
+        "complex_lddt": 0.8534280319816221,
+        "rna_lddt": 0.8939263457821339,
+        "prot_lddt": 0.8527083572407527,
+        "iface_lddt": 0.900509638178986,
+        "clash_lt2_per_atom": 0.0006387735547748323,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8565184470411282,
+        "rna_lddt": 0.9154324557740134,
+        "prot_lddt": 0.8549187468164832,
+        "iface_lddt": 0.9133270139484624,
+        "rna_c1_rmsd": 0.6303294897079468,
+        "clash_lt2_per_atom": 0.00031938677738741617,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.9517713189125061,
+          "rna_c1_rmsd": 0.621372401714325,
+          "complex_lddt": 0.8560131757742249,
+          "rna_lddt": 0.9181786359521641,
+          "prot_lddt": 0.8534378049842838,
+          "iface_lddt": 0.9296398928279723,
+          "clash_lt2_per_atom": 0.00031938677738741617,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9520001411437988,
+          "rna_c1_rmsd": 0.7202353477478027,
+          "complex_lddt": 0.8534280319816221,
+          "rna_lddt": 0.8939263457821339,
+          "prot_lddt": 0.8527083572407527,
+          "iface_lddt": 0.900509638178986,
+          "clash_lt2_per_atom": 0.0006387735547748323,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9517343044281006,
+          "rna_c1_rmsd": 0.5713488459587097,
+          "complex_lddt": 0.8591510118136892,
+          "rna_lddt": 0.9416253377870264,
+          "prot_lddt": 0.8569806809699166,
+          "iface_lddt": 0.9171994321825157,
+          "clash_lt2_per_atom": 0.00031938677738741617,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9518909454345703,
+          "rna_c1_rmsd": 0.6729468107223511,
+          "complex_lddt": 0.857704499259361,
+          "rna_lddt": 0.9195100873904332,
+          "prot_lddt": 0.8557866003111485,
+          "iface_lddt": 0.9221017498136543,
+          "clash_lt2_per_atom": 0.00031938677738741617,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9516651630401611,
+          "rna_c1_rmsd": 0.5657440423965454,
+          "complex_lddt": 0.8562955163767436,
+          "rna_lddt": 0.9039218719583098,
+          "prot_lddt": 0.8556802905763141,
+          "iface_lddt": 0.8971843567391841,
+          "clash_lt2_per_atom": 0.0,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9psc",
+      "domain": "RNP",
+      "block_g": "11fcb76e881f6f170a24688e866862d53c6dcf51240df470c842b3b84176510c",
+      "novel_vs_abc": true,
+      "n_tokens": 422,
+      "n_rna": 11,
+      "n_prot": 411,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 64.0,
+        "rel_rms": 0.08725467430058052
+      },
+      "paired_mask_sha256": "42e379b9fe73a6d2a35603c8b7e6f7e7a1d7192ebc3631d26590f141856cfe6f",
+      "n_o3p_old": 10,
+      "n_o3p_cov1622": 10,
+      "status": "ok",
+      "seconds": 40.52,
+      "top1_idx": 2,
+      "top1": {
+        "ranking_score": 0.9278493523597717,
+        "rna_c1_rmsd": 3.1869466304779053,
+        "complex_lddt": 0.8133174107599381,
+        "rna_lddt": 0.7329699688472238,
+        "prot_lddt": 0.8242722226744494,
+        "iface_lddt": 0.725716138848519,
+        "clash_lt2_per_atom": 0.0008605851979345956,
+        "o3p_bad_frac": 0.1,
+        "o3p_bad_frac_cov1622": 0.1
+      },
+      "mean5": {
+        "complex_lddt": 0.8161131157708764,
+        "rna_lddt": 0.7933234679647725,
+        "prot_lddt": 0.8227350406472409,
+        "iface_lddt": 0.7632986516415808,
+        "rna_c1_rmsd": 2.6225374221801756,
+        "clash_lt2_per_atom": 0.0015490533562822718,
+        "o3p_bad_frac": 0.04,
+        "o3p_bad_frac_cov1622": 0.04
+      },
+      "samples": [
+        {
+          "ranking_score": 0.9273235201835632,
+          "rna_c1_rmsd": 2.817648410797119,
+          "complex_lddt": 0.8124707250276552,
+          "rna_lddt": 0.7520742525354244,
+          "prot_lddt": 0.821771043152346,
+          "iface_lddt": 0.7490429768031359,
+          "clash_lt2_per_atom": 0.0005737234652897303,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9276223182678223,
+          "rna_c1_rmsd": 2.4587016105651855,
+          "complex_lddt": 0.8183566275056939,
+          "rna_lddt": 0.8309279630818075,
+          "prot_lddt": 0.8233764654881859,
+          "iface_lddt": 0.7698799957774596,
+          "clash_lt2_per_atom": 0.002294893861158921,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9278493523597717,
+          "rna_c1_rmsd": 3.1869466304779053,
+          "complex_lddt": 0.8133174107599381,
+          "rna_lddt": 0.7329699688472238,
+          "prot_lddt": 0.8242722226744494,
+          "iface_lddt": 0.725716138848519,
+          "clash_lt2_per_atom": 0.0008605851979345956,
+          "o3p_bad_frac": 0.1,
+          "o3p_bad_frac_cov1622": 0.1
+        },
+        {
+          "ranking_score": 0.9273034334182739,
+          "rna_c1_rmsd": 2.391986846923828,
+          "complex_lddt": 0.817943197260213,
+          "rna_lddt": 0.8174542403566051,
+          "prot_lddt": 0.8222104317332241,
+          "iface_lddt": 0.782232093266989,
+          "clash_lt2_per_atom": 0.002294893861158921,
+          "o3p_bad_frac": 0.1,
+          "o3p_bad_frac_cov1622": 0.1
+        },
+        {
+          "ranking_score": 0.9275783896446228,
+          "rna_c1_rmsd": 2.257403612136841,
+          "complex_lddt": 0.8184776183008821,
+          "rna_lddt": 0.8331909150028023,
+          "prot_lddt": 0.8220450401879993,
+          "iface_lddt": 0.7896220535118008,
+          "clash_lt2_per_atom": 0.0017211703958691911,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "8vv2",
+      "domain": "RNP",
+      "block_g": "68e8faab2c226f2b661a58505802d543a019cdf90b4ad6f2671f8d18b1fb0a81",
+      "novel_vs_abc": true,
+      "n_tokens": 999,
+      "n_rna": 27,
+      "n_prot": 972,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 549.0,
+        "rel_rms": 0.0874732629149136
+      },
+      "paired_mask_sha256": "1efa15c633ff6ac094d803e6928b6cdb3f2c222cf82d8dc105c83fb6fc5873b1",
+      "n_o3p_old": 19,
+      "n_o3p_cov1622": 19,
+      "status": "ok",
+      "seconds": 271.23,
+      "top1_idx": 3,
+      "top1": {
+        "ranking_score": 0.5850394368171692,
+        "rna_c1_rmsd": 13.337257385253906,
+        "complex_lddt": 0.8034489780085713,
+        "rna_lddt": 0.3908072285244075,
+        "prot_lddt": 0.8616340111034525,
+        "iface_lddt": 0.29624233192479943,
+        "clash_lt2_per_atom": 0.002147766323024055,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8047365771125463,
+        "rna_lddt": 0.39994739543414365,
+        "prot_lddt": 0.8612936341943758,
+        "iface_lddt": 0.31120139431311,
+        "rna_c1_rmsd": 10.961850357055663,
+        "clash_lt2_per_atom": 0.002949599083619702,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.5764474868774414,
+          "rna_c1_rmsd": 11.464043617248535,
+          "complex_lddt": 0.8046101278298632,
+          "rna_lddt": 0.3997206678277517,
+          "prot_lddt": 0.8623254084071614,
+          "iface_lddt": 0.3011327995650933,
+          "clash_lt2_per_atom": 0.005584192439862543,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5692396759986877,
+          "rna_c1_rmsd": 9.871050834655762,
+          "complex_lddt": 0.8049720232485866,
+          "rna_lddt": 0.3840958411967162,
+          "prot_lddt": 0.8625201207742949,
+          "iface_lddt": 0.2945686213687099,
+          "clash_lt2_per_atom": 0.001718213058419244,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5700366497039795,
+          "rna_c1_rmsd": 10.286087036132812,
+          "complex_lddt": 0.8061854811915132,
+          "rna_lddt": 0.3998374837578324,
+          "prot_lddt": 0.8601511821905062,
+          "iface_lddt": 0.34108677233828893,
+          "clash_lt2_per_atom": 0.002147766323024055,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5850394368171692,
+          "rna_c1_rmsd": 13.337257385253906,
+          "complex_lddt": 0.8034489780085713,
+          "rna_lddt": 0.3908072285244075,
+          "prot_lddt": 0.8616340111034525,
+          "iface_lddt": 0.29624233192479943,
+          "clash_lt2_per_atom": 0.002147766323024055,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5729360580444336,
+          "rna_c1_rmsd": 9.850812911987305,
+          "complex_lddt": 0.804466275284197,
+          "rna_lddt": 0.4252757558640105,
+          "prot_lddt": 0.8598374484964644,
+          "iface_lddt": 0.3229764463686584,
+          "clash_lt2_per_atom": 0.003150057273768614,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9kfx",
+      "domain": "RNP",
+      "block_g": "145f136bbac2de36c6038c4d5a8df68733e41821d1710768f01854081322fb3f",
+      "novel_vs_abc": true,
+      "n_tokens": 632,
+      "n_rna": 18,
+      "n_prot": 612,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": false,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 289.0,
+        "rel_rms": 0.08792327059805347
+      },
+      "paired_mask_sha256": "c5c9454eb0377e8e538bbded3ac72b0ba2359a093f20713e118f867a17e6684e",
+      "n_o3p_old": 17,
+      "n_o3p_cov1622": 17,
+      "status": "ok",
+      "seconds": 104.26,
+      "top1_idx": 4,
+      "top1": {
+        "ranking_score": 0.8172810673713684,
+        "rna_c1_rmsd": 3.6732401847839355,
+        "complex_lddt": 0.8395177882934415,
+        "rna_lddt": 0.6395835764857118,
+        "prot_lddt": 0.8671225440769167,
+        "iface_lddt": 0.7001505478730775,
+        "clash_lt2_per_atom": 0.0030959752321981426,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8205360232419062,
+        "rna_lddt": 0.6082570112147577,
+        "prot_lddt": 0.8684633559632584,
+        "iface_lddt": 0.5255866515636874,
+        "rna_c1_rmsd": 4.513871335983277,
+        "clash_lt2_per_atom": 0.002631578947368421,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.8139918446540833,
+          "rna_c1_rmsd": 5.862137794494629,
+          "complex_lddt": 0.7919194653501525,
+          "rna_lddt": 0.5287055009066086,
+          "prot_lddt": 0.8687457236199596,
+          "iface_lddt": 0.2814618021978396,
+          "clash_lt2_per_atom": 0.0025154798761609907,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8150998950004578,
+          "rna_c1_rmsd": 5.320268630981445,
+          "complex_lddt": 0.7894996953326995,
+          "rna_lddt": 0.5727457735349633,
+          "prot_lddt": 0.8668243650112923,
+          "iface_lddt": 0.2879895854000375,
+          "clash_lt2_per_atom": 0.0023219814241486067,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8172128200531006,
+          "rna_c1_rmsd": 4.037141799926758,
+          "complex_lddt": 0.8417345047937442,
+          "rna_lddt": 0.657435995683935,
+          "prot_lddt": 0.8697761641960485,
+          "iface_lddt": 0.68717157847716,
+          "clash_lt2_per_atom": 0.003289473684210526,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8165260553359985,
+          "rna_c1_rmsd": 3.6765682697296143,
+          "complex_lddt": 0.8400086624394936,
+          "rna_lddt": 0.6428142094625702,
+          "prot_lddt": 0.8698479829120747,
+          "iface_lddt": 0.6711597438703231,
+          "clash_lt2_per_atom": 0.001934984520123839,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.8172810673713684,
+          "rna_c1_rmsd": 3.6732401847839355,
+          "complex_lddt": 0.8395177882934415,
+          "rna_lddt": 0.6395835764857118,
+          "prot_lddt": 0.8671225440769167,
+          "iface_lddt": 0.7001505478730775,
+          "clash_lt2_per_atom": 0.0030959752321981426,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9ojv",
+      "domain": "RNP",
+      "block_g": "80caef12cb966694436d4c58d9b95ecd7c678b9b338e5f9f6ee5a08609f0a4f2",
+      "novel_vs_abc": true,
+      "n_tokens": 946,
+      "n_rna": 48,
+      "n_prot": 898,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 668.0,
+        "rel_rms": 0.09421476668075884
+      },
+      "paired_mask_sha256": "203f7bc75ef674ced08c767373a3ec8756e0e9b5d9fa700f7013b44ebcc20b12",
+      "n_o3p_old": 33,
+      "n_o3p_cov1622": 33,
+      "status": "ok",
+      "seconds": 262.46,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.4647846817970276,
+        "rna_c1_rmsd": 1.2630970478057861,
+        "complex_lddt": 0.8097059400398379,
+        "rna_lddt": 0.8482421930942607,
+        "prot_lddt": 0.885324675811606,
+        "iface_lddt": 0.05591696190769359,
+        "clash_lt2_per_atom": 0.0015235457063711912,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.806877932247354,
+        "rna_lddt": 0.8344964554039344,
+        "prot_lddt": 0.8848184020915003,
+        "iface_lddt": 0.03479231239147114,
+        "rna_c1_rmsd": 1.2204147100448608,
+        "clash_lt2_per_atom": 0.0007756232686980611,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.42697691917419434,
+          "rna_c1_rmsd": 1.2656943798065186,
+          "complex_lddt": 0.8070243702782527,
+          "rna_lddt": 0.8113034524018617,
+          "prot_lddt": 0.8856685761967796,
+          "iface_lddt": 0.03301499654120209,
+          "clash_lt2_per_atom": 0.0009695290858725762,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.4647846817970276,
+          "rna_c1_rmsd": 1.2630970478057861,
+          "complex_lddt": 0.8097059400398379,
+          "rna_lddt": 0.8482421930942607,
+          "prot_lddt": 0.885324675811606,
+          "iface_lddt": 0.05591696190769359,
+          "clash_lt2_per_atom": 0.0015235457063711912,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.4234302341938019,
+          "rna_c1_rmsd": 1.1353024244308472,
+          "complex_lddt": 0.8053908479631984,
+          "rna_lddt": 0.8482105871786189,
+          "prot_lddt": 0.8848243910768875,
+          "iface_lddt": 0.011535133969340024,
+          "clash_lt2_per_atom": 0.0004155124653739612,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.4203716516494751,
+          "rna_c1_rmsd": 1.2353596687316895,
+          "complex_lddt": 0.8035861606367033,
+          "rna_lddt": 0.8543929014580762,
+          "prot_lddt": 0.8778950035746075,
+          "iface_lddt": 0.06366195772088562,
+          "clash_lt2_per_atom": 0.0004155124653739612,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.4369058310985565,
+          "rna_c1_rmsd": 1.202620029449463,
+          "complex_lddt": 0.8086823423187777,
+          "rna_lddt": 0.8103331428868545,
+          "prot_lddt": 0.8903793637976208,
+          "iface_lddt": 0.009832511818234382,
+          "clash_lt2_per_atom": 0.000554016620498615,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9n9c",
+      "domain": "RNP",
+      "block_g": "2532246d6b3c1265211e50a6ee5601fe31781d78a39417e12b6d14febfcc6e07",
+      "novel_vs_abc": true,
+      "n_tokens": 824,
+      "n_rna": 93,
+      "n_prot": 730,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 6828.0,
+        "rel_rms": 0.08918690107422417
+      },
+      "paired_mask_sha256": "b9dc931340b8d101a50f39832db36f91378cfb4670b106bba884bb5b81629cc1",
+      "n_o3p_old": 87,
+      "n_o3p_cov1622": 87,
+      "status": "ok",
+      "seconds": 167.93,
+      "top1_idx": 4,
+      "top1": {
+        "ranking_score": 0.5221128463745117,
+        "rna_c1_rmsd": 23.39462661743164,
+        "complex_lddt": 0.5111371362159476,
+        "rna_lddt": 0.2873198298204412,
+        "prot_lddt": 0.6795201536612684,
+        "iface_lddt": 0.03017815563626388,
+        "clash_lt2_per_atom": 0.006445672191528545,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.5229371356259465,
+        "rna_lddt": 0.2742073394900719,
+        "prot_lddt": 0.703646351786502,
+        "iface_lddt": 0.02697017231576985,
+        "rna_c1_rmsd": 23.874521255493164,
+        "clash_lt2_per_atom": 0.009418574059458038,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.5124415159225464,
+          "rna_c1_rmsd": 23.186914443969727,
+          "complex_lddt": 0.5198749970682273,
+          "rna_lddt": 0.2558996320542766,
+          "prot_lddt": 0.7079917810442963,
+          "iface_lddt": 0.014622965539009526,
+          "clash_lt2_per_atom": 0.009471191791633781,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5154340267181396,
+          "rna_c1_rmsd": 25.94740104675293,
+          "complex_lddt": 0.5246966864229171,
+          "rna_lddt": 0.2591638601717947,
+          "prot_lddt": 0.7091025395810743,
+          "iface_lddt": 0.029487940258194064,
+          "clash_lt2_per_atom": 0.011970534069981584,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5174542665481567,
+          "rna_c1_rmsd": 21.33843231201172,
+          "complex_lddt": 0.5297254566718901,
+          "rna_lddt": 0.28790300617333675,
+          "prot_lddt": 0.7097817092983878,
+          "iface_lddt": 0.036526263556375255,
+          "clash_lt2_per_atom": 0.0122336227308603,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5076695680618286,
+          "rna_c1_rmsd": 25.505231857299805,
+          "complex_lddt": 0.5292514017507504,
+          "rna_lddt": 0.28075036923051055,
+          "prot_lddt": 0.7118355753474837,
+          "iface_lddt": 0.024035536589006506,
+          "clash_lt2_per_atom": 0.0069718495132859775,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.5221128463745117,
+          "rna_c1_rmsd": 23.39462661743164,
+          "complex_lddt": 0.5111371362159476,
+          "rna_lddt": 0.2873198298204412,
+          "prot_lddt": 0.6795201536612684,
+          "iface_lddt": 0.03017815563626388,
+          "clash_lt2_per_atom": 0.006445672191528545,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9l5y",
+      "domain": "RNP",
+      "block_g": "8d3694830952280de4dd33dd5f8214fb7d6afeb4637c4a0a686cb059841052a1",
+      "novel_vs_abc": true,
+      "n_tokens": 1124,
+      "n_rna": 124,
+      "n_prot": 1000,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 2,
+        "slots_used": 8,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 2.0,
+        "n_slots": 8.0,
+        "sup_pairs": 6376.0,
+        "rel_rms": 0.09015002421399085
+      },
+      "paired_mask_sha256": "c937d994956d8fbb209ed6f1eb05155d44c87f9185a6136c340c60cac14d9fd2",
+      "n_o3p_old": 30,
+      "n_o3p_cov1622": 30,
+      "status": "ok",
+      "seconds": 322.86,
+      "top1_idx": 2,
+      "top1": {
+        "ranking_score": 0.26850003004074097,
+        "rna_c1_rmsd": 53.81886672973633,
+        "complex_lddt": 0.6663302188540917,
+        "rna_lddt": 0.5119057494429974,
+        "prot_lddt": 0.7209356430688273,
+        "iface_lddt": 0.0,
+        "clash_lt2_per_atom": 0.0012310722639418935,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.6704963243351607,
+        "rna_lddt": 0.5703232972396479,
+        "prot_lddt": 0.7214042306750791,
+        "iface_lddt": 0.014025354629366596,
+        "rna_c1_rmsd": 53.89504699707031,
+        "clash_lt2_per_atom": 0.001920472731749354,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.2586304247379303,
+          "rna_c1_rmsd": 53.442543029785156,
+          "complex_lddt": 0.6700029032963134,
+          "rna_lddt": 0.5459758939304941,
+          "prot_lddt": 0.7230525747430075,
+          "iface_lddt": 0.0,
+          "clash_lt2_per_atom": 0.0027083589806721656,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.2595561146736145,
+          "rna_c1_rmsd": 51.84915542602539,
+          "complex_lddt": 0.6691657190172466,
+          "rna_lddt": 0.5657450366714859,
+          "prot_lddt": 0.7218435580623349,
+          "iface_lddt": 0.0,
+          "clash_lt2_per_atom": 0.004185645697402438,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.26850003004074097,
+          "rna_c1_rmsd": 53.81886672973633,
+          "complex_lddt": 0.6663302188540917,
+          "rna_lddt": 0.5119057494429974,
+          "prot_lddt": 0.7209356430688273,
+          "iface_lddt": 0.0,
+          "clash_lt2_per_atom": 0.0012310722639418935,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.2604539096355438,
+          "rna_c1_rmsd": 50.10649108886719,
+          "complex_lddt": 0.6716705475088973,
+          "rna_lddt": 0.5182390976857392,
+          "prot_lddt": 0.7194942758587068,
+          "iface_lddt": 0.07012677314683298,
+          "clash_lt2_per_atom": 0.0009848578111535148,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.2517702579498291,
+          "rna_c1_rmsd": 60.2581787109375,
+          "complex_lddt": 0.6753122329992545,
+          "rna_lddt": 0.7097507084675231,
+          "prot_lddt": 0.7216951016425186,
+          "iface_lddt": 0.0,
+          "clash_lt2_per_atom": 0.0004924289055767574,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9nm3",
+      "domain": "RNP",
+      "block_g": "0198ae31be9900164e452450645cd8c3e50bae2260f6f349d58c5e2dba46883a",
+      "novel_vs_abc": false,
+      "n_tokens": 463,
+      "n_rna": 9,
+      "n_prot": 454,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 49.0,
+        "rel_rms": 0.08701256597637226
+      },
+      "paired_mask_sha256": "e53d24d9a21b3d0e2bff9d5cb6369658faa0aa02ddfb6f2b88c65fee8eda2e9e",
+      "n_o3p_old": 8,
+      "n_o3p_cov1622": 8,
+      "status": "ok",
+      "seconds": 47.03,
+      "top1_idx": 4,
+      "top1": {
+        "ranking_score": 0.9448546171188354,
+        "rna_c1_rmsd": 0.3917020559310913,
+        "complex_lddt": 0.8849156006117103,
+        "rna_lddt": 0.9556499360906294,
+        "prot_lddt": 0.8824558289667175,
+        "iface_lddt": 0.9280708795084255,
+        "clash_lt2_per_atom": 0.0,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8834228400023008,
+        "rna_lddt": 0.943967153924366,
+        "prot_lddt": 0.8816106881402144,
+        "iface_lddt": 0.9174622243501347,
+        "rna_c1_rmsd": 0.4577017605304718,
+        "clash_lt2_per_atom": 0.0006505026611472502,
+        "o3p_bad_frac": 0.025,
+        "o3p_bad_frac_cov1622": 0.025
+      },
+      "samples": [
+        {
+          "ranking_score": 0.9447780847549438,
+          "rna_c1_rmsd": 0.5326249599456787,
+          "complex_lddt": 0.883209274760885,
+          "rna_lddt": 0.9344636958279592,
+          "prot_lddt": 0.8818649286623975,
+          "iface_lddt": 0.9085289536946057,
+          "clash_lt2_per_atom": 0.0005913660555884093,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9445816278457642,
+          "rna_c1_rmsd": 0.4163495600223541,
+          "complex_lddt": 0.8817067133799678,
+          "rna_lddt": 0.9446180295609617,
+          "prot_lddt": 0.8799189691102487,
+          "iface_lddt": 0.9203795710560376,
+          "clash_lt2_per_atom": 0.0008870490833826139,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9446507096290588,
+          "rna_c1_rmsd": 0.45771458745002747,
+          "complex_lddt": 0.8854535558899356,
+          "rna_lddt": 0.950931529392404,
+          "prot_lddt": 0.8835005767212896,
+          "iface_lddt": 0.9174902065049745,
+          "clash_lt2_per_atom": 0.0,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.9446353912353516,
+          "rna_c1_rmsd": 0.4901176393032074,
+          "complex_lddt": 0.8818290553690058,
+          "rna_lddt": 0.9341725787498754,
+          "prot_lddt": 0.8803131372404183,
+          "iface_lddt": 0.9128415109866297,
+          "clash_lt2_per_atom": 0.0017740981667652277,
+          "o3p_bad_frac": 0.125,
+          "o3p_bad_frac_cov1622": 0.125
+        },
+        {
+          "ranking_score": 0.9448546171188354,
+          "rna_c1_rmsd": 0.3917020559310913,
+          "complex_lddt": 0.8849156006117103,
+          "rna_lddt": 0.9556499360906294,
+          "prot_lddt": 0.8824558289667175,
+          "iface_lddt": 0.9280708795084255,
+          "clash_lt2_per_atom": 0.0,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    },
+    {
+      "pdb_id": "9ebu",
+      "domain": "RNP",
+      "block_g": "026e9f1f6cb494349317ce542162d8d4145f2071e729cd4914c20a12b272c457",
+      "novel_vs_abc": false,
+      "n_tokens": 1007,
+      "n_rna": 52,
+      "n_prot": 954,
+      "rna_msa_premerge_raw_nonq": 0,
+      "rfm_used": true,
+      "prior_source": "rfm250630_dev_asm",
+      "g": 0.4994,
+      "rna_tpl_meta": {
+        "has": true,
+        "dropped": false,
+        "chains_mapped": 1,
+        "slots_used": 4,
+        "ambiguous_c1_disabled": 0
+      },
+      "rna_tpl_stats": {
+        "has": 1.0,
+        "n_blocks": 1.0,
+        "n_slots": 4.0,
+        "sup_pairs": 2704.0,
+        "rel_rms": 0.08936159808484044
+      },
+      "paired_mask_sha256": "06886526c53d314cff79882bd3fb461bbc0253e8d49df61030fdd70366721051",
+      "n_o3p_old": 48,
+      "n_o3p_cov1622": 48,
+      "status": "ok",
+      "seconds": 251.11,
+      "top1_idx": 1,
+      "top1": {
+        "ranking_score": 0.7386443614959717,
+        "rna_c1_rmsd": 7.094784259796143,
+        "complex_lddt": 0.7279229208444542,
+        "rna_lddt": 0.41352660914172,
+        "prot_lddt": 0.814104730211885,
+        "iface_lddt": 0.2751284713394263,
+        "clash_lt2_per_atom": 0.0013585278498209213,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.7259685867105176,
+        "rna_lddt": 0.422926946513473,
+        "prot_lddt": 0.8123690986655742,
+        "iface_lddt": 0.2666044796782672,
+        "rna_c1_rmsd": 7.298798370361328,
+        "clash_lt2_per_atom": 0.0020748425342719526,
+        "o3p_bad_frac": 0.0,
+        "o3p_bad_frac_cov1622": 0.0
+      },
+      "samples": [
+        {
+          "ranking_score": 0.735318660736084,
+          "rna_c1_rmsd": 8.130035400390625,
+          "complex_lddt": 0.7223230749361332,
+          "rna_lddt": 0.4266611070649915,
+          "prot_lddt": 0.8119990211057283,
+          "iface_lddt": 0.24469089793826276,
+          "clash_lt2_per_atom": 0.0011115227862171174,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7386443614959717,
+          "rna_c1_rmsd": 7.094784259796143,
+          "complex_lddt": 0.7279229208444542,
+          "rna_lddt": 0.41352660914172,
+          "prot_lddt": 0.814104730211885,
+          "iface_lddt": 0.2751284713394263,
+          "clash_lt2_per_atom": 0.0013585278498209213,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7327978610992432,
+          "rna_c1_rmsd": 6.450139045715332,
+          "complex_lddt": 0.7260561280349112,
+          "rna_lddt": 0.4332760584552422,
+          "prot_lddt": 0.8107491884098552,
+          "iface_lddt": 0.27119928254363357,
+          "clash_lt2_per_atom": 0.002593553167839941,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7374897003173828,
+          "rna_c1_rmsd": 6.890749454498291,
+          "complex_lddt": 0.7279033109420223,
+          "rna_lddt": 0.4124516881323166,
+          "prot_lddt": 0.8132839239979228,
+          "iface_lddt": 0.2828548266844793,
+          "clash_lt2_per_atom": 0.004199086081264666,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        },
+        {
+          "ranking_score": 0.7328580617904663,
+          "rna_c1_rmsd": 7.92828369140625,
+          "complex_lddt": 0.7256374987950664,
+          "rna_lddt": 0.42871926977309494,
+          "prot_lddt": 0.8117086296024795,
+          "iface_lddt": 0.2591489198855342,
+          "clash_lt2_per_atom": 0.0011115227862171174,
+          "o3p_bad_frac": 0.0,
+          "o3p_bad_frac_cov1622": 0.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "n_total": 23,
+    "primary_o3p_metric": "o3p_bad_frac_cov1622",
+    "legacy_o3p_metric": "o3p_bad_frac",
+    "n_o3p_cov1622_total": 1622,
+    "n_o3p_old1613_total": 1613,
+    "RNA_all": {
+      "n": 12,
+      "n_o3p_cov1622_total": 1312,
+      "n_o3p_old1613_total": 1304,
+      "top1": {
+        "complex_lddt": 0.55565,
+        "rna_lddt": 0.57307,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 11.46491,
+        "clash_lt2_per_atom": 0.02644,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.55114,
+        "rna_lddt": 0.56801,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 12.42579,
+        "clash_lt2_per_atom": 0.02301,
+        "o3p_bad_frac_cov1622": 0.00016,
+        "o3p_bad_frac": 0.00017
+      },
+      "oracle5": {
+        "complex_lddt": 0.57138,
+        "rna_lddt": 0.58887,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 10.64794,
+        "clash_lt2_per_atom": 0.01916,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    },
+    "RNA_old": {
+      "n": 6,
+      "n_o3p_cov1622_total": 869,
+      "n_o3p_old1613_total": 865,
+      "top1": {
+        "complex_lddt": 0.69125,
+        "rna_lddt": 0.69867,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 9.47499,
+        "clash_lt2_per_atom": 0.02103,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.69165,
+        "rna_lddt": 0.6995,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 10.01406,
+        "clash_lt2_per_atom": 0.02055,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      },
+      "oracle5": {
+        "complex_lddt": 0.70161,
+        "rna_lddt": 0.70919,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 8.91709,
+        "clash_lt2_per_atom": 0.01905,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    },
+    "RNA_novel": {
+      "n": 6,
+      "n_o3p_cov1622_total": 443,
+      "n_o3p_old1613_total": 439,
+      "top1": {
+        "complex_lddt": 0.42005,
+        "rna_lddt": 0.44748,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 13.45484,
+        "clash_lt2_per_atom": 0.03186,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.41063,
+        "rna_lddt": 0.43653,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 14.83751,
+        "clash_lt2_per_atom": 0.02546,
+        "o3p_bad_frac_cov1622": 0.00033,
+        "o3p_bad_frac": 0.00033
+      },
+      "oracle5": {
+        "complex_lddt": 0.44116,
+        "rna_lddt": 0.46856,
+        "prot_lddt": null,
+        "iface_lddt": null,
+        "rna_c1_rmsd": 12.37879,
+        "clash_lt2_per_atom": 0.01927,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    },
+    "RNP_all": {
+      "n": 11,
+      "n_o3p_cov1622_total": 310,
+      "n_o3p_old1613_total": 309,
+      "top1": {
+        "complex_lddt": 0.76221,
+        "rna_lddt": 0.64172,
+        "prot_lddt": 0.82312,
+        "iface_lddt": 0.44005,
+        "rna_c1_rmsd": 10.41161,
+        "clash_lt2_per_atom": 0.0031,
+        "o3p_bad_frac_cov1622": 0.00909,
+        "o3p_bad_frac": 0.00909
+      },
+      "mean5": {
+        "complex_lddt": 0.76192,
+        "rna_lddt": 0.64977,
+        "prot_lddt": 0.82633,
+        "iface_lddt": 0.42137,
+        "rna_c1_rmsd": 10.54125,
+        "clash_lt2_per_atom": 0.003,
+        "o3p_bad_frac_cov1622": 0.00656,
+        "o3p_bad_frac": 0.00656
+      },
+      "oracle5": {
+        "complex_lddt": 0.76806,
+        "rna_lddt": 0.6879,
+        "prot_lddt": 0.83075,
+        "iface_lddt": 0.4622,
+        "rna_c1_rmsd": 9.15914,
+        "clash_lt2_per_atom": 0.00186,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    },
+    "RNP_old": {
+      "n": 2,
+      "n_o3p_cov1622_total": 56,
+      "n_o3p_old1613_total": 56,
+      "top1": {
+        "complex_lddt": 0.80642,
+        "rna_lddt": 0.68459,
+        "prot_lddt": 0.84828,
+        "iface_lddt": 0.6016,
+        "rna_c1_rmsd": 3.74324,
+        "clash_lt2_per_atom": 0.00068,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      },
+      "mean5": {
+        "complex_lddt": 0.8047,
+        "rna_lddt": 0.68345,
+        "prot_lddt": 0.84699,
+        "iface_lddt": 0.59203,
+        "rna_c1_rmsd": 3.87825,
+        "clash_lt2_per_atom": 0.00136,
+        "o3p_bad_frac_cov1622": 0.0125,
+        "o3p_bad_frac": 0.0125
+      },
+      "oracle5": {
+        "complex_lddt": 0.80669,
+        "rna_lddt": 0.69446,
+        "prot_lddt": 0.8488,
+        "iface_lddt": 0.60546,
+        "rna_c1_rmsd": 3.42092,
+        "clash_lt2_per_atom": 0.00056,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    },
+    "RNP_novel": {
+      "n": 9,
+      "n_o3p_cov1622_total": 254,
+      "n_o3p_old1613_total": 253,
+      "top1": {
+        "complex_lddt": 0.75239,
+        "rna_lddt": 0.63219,
+        "prot_lddt": 0.81753,
+        "iface_lddt": 0.40415,
+        "rna_c1_rmsd": 11.89347,
+        "clash_lt2_per_atom": 0.00364,
+        "o3p_bad_frac_cov1622": 0.01111,
+        "o3p_bad_frac": 0.01111
+      },
+      "mean5": {
+        "complex_lddt": 0.75242,
+        "rna_lddt": 0.64228,
+        "prot_lddt": 0.82174,
+        "iface_lddt": 0.38344,
+        "rna_c1_rmsd": 12.02192,
+        "clash_lt2_per_atom": 0.00336,
+        "o3p_bad_frac_cov1622": 0.00524,
+        "o3p_bad_frac": 0.00524
+      },
+      "oracle5": {
+        "complex_lddt": 0.75948,
+        "rna_lddt": 0.68644,
+        "prot_lddt": 0.82674,
+        "iface_lddt": 0.43036,
+        "rna_c1_rmsd": 10.4343,
+        "clash_lt2_per_atom": 0.00215,
+        "o3p_bad_frac_cov1622": 0.0,
+        "o3p_bad_frac": 0.0
+      }
+    }
+  }
+}

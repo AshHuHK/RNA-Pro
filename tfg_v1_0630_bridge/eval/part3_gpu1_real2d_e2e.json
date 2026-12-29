@@ -1,0 +1,391 @@
+{
+  "part3a_active_2d_rnp": {
+    "1urn": {
+      "rna_chains": [
+        21
+      ],
+      "n_pred_bp": 5,
+      "pred_edges": [
+        [
+          0,
+          19
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          15
+        ]
+      ],
+      "No2D_Unsteered": {
+        "complex_lddt": 0.88898,
+        "rna_lddt": 0.87183,
+        "prot_lddt": 0.90997,
+        "iface_lddt": 0.90162,
+        "rna_c1_rmsd": 2.15551,
+        "clash_lt2_per_atom": 0.00022,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.0,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.0,
+          "clash_lt20_mean": 0.5,
+          "clash_lt15_total": 0,
+          "clash_lt20_total": 2,
+          "min_heavy_d": 1.9639,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 10.7
+      },
+      "Real2D_TrunkOnly": {
+        "complex_lddt": 0.889,
+        "rna_lddt": 0.87185,
+        "prot_lddt": 0.90999,
+        "iface_lddt": 0.90161,
+        "rna_c1_rmsd": 2.15528,
+        "clash_lt2_per_atom": 0.00022,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.00056,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.0,
+          "clash_lt20_mean": 0.5,
+          "clash_lt15_total": 0,
+          "clash_lt20_total": 2,
+          "min_heavy_d": 1.9635,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 10.5
+      },
+      "Real2D_TFG_HpolishRNA": {
+        "complex_lddt": 0.88934,
+        "rna_lddt": 0.87222,
+        "prot_lddt": 0.90969,
+        "iface_lddt": 0.90281,
+        "rna_c1_rmsd": 2.15953,
+        "clash_lt2_per_atom": 0.0,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.02164,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.0,
+          "clash_lt20_mean": 0.25,
+          "clash_lt15_total": 0,
+          "clash_lt20_total": 1,
+          "min_heavy_d": 1.9706,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 25.3
+      }
+    },
+    "2mfe": {
+      "rna_chains": [
+        22,
+        22
+      ],
+      "n_pred_bp": 16,
+      "pred_edges": [
+        [
+          0,
+          43
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          3,
+          40
+        ],
+        [
+          4,
+          39
+        ],
+        [
+          5,
+          38
+        ],
+        [
+          6,
+          37
+        ],
+        [
+          7,
+          36
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          15,
+          28
+        ],
+        [
+          16,
+          27
+        ],
+        [
+          17,
+          26
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          21,
+          22
+        ]
+      ],
+      "No2D_Unsteered": {
+        "complex_lddt": 0.49608,
+        "rna_lddt": 0.71084,
+        "prot_lddt": 0.75331,
+        "iface_lddt": 0.03627,
+        "rna_c1_rmsd": 1.91426,
+        "clash_lt2_per_atom": 0.00163,
+        "o3p_bad_frac": 0.0119,
+        "prot_ca_drift": 0.0,
+        "pred_2d_sat": 0.0,
+        "geom": {
+          "clash_lt15_mean": 1.75,
+          "clash_lt20_mean": 6.25,
+          "clash_lt15_total": 7,
+          "clash_lt20_total": 25,
+          "min_heavy_d": 0.9384,
+          "o3p_bad_frac_mean": 0.02381
+        },
+        "wall_s": 10.9
+      },
+      "Real2D_TrunkOnly": {
+        "complex_lddt": 0.4961,
+        "rna_lddt": 0.71088,
+        "prot_lddt": 0.75331,
+        "iface_lddt": 0.03628,
+        "rna_c1_rmsd": 1.91434,
+        "clash_lt2_per_atom": 0.00163,
+        "o3p_bad_frac": 0.0119,
+        "prot_ca_drift": 0.00232,
+        "pred_2d_sat": 0.0,
+        "geom": {
+          "clash_lt15_mean": 2.0,
+          "clash_lt20_mean": 6.25,
+          "clash_lt15_total": 8,
+          "clash_lt20_total": 25,
+          "min_heavy_d": 0.9315,
+          "o3p_bad_frac_mean": 0.02381
+        },
+        "wall_s": 10.7
+      },
+      "Real2D_TFG_HpolishRNA": {
+        "complex_lddt": 0.506,
+        "rna_lddt": 0.74192,
+        "prot_lddt": 0.75315,
+        "iface_lddt": 0.03768,
+        "rna_c1_rmsd": 1.74167,
+        "clash_lt2_per_atom": 0.0,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.06469,
+        "pred_2d_sat": 0.0,
+        "geom": {
+          "clash_lt15_mean": 0.25,
+          "clash_lt20_mean": 0.75,
+          "clash_lt15_total": 1,
+          "clash_lt20_total": 3,
+          "min_heavy_d": 1.0139,
+          "o3p_bad_frac_mean": 0.02381
+        },
+        "wall_s": 24.7
+      }
+    },
+    "4ngb": {
+      "rna_chains": [
+        12,
+        12
+      ],
+      "n_pred_bp": 10,
+      "pred_edges": [
+        [
+          0,
+          21
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "No2D_Unsteered": {
+        "complex_lddt": 0.81458,
+        "rna_lddt": 0.98929,
+        "prot_lddt": 0.90388,
+        "iface_lddt": 0.05756,
+        "rna_c1_rmsd": 0.31712,
+        "clash_lt2_per_atom": 0.00037,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.0,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.75,
+          "clash_lt20_mean": 3.75,
+          "clash_lt15_total": 3,
+          "clash_lt20_total": 15,
+          "min_heavy_d": 1.3439,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 12.0
+      },
+      "Real2D_TrunkOnly": {
+        "complex_lddt": 0.81458,
+        "rna_lddt": 0.98928,
+        "prot_lddt": 0.90388,
+        "iface_lddt": 0.05759,
+        "rna_c1_rmsd": 0.31709,
+        "clash_lt2_per_atom": 0.00037,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.00087,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.75,
+          "clash_lt20_mean": 3.75,
+          "clash_lt15_total": 3,
+          "clash_lt20_total": 15,
+          "min_heavy_d": 1.3438,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 11.8
+      },
+      "Real2D_TFG_HpolishRNA": {
+        "complex_lddt": 0.81459,
+        "rna_lddt": 0.98954,
+        "prot_lddt": 0.90389,
+        "iface_lddt": 0.05754,
+        "rna_c1_rmsd": 0.31162,
+        "clash_lt2_per_atom": 0.00018,
+        "o3p_bad_frac": 0.0,
+        "prot_ca_drift": 0.00713,
+        "pred_2d_sat": 1.0,
+        "geom": {
+          "clash_lt15_mean": 0.0,
+          "clash_lt20_mean": 1.5,
+          "clash_lt15_total": 0,
+          "clash_lt20_total": 6,
+          "min_heavy_d": 1.721,
+          "o3p_bad_frac_mean": 0.0
+        },
+        "wall_s": 27.9
+      }
+    }
+  },
+  "part3b_blind_mc_e2e": {
+    "RA_S1_rpsO_S15": {
+      "L": 76,
+      "blind_2d_f1_matrix": [
+        [
+          0.9474,
+          0.5556
+        ],
+        [
+          0.7179,
+          0.5405
+        ]
+      ],
+      "blind_2d_best_mean_f1": 0.744,
+      "unsteered_sat_A": 0.6316,
+      "unsteered_sat_B": 0.6912,
+      "M1_sat_A": 0.7237,
+      "M1_sat_B": 0.5735,
+      "M2_sat_A": 0.7368,
+      "M2_sat_B": 0.5882,
+      "blind_best_3d_sat_A": 0.7368,
+      "blind_best_3d_sat_B": 0.5882,
+      "delta_best_dual_sat": 0.0022,
+      "blind_cross_M1_M2_rmsd": 8.085,
+      "cl15_total": 0,
+      "cl20_total": 0,
+      "o3p_mean": 0.05
+    },
+    "RA_S2_add_Asw_112": {
+      "L": 112,
+      "blind_2d_f1_matrix": [
+        [
+          0.7119,
+          0.7931
+        ],
+        [
+          0.6333,
+          0.5424
+        ]
+      ],
+      "blind_2d_best_mean_f1": 0.7132,
+      "unsteered_sat_A": 0.5603,
+      "unsteered_sat_B": 0.9375,
+      "M1_sat_A": 0.569,
+      "M1_sat_B": 0.9375,
+      "M2_sat_A": 0.569,
+      "M2_sat_B": 0.9375,
+      "blind_best_3d_sat_A": 0.569,
+      "blind_best_3d_sat_B": 0.9375,
+      "delta_best_dual_sat": 0.0087,
+      "blind_cross_M1_M2_rmsd": 0.248,
+      "cl15_total": 0,
+      "cl20_total": 0,
+      "o3p_mean": 0.02365
+    }
+  },
+  "elapsed_s": 374.3
+}

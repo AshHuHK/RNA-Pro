@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETED",
+  "total_steps": 2500,
+  "elapsed_hours": 15.673,
+  "final_p_sha": "a9d22e7aa22a8cc3",
+  "final_e_sha": "3f534689aa103130",
+  "forbidden_rfm_reads": 0,
+  "frozen_sha256": "8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e"
+}
