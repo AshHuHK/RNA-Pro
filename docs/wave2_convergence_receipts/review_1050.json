@@ -1,0 +1,66 @@
+{
+  "milestone": "wave2_phase1a_step_1050_final",
+  "utc": "2026-12-30T02:15:00Z",
+  "dual_codex_signoff": {
+    "codex1_section": 317,
+    "codex1_verdict": "PASS_ZERO_DISPUTES_GO_EVAL_WAVE2_V3",
+    "codex2_section": 325,
+    "codex2_verdict": "PASS_ZERO_TRAINING_BLOCKERS_GO_EVAL_V3_STAGED",
+    "warnings": []
+  },
+  "checkpoints_verified_rc0": {
+    "A_1a_v2a_rnet2": {
+      "step": 1050,
+      "slots": 8400,
+      "rfm_on": 5365,
+      "rnet2_on": 7047,
+      "tpl_chains": 6043,
+      "tpl_sel": 17829,
+      "sha256sums_sha256": "463b4c919adba3945daeac7795f13854cadbab90cea0027d0aec6da0886cdbcb",
+      "ema_eval_sha256": "b0c6ddda4c70200de7158dc2315f3d4758239c70f4781f99b49e89b78edf598a",
+      "gap_live": {"host": 0.0001167, "new_2d": 0.0024372, "rnet2": 0.0015799},
+      "peak_alloc_resv_gib": [30.94, 37.08]
+    },
+    "D_1a_v2a": {
+      "step": 1050,
+      "handoff_step": 929,
+      "handoff_seg1_readonly_verified": true,
+      "slots": 8400,
+      "rfm_on": 5365,
+      "rnet2_on": 0,
+      "tpl_chains": 6043,
+      "tpl_sel": 17829,
+      "sha256sums_sha256": "48847ef4a6ed83427d33345f49e3ff626e226e456f61bcf485ae89ed87400cf3",
+      "ema_eval_sha256": "17746ec1e27675d5e81d99c1e646aea3c695f08e66bcb92e15185af87e067a94",
+      "gap_live": {"host": 0.0001178, "new_2d": 0.0021951},
+      "peak_alloc_resv_gib_seg1": [30.02, 36.34],
+      "peak_alloc_resv_gib_seg2": [30.16, 35.39]
+    },
+    "C_1a_ctrl": {
+      "step": 1050,
+      "slots": 8400,
+      "rfm_on": 5365,
+      "rnet2_on": 0,
+      "tpl_chains": 6043,
+      "tpl_sel": 17829,
+      "sha256sums_sha256": "cbedfacd3036945bdd65ca11334cf3dcc5c2235503de5a3de72bb6ca00763a91",
+      "ema_eval_sha256": "63fc60e33a5c23bf293c17934f3ab06ace95e039ba4cd7eb8b132299c5ab5d10",
+      "gap_live": {"host": 0.0001172, "new_2d": 0.0024037},
+      "peak_alloc_resv_gib": [30.12, 36.19]
+    }
+  },
+  "slot_alignment": {
+    "total_matched_slots": 8400,
+    "strict_18field_input_mismatches": {"AD": 0, "AC": 0, "DC": 0},
+    "tpl_max_rd_cross_segment_max": "2022-09-28",
+    "global_cutoff_date": "2025-06-30"
+  },
+  "four_quarter_windows": [
+    {"steps": "1..250", "A_loss": 2.68314, "D_loss": 2.68332, "C_loss_w01": 2.68295, "A_minus_D": -0.00018, "A_beats_D": "141/250 (56.4%)", "D_over_C_clash": 0.9975},
+    {"steps": "251..500", "A_loss": 2.56930, "D_loss": 2.57099, "C_loss_w01": 2.57127, "A_minus_D": -0.00169, "A_beats_D": "166/250 (66.4%)", "D_over_C_clash": 0.9833},
+    {"steps": "501..750", "A_loss": 2.53958, "D_loss": 2.54091, "C_loss_w01": 2.54024, "A_minus_D": -0.00133, "A_beats_D": "171/250 (68.4%)", "D_over_C_clash": 0.9650},
+    {"steps": "751..1050", "A_loss": 2.52512, "D_loss": 2.52732, "C_loss_w01": 2.52645, "A_minus_D": -0.00219, "A_beats_D": "219/300 (73.0%)", "D_over_C_clash": 0.9588},
+    {"steps": "1..1050", "A_loss": 2.57671, "D_loss": 2.57810, "C_loss_w01": 2.57767, "A_minus_D": -0.00139, "A_beats_D": "697/1050 (66.4%)", "D_over_C_clash": 0.9769}
+  ],
+  "notes": "Training metrics do not select the Phase 1a champion. Final 4-arm comparison (RAW vs 1a-Ctrl vs 1a-V2A vs 1a-V2A+RNet2) is being executed identically on H800 FP32 using wave2_eval_v3 (15c2f0f8) on f0_dev_screen (99/39x5)."
+}
