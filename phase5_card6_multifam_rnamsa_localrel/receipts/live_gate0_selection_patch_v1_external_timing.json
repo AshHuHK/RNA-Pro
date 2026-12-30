@@ -1,0 +1,15 @@
+{
+  "anchors": {
+    "gate0_v3_script_sha256": "0a5247a7e3550f85ea8f210ba0e85cc67068e0a015ebe3db4129dd407388b99b",
+    "selection_patch_v1_output_sha256": "d5a05c3688b0f1a601c0ac6b1ee8359cbf89a2c67327ee5ff8513639d5f714b9",
+    "selection_patch_v1_script_sha256": "0aa044202d47ff9a0d2b94d2a40d3515aa2604d7b5952dc7ebfe06511ede24e6"
+  },
+  "byte_identical_across_2_cold_runs": true,
+  "cold_run1_wall_s": 0.475929,
+  "cold_run2_wall_s": 0.434261,
+  "cuda_visible_devices": "",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "python_flags": "-I -B",
+  "run_as": "nobody (65534:65534)",
+  "schema": "phase5_card6_gate0_selection_patch_v1_external_timing_ledger"
+}
