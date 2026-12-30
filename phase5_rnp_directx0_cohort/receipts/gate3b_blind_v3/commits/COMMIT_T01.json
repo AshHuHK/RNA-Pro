@@ -1,0 +1,13 @@
+{
+  "commit_verified": true,
+  "committed_utc": "2026-12-29T23:25:27Z",
+  "json_relpath": "T01/blind_lock_T01.json",
+  "json_sha256": "1a9204e11dc22ba5b48f8ff0bd420843bf367d9b55efe8bc9bf2f9f72af193b4",
+  "n_atoms": 3237,
+  "opaque_target_id": "T01",
+  "pt_relpath": "T01/blind_coords_T01.pt",
+  "pt_sha256": "89ea9f05cbf50553eabc5fb68fe067151082dd635ffb283c4bff14a02bfec238",
+  "schema": "phase5_card5_gate3_target_commit_v3",
+  "topology_sha256": "5f275583db06a2290dcc2ef1ebdb5e6f7fdaca34ad2ab6ba5c3f6d6b99795f6c",
+  "verified_executed_groups": 8
+}

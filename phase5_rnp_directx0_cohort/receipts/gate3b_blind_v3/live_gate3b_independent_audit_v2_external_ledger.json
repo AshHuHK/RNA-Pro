@@ -1,0 +1,21 @@
+{
+  "auditor_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/audit_phase5_card5_gate3b_blind_lock_v2.py",
+  "auditor_sha256": "5e22f79b6f7168ab53cda80e5368fe34490e1daf1f8f61e6751116ae482e4178",
+  "auditor_size_bytes": 32166,
+  "blind_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3b_c5_1_blind_v3_out",
+  "cuda_visible_devices": "",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "external_wall_seconds": 1123.510763,
+  "finished_utc": "2026-12-30T02:09:50Z",
+  "master_blind_lock_sha256": "63b21ad2757d1dffbb61cd1e9158099141d2bfbaff02776b1fbab71334790410",
+  "master_blind_lock_size_bytes": 942491,
+  "output_json_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3b_independent_audit_v2_out/gate3b_independent_blind_lock_audit_v2_nobody.json",
+  "output_json_sha256": "6b97b092d4340baadb6e2581e07dae6f739d0e5306a34e615ab219bc37be16e8",
+  "output_json_size_bytes": 39137,
+  "returncode": 0,
+  "schema_version": "phase5_card5_gate3b_independent_audit_v2_external_ledger_v1",
+  "started_utc": "2026-12-30T01:51:06Z",
+  "stderr": "",
+  "stdout": "GATE3B_INDEPENDENT_BLIND_AUDIT_V2_OK sha256=6b97b092d4340baadb6e2581e07dae6f739d0e5306a34e615ab219bc37be16e8",
+  "uid_run_as": 65534
+}

@@ -1,0 +1,1228 @@
+{
+  "ALL_GATE3B_BLIND_LOCK_AUDITS_V2_PASS": true,
+  "base_ckpt_sha256": "8f931f9774a396b67033d0e58628e1834f4a1448165e04254b40a780b0c0d599",
+  "counted_executed_groups": 96,
+  "counted_executed_slots": 480,
+  "counted_total_planned_slots": 720,
+  "counted_unavailable_groups": 48,
+  "counted_unavailable_slots": 240,
+  "cpu_v3_topology_anchor_sha256": "0e5dde0064f875e9466a723a19d204e1d81b7d13b99d6de7c88167db8015dad3",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "executed_group_blind_selection_status_counts": {
+    "NO_SOLUTION_ALL_5_INFEASIBLE": 72,
+    "SELECTED_PENDING_REF_EVAL": 24
+  },
+  "locked_mu_2d": 0.1,
+  "master_blind_lock_sha256": "63b21ad2757d1dffbb61cd1e9158099141d2bfbaff02776b1fbab71334790410",
+  "n_targets_verified": 12,
+  "per_target_audit": {
+    "T01": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T01",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "5f275583db06a2290dcc2ef1ebdb5e6f7fdaca34ad2ab6ba5c3f6d6b99795f6c",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T02": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T02",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "68471ddf15848ef396369558aefebf95e01fee0bb49c32467e5015273d5b2242",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T03": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T03",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "1dbb3503fb88ea31a64983dd58e6ae85b77a95389ee73c7a10578c72cf813ef2",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T04": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T04",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "6bcc303d88e65d2d4670aad125268793aaf8b38355f59ec6f02113a061e31982",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T05": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T05",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "9f5904b93400a392f35dce6128092bc250eb9a5f5c8f4ffa06446ec907230d2f",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T06": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T06",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "15d94cf5e90f39b8b0d4d4fc440a7a5469dcb8ffdc62673f94ccddfd57447b55",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T07": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 1,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T07",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "67bdc821cd607fb701f43c282f3495d49c2a9cefd331e97e534915b7403d9850",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T08": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 1,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T08",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "1c82d02d9f51fd56e59bbd1661f288275c9714a3febeb6192bd9a5ffcaf1b631",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T09": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 5,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 7,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 6,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 7,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 4,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 9,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 3,
+            "min_chiral_flips": 0,
+            "min_cl15": 5,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 4,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 4,
+            "min_chiral_flips": 0,
+            "min_cl15": 9,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T09",
+      "pilot_match": {
+        "m0_off_u_bit_identical_to_pilot": true,
+        "m0_seq2d_u_bit_identical_to_pilot": true
+      },
+      "topology_sha256_5way_verified": "4ed31ddce8c2bb55fbd89ef83e5c88be4346882368b182bdfd2cc89fb621ae32",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T10": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 6,
+            "min_chiral_flips": 0,
+            "min_cl15": 14,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 13,
+            "min_ring_piercings": 1,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 6,
+            "min_chiral_flips": 0,
+            "min_cl15": 14,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 0,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 5,
+            "min_chiral_flips": 0,
+            "min_cl15": 14,
+            "min_ring_piercings": 1,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 6,
+            "min_chiral_flips": 0,
+            "min_cl15": 17,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 2,
+            "min_chiral_flips": 0,
+            "min_cl15": 3,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 6,
+            "min_chiral_flips": 0,
+            "min_cl15": 18,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          },
+          "v": {
+            "feasible_top1_idx": null,
+            "min_breaks_all": 2,
+            "min_chiral_flips": 0,
+            "min_cl15": 3,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 0,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "NO_SOLUTION_ALL_5_INFEASIBLE"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T10",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "fcf49db36cb5c447ebe55ec38719e904ed547fd4dd65cc8b389cce11b0795e1f",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T11": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": 3,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": 3,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": 3,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": 3,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 2,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 2,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T11",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "18d525d87f9bb4d9df3c00565b433f9c4564758f253686908e89a22993050748",
+      "u_vs_v_seeds_and_rng_distinct": true
+    },
+    "T12": {
+      "arms_blind_summary": {
+        "M0_OFF": {
+          "u": {
+            "feasible_top1_idx": 0,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M0_Seq2D": {
+          "u": {
+            "feasible_top1_idx": 0,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_OFF": {
+          "u": {
+            "feasible_top1_idx": 0,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        },
+        "M1_Seq2D": {
+          "u": {
+            "feasible_top1_idx": 0,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 1,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          },
+          "v": {
+            "feasible_top1_idx": 4,
+            "min_breaks_all": 0,
+            "min_chiral_flips": 0,
+            "min_cl15": 0,
+            "min_ring_piercings": 0,
+            "n_feasible_of_5": 2,
+            "raw_unconstrained_top1_idx": 3,
+            "status": "SELECTED_PENDING_REF_EVAL"
+          }
+        }
+      },
+      "n_executed_groups": 8,
+      "n_executed_slots": 40,
+      "n_unavailable_groups": 4,
+      "n_unavailable_slots": 20,
+      "opaque_target_id": "T12",
+      "pilot_match": null,
+      "topology_sha256_5way_verified": "28762bd1a7e27cf7c760b6b055551fe2fbe68398f784cb6cf89ea27b0e5378dc",
+      "u_vs_v_seeds_and_rng_distinct": true
+    }
+  },
+  "schema": "phase5_card5_gate3b_independent_blind_lock_audit_v2",
+  "t09_batch_vs_pilot_bit_identical": {
+    "m0_off_u_bit_identical_to_pilot": true,
+    "m0_seq2d_u_bit_identical_to_pilot": true
+  }
+}

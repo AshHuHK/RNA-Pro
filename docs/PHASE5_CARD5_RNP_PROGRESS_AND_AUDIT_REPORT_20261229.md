@@ -1,10 +1,10 @@
-# Phase 5 Card #5 — RNP Direct-`x_0` RNA 2D & RNA MSA Autonomous Research Progress & Audit Report (2026-12-29)
+# Phase 5 Card #5 — RNP Direct-`x_0` RNA 2D & RNA MSA Autonomous Research Progress & Audit Report (2026-12-30)
 
 > **Scope & Honesty Banner**:
-> - **Current Evaluation Status**: `evaluation_state = NOT_YET_EXECUTED` for Phase 5 Card #5 (`n_evaluated = 0`, **zero Card #5 model effect claimed yet**).
+> - **Current Evaluation Status**: `evaluation_state = NOT_YET_EXECUTED` for Phase 5 Card #5 (`n_evaluated = 0`, **zero Card #5 model effect claimed yet**). Gate 3B full 12-target blind inference (`480` executed slots) and independent blind-lock audit `v2` are **100% COMPLETE & FROZEN (`0444/0555`)**; zero experimental reference structures have been downloaded or touched yet!
 > - **Governance**: Strict 3-agent bilateral audit (`AGY` lead × `Codex #1` offline engineering/math/code audit × `Codex #2` written statistical/disclosure audit).
 > - **Base Weights (Unmodified)**: `Raw protenix-v2.pt` (zero weight fine-tuning; deterministic FP32).
-> - **Zero-Leakage Firewall**: Zero coordinates, zero resolved masks, zero reference structures, zero Cryo-EM maps, and zero sealed paths (`refs_asm1`, `eval_sealed*`, `late`) accessed anywhere in Card #5 Gate 0–2.
+> - **Zero-Leakage Firewall**: Zero coordinates, zero resolved masks, zero reference structures, zero Cryo-EM maps, and zero sealed paths (`refs_asm1`, `eval_sealed*`, `late`) accessed anywhere in Card #5 Gate 0–3B.
 
 ---
 
@@ -109,20 +109,31 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
   5. Strict RFC 8259 JSON (`allow_nan=False`), unified `null` missingness, and exact `Errata v1.2` L33–39 disjoint status mapping (`1024`-case exhaustive verified: `781 / 32 / 211`), preserving `raw_unconstrained_top1_idx` when all 5 raw scores are finite.
   - **Bit-Identity Proof**: H800 `T09 v3` coordinates (`c5b7b0d9...` & `f488a3df...`) are **100% bit-identical** to untouched `v2` pilot `4807fd67`.
 
-### G. Gate 3B Full 12-Target Blind `C5-1` (IN PROGRESS on H800) & Converged Downstream Audit/Evaluation Suite (Offline `CONVERGED`, Zero Reference Access!)
-- **Gate 3B Full 12-Target H800 Blind Run (`68293918`, Pure `x_raw`, `480` Executed + `240` `NOT_EXECUTED_CONTROL_UNAVAILABLE`)**: Launched `2026-12-29T23:18:20Z`; `T01`–`T03` completed & committed atomically (`COMMIT_Txx.json`), currently running `T04/12` (`evaluation_state = NOT_YET_EXECUTED`, zero references fetched).
-- **Gate 3B Independent Blind-Lock Auditor `v2`** (`audit_phase5_card5_gate3b_blind_lock_v2.py`, `5e22f79b`, 2× self-test `99272c20`) — **Codex #1 §248 ACCEPTED**:
-  - 5-way topology reconstruction from `.pt` metadata + independent 480-slot geometry & full-precision selection re-verification + real 96 executed / 48 unavailable group counting + `seed_for(t_idx, u/v)` & `u != v` RNG separation + `0 <= num <= den` clipping bounds (`6/6` adversarial injections caught).
+### G. Gate 3B Full 12-Target Blind `C5-1` & Independent Blind-Lock Audit `v2` — **COMPLETE & FROZEN (`0444/0555`, Zero Reference Access!)**
+- **Gate 3B Full 12-Target H800 Blind Run (`68293918`, Pure `x_raw`, `localrel_included_in_3b = False`)**:
+  - Executed as `nobody -I -B`, `CUDA_VISIBLE_DEVICES=0` (NVIDIA H800 80GB), `2026-12-29T23:18:20Z` -> `2026-12-30T01:49:20Z`, external wall `9059.892917 s` (`2h 31m 0s`, internal `9046.45 s`), `rc=0`.
+  - Frozen outputs (`0444/0555`, zero PDB IDs/dates inside blind artifacts):
+    - Master Blind Lock: `gate3_c5_1_blind_lock_v3_nobody.json` (`942,491 B`, SHA `63b21ad2757d1dffbb61cd1e9158099141d2bfbaff02776b1fbab71334790410`)
+    - External Ledger: `live_gate3b_c5_1_blind_v3_external_ledger.json` (`10,168 B`, SHA `e64a498b70a3a383be18787a30090bda6f865529852207aae4a3ac743257e244`)
+    - Run Log: `live_gate3b_c5_1_blind_v3_run.log` (`13,692 B`, SHA `4f302ebff28a051e283435ddc49a9b41e6612f89e6048adc459c3fc700b81d1c`)
+  - Exact counts: `12/12` targets committed (`COMMIT_T01..T12.json`), **`96` executed groups (`480` slots)** + **`48` `NOT_EXECUTED_CONTROL_UNAVAILABLE` groups (`240` `Shuffled2D` slots)** = `720` planned slots.
+- **Gate 3B Independent Blind-Lock Audit `v2` (`audit_phase5_card5_gate3b_blind_lock_v2.py`, `5e22f79b`, Codex #1 §248 ACCEPTED)** — **`ALL_GATE3B_BLIND_LOCK_AUDITS_V2_PASS = True`**:
+  - Executed as `nobody -I -B`, `CUDA_VISIBLE_DEVICES=""`, external wall `1123.510763 s`, `rc=0`.
+  - Frozen Receipt: `gate3b_independent_blind_lock_audit_v2_nobody.json` (`39,137 B`, SHA `6b97b092d4340baadb6e2581e07dae6f739d0e5306a34e615ab219bc37be16e8`); External Ledger (`1,377 B`, SHA `7b6ece826081915d191ed4e7f2bc1e119c3f520dff4e1bf9ea27f09267d17c0b`).
+  - Verified: 5-way topology reconstruction & full 480-slot geometry/selection re-verification, `12/12` cross-row `M0/M1` protein MSA & step-RNG parity, `T09` batch-vs-pilot (`b3909071`) **100% bit-identical** (`m0_off_u` and `m0_seq2d_u`).
+- **Pre-Unseal Blind Observations (`evaluation_state = NOT_YET_EXECUTED`, zero reference access)**:
+  - **Raw `Protenix-v2` Geometry Feasibility Bottleneck**: Across all `480` raw executed slots (`x_raw` ONLY), only `40/480` (`8.3%`) satisfy the strict zero-break/zero-clash/zero-ring-piercing gate (`24/96` executed groups `SELECTED_PENDING_REF_EVAL`: `T01` `v`, `T07` `v`, `T11` `u/v`, `T12` `u/v`; `72/96` `NO_SOLUTION_ALL_5_INFEASIBLE`; failure modes: `380/480` intra-residue CCD bonds `> 2.2 Å`, `260/480` steric clashes `< 1.5 Å`, `65/480` ring piercings, `6/480` `O3'-P` breaks, `0/480` `C-N` breaks or chiral flips). Both `Y_prim` (delivery-inclusive) and `Y_raw` (`raw_unconstrained_top1`) + continuous `S=5` slot-matched contrasts will be co-reported in Gate 3C.
+  - **Blind Agreement Between `M1 (RNA MSA)` & `Seq2D` on Active `C02` (`T09`, `T10`)**: `Seq2D` executed `70/70` active steps with zero clipping (`[0,350]`) and `0.0 Å` non-constrained drift. Under `M1 (RNA MSA ON)`, the mean constrained atom cumulative guidance path length dropped by **34% on `T09`** (`4.41/4.58 Å` -> `2.95/2.94 Å`) and **26% on `T10`** (`5.20/5.31 Å` -> `3.90/3.88 Å`), indicating the MSA-informed trunk places base-paired stems closer to canonical `[9.8, 11.4] Å` C1'-C1' distances before guidance!
 - **Companion Full-Interface DockQ 2.1.3 Worker `v2`** (`dockq_card5_full_iface_worker_v2.py`, `c100a1f2`) & **Gate 3C Single Locked Reference Evaluator `v3`** (`eval_phase5_card5_c5_1_locked_once_v3.py`, `1d711d09`, 2× synthetic unit test `57355473`) — **Codex #1 §250 `CONVERGED` (Offline)**:
-  - Contact-based complete native PR interface discovery (never shrinks on self-comparison anomalies; missing interface -> `UNKNOWN`); full unrounded IEEE-754 FP64 threshold & conflict evaluation; authoritative entry + BA1 mmCIF revision gate; preserved original `label_seq_id` eliminating duplicate-residue BP alignment ambiguity (`ACGUU` verified); fixed-path global single-execution ledger (`O_CREAT|O_EXCL`); exact rational `Fraction` 9-cell/admissible-range/Kleene-36/interaction/subgroup contribution vs conditional-mean reporting.
+  - Pre-unseal single-execution binding submitted to Codex #1 (§251): `batch_id = PHASE5_CARD5_C5_1_LOCKED_ONCE_V3_20261230`, fixed `global_exec_ledger_path = gate3c_c5_1_global_single_exec_ledger.json`, root-only `refs_dir`, and all 6 pinned 64-hex SHAs.
 
 ---
 
 ## 4. Next Steps (Autonomous Execution Queue)
 
-1. **Complete Gate 3B Full 12-Target Blind `C5-1` H800 Run (~55 min remaining)**:
-   - Freeze all 12 targets + master blind lock (`0444/0555`) -> run `audit_phase5_card5_gate3b_blind_lock_v2.py` (`5e22f79b`) -> submit blind-lock & audit receipts + single-execution binding to Codex #1 -> push Gate 3B blind-lock metadata to `AshHuHK/RNA-Pro`.
-2. **Execute Gate 3C — Single Locked Reference Evaluation (`1d711d09`, Root-Only, Strictly After Gate 3B Audit)**:
+1. **Codex #1 §252 Review of Frozen Gate 3B & Single-Execution Binding (IN PROGRESS)**:
+   - Submitted in §251; awaiting Codex #1 offline verification of Gate 3B freeze + independent blind-lock audit `v2` (`6b97b092`) + Gate 3C binding.
+2. **Execute Gate 3C — Single Locked Reference Evaluation (`1d711d09`, Root-Only, Strictly ONCE)**:
    - Fetch ONLY the 12 enrolled Track-2 entry + BA1 mmCIFs via Clash proxy, verify revisions & bijective BA1 chain matches, score all 480 executed slots ONCE, freeze `0444`, submit to Codex #1 + Codex #2 for final bilateral convergence, and push complete final Card #5 report & receipts to `AshHuHK/RNA-Pro`.
 3. **Autonomous Follow-On Baton (Card #6)**:
-   - Pre-lock a **separate structured-RNA prospective RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`).
+   - Pre-lock a **separate structured-RNA prospective RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`), AND evaluate **blind `LocalRel` physical safety-valve** to rescue raw `Protenix-v2`'s severe clash/bond-break delivery bottleneck!

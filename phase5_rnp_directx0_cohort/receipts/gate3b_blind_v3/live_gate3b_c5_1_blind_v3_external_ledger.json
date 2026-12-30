@@ -1,0 +1,311 @@
+{
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "localrel_included_in_3b": false,
+  "master_blind_lock": {
+    "bytes": 942491,
+    "mode": "0444",
+    "owner": "65534:65534",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3b_c5_1_blind_v3_out/gate3_c5_1_blind_lock_v3_nobody.json",
+    "sha256": "63b21ad2757d1dffbb61cd1e9158099141d2bfbaff02776b1fbab71334790410"
+  },
+  "run": {
+    "elapsed_s": 9059.892917,
+    "finished_utc": "2026-12-30T01:49:20Z",
+    "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3b_c5_1_blind_v3_out",
+    "out_dir_mode": "0555",
+    "out_dir_owner": "65534:65534",
+    "returncode": 0,
+    "run_log": {
+      "bytes": 13692,
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3b_c5_1_blind_v3_run.log",
+      "sha256": "4f302ebff28a051e283435ddc49a9b41e6612f89e6048adc459c3fc700b81d1c"
+    },
+    "started_utc": "2026-12-29T23:18:20Z"
+  },
+  "schema": "phase5_card5_gate3b_c5_1_blind_v3_external_ledger",
+  "script": {
+    "bytes": 137902,
+    "mode": "0444",
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/run_phase5_card5_gate3_h800_blind_v3.py",
+    "sha256": "682939186ca2de82d7a9ea006d3226f6e1a5db42be51d7b8109dcd83719e145d"
+  },
+  "targets": {
+    "T01": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T01/COMMIT_T01.json",
+        "sha256": "086a45575fdd36a36312c29ff43de96d0987ac571864779b165c07e4ab6b3917"
+      },
+      "json": {
+        "bytes": 70713,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T01/blind_lock_T01.json",
+        "sha256": "1a9204e11dc22ba5b48f8ff0bd420843bf367d9b55efe8bc9bf2f9f72af193b4"
+      },
+      "pt": {
+        "bytes": 1804857,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T01/blind_coords_T01.pt",
+        "sha256": "89ea9f05cbf50553eabc5fb68fe067151082dd635ffb283c4bff14a02bfec238"
+      }
+    },
+    "T02": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T02/COMMIT_T02.json",
+        "sha256": "a3de48fad57688bd5fd1d782fc6baa1f77c8ef7070f53ded0bf701eae8929ba7"
+      },
+      "json": {
+        "bytes": 70762,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T02/blind_lock_T02.json",
+        "sha256": "9fbcbdb52f3b8c295318288d6a87c2b613ddc767eae4cf30fb05a140fdae61b9"
+      },
+      "pt": {
+        "bytes": 1953849,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T02/blind_coords_T02.pt",
+        "sha256": "6cefb8bb60aa12c94d715f18ddbf6e2e5880a2cebda304f0d3fc069a64a4af0a"
+      }
+    },
+    "T03": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T03/COMMIT_T03.json",
+        "sha256": "f4dd9172f59cf51ab15d32466d9f2b6805a84ffd37beccff90b40cfb8741d697"
+      },
+      "json": {
+        "bytes": 70775,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T03/blind_lock_T03.json",
+        "sha256": "8c50dfe019a96d1361d5ce5a792a96f2ce7ae113f3dfeab0ac83126e5fcdc504"
+      },
+      "pt": {
+        "bytes": 1817017,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T03/blind_coords_T03.pt",
+        "sha256": "902725c0a6f46744d3ab6922727112b9fbaf4e0b00761a3032500c8fb2fab36c"
+      }
+    },
+    "T04": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T04/COMMIT_T04.json",
+        "sha256": "b0ea061878e6a017e2115ea09bd51201805854bc7d71cf98447b4d4c8155378b"
+      },
+      "json": {
+        "bytes": 70781,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T04/blind_lock_T04.json",
+        "sha256": "2b6e3c8f433f57bbca0e4c20512c0a45d1257d6b24e7c9408e20f8bae9756ddc"
+      },
+      "pt": {
+        "bytes": 1827897,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T04/blind_coords_T04.pt",
+        "sha256": "49bb6df8cdcea6f757ff285894a1706412acf18d8f1ba5209c7bd6d873f9cc72"
+      }
+    },
+    "T05": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T05/COMMIT_T05.json",
+        "sha256": "f786044046685c1d59efb5c690d760006c807be6232cb92fd348f258762fd59e"
+      },
+      "json": {
+        "bytes": 70793,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T05/blind_lock_T05.json",
+        "sha256": "c2be78684c1ad132629fa92f2b8d040d7fe5697856d7d5eae975634469d3f63c"
+      },
+      "pt": {
+        "bytes": 1964409,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T05/blind_coords_T05.pt",
+        "sha256": "ae430bea9024d13724299acfcfe4b3fd25cfae10637bbea7f4ef7dddbf8fd612"
+      }
+    },
+    "T06": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T06/COMMIT_T06.json",
+        "sha256": "140a70ff72adc3eddf7ab5e961f13696c69bf78c695656d08971da658d9d7f7a"
+      },
+      "json": {
+        "bytes": 70794,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T06/blind_lock_T06.json",
+        "sha256": "09d219b2c311c9ea420908d7d32d2deff069bfefe9d907dcaa954c75010d3663"
+      },
+      "pt": {
+        "bytes": 1964409,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T06/blind_coords_T06.pt",
+        "sha256": "5e255c341855a66eb8a14ce95f115697c14eb053913a6dcda374a690776dc7fd"
+      }
+    },
+    "T07": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T07/COMMIT_T07.json",
+        "sha256": "f3d4cefc958b379437c7550c53315594ab24ec64109c3551e5eb3180149abd47"
+      },
+      "json": {
+        "bytes": 70733,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T07/blind_lock_T07.json",
+        "sha256": "94f720b45ca1e58a541039f7f5ac393500b755d11e7e48784a341a3721696cf9"
+      },
+      "pt": {
+        "bytes": 1965561,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T07/blind_coords_T07.pt",
+        "sha256": "558925ee7fe749a2cacd3449febae1d15bf19ff25a01d6c4a63534171abdd1bf"
+      }
+    },
+    "T08": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T08/COMMIT_T08.json",
+        "sha256": "a3f71de7772241f52461aa062d9c40287695b6dda12866221ecec46fde5c10e7"
+      },
+      "json": {
+        "bytes": 70796,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T08/blind_lock_T08.json",
+        "sha256": "1c3b462954c9e24f30634d1a22582af6dac7e35a0ceb3e1b4c8a25cf3f0e31ad"
+      },
+      "pt": {
+        "bytes": 1975545,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T08/blind_coords_T08.pt",
+        "sha256": "0ce1de0100dbb9642e4cd43387e16e3367b7f95008a7c6180af37b663ada6b7e"
+      }
+    },
+    "T09": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T09/COMMIT_T09.json",
+        "sha256": "30c05759e7fd189fc7f4d5a8caa24a3fd9737c797ca974d72c9b1ec9b9a2c075"
+      },
+      "json": {
+        "bytes": 71433,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T09/blind_lock_T09.json",
+        "sha256": "9dc29083ea33963a968f2be039b0f67faed5c4e139f7a18232c70da8a877386e"
+      },
+      "pt": {
+        "bytes": 2172793,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T09/blind_coords_T09.pt",
+        "sha256": "921d1bfb2488edd4e2fd1291ab8bfc7f9d53260bb73944cf28b79b2856702330"
+      }
+    },
+    "T10": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T10/COMMIT_T10.json",
+        "sha256": "e234de8678e0c652c1439a84d885a1d0ee31bb5ee959e8d6ca31f4c3416e1c89"
+      },
+      "json": {
+        "bytes": 71559,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T10/blind_lock_T10.json",
+        "sha256": "173d5111356125691ecb917d156ac70fb99fed25c436a44e9f3d68541111b3e2"
+      },
+      "pt": {
+        "bytes": 3519673,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T10/blind_coords_T10.pt",
+        "sha256": "f7db99bd108b0f3041a27014da95640a9b828c5843dca21f398fff31ba577a86"
+      }
+    },
+    "T11": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T11/COMMIT_T11.json",
+        "sha256": "d4bc1b956fa33aadf5333c756c53704f3062cb6576268fc0b8e0b53e6af40727"
+      },
+      "json": {
+        "bytes": 70748,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T11/blind_lock_T11.json",
+        "sha256": "7a5f0da64c4899900ea8e950d5e9b9ec050e72f41a8a476e2a36511aef283c91"
+      },
+      "pt": {
+        "bytes": 3969977,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T11/blind_coords_T11.pt",
+        "sha256": "e0098beaea47604415d80198f184413dbfb4973958386c32d1c2ae96bd06ccdf"
+      }
+    },
+    "T12": {
+      "commit": {
+        "bytes": 550,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T12/COMMIT_T12.json",
+        "sha256": "89d82e654480736aa39bcc5c18e7544becb84c26368a8493c581b6e76ab13cc6"
+      },
+      "json": {
+        "bytes": 70745,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T12/blind_lock_T12.json",
+        "sha256": "4c67c03251d49a86bc6ae627cc18fa507db4cc87f3260165fd6d9d6b0ada8374"
+      },
+      "pt": {
+        "bytes": 3982009,
+        "mode": "0444",
+        "owner": "65534:65534",
+        "relpath": "T12/blind_coords_T12.pt",
+        "sha256": "f0614e099ead98fe00e786214a715879c8242ad0fc449cc1233b901b82663a42"
+      }
+    }
+  }
+}
