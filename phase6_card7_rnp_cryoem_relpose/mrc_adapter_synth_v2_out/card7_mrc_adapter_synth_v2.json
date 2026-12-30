@@ -1,0 +1,21 @@
+{
+  "ALL_CARD7_MRC_ADAPTER_SYNTH_V2_PASS": true,
+  "crop_vs_nocrop_da_deg": 0.0,
+  "crop_vs_nocrop_dt_A": 0.0,
+  "default_dual_grid_status": "DELIVERED_UNIQUE_POSE",
+  "default_dual_grid_true_da_deg": 1.5547,
+  "default_dual_grid_true_dt_A": 0.068,
+  "dual_bundle_half2_change_bit_exact": true,
+  "float_group_ids_rejected": true,
+  "impulse_integrals_constant_cval": {
+    "center": 1.07655,
+    "corner": 0.81895,
+    "face": 0.98275
+  },
+  "mrc294_weak_4pct_block_retained": true,
+  "permutations_endian_verified": 12,
+  "schema": "phase6_card7_mrc_adapter_synth_v2",
+  "strict_rejections_verified": 9,
+  "utc": "2026-12-30T20:50:20Z",
+  "wall_s": 29.607
+}
