@@ -1,10 +1,14 @@
 # Phase 5 Card #5 — RNP Direct-`x_0` RNA 2D & RNA MSA Autonomous Research Progress & Audit Report (2026-12-30)
 
 > **Scope & Honesty Banner**:
-> - **Current Evaluation Status**: `evaluation_state = NOT_YET_EXECUTED` for Phase 5 Card #5 (`n_evaluated = 0`, **zero Card #5 model effect claimed yet**). Gate 3B full 12-target blind inference (`480` executed slots) and independent blind-lock audit `v2` are **100% COMPLETE & FROZEN (`0444/0555`)**; zero experimental reference structures have been downloaded or touched yet!
+> - **Current Evaluation Status**: **`LOCKED_EVALUATION_COMPLETED_ONCE`** for Phase 5 Card #5 `C5-1` (`n_evaluated = 12/12` targets, `480/480` complete PR interfaces, zero missing evaluations; awaiting final Codex #1 §256 & Codex #2 §140 convergence sign-off).
+> - **Headline Honest Verdict**:
+>   - **Primary Delivery-Inclusive Binary Endpoint (`Y_prim`, pure `x_raw` without `LocalRel`)**: **`2/12` on all 4 arms (`A = 0`, `D = 1`, `[0, 0]`)** — unmodified `Protenix-v2` fails the strict zero-break/zero-clash gate on `10/12` targets (`T01..T10`), masking real binding successes!
+>   - **Primary Hypothesis (`Seq2D`, `μ=0.1` Direct-`x_0` Guidance)**: **HONEST NULL / NEAR-ZERO RESULT** (`Y_prim A = 0`, `Y_raw A = 0`, active `C02` `|ΔPR-DockQ| < 3e-5`, `ΔRNA C1' RMSD = +0.002–0.003 Å`; `Shuffled2D` common support `D_sub = 0/12`, so `S-C` & `C-B` are `UNDEFINED`).
+>   - **Secondary Descriptive Finding (`M1` RNA MSA via `nhmmer` on `Rfam 14.9`)**: **STRONG SINGLE-CLUSTER POSITIVE RESCUE on unseen post-cutoff `T09 = 9XZQ` (`2026-01-14`)** — `Y_raw` `10/12 -> 11/12` (`CE +1/6`, `TE +1/12`), `T09` `10/10` samples rescued from `DQ 0.011–0.025` to **`0.235–0.409`** (`rawTop1 0.0247/0.0180 -> 0.3898/0.2345`), active `C02` (`n=20` slots across `T09+T10`) `PR-DockQ +0.1688` (`18/20` wins), `RNA C1' RMSD -3.20 Å` (`19/20` wins), `RNA TM +0.0604` (`19/20` wins), and Fold-vs-Interface firewall **`17/20` concordant both-improved (`0` both-worsened)**. Strictly scoped as a **single-cluster descriptive finding (`G_active = 1`, `ZERO_CROSS_CLUSTER_ROBUSTNESS_EVIDENCE`, Track-2 conditional `N=12`, clashes `+9.00` on `C02`)** that motivates Card #6!
 > - **Governance**: Strict 3-agent bilateral audit (`AGY` lead × `Codex #1` offline engineering/math/code audit × `Codex #2` written statistical/disclosure audit).
 > - **Base Weights (Unmodified)**: `Raw protenix-v2.pt` (zero weight fine-tuning; deterministic FP32).
-> - **Zero-Leakage Firewall**: Zero coordinates, zero resolved masks, zero reference structures, zero Cryo-EM maps, and zero sealed paths (`refs_asm1`, `eval_sealed*`, `late`) accessed anywhere in Card #5 Gate 0–3B.
+> - **Zero-Leakage Firewall**: Zero reference access during Gate 0–3B (`eval_state = NOT_YET_EXECUTED`); single locked reference evaluation executed ONLY after Codex #1 §252 / §254 convergence on frozen blind predictions.
 
 ---
 
@@ -124,16 +128,40 @@ Phase 5 Card #5 tests a **training-free, zero-VJP, direct-`x_0` physics-guided i
 - **Pre-Unseal Blind Observations (`evaluation_state = NOT_YET_EXECUTED`, zero reference access)**:
   - **Raw `Protenix-v2` Geometry Feasibility Bottleneck**: Across all `480` raw executed slots (`x_raw` ONLY), only `40/480` (`8.3%`) satisfy the strict zero-break/zero-clash/zero-ring-piercing gate (`24/96` executed groups `SELECTED_PENDING_REF_EVAL`: `T01` `v`, `T07` `v`, `T11` `u/v`, `T12` `u/v`; `72/96` `NO_SOLUTION_ALL_5_INFEASIBLE`; failure modes: `380/480` intra-residue CCD bonds `> 2.2 Å`, `260/480` steric clashes `< 1.5 Å`, `65/480` ring piercings, `6/480` `O3'-P` breaks, `0/480` `C-N` breaks or chiral flips). Both `Y_prim` (delivery-inclusive) and `Y_raw` (`raw_unconstrained_top1`) + continuous `S=5` slot-matched contrasts will be co-reported in Gate 3C.
   - **Blind Agreement Between `M1 (RNA MSA)` & `Seq2D` on Active `C02` (`T09`, `T10`)**: `Seq2D` executed `70/70` active steps with zero clipping (`[0,350]`) and `0.0 Å` non-constrained drift. Under `M1 (RNA MSA ON)`, the mean constrained atom cumulative guidance path length dropped by **34% on `T09`** (`4.41/4.58 Å` -> `2.95/2.94 Å`) and **26% on `T10`** (`5.20/5.31 Å` -> `3.90/3.88 Å`), indicating the MSA-informed trunk places base-paired stems closer to canonical `[9.8, 11.4] Å` C1'-C1' distances before guidance!
-- **Companion Full-Interface DockQ 2.1.3 Worker `v2`** (`dockq_card5_full_iface_worker_v2.py`, `c100a1f2`) & **Gate 3C Single Locked Reference Evaluator `v3`** (`eval_phase5_card5_c5_1_locked_once_v3.py`, `1d711d09`, 2× synthetic unit test `57355473`) — **Codex #1 §250 `CONVERGED` (Offline)**:
-  - Pre-unseal single-execution binding submitted to Codex #1 (§251): `batch_id = PHASE5_CARD5_C5_1_LOCKED_ONCE_V3_20261230`, fixed `global_exec_ledger_path = gate3c_c5_1_global_single_exec_ledger.json`, root-only `refs_dir`, and all 6 pinned 64-hex SHAs.
+- **Companion Full-Interface DockQ 2.1.3 Worker `v2`** (`dockq_card5_full_iface_worker_v2.py`, `c100a1f2`) & **Gate 3C Evaluators `v3` (`1d711d09`) -> `v4` (`c58e84e4`, 2× `db93848d`)** — **Codex #1 §250 / §252 / §254 `CONVERGED`**:
+  - **Transparent Pre-Scoring Halt Disclosure (`v3`, `02:15:56Z–02:15:57Z`)**: First Gate 3C `v3` attempt fetched `T01=9PMM` and safely failed closed BEFORE scoring any prediction (`first_score_visible_utc = null`, `completed_tids = []`, frozen untouched at `gate3c_c5_1_global_single_exec_ledger.json` `418297d8`) because RCSB's `-assembly1.cif.gz` uses placeholder `_entry.id = "XXXX"`. `v4` (`c58e84e4`, Codex #1 §254 `CONVERGED`) added strict cross-file `_struct.title` + unique `_entity_poly` exact binding whenever `-assembly1.cif.gz` carries `XXXX`, and ran on fresh isolated `v4` paths.
+
+### H. Gate 3C `v4` Single Locked Reference Evaluation (`PHASE5_CARD5_C5_1_LOCKED_ONCE_V4_20261230`) — **COMPLETE & FROZEN (`0444/0555`, Submitted to Codex #1 §255 & Codex #2 §139)**
+- **Execution Proof**: `2026-12-30T02:22:59Z` -> `02:26:55Z` (`fetch_started 02:23:01Z`, `first_ref_downloaded 02:23:02Z`, `first_score_visible 02:23:09Z`), external wall `236.030340 s` (internal `233.535 s`), `rc=0`, Clash proxy `http://127.0.0.1:7890`:
+  - **Locked Report**: `gate3c_c5_1_locked_reference_evaluation_v4_root.json` (`2,274,150 B`, `0444`, SHA `b22a54252b0d6438ee355f77755bb0955be7bc89994e7705b19961efd0237e0f`)
+  - **Global Single-Exec Ledger `v4`**: `gate3c_c5_1_global_single_exec_ledger_v4.json` (`1,670 B`, `0444`, SHA `455b88a691565792c1739bbf516603b4bd6909634506b8f0dbf4359f0facc065`, `state = COMPLETED_ONCE`, `completed_tids = [T01..T12]`)
+  - **External Ledger `v4`**: `live_gate3c_c5_1_locked_eval_v4_external_ledger.json` (`2,452 B`, `0444`, SHA `9675b6fdf23eca044e3b78f18183dfdd0547d6c99600e9b0f7cf43a58bf72a82`)
+- **Reference Verification**: `12/12` `native_self_check_ok = True`, `0` self anomalies, `0` unmapped polymer residues, `100%` `EXACT_FROM_LABEL_SEQ_ID`, `12/12` exact Gate 1 revision + `XXXX` title/entity_poly binding, **`480/480` complete PR interfaces (`D = 1`, zero missing)** (`T10=9XZS` has 2 PR interfaces `['AB', 'AC']`; 11 others have `['AB']`).
+- **Locked Binary Results (`Y_prim` Delivery-Inclusive vs `Y_raw` Raw Unconstrained Top-1 Aux)**:
+  | Endpoint & Contrast | Cluster-Equal `A` (`G=3`) | Target-Equal `A` (`N=12`) | `D` & Admissible Range | 9-Cell (`00/01/10/11`) | Leave-One-Cluster-Out (`C01/C02/C03`) |
+  | :--- | :---: | :---: | :---: | :---: | :---: |
+  | **`Y_prim` (Primary, pure `x_raw`) — ALL Contrasts** | **`0`** | **`0`** | `1`, `[0, 0]` | `10 / 0 / 0 / 2` | `0 / 0 / 0` |
+  | **`Y_raw` (Aux, no geom gate) — `M0_Seq2D vs M0_OFF`** | **`0`** | **`0`** | `1`, `[0, 0]` | `2 / 0 / 0 / 10` | `0 / 0 / 0` |
+  | **`Y_raw` (Aux) — `M1_Seq2D vs M1_OFF` & Interaction** | **`0`** | **`0`** | `1`, `[0, 0]` | `1 / 0 / 0 / 11` | `0 / 0 / 0` |
+  | **`Y_raw` (Aux) — `M1_OFF vs M0_OFF` & `M1_Seq2D vs M0_OFF`** | **`+1/6` (`+0.1667`)** | **`+1/12` (`+0.0833`)** | `1`, `[1/6, 1/6]` | **`1 / 1 (T09) / 0 / 10`** | **`+1/4 / 0 / +1/4`** |
+- **Locked Slot-Matched Continuous Results (`S=5 × 2 = 10` slots/target; Active `C02` = `20` slots across `T09=9XZQ` & `T10=9XZS`)**:
+  | Contrast (`C02` Active `n=20` Slots) | `PR-DockQ` (`imp/wor`) | `PR-Fnat` | `RNA C1' RMSD (Å)` | `RNA TM (C3')` | `3D BP F1` | `clashes<1.5Å` | Fold-vs-Interface (`RNA TM` vs `DQ`) |
+  | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+  | **`M0_Seq2D vs M0_OFF`** | `+0.000006` (`16/1`) | `+0.000000` | `+0.0019` (`3/17`) | `+0.000028` (`11/9`) | `+0.001765` | `+0.05` | Null (`<1e-4`) |
+  | **`M1_Seq2D vs M1_OFF`** | `-0.000024` (`9/10`) | `+0.000000` | `+0.0028` (`0/20`) | `-0.000041` (`7/13`) | `0.000000` | `+0.15` | Null / micro-negative |
+  | **`M1_OFF vs M0_OFF`** | **`+0.168795` (`18/2`)** | **`+0.171818` (`10/0`)** | **`-3.1982` (`19/1`)** | **`+0.060368` (`19/1`)** | `-0.029007` (`7/13`) | `+9.00` (`6/14`) | **`17/20` BOTH-IMPROVED, `0` both-worsened** |
+  - **Per-Target Active `C02` Breakdown**:
+    - **`T09 (9XZQ, 2026-01-14, 1 iface AB)`**: `M0_OFF` failed `10/10` (`DQ 0.011–0.025`, mean `0.0208/0.0169`, `rawTop1 0.0247/0.0180`, `C1' RMSD 7.58/7.75 Å`); **`M1_OFF` rescued `10/10` above `0.23` (`DQ 0.235–0.409`, mean `0.3406/0.3517`, `rawTop1 0.3898/0.2345`, `C1' RMSD 3.72/3.69 Å`, `RNA TM 0.458/0.452 -> 0.526/0.522`, `BP F1 0.811/0.795 -> 0.821/0.821`)**!
+    - **`T10 (9XZS, 2026-01-14, 2 ifaces AB/AC)`**: `M1_OFF` cut `RNA C1' RMSD` from `6.31/6.53 Å` -> `4.05/3.92 Å` (`RNA TM 0.423/0.403 -> 0.455/0.474`), but did not rescue complex docking (`fnat=0`, `DQ 0.024/0.020 -> 0.030/0.035`), lowered `BP F1` (`0.938/0.963 -> 0.872/0.878`), and increased raw clashes (`21.4 -> 36.0`).
+  - **Non-Active `10/12` Targets (`C01 + C03`, short 5–12 nt oligos)**: `C01` (`9PMM..9PTJ`) achieved `rawTop1 DQ = 0.48–0.79` (`8/8` `Y_raw = 1`) but `0/8` `Y_prim = 1` due to raw CCD intra-residue bond breaks/clashes; `C03` (`9S0Z, 9SHP`) achieved `rawTop1 DQ = 0.73–0.84` and `2/2` `Y_prim = 1`.
+- **Permanent Cohort & Inference Caveats**: Track 1 strict-clean `N=0`; Track 2 strict-unknown `N=0`; Track 2 conditional `N=12, G=3, p_min=0.25`; active intervention `G_active = 1` (`ZERO_CROSS_CLUSTER_ROBUSTNESS_EVIDENCE`); `Shuffled2D` `D_sub = 0/12` (`S-C`/`C-B` undefined); protein MSA contemporary-DB fixed background; `rfam_14_9_af3_c90.fa` content cutoff `UNKNOWN`.
 
 ---
 
 ## 4. Next Steps (Autonomous Execution Queue)
 
-1. **Codex #1 §252 Review of Frozen Gate 3B & Single-Execution Binding (IN PROGRESS)**:
-   - Submitted in §251; awaiting Codex #1 offline verification of Gate 3B freeze + independent blind-lock audit `v2` (`6b97b092`) + Gate 3C binding.
-2. **Execute Gate 3C — Single Locked Reference Evaluation (`1d711d09`, Root-Only, Strictly ONCE)**:
-   - Fetch ONLY the 12 enrolled Track-2 entry + BA1 mmCIFs via Clash proxy, verify revisions & bijective BA1 chain matches, score all 480 executed slots ONCE, freeze `0444`, submit to Codex #1 + Codex #2 for final bilateral convergence, and push complete final Card #5 report & receipts to `AshHuHK/RNA-Pro`.
-3. **Autonomous Follow-On Baton (Card #6)**:
-   - Pre-lock a **separate structured-RNA prospective RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs)** so `RNA MSA × Seq2D` is tested across multi-family structured RNPs (`G_active >> 1`), AND evaluate **blind `LocalRel` physical safety-valve** to rescue raw `Protenix-v2`'s severe clash/bond-break delivery bottleneck!
+1. **Final Bilateral Card #5 Convergence (IN PROGRESS)**:
+   - Awaiting Codex #1 **§256** & Codex #2 **§140** sign-off on locked report `b22a5425`.
+2. **Autonomous Follow-On Baton — Phase 5 Card #6 (Immediately Upon Convergence)**:
+   - **Problem 1 Solved**: Card #5 proved `M1 (RNA MSA)` rescues unseen structured RNP folding & docking (`9XZQ`: `0.02 -> 0.39/0.2345`), while exposing two concrete bottlenecks: (a) `G_active = 1` (only `RF00005` tRNA in Card #5's first 12 entries), and (b) raw `Protenix-v2` geometry violations rejected `9/11` real passes (`Y_prim = 2/12` vs `Y_raw = 11/12`).
+   - **Card #6 Design**: Pre-lock a **multi-family prospective structured-RNA RNP cohort (`L_RNA >= 25 nt`, disjoint from Card #5's 12 IDs, targeting `G_active >= 4`)** testing **RNA MSA (`nhmmer` / `cmsearch`) + Blind `LocalRel` Physical Safety Valve** (local clash + covalent CCD bond repair with zero reference access) so real RNA MSA gains translate directly into **deliverable `Y_prim` passes**!

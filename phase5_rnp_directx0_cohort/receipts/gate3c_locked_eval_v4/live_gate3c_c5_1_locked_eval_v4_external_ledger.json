@@ -1,0 +1,47 @@
+{
+  "batch_id": "PHASE5_CARD5_C5_1_LOCKED_ONCE_V4_20261230",
+  "cuda_visible_devices": "",
+  "external_wall_seconds": 236.03034,
+  "finished_utc": "2026-12-30T02:26:55Z",
+  "global_single_exec_ledger": {
+    "bytes": 1670,
+    "mode": "0444",
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate3c_c5_1_global_single_exec_ledger_v4.json",
+    "sha256": "455b88a691565792c1739bbf516603b4bd6909634506b8f0dbf4359f0facc065"
+  },
+  "output_report": {
+    "bytes": 2274150,
+    "mode": "0444",
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3c_c5_1_locked_eval_v4_out/gate3c_c5_1_locked_reference_evaluation_v4_root.json",
+    "sha256": "b22a54252b0d6438ee355f77755bb0955be7bc89994e7705b19961efd0237e0f"
+  },
+  "pinned_anchors_verified": {
+    "audit_phase5_card5_gate3b_blind_lock_v2.py": "5e22f79b6f7168ab53cda80e5368fe34490e1daf1f8f61e6751116ae482e4178",
+    "dockq_card5_full_iface_worker_v2.py": "c100a1f2ca7d388392fe8776af15f41d1b693611ad1d0c4dfc625225e046c9a7",
+    "eval_phase5_card5_c5_1_locked_once_v4.py": "c58e84e437ff59acd7946d01e208f6a147bd640bbbe9d857b3e81da684570561",
+    "gate3_c5_1_blind_lock_v3_nobody.json": "63b21ad2757d1dffbb61cd1e9158099141d2bfbaff02776b1fbab71334790410",
+    "gate3b_independent_blind_lock_audit_v2_nobody.json": "6b97b092d4340baadb6e2581e07dae6f739d0e5306a34e615ab219bc37be16e8",
+    "run_phase5_card5_gate3_h800_blind_v3.py": "682939186ca2de82d7a9ea006d3226f6e1a5db42be51d7b8109dcd83719e145d"
+  },
+  "prior_halted_v3_ledger_sha256": "418297d85b389a795ef4cee850a056a046db873bd9743ec5beeb8a48ec04b81a",
+  "proxy_used": "http://127.0.0.1:7890",
+  "refs_dir": {
+    "mode": "0500",
+    "n_files": 36,
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate3c_eval_refs_v4_root_only"
+  },
+  "returncode": 0,
+  "run_log": {
+    "bytes": 6199,
+    "mode": "0444",
+    "owner": "0:0",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/live_gate3c_c5_1_locked_eval_v4_run.log",
+    "sha256": "80fcf733ad31889aa86cff718f7bb3cc3c8c137e8e8157ceba8cf9b8216c6f4f"
+  },
+  "schema": "phase5_card5_gate3c_locked_eval_v4_external_ledger_v1",
+  "started_utc": "2026-12-30T02:22:59Z",
+  "uid_run_as": 0
+}
