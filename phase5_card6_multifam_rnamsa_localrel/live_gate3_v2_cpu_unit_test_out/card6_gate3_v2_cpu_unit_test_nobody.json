@@ -1,0 +1,21 @@
+{
+  "ALL_CARD6_GATE3_V2_CPU_UNIT_TEST_PASS": true,
+  "all_7_paired_reload_tamper_vectors_caught": {
+    "dup_slot_idx": true,
+    "extra_6th_slot": true,
+    "inactive_conf_logits_drift": true,
+    "nested_ranking_score_tamper": true,
+    "string_false_exec_ok": true,
+    "wrong_embedded_pt_sha": true,
+    "wrong_manifest_sha": true
+  },
+  "aug_200step_189step_np_drift_caught": true,
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "lrel_degenerate_fail_closed_no_raw_fallback": true,
+  "lrel_worker_crash_e6_partial_no_raw_fallback": true,
+  "raw_4slot_partial_and_0slot_unexecuted_e6": true,
+  "raw_broken_slot0_skipped_lrel_rescued": true,
+  "schema": "phase5_card6_gate3_v2_cpu_unit_test",
+  "seq_vs_spawn_parallel_lrel_bit_identical": true,
+  "signed_zero_raw_byte_sha_distinguished": true
+}
