@@ -1,0 +1,69 @@
+{
+  "ALL_GATE0_V3_CONTRACTS_PASS": true,
+  "block1_sampling_and_entity_table": {
+    "ba1_2025_excluded_total_len": 2025,
+    "codex1_6ent_629_631_order_invariant": true,
+    "diff_rna_perm_budget_120_eligible": 120,
+    "graph_negative_controls_caught": 2,
+    "missing_seq_equiv_status": "ELIGIBILITY_UNKNOWN_MISSING_CANONICAL_SEQ_FOR_EQUIV_CLASS",
+    "same_rna_perm_budget_240_excluded": 240,
+    "ws_type_attack_rejected": true
+  },
+  "block2_independent_manifest_routing": {
+    "negative_controls_caught": 10,
+    "routed_tokens": 85
+  },
+  "block3_topology_and_verifier_v3": {
+    "base_raw_clashes_lt20": 0,
+    "base_raw_collapsed_13": 0,
+    "base_raw_independently_feasible_before_localrel": true,
+    "chiral_c2_ile_thr_flips_all_rejected": true,
+    "cterm_carboxylate_ideal_A": [
+      1.25,
+      1.25
+    ],
+    "long_and_boundary_ring_piercing_caught": true,
+    "oxt_collapse_raw_rejected_lrel_repaired": true,
+    "topo_negative_controls_caught": 6
+  },
+  "block4_localrel_v3_v3": {
+    "anchor_bounds_095_170_caught": 2,
+    "codex1_421A_max_diff_vs_refresh_every_1_A": 0.0,
+    "codex1_421A_missed_lt235_pairs_all_320_steps": 0,
+    "codex1_421A_verlet_rebuilds": 12,
+    "empty_iface_drift_is_null": true,
+    "non_boundary_se3_max_err_A": 1.9e-11,
+    "ok_false_vs_ok_true_infeasible_distinguished": true,
+    "permutation_max_err_A": 0.0,
+    "severe_rr_clashes_before_after": [
+      37,
+      0
+    ],
+    "universal_13_gt36_repaired_feasible": true,
+    "unrounded_02500004_triggered": true
+  },
+  "block5_statistics_and_exact_rational_alarms": {
+    "codex1_r3_order_invariant_fp64": [
+      -0.02,
+      -0.02
+    ],
+    "codex1_r3_verdicts": [
+      "DETERMINABLY_NOT_TRIGGERED",
+      "DETERMINABLY_NOT_TRIGGERED"
+    ],
+    "codex1_r4_equal3_exact_tie_fp64": -0.01,
+    "codex1_r4_equal3_verdict": "DETERMINABLY_NOT_TRIGGERED",
+    "r4_ce_vs_te_separated": [
+      "TRIGGERED",
+      "DETERMINABLY_NOT_TRIGGERED"
+    ],
+    "two_set_tiebreak_and_kleene3_verified": true,
+    "upfront_bad_input_rejections_caught": 17
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "ideal_ccd_table_sha256": "223aa28c7e4ab04bfbf496f9e3fbb7ff3ec1ff81924110112c864ea8fac658a3",
+  "localrel_v3_v3_py_sha256": "26fdef6bec7e67c91976630842c5c94f925d1c46b9f4fb61054baf1a812908ce",
+  "real_card6_data_touched": false,
+  "schema": "phase5_card6_gate0_zero_data_contracts_and_localrel_v3",
+  "synthetic_topology_sha256": "682d943e6e76c40cb5a6dcffbbe59c6cd9a8ac0fcf91fb3a6cc844fffc59525e"
+}
