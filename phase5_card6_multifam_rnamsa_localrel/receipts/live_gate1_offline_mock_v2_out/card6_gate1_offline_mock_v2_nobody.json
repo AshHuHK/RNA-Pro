@@ -1,0 +1,49 @@
+{
+  "ALL_CARD6_GATE1_V2_MOCK_TESTS_PASS": true,
+  "card5_g1v6_module_sha256": "7ef63bed63f7439d1e5debfa1889c881ab0af51d5ce259cc37e00a27cc63eac7",
+  "codex1_266_3_regressions": {
+    "hist56_contact_tier_not_t0": "T_HIST56_EXPOSED_LEVEL_UNSPECIFIED",
+    "hist56_in_window_malformed_id_null_pool_count": 0,
+    "hist56_in_window_valid_sprsde_pool_count": 13,
+    "hist56_old_edge_preserved": true,
+    "mega_homomer_2000_factorial_skipped_and_json_serialized": true,
+    "parser_recursion_error_sanitized_receipt": [
+      "ERR_RESPONSE_PARSE_RECURSION_ERROR",
+      1,
+      5000
+    ],
+    "parser_value_error_sanitized_receipt": [
+      "ERR_RESPONSE_PARSE_VALUE_ERROR",
+      1,
+      5032
+    ],
+    "same_day_rep_kept_9C04_over_earlier_hour_9DUP": true,
+    "whitespace_entity_and_asym_ids_rejected": true
+  },
+  "disposition_counts_track2": {
+    "DEDUP_REMOVED_CROSS_CANDIDATE_EXACT_COMPOSITION": 1,
+    "EXCLUDED_BA1_LEN_GT_2000": 1,
+    "EXCLUDED_EXPOSED_DIRECT_ID_OR_ALIAS_68": 5,
+    "EXCLUDED_EXPOSED_EXACT_COMPOSITION_DERIVED_68": 2,
+    "EXCLUDED_MAX_RNA_LEN_LT_25": 1,
+    "EXCLUDED_PERMUTATION_BUDGET_GT_120": 1,
+    "EXCLUDED_TOTAL_CHAIN_CAP": 1,
+    "EXCLUDED_VIRAL": 1,
+    "ISOLATED_EXPOSURE_UNKNOWN_WITHIN_LEDGER68": 5,
+    "QUALIFIED_FULL_FRAME_POOL": 14
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "prior_contact_primary_tier_counts": {
+    "T0_PRIOR_CONTACT_NOT_ESTABLISHED_IN_AUDITED_SOURCES": 19,
+    "T2_MACHINE_PROCESSED_PUBLIC_CONTENT_CARD5_GATE1": 10,
+    "T4_SCORE_OR_REF_VISIBLE": 1,
+    "T5_USED_FOR_LOCALREL_DEV": 1,
+    "T_HIST56_EXPOSED_LEVEL_UNSPECIFIED": 1
+  },
+  "real_card6_data_touched": false,
+  "schema": "phase5_card6_gate1_offline_mock_audit_v2",
+  "sealed_ba1_proof_tamper_caught": true,
+  "total_mock_entries": 32,
+  "track1_strict_clean_pool_count": 0,
+  "track2_ledger68_full_frame_pool_count": 14
+}

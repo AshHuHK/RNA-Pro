@@ -1,0 +1,15 @@
+{
+  "anchors": {
+    "card5_g1v6_module_sha256": "7ef63bed63f7439d1e5debfa1889c881ab0af51d5ce259cc37e00a27cc63eac7",
+    "card6_gate1_mock_v2_output_sha256": "b5d2a8df14f242427dff52bf9e391ec6b96b09e07cf7e2f3bcf8ad642976b03e",
+    "card6_gate1_v2_script_sha256": "cd28109a6572a1f7c6da7a6335ef99222bd581ecd92978360f4ac61fc306cc3d"
+  },
+  "byte_identical_across_2_cold_runs": true,
+  "cold_run1_wall_s": 0.485261,
+  "cold_run2_wall_s": 0.497154,
+  "cuda_visible_devices": "",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "python_flags": "-I -B",
+  "run_as": "nobody (65534:65534)",
+  "schema": "phase5_card6_gate1_offline_mock_v2_external_timing_ledger"
+}
