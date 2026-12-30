@@ -1,0 +1,19 @@
+{
+  "byte_identical_2x": true,
+  "cuda_visible_devices": "",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "finished_utc": "2026-12-30T03:07:52Z",
+  "localrel_v3_v2_sha256": "ea6c655d92696883e30dececf07e287b90b821fb1fec75620e1cae0fa5b8ee0e",
+  "output_json_bytes": 2216,
+  "output_json_sha256": "d0896f7126782fa28d780e3b210312e12770fbab6513656cfae4b4782199bab3",
+  "prelock_errata_v1_1_sha256": "ac7ed042836f2e23db999767df3e096081b8ae5559ee5eb36b4592fa55f3e05b",
+  "prelock_errata_v1_2_sha256": "d6adaa29c5f753389c50a464d7d009329fb49a795a9789f210601ef3c130b5eb",
+  "prelock_errata_v1_3_sha256": "adb0213921e65f304854adc697991bccf9f4ad18aad4f7d69ba08bfaadd2b067",
+  "prelock_v1_0_sha256": "4872913b51c5aac85761c587643a7fc5b5aba18508f0c021446964efb6f09973",
+  "run1_wall_s": 4.801023,
+  "run2_wall_s": 4.698876,
+  "schema": "phase5_card6_gate0_zero_data_v2_external_timing",
+  "started_utc": "2026-12-30T03:07:42Z",
+  "test_script_v2_sha256": "d168dab2606a5e2bd77f098435a894f6b28e56fe6cd38777fadd49670e89a0db",
+  "uid_run_as": 65534
+}

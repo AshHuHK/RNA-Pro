@@ -1,0 +1,76 @@
+{
+  "ALL_CARD6_GATE0_ZERO_DATA_V2_TESTS_PASS": true,
+  "block1_ba1_and_quota": {
+    "abc_bridge_and_graph_guards_pass": true,
+    "bad_input_guards_3of3_caught": true,
+    "codex1_6prot_629_fwd_rev_ambiguous_identical": true,
+    "codex1_6prot_631_ambiguous": true,
+    "cross_entity_same_seq_6fact_720_excluded": 720,
+    "entry_level_dna_excluded": true,
+    "resource_exhausted_unknown": "RESOURCE_EXHAUSTED_UNKNOWN"
+  },
+  "block2_multi_entity_routing": {
+    "prot_plus_dual_rna_routed_tokens": 85,
+    "routing_guards_5of5_caught": true
+  },
+  "block3_topology_and_verifier_v2": {
+    "cterm_co_and_oxt_both_1_250": [
+      1.25,
+      1.25
+    ],
+    "oxt_collapse_0A_raw_rejected_lrel_repaired": [
+      false,
+      1,
+      true
+    ],
+    "ring_pierce_long_and_boundary_caught": [
+      true,
+      1
+    ],
+    "rna_c2p_ile_cb_thr_cb_chiral_flips_all_rejected": [
+      1,
+      1,
+      1
+    ],
+    "topo_rejections_4of4_caught": true
+  },
+  "block4_localrel_v3_v2": {
+    "anchor_out_of_1_0_1_6_2of2_rejected": true,
+    "empty_iface_drift_is_null": true,
+    "multi_defect_repaired_feasible": true,
+    "non_boundary_se3_max_err_A": 6.734922715331721e-11,
+    "permutation_max_err_A": 0.0,
+    "rr_clash_before_after": [
+      38,
+      0,
+      true
+    ],
+    "unrounded_0_2500004_triggered": true
+  },
+  "block5_statistical_and_alarms_v2": {
+    "exact_4arm_D0_range": [
+      "1",
+      "2"
+    ],
+    "exact_9cell_codex2_range": [
+      "1/2",
+      "1"
+    ],
+    "r3_bad_inputs_5of5_rejected": true,
+    "r3_unrounded_boundary_distinguished": [
+      "TRIGGERED",
+      "DETERMINABLY_NOT_TRIGGERED"
+    ],
+    "r4_ce_vs_te_split_and_empty_no_estimand": [
+      "TRIGGERED",
+      "DETERMINABLY_NOT_TRIGGERED",
+      "NO_ESTIMAND"
+    ],
+    "seven_state_partial_nonfinite_incomp_pass": true
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "ideal_ccd_table_sha256": "223aa28c7e4ab04bfbf496f9e3fbb7ff3ec1ff81924110112c864ea8fac658a3",
+  "ideal_ccd_table_version": "LOCALREL_IDEAL_CCD_V2_ENGH_HUBER_2001_GELBIN_PARKINSON_1996",
+  "localrel_v3_v2_sha256": "ea6c655d92696883e30dececf07e287b90b821fb1fec75620e1cae0fa5b8ee0e",
+  "schema": "phase5_card6_gate0_zero_data_contracts_and_localrel_v2"
+}
