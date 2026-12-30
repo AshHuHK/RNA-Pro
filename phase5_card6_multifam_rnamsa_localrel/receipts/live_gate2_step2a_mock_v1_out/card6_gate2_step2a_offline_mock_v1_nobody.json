@@ -1,0 +1,40 @@
+{
+  "ALL_CARD6_GATE2_STEP2A_MOCK_PASS": true,
+  "blind_model_view_zero_leak_verified": true,
+  "cmscan_bin_sha256": "e66dfff14a8398ff5c9c358984a31f45d673ffd469a7db79799e244f49755b23",
+  "cmscan_negative_controls_caught": 4,
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "mmseqs_bin_sha256": "d6d1bf1b50c095eb0cb66f685a7fb1d9b8b69497e1e88416fd48f28e313cc773",
+  "mock_G_frame": 3,
+  "mock_batches_fetched": 2,
+  "mock_enrolled_ids_round_robin": [
+    "9AA1",
+    "9BB1",
+    "9CC1",
+    "9AA3"
+  ],
+  "mock_enrolled_weights_ce": {
+    "T01": "1/6",
+    "T02": "1/3",
+    "T03": "1/3",
+    "T04": "1/6"
+  },
+  "mock_full_frame_clusters": [
+    [
+      "9AA1",
+      "9AA3",
+      "9AA2"
+    ],
+    [
+      "9BB1",
+      "9BB2"
+    ],
+    [
+      "9CC1"
+    ]
+  ],
+  "mock_late_bridge_9AA2_preserved_C01_without_enrolling_bridge": true,
+  "mock_pool_count": 6,
+  "real_card6_data_touched": false,
+  "schema": "phase5_card6_gate2_step2a_offline_mock_audit_v1"
+}
