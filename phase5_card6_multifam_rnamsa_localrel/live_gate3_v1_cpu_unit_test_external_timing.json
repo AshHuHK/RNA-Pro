@@ -1,0 +1,13 @@
+{
+  "cold_start_byte_identical": true,
+  "cold_start_wall_s": [
+    5.349955,
+    5.105172
+  ],
+  "executed_utc": "2026-12-30T05:01:16Z",
+  "mode_flag": "--cpu_unit_test",
+  "output_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3_v1_cpu_unit_test_out/card6_gate3_v1_cpu_unit_test_nobody.json",
+  "output_sha256": "e8385786c650945bc62ad0911a638dcb2705355cfd75915545702f9906e734af",
+  "script": "run_phase5_card6_gate3_h800_blind_v1.py",
+  "script_sha256": "d5d0066d12b1afb428c31c0b22c6417fc538a478f013c1af1c82609f6a437387"
+}

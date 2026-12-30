@@ -1,0 +1,12 @@
+{
+  "ALL_CARD6_GATE3_V1_CPU_UNIT_TEST_PASS": true,
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "lrel_degenerate_fail_closed_no_raw_fallback": true,
+  "lrel_rescued_slot0_selected": true,
+  "paired_pt_json_atomic_commit_verified": true,
+  "pt_tamper_rejected": true,
+  "raw_broken_slot0_skipped_to_slot1": true,
+  "rfc8259_nan_rejected": true,
+  "schema": "phase5_card6_gate3_v1_cpu_unit_test",
+  "seq_vs_parallel_lrel_bit_identical": true
+}

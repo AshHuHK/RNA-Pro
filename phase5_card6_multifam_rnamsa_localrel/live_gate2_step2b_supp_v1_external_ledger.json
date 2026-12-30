@@ -1,0 +1,17 @@
+{
+  "audit_timing_disclosure": "POST_HOC_SUPPLEMENTAL_AUDIT_NO_INPUT_CHANGE",
+  "cuda_visible_devices": "",
+  "end_utc": "2026-12-30T05:05:42Z",
+  "external_wall_s": 266.206468,
+  "network_hard_blocked": true,
+  "output_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate2_step2b_supp_v1_out/card6_gate2_step2b_supplemental_audit_v1_nobody.json",
+  "output_sha256": "b97282c9cfb5453f5855a4f4d0e250774b102c94bc242d27e778717a7e42412a",
+  "output_size_bytes": 235753,
+  "python_flags": "-I -B",
+  "returncode": 0,
+  "schema": "phase5_card6_gate2_step2b_supp_v1_external_ledger",
+  "script": "audit_phase5_card6_gate2_step2b_supplemental_v1.py",
+  "script_sha256": "7e91d094e4b9ddc73219a8cd3bdfe98e61a7b5857590eb583116b3c31b8fc9c2",
+  "start_utc": "2026-12-30T05:01:16Z",
+  "uid_gid": "65534:65534"
+}

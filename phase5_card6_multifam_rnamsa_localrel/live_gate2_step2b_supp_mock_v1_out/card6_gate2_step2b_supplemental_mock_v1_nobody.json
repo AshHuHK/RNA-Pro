@@ -1,0 +1,14 @@
+{
+  "ALL_STEP2B_SUPPLEMENTAL_MOCK_PASS": true,
+  "codex1_280_4_negative_controls": {
+    "a3m_bad_match_width_caught": true,
+    "a3m_non_anon_row0_hdr_caught": true,
+    "a3m_row0_same_len_swap_caught": true,
+    "dedup_zero_hits_nonempty_raw_classified_unknown": true,
+    "manifest_extra_record_caught": true,
+    "manifest_same_len_entity_swap_caught": true,
+    "nested_140x140x2_middle_70_70_1_tamper_caught": true
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "schema": "phase5_card6_gate2_step2b_supplemental_mock_v1"
+}
