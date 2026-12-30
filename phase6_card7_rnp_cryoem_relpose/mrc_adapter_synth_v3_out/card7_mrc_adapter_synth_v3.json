@@ -1,0 +1,41 @@
+{
+  "ALL_CARD7_MRC_ADAPTER_SYNTH_V3_PASS": true,
+  "border_touch_full_volume_retained": true,
+  "border_touch_sum_exact": 4136.0,
+  "crop_vs_nocrop_da_deg": 0.5357,
+  "crop_vs_nocrop_dt_A": 0.0757,
+  "default_dual_grid_box_shrunk": true,
+  "default_dual_grid_cropped_shape": [
+    53,
+    45,
+    46
+  ],
+  "default_dual_grid_raw_shape": [
+    59,
+    56,
+    57
+  ],
+  "default_dual_grid_status": "DELIVERED_UNIQUE_POSE",
+  "default_dual_grid_true_da_deg": 1.2158,
+  "default_dual_grid_true_dt_A": 0.0562,
+  "dual_bundle_half2_change_bit_exact": true,
+  "dual_grid_phase_sweep_sigma2A": {
+    "2.0A": {
+      "int_ratio_max": 1.06598,
+      "int_ratio_min": 1.01931,
+      "max_com_err_A": 0.08288
+    },
+    "3.0A": {
+      "int_ratio_max": 1.00005,
+      "int_ratio_min": 0.99997,
+      "max_com_err_A": 0.0002
+    }
+  },
+  "float_group_ids_rejected": true,
+  "mrc294_interior_4pct_weak_block_retained": true,
+  "permutations_endian_verified": 12,
+  "schema": "phase6_card7_mrc_adapter_synth_v3",
+  "strict_rejections_verified": 9,
+  "utc": "2026-12-30T21:17:28Z",
+  "wall_s": 31.093
+}
