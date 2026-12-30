@@ -1,0 +1,12 @@
+{
+  "ALL_CARD7_MRC_ADAPTER_SYNTH_V1_PASS": true,
+  "dual_bundle_half2_change_bit_exact": true,
+  "permutations_endian_verified": 12,
+  "resample_com_err_A": 0.011763,
+  "resample_integral_rel_err": 0.001529,
+  "sanitized_deterministic_gzip_sha_equal": true,
+  "schema": "phase6_card7_mrc_adapter_synth_v1",
+  "strict_rejections_verified": 7,
+  "utc": "2026-12-30T20:34:46Z",
+  "wall_s": 4.378
+}
