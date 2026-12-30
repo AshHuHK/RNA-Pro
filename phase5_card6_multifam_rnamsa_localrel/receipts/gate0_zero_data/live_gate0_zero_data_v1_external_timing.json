@@ -1,0 +1,17 @@
+{
+  "byte_identical_2x": true,
+  "cuda_visible_devices": "",
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "finished_utc": "2026-12-30T02:56:48Z",
+  "localrel_v3_sha256": "de7c16dd744610b529123bb94d585ccd3e76a41e24ab2d41cc804c21101aa74b",
+  "output_json_bytes": 3169,
+  "output_json_sha256": "143e4fbedd7ba587debe85c83d6c745fb31996db21691535fa292a67060ef85d",
+  "prelock_errata_v1_1_sha256": "ac7ed042836f2e23db999767df3e096081b8ae5559ee5eb36b4592fa55f3e05b",
+  "prelock_v1_0_sha256": "4872913b51c5aac85761c587643a7fc5b5aba18508f0c021446964efb6f09973",
+  "run1_wall_s": 1.571398,
+  "run2_wall_s": 1.51974,
+  "schema": "phase5_card6_gate0_zero_data_v1_external_timing",
+  "started_utc": "2026-12-30T02:56:45Z",
+  "test_script_sha256": "9a11ee5c3161e9fbd4d21c1e71904615c0d3dca5c3af41da942ac92556fa0ae9",
+  "uid_run_as": 65534
+}
