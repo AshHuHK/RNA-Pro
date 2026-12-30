@@ -1,0 +1,39 @@
+{
+  "ALL_CARD6_GATE2_STEP2A_V5_MOCK_PASS": true,
+  "cmscan_bin_sha256": "e66dfff14a8398ff5c9c358984a31f45d673ffd469a7db79799e244f49755b23",
+  "codex1_270_4_to_live_attempt1_closures": {
+    "batch0_drift_halted_before_batch1_with_sent_log": true,
+    "batch1_mismatch_preserved_both_batch_logs": true,
+    "cleared_mmseqs_hits_rejected_in_graph": true,
+    "cmscan_nonnumeric_na_evalue_caught": true,
+    "commit_readback_io_rollback_zero_files": true,
+    "empty_mmseqs_tsv_rejected": true,
+    "entity_swap_dup_container_asym_null_caught": 5,
+    "nw_cache_pair_order_36_30_verified": true,
+    "paired_publish_rollback_zero_orphan": true,
+    "precheck_missing_pressed_cm_index_caught": true,
+    "prelock_e2_prot_35pct_60cov_e002_qualifies": true,
+    "real_sigalrm_4points_all_pass": {
+      "between_batches": true,
+      "during_raw_sha": true,
+      "mid_read_8b": true,
+      "pre_send": true
+    },
+    "sanitized_failed_receipt_verified": true,
+    "second_mkstemp_io_cleanup_zero_tempfiles": true,
+    "short_peptide_pf1_l4_to_l9_verified": true,
+    "subproc_permission_error_caught": true
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "mmseqs_bin_sha256": "d6d1bf1b50c095eb0cb66f685a7fb1d9b8b69497e1e88416fd48f28e313cc773",
+  "mock_G_frame": 3,
+  "mock_enrolled_ids_round_robin": [
+    "9AA1",
+    "9BB1",
+    "9CC1",
+    "9AA3"
+  ],
+  "mock_pool_count": 6,
+  "real_card6_data_touched": false,
+  "schema": "phase5_card6_gate2_step2a_offline_mock_audit_v5"
+}

@@ -1,0 +1,22 @@
+{
+  "cuda_visible_devices": "",
+  "elapsed_s": 7.500637,
+  "finished_utc": "2026-12-30T04:20:41Z",
+  "output_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate2_step2a_v4_out",
+  "output_files": {
+    "card6_gate2_step2a_failed_receipt_v2_nobody.json": {
+      "bytes": 1474,
+      "mode": "0o444",
+      "sha256": "604d022835cb55d509dc50dc02a1bb7956d9ee6fb3e6709be0a38c77fac19948",
+      "uid_gid": "65534:65534"
+    }
+  },
+  "proxy_url": "http://127.0.0.1:7890",
+  "python_flags": "-I -B",
+  "returncode": 1,
+  "schema": "phase5_card6_gate2_step2a_live_v4_external_execution_ledger",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/build_phase5_card6_gate2_fullframe_cluster_quota_v4.py",
+  "script_sha256": "1299a294472f2e6b8fe673092e985e3097c511eb80568844d74e60e0a43a8410",
+  "started_utc": "2026-12-30T04:20:34Z",
+  "uid_gid": "65534:65534"
+}

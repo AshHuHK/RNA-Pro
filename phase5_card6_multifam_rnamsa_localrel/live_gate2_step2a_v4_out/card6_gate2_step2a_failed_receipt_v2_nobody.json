@@ -1,0 +1,43 @@
+{
+  "error_code": "ERR_MMSEQS_MISSING_OR_INCOMPLETE_SELF_HIT_PSEQ_eb6589ce8a9115c2",
+  "failed_stage": "MMSEQS_PARSE",
+  "fetch_batch_logs": [
+    {
+      "attempt_utc": "2026-12-30T04:20:35Z",
+      "batch_idx": 0,
+      "count": 25,
+      "error_code": "OK",
+      "http_status": 200,
+      "post_sent": true,
+      "post_sent_utc": "2026-12-30T04:20:35Z",
+      "raw_bytes_len": 79439,
+      "raw_sha256": "cb7b363ddc899c4f1a9655f7efb7b460fbdc425ae737c89fe1fd02a1d7eb33bd",
+      "reconciled_ok": true,
+      "req_bytes_len": 914,
+      "req_sha256": "6b9b230d9e2378475067fca083ad526d3990e5e07f7d5499442eeee0431d72b2",
+      "response_parsed_ok": true,
+      "write_started": true
+    },
+    {
+      "attempt_utc": "2026-12-30T04:20:35Z",
+      "batch_idx": 1,
+      "count": 22,
+      "error_code": "OK",
+      "http_status": 200,
+      "post_sent": true,
+      "post_sent_utc": "2026-12-30T04:20:36Z",
+      "raw_bytes_len": 66616,
+      "raw_sha256": "9aeb2dbbc16946601098ba82b8a2ec237aa46986aaf639597adaccf92a3c057d",
+      "reconciled_ok": true,
+      "req_bytes_len": 893,
+      "req_sha256": "8265900407ec8b203f8d0ee39172049951179fe12629112b498ad01a5b8b4008",
+      "response_parsed_ok": true,
+      "write_started": true
+    }
+  ],
+  "overall_pass": false,
+  "schema": "phase5_card6_gate2_step2a_failed_receipt_v2",
+  "script_sha256": "1299a294472f2e6b8fe673092e985e3097c511eb80568844d74e60e0a43a8410",
+  "total_posts_sent": 2,
+  "total_response_bytes": 146055
+}
