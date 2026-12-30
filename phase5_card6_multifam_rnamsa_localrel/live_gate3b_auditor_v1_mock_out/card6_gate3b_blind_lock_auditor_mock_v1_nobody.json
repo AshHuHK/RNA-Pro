@@ -1,0 +1,7 @@
+{
+  "ALL_GATE3B_AUDITOR_MOCK_V1_PASS": true,
+  "clean_40slot_reverify_pass": true,
+  "geom_lie_negative_control_caught": true,
+  "proven_inactive_m1_drift_caught": true,
+  "schema": "phase5_card6_gate3b_blind_lock_auditor_mock_v1"
+}
