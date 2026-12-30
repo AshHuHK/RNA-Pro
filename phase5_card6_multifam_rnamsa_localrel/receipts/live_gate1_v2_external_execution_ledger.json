@@ -1,0 +1,16 @@
+{
+  "cuda_visible_devices": "",
+  "end_utc": "2026-12-30T03:48:53Z",
+  "external_wall_s": 112.015738,
+  "no_proxy": "localhost,127.0.0.1,::1",
+  "output_bytes": 3746009,
+  "output_exists": true,
+  "output_sha256": "a47591b075f512c199aa134cf5f411f4025617b9b4adc21c03b7a4a84765b50c",
+  "proxy": "http://127.0.0.1:7890",
+  "python_flags": "-I -B",
+  "returncode": 0,
+  "run_as": "nobody (65534:65534)",
+  "schema": "phase5_card6_gate1_live_v2_external_execution_ledger",
+  "script_sha256": "cd28109a6572a1f7c6da7a6335ef99222bd581ecd92978360f4ac61fc306cc3d",
+  "start_utc": "2026-12-30T03:47:01Z"
+}
