@@ -1,0 +1,57 @@
+{
+  "ALL_CARD7_STAGE2_FULLCHAIN_OS_ISO_V3_PASS": true,
+  "all_5_arms_real_postgen_eval_reg_u_local_rna_ccs": {
+    "A1": 0.593015,
+    "A2": 0.701124,
+    "A3": 0.992161,
+    "A3_mismap": 0.593015,
+    "A4": 0.809094
+  },
+  "all_5_arms_real_postgen_eval_reg_u_work_ccs": {
+    "A1": 0.845856,
+    "A2": 0.806634,
+    "A3": 0.902627,
+    "A3_mismap": 0.845856,
+    "A4": 0.65147
+  },
+  "coverage_disclosure": {
+    "explicit_test_doubles": [
+      "Kabsch algebraic mock denoiser (zero checkpoint weights)",
+      "lightweight synthetic_localrel_stub (zero OpenMM)",
+      "precomputed-template slot-routed solver stub ONLY on slots 1..4 / forced-diagnostic / v / techfail probes (branch routing ONLY, NOT wrong-map specificity!)"
+    ],
+    "real_code_bridge": [
+      "TEST 1 un-stubbed realmap_v3 FP32 bridge on synthetic work_mrc & wrong_mrc (624 B -> 624 B)",
+      "Set u slot 0 (s*=0) un-stubbed REAL realmap_v3 solves on live EDM states & paths for A3, A4 (step 125), AND A3_mismap (wrong_mrc abstention)",
+      "ALL 5 arms (A1, A2, A3, A3_mismap, A4) real run_postgen_working_map_eval_registration on set u using own work_mrc + masked local RNA CC",
+      "card7_edm_5arm_runner_core_v3 200-step FP32 EDM loop + fixed-slot J/Y tech-failure priority"
+    ]
+  },
+  "fp32_a3_recovery_rmsd_A": 0.083,
+  "fp32_fallback_624B_exact": true,
+  "one_sided_unknown_linked_flag_rejected": true,
+  "os_isolation_dual_bundle_raw_bytes_equal": true,
+  "os_isolation_exec_mode": "cross_uid_root_to_nobody",
+  "os_isolation_vault_meta": {
+    "A": {
+      "mode_oct": "0o500",
+      "owner_gid": 0,
+      "owner_uid": 0
+    },
+    "B": {
+      "mode_oct": "0o500",
+      "owner_gid": 0,
+      "owner_uid": 0
+    }
+  },
+  "os_isolation_worker_gid": 65534,
+  "os_isolation_worker_output_sha256": "ff74915a6c13c6931b82dc47b247dfdba639a813f528e18c552d2cd5d3d5123a",
+  "os_isolation_worker_uid": 65534,
+  "polynomial_derangement_all_equal_N_11_12_13_54_passed": true,
+  "schema": "phase6_card7_stage2_fullchain_os_iso_v3",
+  "t_hat_step_125": 24.767868,
+  "tech_failure_grid_and_exc_forced_indeterminate_verified": true,
+  "undefined_local_rna_denom_indeterminate_verified": true,
+  "utc": "2026-12-30T22:10:40Z",
+  "wall_s": 317.82
+}
