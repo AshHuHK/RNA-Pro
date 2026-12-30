@@ -1,0 +1,44 @@
+{
+  "ALL_CARD7_STAGE2_FULLCHAIN_OS_ISO_V2_PASS": true,
+  "all_4_forced_diagnostic_classes_exercised": true,
+  "chain_disjoint_eval_groups_count": 52,
+  "coverage_disclosure": {
+    "explicit_test_doubles": [
+      "Kabsch algebraic mock denoiser (zero checkpoint weights)",
+      "lightweight synthetic_localrel_stub (replacing full OpenMM/LocalRel v3 in zero-GPU synthetic test)",
+      "slot-routed solver stub for slots 1..4 covering near-tied/abstain/tech-fail/forceable branches"
+    ],
+    "real_code_bridge": [
+      "rnp_cryoem_relpose_realmap_v3 on synthetic work_mrc (slot 0 true) and wrong_mrc (slot 0 wrong)",
+      "card7_edm_5arm_runner_core_v2 run_edm_diffusion_arm (200-step FP32) + run_postgen_working_map_eval_registration",
+      "exact FP32 fallback byte-identity check (624 B -> 624 B)"
+    ]
+  },
+  "dual_set_u_v_5slots_5arms_exercised": true,
+  "fp32_a3_recovery_rmsd_A": 0.083,
+  "fp32_fallback_624B_exact": true,
+  "illegal_stat_guards_and_empty_estimand_passed": true,
+  "os_isolation_dual_bundle_raw_bytes_equal": true,
+  "os_isolation_exec_mode": "cross_uid_root_to_nobody",
+  "os_isolation_vault_meta": {
+    "A": {
+      "mode_oct": "0o500",
+      "owner_gid": 0,
+      "owner_uid": 0
+    },
+    "B": {
+      "mode_oct": "0o500",
+      "owner_gid": 0,
+      "owner_uid": 0
+    }
+  },
+  "os_isolation_worker_gid": 65534,
+  "os_isolation_worker_output_sha256": "0f11f23a9e217fa154b3e6c39438ce9645a8dbc900006a9b779bb5b967b1dd3d",
+  "os_isolation_worker_uid": 65534,
+  "polynomial_derangement_all_equal_N_11_12_13_54_passed": true,
+  "postgen_eval_work_cc": 0.651736,
+  "schema": "phase6_card7_stage2_fullchain_os_iso_v2",
+  "t_hat_step_125": 24.767868,
+  "utc": "2026-12-30T21:45:02Z",
+  "wall_s": 119.18
+}
