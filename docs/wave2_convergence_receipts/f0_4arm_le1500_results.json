@@ -1,0 +1,44 @@
+{
+  "milestone": "wave2_phase1a_f0_4arm_eval_le1500",
+  "utc": "2026-12-30T04:18:00Z",
+  "scope": {
+    "panel": "f0_dev_screen",
+    "manifest_sha256": "a0e562ffba6e2a7c49c915780ad199ab30594ce0c1700180595920b48d87f37c",
+    "pre_scoring_max_tokens_cap": 1500,
+    "n_targets": 96,
+    "n_components": 37,
+    "max_tokens_observed": 1368,
+    "excluded_gt1500": ["7u5d", "7u5e", "8ves"],
+    "sorted_ids_sha256": "610432565f08ae69ca8b7a63d01249c304f0897cf416b62308f76a929d411a88",
+    "domains": {"RNA": 69, "RNP": 15, "MIXED_with_prot": 1, "MIXED_no_prot": 11},
+    "total_draws": 1920,
+    "hardware": "identical_H800_80GB_sm90_FP32_deterministic",
+    "evaluator_sha256sums": "15c2f0f82d5ca7f77e2d7fcd7ff160f5c02f4fce77439401d3b3920c8f1373aa",
+    "note": "Results strictly scoped to n_tokens<=1500; zero extrapolation to >1500 assemblies. Protein MSA & templates enabled; RNA MSA disabled."
+  },
+  "dual_codex_audit": {
+    "data_integrity": "PASS_UNANIMOUS (gate327 + reconcile329 + raw-coord recompute max_err=2.50e-14)",
+    "codex1_section": 323,
+    "codex1_verdict": "LOCK_1A_V2A_DEV_CANDIDATE",
+    "codex2_section": 331,
+    "codex2_verdict": "PASS_F0_INTEGRITY | KILL_CURRENT_PHASE1A_PROMOTION (under strict pre-registered §292/293 gates A01-A11) | HOLD_CHAMPION_F2"
+  },
+  "all_96_37_target_pooled": {
+    "RAW":          {"top1": {"rna": 0.76911, "c1": 0.77540, "cplx": 0.75776, "iface": 0.55661, "cl": 0.01456, "cl_gt5e3": 0.59375, "o3p": 0.00073, "regret": 0.01264, "pairAcc": 0.47180}, "mean5": {"rna": 0.76973, "cplx": 0.75814, "iface": 0.55583}, "oracle5_per_metric": {"rna": 0.78175, "cplx": 0.76826, "iface": 0.57581, "o3p": 0.00047}},
+    "1a_ctrl":      {"top1": {"rna": 0.76882, "c1": 0.77463, "cplx": 0.75890, "iface": 0.56945, "cl": 0.01500, "cl_gt5e3": 0.60417, "o3p": 0.00073, "regret": 0.02181, "pairAcc": 0.49072}, "mean5": {"rna": 0.77121, "cplx": 0.75957, "iface": 0.56915}, "oracle5_per_metric": {"rna": 0.79063, "cplx": 0.77527, "iface": 0.59459, "o3p": 0.00000}},
+    "1a_v2a":       {"top1": {"rna": 0.76891, "c1": 0.77400, "cplx": 0.75871, "iface": 0.57241, "cl": 0.01463, "cl_gt5e3": 0.58333, "o3p": 0.00073, "regret": 0.02197, "pairAcc": 0.48210}, "mean5": {"rna": 0.77163, "cplx": 0.75989, "iface": 0.56863}, "oracle5_per_metric": {"rna": 0.79088, "cplx": 0.77584, "iface": 0.59385, "o3p": 0.00000}},
+    "1a_v2a_rnet2": {"top1": {"rna": 0.76740, "c1": 0.77319, "cplx": 0.75794, "iface": 0.56014, "cl": 0.01480, "cl_gt5e3": 0.59375, "o3p": 0.00073, "regret": 0.02307, "pairAcc": 0.48257}, "mean5": {"rna": 0.77139, "cplx": 0.75985, "iface": 0.56890}, "oracle5_per_metric": {"rna": 0.79047, "cplx": 0.77586, "iface": 0.59325, "o3p": 0.00000}}
+  },
+  "pure_rna_69_25_component_equal_gates": {
+    "D_minus_RAW_mean5": {"delta_comp_eq": 0.006592, "wins": "14/25", "worst_loo": 0.002902, "A01": "PASS", "failed_gates": ["A02", "A08", "A09", "A10"]},
+    "D_minus_RAW_top1":  {"delta_comp_eq": 0.008411, "wins": "14/25", "worst_loo": 0.005411, "A01": "PASS", "failed_gates": ["A02", "A04", "A09"]},
+    "D_minus_C_mean5":   {"delta_comp_eq": 0.001103, "wins": "14/25", "worst_loo": 0.000188, "guardrails_A04_to_A11": "8/8 PASS", "failed_gates": ["A01", "A02"]},
+    "D_minus_C_top1":    {"delta_comp_eq": -0.000578, "wins": "10/25", "worst_loo": -0.000659, "guardrails_A04_to_A11": "8/8 PASS", "failed_gates": ["A01", "A02"]},
+    "A_rnet2_minus_D_top1": {"all_rna_comp_eq": -0.002003, "iface_comp_eq": -0.009700, "iface_wins": "3/9", "note": "Explicit RibonanzaNet2 branch hurt held-out generalization despite 73% train-step win rate; eliminated from Flagship."}
+  },
+  "key_mechanistic_diagnostics": {
+    "rnp_anti_selection_under_frozen_confhead": "On RNP (15/8), 1a_v2a RNA pairAcc=0.45571 and S1/S3/S5 = 0.7346 / 0.7266 / 0.7214 (picking among more draws degrades Top-1 by -0.0132, causing A04 FAIL on Top-1 while Mean-5 PASSES A04 at +0.00525).",
+    "single_draw_rna_oracle_caveat": "On 1a_v2a, selecting the single per-target RNA-best draw yields IF=0.577642 and O3'-P bad=0.0015625 (per-metric independent oracles are not jointly achievable in a single draw).",
+    "geometry_outliers_driving_A08_A09_A10": ["4jiy (pure RNA clash +0.0072)", "1mnb (RNP Mean-5 clash +0.0081)", "1rgo (RNP Mean-5 O3'-P +0.050)"]
+  }
+}
