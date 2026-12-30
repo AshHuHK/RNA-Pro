@@ -1,0 +1,436 @@
+{
+  "blind_model_view_sha256": "43ce756ed786c04918010c86ffed8594c48b247c0614e7b919168d7dbd0ecd4a",
+  "contains_source_pdb_ids_or_dates_or_clusters": false,
+  "n_unique_proteins": 15,
+  "proxy_policy": "http://127.0.0.1:7890 (NO_PROXY=localhost,127.0.0.1,::1)",
+  "schema": "phase5_card6_gate2_blind_protein_msa_index_v1",
+  "server_mode": "colabfold_mmseqs2_env_unpaired_no_templates",
+  "server_url": "https://api.colabfold.com",
+  "step2a_commit_sha256": "bda8449b4551e1932f153426c32c9691bb83527205081838f13f18983556c655",
+  "target_local_entity_to_puid": {
+    "T01|L1": "PSEQ_46c594db84887453",
+    "T01|L2": "PSEQ_5de5672969a886c6",
+    "T02|L1": "PSEQ_8d3f6b273bede32e",
+    "T03|L1": "PSEQ_8e7a83bb456f9fba",
+    "T03|L2": "PSEQ_0b7df5a184af9a60",
+    "T04|L1": "PSEQ_57990f3e78bfaa75",
+    "T05|L1": "PSEQ_228c69ed31491861",
+    "T06|L1": "PSEQ_789e1e1e81aaa4bb",
+    "T07|L1": "PSEQ_df407b31029479f3",
+    "T08|L1": "PSEQ_06049597f1934b45",
+    "T09|L1": "PSEQ_87ab7752fe99553b",
+    "T09|L2": "PSEQ_eb6589ce8a9115c2",
+    "T10|L1": "PSEQ_b866dd0621ffc146",
+    "T11|L1": "PSEQ_a28fa0cf7392b136",
+    "T12|L1": "PSEQ_db8c32d01544df25"
+  },
+  "third_party_submission_disclosure": "Submitted ONLY 15 deduplicated raw canonical protein sequences (zero PDB IDs, zero release dates, zero cluster IDs, zero RNA sequences, use_templates=False) to https://api.colabfold.com via Clash. Remote protein MSA DB is contemporary/unpinned-cutoff and permanently disclosed as non-cutoff-isolated contemporary background.",
+  "unique_proteins": {
+    "PSEQ_06049597f1934b45": {
+      "colabfold_job_id": "O1PVdbGqrQB80UqRx6qZJOnL-8E2GHfzatRugg",
+      "elapsed_s": 21.573,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 776358,
+          "n_sequences_incl_query": 1712,
+          "relpath": "PSEQ_06049597f1934b45/non_pairing.a3m",
+          "sha256": "ffbc048e123fa38856cefec9de04797b723b485611d6f1c27dff7e5236bf03b7"
+        },
+        "pairing.a3m": {
+          "bytes": 393,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_06049597f1934b45/pairing.a3m",
+          "sha256": "dbe2e6abad0bc021051752941c641968569e8dcb743c1b9ee9b0bac54689aab8"
+        }
+      },
+      "puid": "PSEQ_06049597f1934b45",
+      "raw_tar_gz_bytes": 196685,
+      "raw_tar_gz_sha256": "e28900541f7570aa670f63409e5a2aa9c8f4590e0cc2cd4dfeeb02f0b4300433",
+      "seq_len": 385,
+      "seq_sha256": "06049597f1934b45a7d5274772db58bd350130afc13cbd3c2c0672d12d69a741"
+    },
+    "PSEQ_0b7df5a184af9a60": {
+      "colabfold_job_id": "vQol5xdIu8pX1GqVf0K0vzyah3vwcBJndF1z0Q",
+      "elapsed_s": 0.885,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 7260611,
+          "n_sequences_incl_query": 4974,
+          "relpath": "PSEQ_0b7df5a184af9a60/non_pairing.a3m",
+          "sha256": "e3b7538dd9030329be2b0f22ddced892f1be8c9534a2aebfad786d0bde4d4ae1"
+        },
+        "pairing.a3m": {
+          "bytes": 1376,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_0b7df5a184af9a60/pairing.a3m",
+          "sha256": "e0559dfc77da67b8ba89111e93ab80849e96eaba2600e7a88cab6dc3b36b87fd"
+        }
+      },
+      "puid": "PSEQ_0b7df5a184af9a60",
+      "raw_tar_gz_bytes": 1311614,
+      "raw_tar_gz_sha256": "fbcdbde557bdbdf867394cbd543d1fdf05b63b8a786faf3fef46572edd821354",
+      "seq_len": 1368,
+      "seq_sha256": "0b7df5a184af9a6086e68775743c9f88f90fc81cf58931719cfa4b8e48d3f6ef"
+    },
+    "PSEQ_228c69ed31491861": {
+      "colabfold_job_id": "uTmwThUkvkjpIL8ooZHKJfLPTwIRIhb-KxVNEw",
+      "elapsed_s": 32.054,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 2720965,
+          "n_sequences_incl_query": 4389,
+          "relpath": "PSEQ_228c69ed31491861/non_pairing.a3m",
+          "sha256": "ff8af8ca56795e87b2c1dec2289df264e0c5d7c4c23a2ca0aaccddeac1cc53be"
+        },
+        "pairing.a3m": {
+          "bytes": 546,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_228c69ed31491861/pairing.a3m",
+          "sha256": "ea51b10679d491e928ff43f287d14f9c8b099c496881473e6d8d53c048361cc5"
+        }
+      },
+      "puid": "PSEQ_228c69ed31491861",
+      "raw_tar_gz_bytes": 779717,
+      "raw_tar_gz_sha256": "273494b245fc59c4440138f83a240e74cba46b25ab19879ba4e14bf267e8b779",
+      "seq_len": 538,
+      "seq_sha256": "228c69ed3149186168ff230cd3e4e3ff2faff311d705f48e1cc0e9fa04833981"
+    },
+    "PSEQ_46c594db84887453": {
+      "colabfold_job_id": "LmHk6Bltr-gd2DxWoo8UUg_GXR81QClzOk4Jkw",
+      "elapsed_s": 42.553,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 8394356,
+          "n_sequences_incl_query": 6926,
+          "relpath": "PSEQ_46c594db84887453/non_pairing.a3m",
+          "sha256": "c61059a38cfde2731e9cd762540c9439f77d0d8b7d42cfbaec6418e4f1f5d9b6"
+        },
+        "pairing.a3m": {
+          "bytes": 1129,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_46c594db84887453/pairing.a3m",
+          "sha256": "bf64e30c6ab06d639b791ef0bc2d9d5461423d20bf801b0328213ec62f349f05"
+        }
+      },
+      "puid": "PSEQ_46c594db84887453",
+      "raw_tar_gz_bytes": 1299268,
+      "raw_tar_gz_sha256": "52ef95ea28dc66971a690d1a54215d234511293af53a5485c0200710c0a46077",
+      "seq_len": 1121,
+      "seq_sha256": "46c594db848874539a86e52b3acd50be18b4ae3f55da1896d1baf68878feeeec"
+    },
+    "PSEQ_57990f3e78bfaa75": {
+      "colabfold_job_id": "XovX71xfDK4IiNvSgSk8-VooKJTbB_XzCyAtDg",
+      "elapsed_s": 37.397,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 4167400,
+          "n_sequences_incl_query": 15495,
+          "relpath": "PSEQ_57990f3e78bfaa75/non_pairing.a3m",
+          "sha256": "fe18fc6235e9c6fb70d05cd757937e57f9a929f30e3a5ff54120671686de4949"
+        },
+        "pairing.a3m": {
+          "bytes": 206,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_57990f3e78bfaa75/pairing.a3m",
+          "sha256": "29517233af2d56953215ad11ae28b6acc31f9094e70404718935b81d6fad1822"
+        }
+      },
+      "puid": "PSEQ_57990f3e78bfaa75",
+      "raw_tar_gz_bytes": 1501916,
+      "raw_tar_gz_sha256": "d87a17048bf08fc1471bb8f9131a2c728b78ec67e00fb4c7d0a383ea722e0860",
+      "seq_len": 198,
+      "seq_sha256": "57990f3e78bfaa75b0bc9d8e84a7c43996988e94bc0359f1dc9ba13cf2f59225"
+    },
+    "PSEQ_5de5672969a886c6": {
+      "colabfold_job_id": "DsvIlTjCZY6xqVPf9RLGMJjxK76ezCekVVnn2g",
+      "elapsed_s": 32.421,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 5077075,
+          "n_sequences_incl_query": 18011,
+          "relpath": "PSEQ_5de5672969a886c6/non_pairing.a3m",
+          "sha256": "7bf36fa0b88e91298208bc77b00c83afa556439729d95d92b3ff7a707c719c41"
+        },
+        "pairing.a3m": {
+          "bytes": 225,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_5de5672969a886c6/pairing.a3m",
+          "sha256": "7e9b61c615f3cf94d5fb1627843a1cdd0ce0ec0798c29f325afcc3fcc0b52ca3"
+        }
+      },
+      "puid": "PSEQ_5de5672969a886c6",
+      "raw_tar_gz_bytes": 1064265,
+      "raw_tar_gz_sha256": "6a1007a6beeeea239349276ea77d3faebd957d772e78bb5767b599a738474c32",
+      "seq_len": 217,
+      "seq_sha256": "5de5672969a886c6132f0dd472805093ccb6dbf491880f31081038dc4a3a4beb"
+    },
+    "PSEQ_789e1e1e81aaa4bb": {
+      "colabfold_job_id": "a3D1-1dqVx87LZ7MSW0drZy-MxG0mXsvsFpvdg",
+      "elapsed_s": 100.082,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 12958605,
+          "n_sequences_incl_query": 7169,
+          "relpath": "PSEQ_789e1e1e81aaa4bb/non_pairing.a3m",
+          "sha256": "b1f257bd8a62bbe4479c9d060cca4706d2260f81ac3aec2bb7fc7f9a1d2aefc1"
+        },
+        "pairing.a3m": {
+          "bytes": 1728,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_789e1e1e81aaa4bb/pairing.a3m",
+          "sha256": "37b9f7562cfaf9c88c5891e7abf1950ba23ef5dc87fde81fb1cc0797f64249ad"
+        }
+      },
+      "puid": "PSEQ_789e1e1e81aaa4bb",
+      "raw_tar_gz_bytes": 1408665,
+      "raw_tar_gz_sha256": "ee1a13404b0902d1761057fb9fe8dce5a590bb4feaefa206ef8ada5263a9390b",
+      "seq_len": 1720,
+      "seq_sha256": "789e1e1e81aaa4bb2ed387c01d368ac24072a554c734d86a7bf730cde49abf17"
+    },
+    "PSEQ_87ab7752fe99553b": {
+      "colabfold_job_id": "r7_8AuA5xbV2WsWSAeRiazb5qA0PMLbK3Ohxgw",
+      "elapsed_s": 31.963,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 941194,
+          "n_sequences_incl_query": 2484,
+          "relpath": "PSEQ_87ab7752fe99553b/non_pairing.a3m",
+          "sha256": "6db07d29c39e24cd73d8b4245e88bb0b2b1ec66dd53f8e242e74f2c7137ebd48"
+        },
+        "pairing.a3m": {
+          "bytes": 316,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_87ab7752fe99553b/pairing.a3m",
+          "sha256": "b19c5fa362efd3614de2a5355020350ad9a87386cf43e4012171257826a01a6a"
+        }
+      },
+      "puid": "PSEQ_87ab7752fe99553b",
+      "raw_tar_gz_bytes": 250596,
+      "raw_tar_gz_sha256": "c3302c0f41b7b6501800acebed360014b5164a1137f099d2697303de9dc9bb21",
+      "seq_len": 308,
+      "seq_sha256": "87ab7752fe99553b609549ab2d8d11116b1a0aac7a2771cc90503ff85025e7bb"
+    },
+    "PSEQ_8d3f6b273bede32e": {
+      "colabfold_job_id": "mhG18RxsA5LFL2AzVWseFY4S0vbTrw-kNJnLEA",
+      "elapsed_s": 37.209,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 506143,
+          "n_sequences_incl_query": 401,
+          "relpath": "PSEQ_8d3f6b273bede32e/non_pairing.a3m",
+          "sha256": "a0422e42f4c54a03d1342fafc97412d5d94a34bef391affb05d8bd98febdd307"
+        },
+        "pairing.a3m": {
+          "bytes": 1192,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_8d3f6b273bede32e/pairing.a3m",
+          "sha256": "56acb9482710f4a0109e3235d59943a686dc32049733aece362a46d6c109e756"
+        }
+      },
+      "puid": "PSEQ_8d3f6b273bede32e",
+      "raw_tar_gz_bytes": 52834,
+      "raw_tar_gz_sha256": "eb70453d099bb3e83d1783ab15f1b753f2bac74687c7f3df28025898404e18ee",
+      "seq_len": 1184,
+      "seq_sha256": "8d3f6b273bede32ea9094f7dda928971a5604d01b20c65511695bcefb38d5fe0"
+    },
+    "PSEQ_8e7a83bb456f9fba": {
+      "colabfold_job_id": "aRypZkZJCGAuG58-Go8gPAJAIDTZjnEtwNARbQ",
+      "elapsed_s": 16.169,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 935,
+          "n_sequences_incl_query": 7,
+          "relpath": "PSEQ_8e7a83bb456f9fba/non_pairing.a3m",
+          "sha256": "c0a7dd6fffbc429c20ef4d76631cb07c91ad1994047cedaf2081a93d82a5aa4e"
+        },
+        "pairing.a3m": {
+          "bytes": 87,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_8e7a83bb456f9fba/pairing.a3m",
+          "sha256": "bd253dc85d88ad29577a8a6b1fc418dae9b879f6fb567d96adba8f97100ac327"
+        }
+      },
+      "puid": "PSEQ_8e7a83bb456f9fba",
+      "raw_tar_gz_bytes": 2303,
+      "raw_tar_gz_sha256": "bc812a271cf5c6f4d13ec447d8ec472c5cfb13dd6288d17c2dca29da2c1d64a4",
+      "seq_len": 79,
+      "seq_sha256": "8e7a83bb456f9fba44c61ad2034914994babf0784541a4ae51563d2be602a6d5"
+    },
+    "PSEQ_a28fa0cf7392b136": {
+      "colabfold_job_id": "Z30ZwmWBRmiCQhvrtuyC54LqJCAJIdfHub9S6w",
+      "elapsed_s": 47.751,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 1882667,
+          "n_sequences_incl_query": 3674,
+          "relpath": "PSEQ_a28fa0cf7392b136/non_pairing.a3m",
+          "sha256": "fc34861c65bf2858143ee9989bbad9867321d0a7ff456426e220b8a105a83670"
+        },
+        "pairing.a3m": {
+          "bytes": 433,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_a28fa0cf7392b136/pairing.a3m",
+          "sha256": "3378124934d52b8de2aa531a216e4ac03cd646e53cc639e34c8ee7f1f2ad635a"
+        }
+      },
+      "puid": "PSEQ_a28fa0cf7392b136",
+      "raw_tar_gz_bytes": 577387,
+      "raw_tar_gz_sha256": "c222f61100fefad6f2ca742ab3695610f8e8e712a0170a0be772a65da83908e6",
+      "seq_len": 425,
+      "seq_sha256": "a28fa0cf7392b13613ba4279ad1300d5d8eaece9a1bc8df0e7147a9496767854"
+    },
+    "PSEQ_b866dd0621ffc146": {
+      "colabfold_job_id": "bLORUQqEkmIGOrqQ_Rg23aJwV3Z0Li5lufzDMA",
+      "elapsed_s": 42.565,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 10348427,
+          "n_sequences_incl_query": 10780,
+          "relpath": "PSEQ_b866dd0621ffc146/non_pairing.a3m",
+          "sha256": "2fc21c4d1a9d4c5871e78ea51699a3f72ba6de2cfef943005572a968d0b468f5"
+        },
+        "pairing.a3m": {
+          "bytes": 872,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_b866dd0621ffc146/pairing.a3m",
+          "sha256": "fd550a40f38627c7043af07cf4c9c380040a46c1d0603712c61814ad4570e0e6"
+        }
+      },
+      "puid": "PSEQ_b866dd0621ffc146",
+      "raw_tar_gz_bytes": 3332069,
+      "raw_tar_gz_sha256": "03bb92f4df89b227c5e3750979baaf88f0ba9355904f1071af3655a9e3c9838f",
+      "seq_len": 864,
+      "seq_sha256": "b866dd0621ffc1462cbd114bcc1d16cd084d3421a7861715862d0e9a3ddba801"
+    },
+    "PSEQ_db8c32d01544df25": {
+      "colabfold_job_id": "02y0FV3Y_7SB2VsUCJu-xfNf9TfB8DKshhy1JQ",
+      "elapsed_s": 10.991,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 167284,
+          "n_sequences_incl_query": 757,
+          "relpath": "PSEQ_db8c32d01544df25/non_pairing.a3m",
+          "sha256": "9b31b4ccfaad0f9412e40a1f6cc8faf3810b0d4d5fcd5d78a55e107b07518480"
+        },
+        "pairing.a3m": {
+          "bytes": 161,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_db8c32d01544df25/pairing.a3m",
+          "sha256": "bf07e4ee22262165e6e6704472a6ebae6642f55c92527195ca7caaa2ef1f2810"
+        }
+      },
+      "puid": "PSEQ_db8c32d01544df25",
+      "raw_tar_gz_bytes": 61995,
+      "raw_tar_gz_sha256": "2df4a99fad40d8bba276a63456f92c760fbfac2113051596588b2e7b4070dee7",
+      "seq_len": 153,
+      "seq_sha256": "db8c32d01544df250fc98b143f074a4de9fdbc39db2a36e8f2aa72310c38e8f6"
+    },
+    "PSEQ_df407b31029479f3": {
+      "colabfold_job_id": "sFNaxGu6PEYewjNVa2FX_t5bxCDelJqbcQ-9wQ",
+      "elapsed_s": 126.094,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 17526184,
+          "n_sequences_incl_query": 8744,
+          "relpath": "PSEQ_df407b31029479f3/non_pairing.a3m",
+          "sha256": "caf18b856f286f831cafee933c91d6ea141c0ffe3f628962667751b38f4b1a44"
+        },
+        "pairing.a3m": {
+          "bytes": 1917,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_df407b31029479f3/pairing.a3m",
+          "sha256": "84c6e5b193a3fc5b29c6caf0eeafbe5aacf43a233fe3ab733e3e18a8c0700864"
+        }
+      },
+      "puid": "PSEQ_df407b31029479f3",
+      "raw_tar_gz_bytes": 1791611,
+      "raw_tar_gz_sha256": "37a22759239a36a7909e12f1239d1358e70b8d4fa7c2bcb23fde744e3673c468",
+      "seq_len": 1909,
+      "seq_sha256": "df407b31029479f3ca196c0c4e00bd24a3de1a34017d1bb6fa2da1fc756becc6"
+    },
+    "PSEQ_eb6589ce8a9115c2": {
+      "colabfold_job_id": "rYtdPm0NMcWz2ZZ4quowyO6Ya9S_LyuOb5GQKg",
+      "elapsed_s": 5.634,
+      "extracted_a3m_parts": [
+        "bfd.mgnify30.metaeuk30.smag30.a3m",
+        "uniref.a3m"
+      ],
+      "files": {
+        "non_pairing.a3m": {
+          "bytes": 13,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_eb6589ce8a9115c2/non_pairing.a3m",
+          "sha256": "3bc036336e4955d7054fa2a95b4af872c81bbcd6a55ca5ef06afe1613654f468"
+        },
+        "pairing.a3m": {
+          "bytes": 13,
+          "n_sequences_incl_query": 1,
+          "relpath": "PSEQ_eb6589ce8a9115c2/pairing.a3m",
+          "sha256": "3bc036336e4955d7054fa2a95b4af872c81bbcd6a55ca5ef06afe1613654f468"
+        }
+      },
+      "puid": "PSEQ_eb6589ce8a9115c2",
+      "raw_tar_gz_bytes": 1794,
+      "raw_tar_gz_sha256": "379614fd9b4c3b1ba254934136d046a0850b589cb56301b13491d16f28607951",
+      "seq_len": 5,
+      "seq_sha256": "eb6589ce8a9115c2d46f6c2bb9f76d8f6a090632601645569a599c42412efe6c"
+    }
+  },
+  "use_templates": false
+}

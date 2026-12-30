@@ -1,0 +1,13 @@
+{
+  "byte_identical_across_two_cold_starts": true,
+  "cold_start_run1_s": 14.420288,
+  "cold_start_run2_s": 12.327808,
+  "cuda_visible_devices": "",
+  "output_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate2_step2b_v2_mock_out/card6_gate2_step2b_mock_v2_nobody.json",
+  "output_sha256": "46ca6e9478a65159e5e1e41de1b5b543c0a80cb53de3326fd3d7c08fd6ae63cf",
+  "python_flags": "-I -B",
+  "schema": "phase5_card6_gate2_step2b_v2_mock_external_timing",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/run_phase5_card6_gate2_step2b_rna_msa_and_tensor_audit_v2.py",
+  "script_sha256": "97f12ad354cc43d888eb5d9f82a2a619a9f7ce8efc0484a733abb67689ffa5a0",
+  "uid_gid": "65534:65534"
+}

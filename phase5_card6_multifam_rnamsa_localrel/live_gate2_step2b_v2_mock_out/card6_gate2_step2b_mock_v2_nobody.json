@@ -1,0 +1,25 @@
+{
+  "ALL_CARD6_GATE2_STEP2B_V2_MOCK_PASS": true,
+  "active_multi_entity_test": {
+    "localrel_v3_n_bonds": 1954,
+    "m0_msa_shape": [
+      3,
+      140
+    ],
+    "m1_msa_shape": [
+      5,
+      140
+    ],
+    "prot_columns_bit_identical": true,
+    "prot_extra_rows_pure_gap_ok": true,
+    "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+  },
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "inactive_zero_hits_test": {
+    "changed_keys_all": [],
+    "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+  },
+  "iupac_upper_and_lowercase_parity_verified": true,
+  "real_card6_data_touched": false,
+  "schema": "phase5_card6_gate2_step2b_mock_v2"
+}

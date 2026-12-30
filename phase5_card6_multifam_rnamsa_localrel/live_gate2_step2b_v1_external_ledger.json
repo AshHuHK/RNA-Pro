@@ -1,0 +1,18 @@
+{
+  "audit_json_bytes": null,
+  "audit_json_sha256": null,
+  "commit_json_sha256": "bda8449b4551e1932f153426c32c9691bb83527205081838f13f18983556c655",
+  "cuda_visible_devices": "",
+  "delivery_manifest_bytes": null,
+  "delivery_manifest_sha256": null,
+  "elapsed_s": 32.419994,
+  "finished_utc": "2026-12-30T04:38:21Z",
+  "prot_msa_index_sha256": "f1f1e76b9c0ce080977ba392f69094d8656faf0eb90e18af4ba9e26c7131450e",
+  "python_flags": "-I -B",
+  "returncode": 1,
+  "schema": "phase5_card6_gate2_step2b_live_v1_external_ledger",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/run_phase5_card6_gate2_step2b_rna_msa_and_tensor_audit_v1.py",
+  "script_sha256": "b135de305db3efb926c1f45d6733d8148069b17e834c3c43011ade67f8602bc2",
+  "started_utc": "2026-12-30T04:37:49Z",
+  "uid_gid": "65534:65534"
+}
