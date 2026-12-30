@@ -1,0 +1,12 @@
+{
+  "ALL_CARD6_PROT_MSA_MOCK_PASS": true,
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "n_merged_unique_seqs": 3,
+  "parts_verified": [
+    "bfd.mgnify30.metaeuk30.smag30.a3m",
+    "uniref.a3m"
+  ],
+  "proxy_bypass_rejected": true,
+  "query_mismatch_rejected": true,
+  "schema": "phase5_card6_gate2_blind_prot_msa_mock_v1"
+}

@@ -1,0 +1,10 @@
+{
+  "G_enrolled": 12,
+  "G_frame": 16,
+  "N_enrolled": 12,
+  "blind_model_view_file": "card6_gate2_blind_model_view_v2_nobody.json",
+  "blind_model_view_sha256": "43ce756ed786c04918010c86ffed8594c48b247c0614e7b919168d7dbd0ecd4a",
+  "reconciliation_file": "card6_gate2_reconciliation_and_cluster_graph_v2_nobody.json",
+  "reconciliation_sha256": "4f95ad9773e9a798b75387704fb4b36cf5a00c9c36e94a12489723c8ef17bbff",
+  "schema": "phase5_card6_gate2_step2a_commit_v2"
+}
