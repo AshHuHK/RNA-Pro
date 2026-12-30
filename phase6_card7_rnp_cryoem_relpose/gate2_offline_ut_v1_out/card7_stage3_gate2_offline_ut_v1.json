@@ -1,0 +1,12 @@
+{
+  "ALL_CARD7_STAGE3_GATE2_OFFLINE_UT_V1_PASS": true,
+  "blind_manifest_content_sha256": "3df84b5f010e9975465e2d09e6bbe5fe247667d208e9b52a60f6680b6c77ce41",
+  "dirty_mrc_and_gzip_headers_stripped_verified": true,
+  "exec_mode": "cross_uid_root_to_nobody",
+  "half2_opaque_sentinel_zero_decompression_verified": true,
+  "network_hard_blocked": true,
+  "os_isolation_nobody_blocked_from_sealed_vault": true,
+  "schema": "phase6_card7_stage3_gate2_offline_unit_test_v1",
+  "utc": "2026-12-30T23:38:48Z",
+  "wall_s": 3.182
+}
