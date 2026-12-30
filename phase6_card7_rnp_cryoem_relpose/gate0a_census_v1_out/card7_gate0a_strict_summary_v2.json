@@ -1,0 +1,2998 @@
+{
+  "OVERALL_GATE0A_FEASIBILITY_PASS": true,
+  "exposed_ledger_provenance": {
+    "card5_12_sha256": "b6ff10614c8324234cab3f1bda1e1668bbf7bde043f90509ba45451d454c6cff",
+    "card6_12_sha256": "4f95ad9773e9a798b75387704fb4b36cf5a00c9c36e94a12489723c8ef17bbff",
+    "counts": {
+      "card5_12": 12,
+      "card6_12": 12,
+      "exposed56": 56,
+      "union": 80
+    },
+    "exposed56_sha256": "79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f",
+    "overlap_with_175_halfmap_rows": [
+      "8FZR",
+      "8UAU",
+      "8VZ6",
+      "8Y9L",
+      "8Z1F",
+      "8ZQ9",
+      "8ZQB",
+      "9C3I",
+      "9GBZ",
+      "9LV7",
+      "9N9C",
+      "9NEP",
+      "9V7X",
+      "9XZQ",
+      "9XZS",
+      "9YM9",
+      "9ZIF"
+    ]
+  },
+  "input_clustered_v2_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate0a_census_v1_out/card7_gate0a_rnp_cryoem_halfmap_clustered_v2.json",
+  "input_clustered_v2_sha256": "87e4a611962cf0a59812327462ccf82550d8d86ede74cb2307471ae63813a95e",
+  "schema": "phase6_card7_gate0a_strict_summary_v2",
+  "size_cap_rule": "strict_total_assembly_est_tokens_le_1024_incl_all_copies_and_nonpoly_heavy_atoms",
+  "strata": {
+    "ALL_UNEXPOSED80_le1024_RNA_ge15": {
+      "G_families": 35,
+      "N_entries": 153,
+      "families": [
+        {
+          "family_rank": 1,
+          "member_pdb_ids": [
+            "36UK",
+            "7UO5",
+            "9OWR",
+            "9OWS",
+            "9OWT",
+            "9OWU",
+            "9OWV",
+            "9OWW",
+            "9OWX",
+            "9OWY",
+            "9OY5",
+            "9OY6",
+            "9OY7",
+            "9ZI8",
+            "9ZI9",
+            "9ZIB",
+            "9ZIC",
+            "9ZID",
+            "9ZIE",
+            "9ZIG",
+            "9ZIH",
+            "9ZII",
+            "9ZIJ",
+            "9ZIK",
+            "9ZIL",
+            "9ZIM",
+            "9ZIN",
+            "9ZIU",
+            "9ZIV",
+            "9ZIW",
+            "9ZIX",
+            "9ZIY",
+            "9ZIZ"
+          ],
+          "n_entries": 33,
+          "n_post_2025_07_01": 32,
+          "representative_emdb_id": "EMD-71000",
+          "representative_pdb_id": "9OY7",
+          "representative_prot_lens": [
+            116
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 2.94,
+          "representative_rna_lens": [
+            92,
+            417
+          ],
+          "representative_title": "Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant in complex with precursor tRNA",
+          "representative_total_est_tokens": 719
+        },
+        {
+          "family_rank": 2,
+          "member_pdb_ids": [
+            "10BE",
+            "10JF",
+            "10JG",
+            "10JH",
+            "10JJ",
+            "11GI",
+            "11GJ",
+            "11GK",
+            "11ZJ",
+            "7SVA",
+            "7YFY",
+            "7YGN",
+            "9CMP",
+            "9DHX",
+            "9IJ0",
+            "9IJ1",
+            "9IJ2",
+            "9IJ3",
+            "9IJ4",
+            "9IJ5",
+            "9K6Q",
+            "9K6R",
+            "9K6S",
+            "9K6T",
+            "9YMA",
+            "9YMB",
+            "9YMC",
+            "9YMD"
+          ],
+          "n_entries": 28,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-75219",
+          "representative_pdb_id": "10JJ",
+          "representative_prot_lens": [
+            860
+          ],
+          "representative_release_date": "2026-09-23",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            22,
+            30
+          ],
+          "representative_title": "Structure of Human Argonaute2-miR200b RISC bound to 30nt long target RNA",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 3,
+          "member_pdb_ids": [
+            "21ZH",
+            "22AV",
+            "22AX",
+            "29FB",
+            "32YK",
+            "9Z2N",
+            "9Z2O",
+            "9Z2P",
+            "9Z2Q",
+            "9Z2R",
+            "9Z2T",
+            "9Z2U",
+            "9Z2W",
+            "9Z3D"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-59271",
+          "representative_pdb_id": "32YK",
+          "representative_prot_lens": [
+            803
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.0,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked",
+          "representative_total_est_tokens": 904
+        },
+        {
+          "family_rank": 4,
+          "member_pdb_ids": [
+            "21SJ",
+            "28BD",
+            "28BE",
+            "8DVR",
+            "8DVS",
+            "8DVU",
+            "8SCZ",
+            "8SD0",
+            "8VV2",
+            "8VVD",
+            "9KTW",
+            "9KU4"
+          ],
+          "n_entries": 12,
+          "n_post_2025_07_01": 7,
+          "representative_emdb_id": "EMD-81615",
+          "representative_pdb_id": "28BE",
+          "representative_prot_lens": [
+            111,
+            117,
+            723
+          ],
+          "representative_release_date": "2026-12-02",
+          "representative_resolution_A": 2.09,
+          "representative_rna_lens": [
+            15,
+            15
+          ],
+          "representative_title": "Structure of MDA5-dsRNA in complex with F12 scFv antibody",
+          "representative_total_est_tokens": 1009
+        },
+        {
+          "family_rank": 5,
+          "member_pdb_ids": [
+            "9EBU",
+            "9LZT",
+            "9M30",
+            "9M31",
+            "9M33",
+            "9M34"
+          ],
+          "n_entries": 6,
+          "n_post_2025_07_01": 6,
+          "representative_emdb_id": "EMD-47892",
+          "representative_pdb_id": "9EBU",
+          "representative_prot_lens": [
+            954
+          ],
+          "representative_release_date": "2025-11-19",
+          "representative_resolution_A": 3.06,
+          "representative_rna_lens": [
+            52
+          ],
+          "representative_title": "Wild-type EsCas13d binary complex",
+          "representative_total_est_tokens": 1007
+        },
+        {
+          "family_rank": 6,
+          "member_pdb_ids": [
+            "10FB",
+            "10FC",
+            "8OMR",
+            "9HN7",
+            "9HN9"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-75126",
+          "representative_pdb_id": "10FC",
+          "representative_prot_lens": [
+            375
+          ],
+          "representative_release_date": "2026-07-22",
+          "representative_resolution_A": 2.72,
+          "representative_rna_lens": [
+            85
+          ],
+          "representative_title": "E. coli TGT covalent intermediate with 2 tRNAs",
+          "representative_total_est_tokens": 944
+        },
+        {
+          "family_rank": 7,
+          "member_pdb_ids": [
+            "13FN",
+            "13FO",
+            "8UP5",
+            "9D85",
+            "9T3H"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 3,
+          "representative_emdb_id": "EMD-55495",
+          "representative_pdb_id": "9T3H",
+          "representative_prot_lens": [
+            188,
+            266,
+            335
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 4.22,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "Cryo-EM structure of a human KEOPS sub-complex bound to tRNA",
+          "representative_total_est_tokens": 866
+        },
+        {
+          "family_rank": 8,
+          "member_pdb_ids": [
+            "8CTH",
+            "8CTI",
+            "8D9K",
+            "8D9L",
+            "8EG0"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-28108",
+          "representative_pdb_id": "8EG0",
+          "representative_prot_lens": [
+            276,
+            405
+          ],
+          "representative_release_date": "2023-01-11",
+          "representative_resolution_A": 3.53,
+          "representative_rna_lens": [
+            72
+          ],
+          "representative_title": "CryoEM structure of human METTL1-WDR4 in complex with Lys-tRNA and SAH",
+          "representative_total_est_tokens": 779
+        },
+        {
+          "family_rank": 9,
+          "member_pdb_ids": [
+            "9MW6",
+            "9MW7",
+            "9MW8",
+            "9MX3",
+            "9MX5"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-48710",
+          "representative_pdb_id": "9MX5",
+          "representative_prot_lens": [
+            652
+          ],
+          "representative_release_date": "2025-03-12",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            27,
+            27
+          ],
+          "representative_title": "Cryo-EM structure of ancestral Dicer helicase bound to 27-bp dsRNA in internally-bound transition state",
+          "representative_total_est_tokens": 738
+        },
+        {
+          "family_rank": 10,
+          "member_pdb_ids": [
+            "23KD",
+            "23LR",
+            "8BF8"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-69080",
+          "representative_pdb_id": "23LR",
+          "representative_prot_lens": [
+            96,
+            105,
+            400
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.3,
+          "representative_rna_lens": [
+            167
+          ],
+          "representative_title": "Cryo-EM structure of SiTnpB in complex with reRNA",
+          "representative_total_est_tokens": 768
+        },
+        {
+          "family_rank": 11,
+          "member_pdb_ids": [
+            "37PO",
+            "37PQ",
+            "37SF"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 3,
+          "representative_emdb_id": "EMD-78393",
+          "representative_pdb_id": "37SF",
+          "representative_prot_lens": [
+            215,
+            225
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 4.51,
+          "representative_rna_lens": [
+            115
+          ],
+          "representative_title": "Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution (alternative modeling)",
+          "representative_total_est_tokens": 555
+        },
+        {
+          "family_rank": 12,
+          "member_pdb_ids": [
+            "8E28",
+            "8E29",
+            "8E2A"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-27830",
+          "representative_pdb_id": "8E2A",
+          "representative_prot_lens": [
+            885
+          ],
+          "representative_release_date": "2023-03-01",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            23
+          ],
+          "representative_title": "Human Dis3L2 in complex with hairpin D-U7",
+          "representative_total_est_tokens": 908
+        },
+        {
+          "family_rank": 13,
+          "member_pdb_ids": [
+            "11HX",
+            "11IC"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-75710",
+          "representative_pdb_id": "11IC",
+          "representative_prot_lens": [
+            441
+          ],
+          "representative_release_date": "2026-06-03",
+          "representative_resolution_A": 2.63,
+          "representative_rna_lens": [
+            28,
+            233
+          ],
+          "representative_title": "IscB-TID truncated and wRNA bound to Target ssRNA",
+          "representative_total_est_tokens": 703
+        },
+        {
+          "family_rank": 14,
+          "member_pdb_ids": [
+            "34PW",
+            "34PX"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-100106",
+          "representative_pdb_id": "34PX",
+          "representative_prot_lens": [
+            95,
+            124,
+            136
+          ],
+          "representative_release_date": "2026-12-23",
+          "representative_resolution_A": 2.86,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "E-tRNA and HPF from Escherichia coli",
+          "representative_total_est_tokens": 432
+        },
+        {
+          "family_rank": 15,
+          "member_pdb_ids": [
+            "43YH",
+            "7ZKI"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-82388",
+          "representative_pdb_id": "43YH",
+          "representative_prot_lens": [
+            808
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 2.85,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex",
+          "representative_total_est_tokens": 917
+        },
+        {
+          "family_rank": 16,
+          "member_pdb_ids": [
+            "7VTN",
+            "8FTI"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-29433",
+          "representative_pdb_id": "8FTI",
+          "representative_prot_lens": [
+            775
+          ],
+          "representative_release_date": "2023-09-27",
+          "representative_resolution_A": 3.5,
+          "representative_rna_lens": [
+            103
+          ],
+          "representative_title": "Cryo-EM structure of the Cas13bt3-crRNA-target RNA ternary complex in activated state",
+          "representative_total_est_tokens": 878
+        },
+        {
+          "family_rank": 17,
+          "member_pdb_ids": [
+            "7YFQ",
+            "7YG6"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-33797",
+          "representative_pdb_id": "7YFQ",
+          "representative_prot_lens": [
+            806
+          ],
+          "representative_release_date": "2024-02-14",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            16,
+            25
+          ],
+          "representative_title": "Cryo-EM structure of the EfPiwi (N959K)-piRNA-target ternary complex",
+          "representative_total_est_tokens": 848
+        },
+        {
+          "family_rank": 18,
+          "member_pdb_ids": [
+            "7YR6",
+            "7YR7"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-34048",
+          "representative_pdb_id": "7YR7",
+          "representative_prot_lens": [
+            55
+          ],
+          "representative_release_date": "2023-05-17",
+          "representative_resolution_A": 3.8,
+          "representative_rna_lens": [
+            118
+          ],
+          "representative_title": "Cryo-EM structure of Pseudomonas aeruginosa RsmZ RNA in complex with three RsmA protein dimers",
+          "representative_total_est_tokens": 448
+        },
+        {
+          "family_rank": 19,
+          "member_pdb_ids": [
+            "8ZYC",
+            "8ZYD"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-60562",
+          "representative_pdb_id": "8ZYD",
+          "representative_prot_lens": [
+            234,
+            323
+          ],
+          "representative_release_date": "2024-08-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "Cryo-EM structure of uropathogenic Escherichia coli CysK:CdiA:tRNA complex B",
+          "representative_total_est_tokens": 959
+        },
+        {
+          "family_rank": 20,
+          "member_pdb_ids": [
+            "9U47",
+            "9U48"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-63834",
+          "representative_pdb_id": "9U48",
+          "representative_prot_lens": [
+            421
+          ],
+          "representative_release_date": "2025-08-06",
+          "representative_resolution_A": 2.99,
+          "representative_rna_lens": [
+            99
+          ],
+          "representative_title": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM",
+          "representative_total_est_tokens": 547
+        },
+        {
+          "family_rank": 21,
+          "member_pdb_ids": [
+            "7X34"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-32978",
+          "representative_pdb_id": "7X34",
+          "representative_prot_lens": [
+            100
+          ],
+          "representative_release_date": "2022-06-29",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            130
+          ],
+          "representative_title": "Cryo-EM structure of RNC-RAC complex in presence of Ssb from S. cerevisiae 2",
+          "representative_total_est_tokens": 230
+        },
+        {
+          "family_rank": 22,
+          "member_pdb_ids": [
+            "8AW3"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-15690",
+          "representative_pdb_id": "8AW3",
+          "representative_prot_lens": [
+            221,
+            369
+          ],
+          "representative_release_date": "2022-11-16",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of the Tb ADAT2/3 deaminase in complex with tRNA",
+          "representative_total_est_tokens": 667
+        },
+        {
+          "family_rank": 23,
+          "member_pdb_ids": [
+            "8AXB"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-15698",
+          "representative_pdb_id": "8AXB",
+          "representative_prot_lens": [
+            651
+          ],
+          "representative_release_date": "2024-04-10",
+          "representative_resolution_A": 2.87,
+          "representative_rna_lens": [
+            261
+          ],
+          "representative_title": "Cryo-EM structure of Cas12k-sgRNA binary complex (type V-K CRISPR-associated transposon)",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 24,
+          "member_pdb_ids": [
+            "8I3Q"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-35154",
+          "representative_pdb_id": "8I3Q",
+          "representative_prot_lens": [
+            767
+          ],
+          "representative_release_date": "2023-09-06",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            139
+          ],
+          "representative_title": "Cryo-EM structure of Cas12g-sgRNA binary complex",
+          "representative_total_est_tokens": 907
+        },
+        {
+          "family_rank": 25,
+          "member_pdb_ids": [
+            "8K34"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-36843",
+          "representative_pdb_id": "8K34",
+          "representative_prot_lens": [
+            450,
+            507
+          ],
+          "representative_release_date": "2024-01-17",
+          "representative_resolution_A": 2.81,
+          "representative_rna_lens": [
+            21
+          ],
+          "representative_title": "Cryo-EM structure of SPARTA gRNA binary complex",
+          "representative_total_est_tokens": 979
+        },
+        {
+          "family_rank": 26,
+          "member_pdb_ids": [
+            "8R3Z"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-18878",
+          "representative_pdb_id": "8R3Z",
+          "representative_prot_lens": [
+            817
+          ],
+          "representative_release_date": "2024-06-19",
+          "representative_resolution_A": 3.4,
+          "representative_rna_lens": [
+            21
+          ],
+          "representative_title": "Cryo-EM structure of the Asgard archaeal Argonaute HrAgo1 bound to a guide RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 27,
+          "member_pdb_ids": [
+            "8WRT"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-37789",
+          "representative_pdb_id": "8WRT",
+          "representative_prot_lens": [
+            737
+          ],
+          "representative_release_date": "2025-04-16",
+          "representative_resolution_A": 3.31,
+          "representative_rna_lens": [
+            57
+          ],
+          "representative_title": "Cryo-EM structure of Cas12-1/crRNA complex",
+          "representative_total_est_tokens": 794
+        },
+        {
+          "family_rank": 28,
+          "member_pdb_ids": [
+            "8Z1G"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-39727",
+          "representative_pdb_id": "8Z1G",
+          "representative_prot_lens": [
+            826
+          ],
+          "representative_release_date": "2024-12-18",
+          "representative_resolution_A": 3.7,
+          "representative_rna_lens": [
+            86
+          ],
+          "representative_title": "Cryo-EM structure of human ELAC2-pre-tRNA",
+          "representative_total_est_tokens": 918
+        },
+        {
+          "family_rank": 29,
+          "member_pdb_ids": [
+            "9GCM"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-51234",
+          "representative_pdb_id": "9GCM",
+          "representative_prot_lens": [
+            132,
+            246,
+            485
+          ],
+          "representative_release_date": "2025-02-05",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            135
+          ],
+          "representative_title": "Structure of the U11 snRNP core",
+          "representative_total_est_tokens": 998
+        },
+        {
+          "family_rank": 30,
+          "member_pdb_ids": [
+            "9IX6"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-60965",
+          "representative_pdb_id": "9IX6",
+          "representative_prot_lens": [
+            14,
+            735
+          ],
+          "representative_release_date": "2026-02-04",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            56
+          ],
+          "representative_title": "Cryo-EM structure of Cas12X2 with crRNA",
+          "representative_total_est_tokens": 805
+        },
+        {
+          "family_rank": 31,
+          "member_pdb_ids": [
+            "9IZM"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-61037",
+          "representative_pdb_id": "9IZM",
+          "representative_prot_lens": [
+            751
+          ],
+          "representative_release_date": "2025-06-11",
+          "representative_resolution_A": 3.02,
+          "representative_rna_lens": [
+            58
+          ],
+          "representative_title": "Cryo-EM structure of CasLambda2-crRNA binary complex",
+          "representative_total_est_tokens": 810
+        },
+        {
+          "family_rank": 32,
+          "member_pdb_ids": [
+            "9J5O"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-61148",
+          "representative_pdb_id": "9J5O",
+          "representative_prot_lens": [
+            352
+          ],
+          "representative_release_date": "2026-01-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Cryo-EM structure of TrhO from B. subtilis complexed with tRNA Ala",
+          "representative_total_est_tokens": 429
+        },
+        {
+          "family_rank": 33,
+          "member_pdb_ids": [
+            "9QWN"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-53417",
+          "representative_pdb_id": "9QWN",
+          "representative_prot_lens": [
+            800
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            38
+          ],
+          "representative_title": "Human UPF1 in complex with the histone stem loop RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 34,
+          "member_pdb_ids": [
+            "9XRG"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-67145",
+          "representative_pdb_id": "9XRG",
+          "representative_prot_lens": [
+            392
+          ],
+          "representative_release_date": "2026-11-25",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            239
+          ],
+          "representative_title": "TnpB-omegaRNA complex from CboIStron",
+          "representative_total_est_tokens": 632
+        },
+        {
+          "family_rank": 35,
+          "member_pdb_ids": [
+            "9XZR"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-72369",
+          "representative_pdb_id": "9XZR",
+          "representative_prot_lens": [
+            293
+          ],
+          "representative_release_date": "2026-01-14",
+          "representative_resolution_A": 3.37,
+          "representative_rna_lens": [
+            71
+          ],
+          "representative_title": "Trm10-tRNA complex (open conformation)",
+          "representative_total_est_tokens": 392
+        }
+      ],
+      "gate0a_G_ge_6_pass": true,
+      "resolution_bins": {
+        "3.0-4.0A": 96,
+        "4.0-5.0A": 5,
+        "<=3.0A": 52
+      },
+      "stoichiometry_bins": {
+        "1P+1R": 75,
+        "1P+2R": 40,
+        "1P+3R": 4,
+        "2P+1R": 16,
+        "2P+2R": 1,
+        "2P+3R": 1,
+        "3P+1R": 9,
+        "3P+2R": 3,
+        "4P+1R": 3,
+        "6P+1R": 1
+      },
+      "token_max": 1024,
+      "token_median": 858,
+      "token_min": 230
+    },
+    "ALL_UNEXPOSED80_le1024_RNA_ge25": {
+      "G_families": 33,
+      "N_entries": 132,
+      "families": [
+        {
+          "family_rank": 1,
+          "member_pdb_ids": [
+            "36UK",
+            "7UO5",
+            "9OWR",
+            "9OWS",
+            "9OWT",
+            "9OWU",
+            "9OWV",
+            "9OWW",
+            "9OWX",
+            "9OWY",
+            "9OY5",
+            "9OY6",
+            "9OY7",
+            "9ZI8",
+            "9ZI9",
+            "9ZIB",
+            "9ZIC",
+            "9ZID",
+            "9ZIE",
+            "9ZIG",
+            "9ZIH",
+            "9ZII",
+            "9ZIJ",
+            "9ZIK",
+            "9ZIL",
+            "9ZIM",
+            "9ZIN",
+            "9ZIU",
+            "9ZIV",
+            "9ZIW",
+            "9ZIX",
+            "9ZIY",
+            "9ZIZ"
+          ],
+          "n_entries": 33,
+          "n_post_2025_07_01": 32,
+          "representative_emdb_id": "EMD-71000",
+          "representative_pdb_id": "9OY7",
+          "representative_prot_lens": [
+            116
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 2.94,
+          "representative_rna_lens": [
+            92,
+            417
+          ],
+          "representative_title": "Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant in complex with precursor tRNA",
+          "representative_total_est_tokens": 719
+        },
+        {
+          "family_rank": 2,
+          "member_pdb_ids": [
+            "21ZH",
+            "22AV",
+            "22AX",
+            "29FB",
+            "32YK",
+            "9Z2N",
+            "9Z2O",
+            "9Z2P",
+            "9Z2Q",
+            "9Z2R",
+            "9Z2T",
+            "9Z2U",
+            "9Z2W",
+            "9Z3D"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-59271",
+          "representative_pdb_id": "32YK",
+          "representative_prot_lens": [
+            803
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.0,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked",
+          "representative_total_est_tokens": 904
+        },
+        {
+          "family_rank": 3,
+          "member_pdb_ids": [
+            "10JJ",
+            "11GJ",
+            "7YFY",
+            "7YGN",
+            "9CMP",
+            "9IJ0",
+            "9IJ1",
+            "9IJ3",
+            "9IJ4",
+            "9IJ5",
+            "9YMA",
+            "9YMB",
+            "9YMC"
+          ],
+          "n_entries": 13,
+          "n_post_2025_07_01": 5,
+          "representative_emdb_id": "EMD-75219",
+          "representative_pdb_id": "10JJ",
+          "representative_prot_lens": [
+            860
+          ],
+          "representative_release_date": "2026-09-23",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            22,
+            30
+          ],
+          "representative_title": "Structure of Human Argonaute2-miR200b RISC bound to 30nt long target RNA",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 4,
+          "member_pdb_ids": [
+            "8DVR",
+            "8DVS",
+            "8DVU",
+            "8SCZ",
+            "8SD0",
+            "8VV2",
+            "8VVD",
+            "9KTW",
+            "9KU4"
+          ],
+          "n_entries": 9,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-62574",
+          "representative_pdb_id": "9KU4",
+          "representative_prot_lens": [
+            925
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            60
+          ],
+          "representative_title": "Cryo-EM structure of E373A mutant RIG-I with 5'p-RNA",
+          "representative_total_est_tokens": 986
+        },
+        {
+          "family_rank": 5,
+          "member_pdb_ids": [
+            "9EBU",
+            "9LZT",
+            "9M30",
+            "9M31",
+            "9M33",
+            "9M34"
+          ],
+          "n_entries": 6,
+          "n_post_2025_07_01": 6,
+          "representative_emdb_id": "EMD-47892",
+          "representative_pdb_id": "9EBU",
+          "representative_prot_lens": [
+            954
+          ],
+          "representative_release_date": "2025-11-19",
+          "representative_resolution_A": 3.06,
+          "representative_rna_lens": [
+            52
+          ],
+          "representative_title": "Wild-type EsCas13d binary complex",
+          "representative_total_est_tokens": 1007
+        },
+        {
+          "family_rank": 6,
+          "member_pdb_ids": [
+            "10FB",
+            "10FC",
+            "8OMR",
+            "9HN7",
+            "9HN9"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-75126",
+          "representative_pdb_id": "10FC",
+          "representative_prot_lens": [
+            375
+          ],
+          "representative_release_date": "2026-07-22",
+          "representative_resolution_A": 2.72,
+          "representative_rna_lens": [
+            85
+          ],
+          "representative_title": "E. coli TGT covalent intermediate with 2 tRNAs",
+          "representative_total_est_tokens": 944
+        },
+        {
+          "family_rank": 7,
+          "member_pdb_ids": [
+            "13FN",
+            "13FO",
+            "8UP5",
+            "9D85",
+            "9T3H"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 3,
+          "representative_emdb_id": "EMD-55495",
+          "representative_pdb_id": "9T3H",
+          "representative_prot_lens": [
+            188,
+            266,
+            335
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 4.22,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "Cryo-EM structure of a human KEOPS sub-complex bound to tRNA",
+          "representative_total_est_tokens": 866
+        },
+        {
+          "family_rank": 8,
+          "member_pdb_ids": [
+            "8CTH",
+            "8CTI",
+            "8D9K",
+            "8D9L",
+            "8EG0"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-28108",
+          "representative_pdb_id": "8EG0",
+          "representative_prot_lens": [
+            276,
+            405
+          ],
+          "representative_release_date": "2023-01-11",
+          "representative_resolution_A": 3.53,
+          "representative_rna_lens": [
+            72
+          ],
+          "representative_title": "CryoEM structure of human METTL1-WDR4 in complex with Lys-tRNA and SAH",
+          "representative_total_est_tokens": 779
+        },
+        {
+          "family_rank": 9,
+          "member_pdb_ids": [
+            "9MW6",
+            "9MW7",
+            "9MW8",
+            "9MX3",
+            "9MX5"
+          ],
+          "n_entries": 5,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-48710",
+          "representative_pdb_id": "9MX5",
+          "representative_prot_lens": [
+            652
+          ],
+          "representative_release_date": "2025-03-12",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            27,
+            27
+          ],
+          "representative_title": "Cryo-EM structure of ancestral Dicer helicase bound to 27-bp dsRNA in internally-bound transition state",
+          "representative_total_est_tokens": 738
+        },
+        {
+          "family_rank": 10,
+          "member_pdb_ids": [
+            "23KD",
+            "23LR",
+            "8BF8"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-69080",
+          "representative_pdb_id": "23LR",
+          "representative_prot_lens": [
+            96,
+            105,
+            400
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.3,
+          "representative_rna_lens": [
+            167
+          ],
+          "representative_title": "Cryo-EM structure of SiTnpB in complex with reRNA",
+          "representative_total_est_tokens": 768
+        },
+        {
+          "family_rank": 11,
+          "member_pdb_ids": [
+            "37PO",
+            "37PQ",
+            "37SF"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 3,
+          "representative_emdb_id": "EMD-78393",
+          "representative_pdb_id": "37SF",
+          "representative_prot_lens": [
+            215,
+            225
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 4.51,
+          "representative_rna_lens": [
+            115
+          ],
+          "representative_title": "Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution (alternative modeling)",
+          "representative_total_est_tokens": 555
+        },
+        {
+          "family_rank": 12,
+          "member_pdb_ids": [
+            "11HX",
+            "11IC"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-75710",
+          "representative_pdb_id": "11IC",
+          "representative_prot_lens": [
+            441
+          ],
+          "representative_release_date": "2026-06-03",
+          "representative_resolution_A": 2.63,
+          "representative_rna_lens": [
+            28,
+            233
+          ],
+          "representative_title": "IscB-TID truncated and wRNA bound to Target ssRNA",
+          "representative_total_est_tokens": 703
+        },
+        {
+          "family_rank": 13,
+          "member_pdb_ids": [
+            "34PW",
+            "34PX"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-100106",
+          "representative_pdb_id": "34PX",
+          "representative_prot_lens": [
+            95,
+            124,
+            136
+          ],
+          "representative_release_date": "2026-12-23",
+          "representative_resolution_A": 2.86,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "E-tRNA and HPF from Escherichia coli",
+          "representative_total_est_tokens": 432
+        },
+        {
+          "family_rank": 14,
+          "member_pdb_ids": [
+            "43YH",
+            "7ZKI"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-82388",
+          "representative_pdb_id": "43YH",
+          "representative_prot_lens": [
+            808
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 2.85,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex",
+          "representative_total_est_tokens": 917
+        },
+        {
+          "family_rank": 15,
+          "member_pdb_ids": [
+            "7VTN",
+            "8FTI"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-29433",
+          "representative_pdb_id": "8FTI",
+          "representative_prot_lens": [
+            775
+          ],
+          "representative_release_date": "2023-09-27",
+          "representative_resolution_A": 3.5,
+          "representative_rna_lens": [
+            103
+          ],
+          "representative_title": "Cryo-EM structure of the Cas13bt3-crRNA-target RNA ternary complex in activated state",
+          "representative_total_est_tokens": 878
+        },
+        {
+          "family_rank": 16,
+          "member_pdb_ids": [
+            "7YFQ",
+            "7YG6"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-33797",
+          "representative_pdb_id": "7YFQ",
+          "representative_prot_lens": [
+            806
+          ],
+          "representative_release_date": "2024-02-14",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            16,
+            25
+          ],
+          "representative_title": "Cryo-EM structure of the EfPiwi (N959K)-piRNA-target ternary complex",
+          "representative_total_est_tokens": 848
+        },
+        {
+          "family_rank": 17,
+          "member_pdb_ids": [
+            "7YR6",
+            "7YR7"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-34048",
+          "representative_pdb_id": "7YR7",
+          "representative_prot_lens": [
+            55
+          ],
+          "representative_release_date": "2023-05-17",
+          "representative_resolution_A": 3.8,
+          "representative_rna_lens": [
+            118
+          ],
+          "representative_title": "Cryo-EM structure of Pseudomonas aeruginosa RsmZ RNA in complex with three RsmA protein dimers",
+          "representative_total_est_tokens": 448
+        },
+        {
+          "family_rank": 18,
+          "member_pdb_ids": [
+            "8E28",
+            "8E29"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-27829",
+          "representative_pdb_id": "8E29",
+          "representative_prot_lens": [
+            885
+          ],
+          "representative_release_date": "2023-03-01",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            33
+          ],
+          "representative_title": "Human Dis3L2 in complex with hairpin C-U12",
+          "representative_total_est_tokens": 918
+        },
+        {
+          "family_rank": 19,
+          "member_pdb_ids": [
+            "8ZYC",
+            "8ZYD"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-60562",
+          "representative_pdb_id": "8ZYD",
+          "representative_prot_lens": [
+            234,
+            323
+          ],
+          "representative_release_date": "2024-08-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "Cryo-EM structure of uropathogenic Escherichia coli CysK:CdiA:tRNA complex B",
+          "representative_total_est_tokens": 959
+        },
+        {
+          "family_rank": 20,
+          "member_pdb_ids": [
+            "9U47",
+            "9U48"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-63834",
+          "representative_pdb_id": "9U48",
+          "representative_prot_lens": [
+            421
+          ],
+          "representative_release_date": "2025-08-06",
+          "representative_resolution_A": 2.99,
+          "representative_rna_lens": [
+            99
+          ],
+          "representative_title": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM",
+          "representative_total_est_tokens": 547
+        },
+        {
+          "family_rank": 21,
+          "member_pdb_ids": [
+            "7X34"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-32978",
+          "representative_pdb_id": "7X34",
+          "representative_prot_lens": [
+            100
+          ],
+          "representative_release_date": "2022-06-29",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            130
+          ],
+          "representative_title": "Cryo-EM structure of RNC-RAC complex in presence of Ssb from S. cerevisiae 2",
+          "representative_total_est_tokens": 230
+        },
+        {
+          "family_rank": 22,
+          "member_pdb_ids": [
+            "8AW3"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-15690",
+          "representative_pdb_id": "8AW3",
+          "representative_prot_lens": [
+            221,
+            369
+          ],
+          "representative_release_date": "2022-11-16",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of the Tb ADAT2/3 deaminase in complex with tRNA",
+          "representative_total_est_tokens": 667
+        },
+        {
+          "family_rank": 23,
+          "member_pdb_ids": [
+            "8AXB"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-15698",
+          "representative_pdb_id": "8AXB",
+          "representative_prot_lens": [
+            651
+          ],
+          "representative_release_date": "2024-04-10",
+          "representative_resolution_A": 2.87,
+          "representative_rna_lens": [
+            261
+          ],
+          "representative_title": "Cryo-EM structure of Cas12k-sgRNA binary complex (type V-K CRISPR-associated transposon)",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 24,
+          "member_pdb_ids": [
+            "8I3Q"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-35154",
+          "representative_pdb_id": "8I3Q",
+          "representative_prot_lens": [
+            767
+          ],
+          "representative_release_date": "2023-09-06",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            139
+          ],
+          "representative_title": "Cryo-EM structure of Cas12g-sgRNA binary complex",
+          "representative_total_est_tokens": 907
+        },
+        {
+          "family_rank": 25,
+          "member_pdb_ids": [
+            "8WRT"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-37789",
+          "representative_pdb_id": "8WRT",
+          "representative_prot_lens": [
+            737
+          ],
+          "representative_release_date": "2025-04-16",
+          "representative_resolution_A": 3.31,
+          "representative_rna_lens": [
+            57
+          ],
+          "representative_title": "Cryo-EM structure of Cas12-1/crRNA complex",
+          "representative_total_est_tokens": 794
+        },
+        {
+          "family_rank": 26,
+          "member_pdb_ids": [
+            "8Z1G"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-39727",
+          "representative_pdb_id": "8Z1G",
+          "representative_prot_lens": [
+            826
+          ],
+          "representative_release_date": "2024-12-18",
+          "representative_resolution_A": 3.7,
+          "representative_rna_lens": [
+            86
+          ],
+          "representative_title": "Cryo-EM structure of human ELAC2-pre-tRNA",
+          "representative_total_est_tokens": 918
+        },
+        {
+          "family_rank": 27,
+          "member_pdb_ids": [
+            "9GCM"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-51234",
+          "representative_pdb_id": "9GCM",
+          "representative_prot_lens": [
+            132,
+            246,
+            485
+          ],
+          "representative_release_date": "2025-02-05",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            135
+          ],
+          "representative_title": "Structure of the U11 snRNP core",
+          "representative_total_est_tokens": 998
+        },
+        {
+          "family_rank": 28,
+          "member_pdb_ids": [
+            "9IX6"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-60965",
+          "representative_pdb_id": "9IX6",
+          "representative_prot_lens": [
+            14,
+            735
+          ],
+          "representative_release_date": "2026-02-04",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            56
+          ],
+          "representative_title": "Cryo-EM structure of Cas12X2 with crRNA",
+          "representative_total_est_tokens": 805
+        },
+        {
+          "family_rank": 29,
+          "member_pdb_ids": [
+            "9IZM"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-61037",
+          "representative_pdb_id": "9IZM",
+          "representative_prot_lens": [
+            751
+          ],
+          "representative_release_date": "2025-06-11",
+          "representative_resolution_A": 3.02,
+          "representative_rna_lens": [
+            58
+          ],
+          "representative_title": "Cryo-EM structure of CasLambda2-crRNA binary complex",
+          "representative_total_est_tokens": 810
+        },
+        {
+          "family_rank": 30,
+          "member_pdb_ids": [
+            "9J5O"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-61148",
+          "representative_pdb_id": "9J5O",
+          "representative_prot_lens": [
+            352
+          ],
+          "representative_release_date": "2026-01-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Cryo-EM structure of TrhO from B. subtilis complexed with tRNA Ala",
+          "representative_total_est_tokens": 429
+        },
+        {
+          "family_rank": 31,
+          "member_pdb_ids": [
+            "9QWN"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-53417",
+          "representative_pdb_id": "9QWN",
+          "representative_prot_lens": [
+            800
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            38
+          ],
+          "representative_title": "Human UPF1 in complex with the histone stem loop RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 32,
+          "member_pdb_ids": [
+            "9XRG"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-67145",
+          "representative_pdb_id": "9XRG",
+          "representative_prot_lens": [
+            392
+          ],
+          "representative_release_date": "2026-11-25",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            239
+          ],
+          "representative_title": "TnpB-omegaRNA complex from CboIStron",
+          "representative_total_est_tokens": 632
+        },
+        {
+          "family_rank": 33,
+          "member_pdb_ids": [
+            "9XZR"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-72369",
+          "representative_pdb_id": "9XZR",
+          "representative_prot_lens": [
+            293
+          ],
+          "representative_release_date": "2026-01-14",
+          "representative_resolution_A": 3.37,
+          "representative_rna_lens": [
+            71
+          ],
+          "representative_title": "Trm10-tRNA complex (open conformation)",
+          "representative_total_est_tokens": 392
+        }
+      ],
+      "gate0a_G_ge_6_pass": true,
+      "resolution_bins": {
+        "3.0-4.0A": 86,
+        "4.0-5.0A": 5,
+        "<=3.0A": 41
+      },
+      "stoichiometry_bins": {
+        "1P+1R": 71,
+        "1P+2R": 27,
+        "1P+3R": 4,
+        "2P+1R": 15,
+        "2P+2R": 1,
+        "2P+3R": 1,
+        "3P+1R": 9,
+        "4P+1R": 3,
+        "6P+1R": 1
+      },
+      "token_max": 1023,
+      "token_median": 832,
+      "token_min": 230
+    },
+    "ONE_P_ONE_R_UNEXPOSED80_le1024_RNA_ge15": {
+      "G_families": 22,
+      "N_entries": 75,
+      "families": [
+        {
+          "family_rank": 1,
+          "member_pdb_ids": [
+            "7UO5",
+            "9OWR",
+            "9OWS",
+            "9OY5",
+            "9OY6",
+            "9ZI8",
+            "9ZI9",
+            "9ZIB",
+            "9ZIC",
+            "9ZID",
+            "9ZIE",
+            "9ZIG",
+            "9ZIH",
+            "9ZII",
+            "9ZIJ",
+            "9ZIK",
+            "9ZIL",
+            "9ZIM",
+            "9ZIN",
+            "9ZIU",
+            "9ZIV",
+            "9ZIW",
+            "9ZIX",
+            "9ZIY",
+            "9ZIZ"
+          ],
+          "n_entries": 25,
+          "n_post_2025_07_01": 24,
+          "representative_emdb_id": "EMD-70998",
+          "representative_pdb_id": "9OY6",
+          "representative_prot_lens": [
+            116
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 2.96,
+          "representative_rna_lens": [
+            417
+          ],
+          "representative_title": "Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant (sub-conformation 2)",
+          "representative_total_est_tokens": 534
+        },
+        {
+          "family_rank": 2,
+          "member_pdb_ids": [
+            "21ZH",
+            "22AV",
+            "22AX",
+            "29FB",
+            "32YK",
+            "9Z2N",
+            "9Z2O",
+            "9Z2P",
+            "9Z2Q",
+            "9Z2R",
+            "9Z2T",
+            "9Z2U",
+            "9Z2W",
+            "9Z3D"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-59271",
+          "representative_pdb_id": "32YK",
+          "representative_prot_lens": [
+            803
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.0,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked",
+          "representative_total_est_tokens": 904
+        },
+        {
+          "family_rank": 3,
+          "member_pdb_ids": [
+            "8DVR",
+            "8DVS",
+            "8DVU",
+            "8SCZ",
+            "8SD0",
+            "8VV2",
+            "8VVD",
+            "9KTW",
+            "9KU4"
+          ],
+          "n_entries": 9,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-62574",
+          "representative_pdb_id": "9KU4",
+          "representative_prot_lens": [
+            925
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            60
+          ],
+          "representative_title": "Cryo-EM structure of E373A mutant RIG-I with 5'p-RNA",
+          "representative_total_est_tokens": 986
+        },
+        {
+          "family_rank": 4,
+          "member_pdb_ids": [
+            "9EBU",
+            "9LZT",
+            "9M30",
+            "9M31"
+          ],
+          "n_entries": 4,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-47892",
+          "representative_pdb_id": "9EBU",
+          "representative_prot_lens": [
+            954
+          ],
+          "representative_release_date": "2025-11-19",
+          "representative_resolution_A": 3.06,
+          "representative_rna_lens": [
+            52
+          ],
+          "representative_title": "Wild-type EsCas13d binary complex",
+          "representative_total_est_tokens": 1007
+        },
+        {
+          "family_rank": 5,
+          "member_pdb_ids": [
+            "7SVA",
+            "7YGN",
+            "9YMD"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-73103",
+          "representative_pdb_id": "9YMD",
+          "representative_prot_lens": [
+            864
+          ],
+          "representative_release_date": "2026-06-03",
+          "representative_resolution_A": 3.45,
+          "representative_rna_lens": [
+            23
+          ],
+          "representative_title": "Structure of AGO2 mature RISC (mat-RISC)",
+          "representative_total_est_tokens": 887
+        },
+        {
+          "family_rank": 6,
+          "member_pdb_ids": [
+            "8E28",
+            "8E29",
+            "8E2A"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-27830",
+          "representative_pdb_id": "8E2A",
+          "representative_prot_lens": [
+            885
+          ],
+          "representative_release_date": "2023-03-01",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            23
+          ],
+          "representative_title": "Human Dis3L2 in complex with hairpin D-U7",
+          "representative_total_est_tokens": 908
+        },
+        {
+          "family_rank": 7,
+          "member_pdb_ids": [
+            "9U47",
+            "9U48"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-63834",
+          "representative_pdb_id": "9U48",
+          "representative_prot_lens": [
+            421
+          ],
+          "representative_release_date": "2025-08-06",
+          "representative_resolution_A": 2.99,
+          "representative_rna_lens": [
+            99
+          ],
+          "representative_title": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM",
+          "representative_total_est_tokens": 547
+        },
+        {
+          "family_rank": 8,
+          "member_pdb_ids": [
+            "43YH"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-82388",
+          "representative_pdb_id": "43YH",
+          "representative_prot_lens": [
+            808
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 2.85,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex",
+          "representative_total_est_tokens": 917
+        },
+        {
+          "family_rank": 9,
+          "member_pdb_ids": [
+            "7X34"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-32978",
+          "representative_pdb_id": "7X34",
+          "representative_prot_lens": [
+            100
+          ],
+          "representative_release_date": "2022-06-29",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            130
+          ],
+          "representative_title": "Cryo-EM structure of RNC-RAC complex in presence of Ssb from S. cerevisiae 2",
+          "representative_total_est_tokens": 230
+        },
+        {
+          "family_rank": 10,
+          "member_pdb_ids": [
+            "7YG6"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-33809",
+          "representative_pdb_id": "7YG6",
+          "representative_prot_lens": [
+            806
+          ],
+          "representative_release_date": "2024-01-24",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            25
+          ],
+          "representative_title": "Cryo-EM structure of the EfPiwi(N959K) in complex with piRNA",
+          "representative_total_est_tokens": 832
+        },
+        {
+          "family_rank": 11,
+          "member_pdb_ids": [
+            "8AXB"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-15698",
+          "representative_pdb_id": "8AXB",
+          "representative_prot_lens": [
+            651
+          ],
+          "representative_release_date": "2024-04-10",
+          "representative_resolution_A": 2.87,
+          "representative_rna_lens": [
+            261
+          ],
+          "representative_title": "Cryo-EM structure of Cas12k-sgRNA binary complex (type V-K CRISPR-associated transposon)",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 12,
+          "member_pdb_ids": [
+            "8BF8"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-16016",
+          "representative_pdb_id": "8BF8",
+          "representative_prot_lens": [
+            408
+          ],
+          "representative_release_date": "2023-04-12",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            150
+          ],
+          "representative_title": "ISDra2 TnpB in complex with reRNA",
+          "representative_total_est_tokens": 558
+        },
+        {
+          "family_rank": 13,
+          "member_pdb_ids": [
+            "8FTI"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-29433",
+          "representative_pdb_id": "8FTI",
+          "representative_prot_lens": [
+            775
+          ],
+          "representative_release_date": "2023-09-27",
+          "representative_resolution_A": 3.5,
+          "representative_rna_lens": [
+            103
+          ],
+          "representative_title": "Cryo-EM structure of the Cas13bt3-crRNA-target RNA ternary complex in activated state",
+          "representative_total_est_tokens": 878
+        },
+        {
+          "family_rank": 14,
+          "member_pdb_ids": [
+            "8I3Q"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-35154",
+          "representative_pdb_id": "8I3Q",
+          "representative_prot_lens": [
+            767
+          ],
+          "representative_release_date": "2023-09-06",
+          "representative_resolution_A": 3.1,
+          "representative_rna_lens": [
+            139
+          ],
+          "representative_title": "Cryo-EM structure of Cas12g-sgRNA binary complex",
+          "representative_total_est_tokens": 907
+        },
+        {
+          "family_rank": 15,
+          "member_pdb_ids": [
+            "8R3Z"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-18878",
+          "representative_pdb_id": "8R3Z",
+          "representative_prot_lens": [
+            817
+          ],
+          "representative_release_date": "2024-06-19",
+          "representative_resolution_A": 3.4,
+          "representative_rna_lens": [
+            21
+          ],
+          "representative_title": "Cryo-EM structure of the Asgard archaeal Argonaute HrAgo1 bound to a guide RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 16,
+          "member_pdb_ids": [
+            "8WRT"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-37789",
+          "representative_pdb_id": "8WRT",
+          "representative_prot_lens": [
+            737
+          ],
+          "representative_release_date": "2025-04-16",
+          "representative_resolution_A": 3.31,
+          "representative_rna_lens": [
+            57
+          ],
+          "representative_title": "Cryo-EM structure of Cas12-1/crRNA complex",
+          "representative_total_est_tokens": 794
+        },
+        {
+          "family_rank": 17,
+          "member_pdb_ids": [
+            "8Z1G"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-39727",
+          "representative_pdb_id": "8Z1G",
+          "representative_prot_lens": [
+            826
+          ],
+          "representative_release_date": "2024-12-18",
+          "representative_resolution_A": 3.7,
+          "representative_rna_lens": [
+            86
+          ],
+          "representative_title": "Cryo-EM structure of human ELAC2-pre-tRNA",
+          "representative_total_est_tokens": 918
+        },
+        {
+          "family_rank": 18,
+          "member_pdb_ids": [
+            "9IZM"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 0,
+          "representative_emdb_id": "EMD-61037",
+          "representative_pdb_id": "9IZM",
+          "representative_prot_lens": [
+            751
+          ],
+          "representative_release_date": "2025-06-11",
+          "representative_resolution_A": 3.02,
+          "representative_rna_lens": [
+            58
+          ],
+          "representative_title": "Cryo-EM structure of CasLambda2-crRNA binary complex",
+          "representative_total_est_tokens": 810
+        },
+        {
+          "family_rank": 19,
+          "member_pdb_ids": [
+            "9J5O"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-61148",
+          "representative_pdb_id": "9J5O",
+          "representative_prot_lens": [
+            352
+          ],
+          "representative_release_date": "2026-01-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Cryo-EM structure of TrhO from B. subtilis complexed with tRNA Ala",
+          "representative_total_est_tokens": 429
+        },
+        {
+          "family_rank": 20,
+          "member_pdb_ids": [
+            "9QWN"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-53417",
+          "representative_pdb_id": "9QWN",
+          "representative_prot_lens": [
+            800
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            38
+          ],
+          "representative_title": "Human UPF1 in complex with the histone stem loop RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 21,
+          "member_pdb_ids": [
+            "9XRG"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-67145",
+          "representative_pdb_id": "9XRG",
+          "representative_prot_lens": [
+            392
+          ],
+          "representative_release_date": "2026-11-25",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            239
+          ],
+          "representative_title": "TnpB-omegaRNA complex from CboIStron",
+          "representative_total_est_tokens": 632
+        },
+        {
+          "family_rank": 22,
+          "member_pdb_ids": [
+            "9XZR"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-72369",
+          "representative_pdb_id": "9XZR",
+          "representative_prot_lens": [
+            293
+          ],
+          "representative_release_date": "2026-01-14",
+          "representative_resolution_A": 3.37,
+          "representative_rna_lens": [
+            71
+          ],
+          "representative_title": "Trm10-tRNA complex (open conformation)",
+          "representative_total_est_tokens": 392
+        }
+      ],
+      "gate0a_G_ge_6_pass": true,
+      "resolution_bins": {
+        "3.0-4.0A": 51,
+        "<=3.0A": 24
+      },
+      "stoichiometry_bins": {
+        "1P+1R": 75
+      },
+      "token_max": 1019,
+      "token_median": 839,
+      "token_min": 230
+    },
+    "POST_2025_07_01_ALL_UNEXPOSED80_le1024_RNA_ge15": {
+      "G_families": 19,
+      "N_entries": 97,
+      "families": [
+        {
+          "family_rank": 1,
+          "member_pdb_ids": [
+            "36UK",
+            "9OWR",
+            "9OWS",
+            "9OWT",
+            "9OWU",
+            "9OWV",
+            "9OWW",
+            "9OWX",
+            "9OWY",
+            "9OY5",
+            "9OY6",
+            "9OY7",
+            "9ZI8",
+            "9ZI9",
+            "9ZIB",
+            "9ZIC",
+            "9ZID",
+            "9ZIE",
+            "9ZIG",
+            "9ZIH",
+            "9ZII",
+            "9ZIJ",
+            "9ZIK",
+            "9ZIL",
+            "9ZIM",
+            "9ZIN",
+            "9ZIU",
+            "9ZIV",
+            "9ZIW",
+            "9ZIX",
+            "9ZIY",
+            "9ZIZ"
+          ],
+          "n_entries": 32,
+          "n_post_2025_07_01": 32,
+          "representative_emdb_id": "EMD-71000",
+          "representative_pdb_id": "9OY7",
+          "representative_prot_lens": [
+            116
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 2.94,
+          "representative_rna_lens": [
+            92,
+            417
+          ],
+          "representative_title": "Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant in complex with precursor tRNA",
+          "representative_total_est_tokens": 719
+        },
+        {
+          "family_rank": 2,
+          "member_pdb_ids": [
+            "10BE",
+            "10JF",
+            "10JG",
+            "10JH",
+            "10JJ",
+            "11GI",
+            "11GJ",
+            "11GK",
+            "11ZJ",
+            "9DHX",
+            "9YMA",
+            "9YMB",
+            "9YMC",
+            "9YMD"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-75219",
+          "representative_pdb_id": "10JJ",
+          "representative_prot_lens": [
+            860
+          ],
+          "representative_release_date": "2026-09-23",
+          "representative_resolution_A": 2.8,
+          "representative_rna_lens": [
+            22,
+            30
+          ],
+          "representative_title": "Structure of Human Argonaute2-miR200b RISC bound to 30nt long target RNA",
+          "representative_total_est_tokens": 912
+        },
+        {
+          "family_rank": 3,
+          "member_pdb_ids": [
+            "21ZH",
+            "22AV",
+            "22AX",
+            "29FB",
+            "32YK",
+            "9Z2N",
+            "9Z2O",
+            "9Z2P",
+            "9Z2Q",
+            "9Z2R",
+            "9Z2T",
+            "9Z2U",
+            "9Z2W",
+            "9Z3D"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-59271",
+          "representative_pdb_id": "32YK",
+          "representative_prot_lens": [
+            803
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.0,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked",
+          "representative_total_est_tokens": 904
+        },
+        {
+          "family_rank": 4,
+          "member_pdb_ids": [
+            "21SJ",
+            "28BD",
+            "28BE",
+            "8VV2",
+            "8VVD",
+            "9KTW",
+            "9KU4"
+          ],
+          "n_entries": 7,
+          "n_post_2025_07_01": 7,
+          "representative_emdb_id": "EMD-81615",
+          "representative_pdb_id": "28BE",
+          "representative_prot_lens": [
+            111,
+            117,
+            723
+          ],
+          "representative_release_date": "2026-12-02",
+          "representative_resolution_A": 2.09,
+          "representative_rna_lens": [
+            15,
+            15
+          ],
+          "representative_title": "Structure of MDA5-dsRNA in complex with F12 scFv antibody",
+          "representative_total_est_tokens": 1009
+        },
+        {
+          "family_rank": 5,
+          "member_pdb_ids": [
+            "9EBU",
+            "9LZT",
+            "9M30",
+            "9M31",
+            "9M33",
+            "9M34"
+          ],
+          "n_entries": 6,
+          "n_post_2025_07_01": 6,
+          "representative_emdb_id": "EMD-47892",
+          "representative_pdb_id": "9EBU",
+          "representative_prot_lens": [
+            954
+          ],
+          "representative_release_date": "2025-11-19",
+          "representative_resolution_A": 3.06,
+          "representative_rna_lens": [
+            52
+          ],
+          "representative_title": "Wild-type EsCas13d binary complex",
+          "representative_total_est_tokens": 1007
+        },
+        {
+          "family_rank": 6,
+          "member_pdb_ids": [
+            "10FB",
+            "10FC",
+            "9HN7",
+            "9HN9"
+          ],
+          "n_entries": 4,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-75126",
+          "representative_pdb_id": "10FC",
+          "representative_prot_lens": [
+            375
+          ],
+          "representative_release_date": "2026-07-22",
+          "representative_resolution_A": 2.72,
+          "representative_rna_lens": [
+            85
+          ],
+          "representative_title": "E. coli TGT covalent intermediate with 2 tRNAs",
+          "representative_total_est_tokens": 944
+        },
+        {
+          "family_rank": 7,
+          "member_pdb_ids": [
+            "37PO",
+            "37PQ",
+            "37SF"
+          ],
+          "n_entries": 3,
+          "n_post_2025_07_01": 3,
+          "representative_emdb_id": "EMD-78393",
+          "representative_pdb_id": "37SF",
+          "representative_prot_lens": [
+            215,
+            225
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 4.51,
+          "representative_rna_lens": [
+            115
+          ],
+          "representative_title": "Cryo-EM structure of the hovlinc ribozyme in complex with Fab BL3-6 at 4.5 A global resolution (alternative modeling)",
+          "representative_total_est_tokens": 555
+        },
+        {
+          "family_rank": 8,
+          "member_pdb_ids": [
+            "11HX",
+            "11IC"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-75710",
+          "representative_pdb_id": "11IC",
+          "representative_prot_lens": [
+            441
+          ],
+          "representative_release_date": "2026-06-03",
+          "representative_resolution_A": 2.63,
+          "representative_rna_lens": [
+            28,
+            233
+          ],
+          "representative_title": "IscB-TID truncated and wRNA bound to Target ssRNA",
+          "representative_total_est_tokens": 703
+        },
+        {
+          "family_rank": 9,
+          "member_pdb_ids": [
+            "13FN",
+            "13FO"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-77048",
+          "representative_pdb_id": "13FO",
+          "representative_prot_lens": [
+            211,
+            354
+          ],
+          "representative_release_date": "2026-06-17",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Thermotoga maritima threonylcarbamoyl transfer complex (TsaB2D) in complex with Thermotoga maritima tRNA(LYS)",
+          "representative_total_est_tokens": 852
+        },
+        {
+          "family_rank": 10,
+          "member_pdb_ids": [
+            "23KD",
+            "23LR"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-69080",
+          "representative_pdb_id": "23LR",
+          "representative_prot_lens": [
+            96,
+            105,
+            400
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.3,
+          "representative_rna_lens": [
+            167
+          ],
+          "representative_title": "Cryo-EM structure of SiTnpB in complex with reRNA",
+          "representative_total_est_tokens": 768
+        },
+        {
+          "family_rank": 11,
+          "member_pdb_ids": [
+            "34PW",
+            "34PX"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-100106",
+          "representative_pdb_id": "34PX",
+          "representative_prot_lens": [
+            95,
+            124,
+            136
+          ],
+          "representative_release_date": "2026-12-23",
+          "representative_resolution_A": 2.86,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "E-tRNA and HPF from Escherichia coli",
+          "representative_total_est_tokens": 432
+        },
+        {
+          "family_rank": 12,
+          "member_pdb_ids": [
+            "9U47",
+            "9U48"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-63834",
+          "representative_pdb_id": "9U48",
+          "representative_prot_lens": [
+            421
+          ],
+          "representative_release_date": "2025-08-06",
+          "representative_resolution_A": 2.99,
+          "representative_rna_lens": [
+            99
+          ],
+          "representative_title": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM",
+          "representative_total_est_tokens": 547
+        },
+        {
+          "family_rank": 13,
+          "member_pdb_ids": [
+            "43YH"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-82388",
+          "representative_pdb_id": "43YH",
+          "representative_prot_lens": [
+            808
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 2.85,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex",
+          "representative_total_est_tokens": 917
+        },
+        {
+          "family_rank": 14,
+          "member_pdb_ids": [
+            "9IX6"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-60965",
+          "representative_pdb_id": "9IX6",
+          "representative_prot_lens": [
+            14,
+            735
+          ],
+          "representative_release_date": "2026-02-04",
+          "representative_resolution_A": 3.2,
+          "representative_rna_lens": [
+            56
+          ],
+          "representative_title": "Cryo-EM structure of Cas12X2 with crRNA",
+          "representative_total_est_tokens": 805
+        },
+        {
+          "family_rank": 15,
+          "member_pdb_ids": [
+            "9J5O"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-61148",
+          "representative_pdb_id": "9J5O",
+          "representative_prot_lens": [
+            352
+          ],
+          "representative_release_date": "2026-01-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Cryo-EM structure of TrhO from B. subtilis complexed with tRNA Ala",
+          "representative_total_est_tokens": 429
+        },
+        {
+          "family_rank": 16,
+          "member_pdb_ids": [
+            "9QWN"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-53417",
+          "representative_pdb_id": "9QWN",
+          "representative_prot_lens": [
+            800
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            38
+          ],
+          "representative_title": "Human UPF1 in complex with the histone stem loop RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 17,
+          "member_pdb_ids": [
+            "9T3H"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-55495",
+          "representative_pdb_id": "9T3H",
+          "representative_prot_lens": [
+            188,
+            266,
+            335
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 4.22,
+          "representative_rna_lens": [
+            77
+          ],
+          "representative_title": "Cryo-EM structure of a human KEOPS sub-complex bound to tRNA",
+          "representative_total_est_tokens": 866
+        },
+        {
+          "family_rank": 18,
+          "member_pdb_ids": [
+            "9XRG"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-67145",
+          "representative_pdb_id": "9XRG",
+          "representative_prot_lens": [
+            392
+          ],
+          "representative_release_date": "2026-11-25",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            239
+          ],
+          "representative_title": "TnpB-omegaRNA complex from CboIStron",
+          "representative_total_est_tokens": 632
+        },
+        {
+          "family_rank": 19,
+          "member_pdb_ids": [
+            "9XZR"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-72369",
+          "representative_pdb_id": "9XZR",
+          "representative_prot_lens": [
+            293
+          ],
+          "representative_release_date": "2026-01-14",
+          "representative_resolution_A": 3.37,
+          "representative_rna_lens": [
+            71
+          ],
+          "representative_title": "Trm10-tRNA complex (open conformation)",
+          "representative_total_est_tokens": 392
+        }
+      ],
+      "gate0a_G_ge_6_pass": true,
+      "resolution_bins": {
+        "3.0-4.0A": 58,
+        "4.0-5.0A": 3,
+        "<=3.0A": 36
+      },
+      "stoichiometry_bins": {
+        "1P+1R": 54,
+        "1P+2R": 21,
+        "1P+3R": 4,
+        "2P+1R": 7,
+        "2P+2R": 1,
+        "2P+3R": 1,
+        "3P+1R": 6,
+        "3P+2R": 3
+      },
+      "token_max": 1024,
+      "token_median": 839,
+      "token_min": 392
+    },
+    "POST_2025_07_01_ONE_P_ONE_R_UNEXPOSED80_le1024_RNA_ge15": {
+      "G_families": 11,
+      "N_entries": 54,
+      "families": [
+        {
+          "family_rank": 1,
+          "member_pdb_ids": [
+            "9OWR",
+            "9OWS",
+            "9OY5",
+            "9OY6",
+            "9ZI8",
+            "9ZI9",
+            "9ZIB",
+            "9ZIC",
+            "9ZID",
+            "9ZIE",
+            "9ZIG",
+            "9ZIH",
+            "9ZII",
+            "9ZIJ",
+            "9ZIK",
+            "9ZIL",
+            "9ZIM",
+            "9ZIN",
+            "9ZIU",
+            "9ZIV",
+            "9ZIW",
+            "9ZIX",
+            "9ZIY",
+            "9ZIZ"
+          ],
+          "n_entries": 24,
+          "n_post_2025_07_01": 24,
+          "representative_emdb_id": "EMD-70998",
+          "representative_pdb_id": "9OY6",
+          "representative_prot_lens": [
+            116
+          ],
+          "representative_release_date": "2026-12-16",
+          "representative_resolution_A": 2.96,
+          "representative_rna_lens": [
+            417
+          ],
+          "representative_title": "Structure of Geobacillus stearothermophilus RNase P holoenzyme tetraloop mutant (sub-conformation 2)",
+          "representative_total_est_tokens": 534
+        },
+        {
+          "family_rank": 2,
+          "member_pdb_ids": [
+            "21ZH",
+            "22AV",
+            "22AX",
+            "29FB",
+            "32YK",
+            "9Z2N",
+            "9Z2O",
+            "9Z2P",
+            "9Z2Q",
+            "9Z2R",
+            "9Z2T",
+            "9Z2U",
+            "9Z2W",
+            "9Z3D"
+          ],
+          "n_entries": 14,
+          "n_post_2025_07_01": 14,
+          "representative_emdb_id": "EMD-59271",
+          "representative_pdb_id": "32YK",
+          "representative_prot_lens": [
+            803
+          ],
+          "representative_release_date": "2026-11-18",
+          "representative_resolution_A": 3.0,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "CryoEM structure of NSUN2-C271S and the human tRNA Asp (GUC) - Non-crosslinked",
+          "representative_total_est_tokens": 904
+        },
+        {
+          "family_rank": 3,
+          "member_pdb_ids": [
+            "8VV2",
+            "8VVD",
+            "9KTW",
+            "9KU4"
+          ],
+          "n_entries": 4,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-62574",
+          "representative_pdb_id": "9KU4",
+          "representative_prot_lens": [
+            925
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            60
+          ],
+          "representative_title": "Cryo-EM structure of E373A mutant RIG-I with 5'p-RNA",
+          "representative_total_est_tokens": 986
+        },
+        {
+          "family_rank": 4,
+          "member_pdb_ids": [
+            "9EBU",
+            "9LZT",
+            "9M30",
+            "9M31"
+          ],
+          "n_entries": 4,
+          "n_post_2025_07_01": 4,
+          "representative_emdb_id": "EMD-47892",
+          "representative_pdb_id": "9EBU",
+          "representative_prot_lens": [
+            954
+          ],
+          "representative_release_date": "2025-11-19",
+          "representative_resolution_A": 3.06,
+          "representative_rna_lens": [
+            52
+          ],
+          "representative_title": "Wild-type EsCas13d binary complex",
+          "representative_total_est_tokens": 1007
+        },
+        {
+          "family_rank": 5,
+          "member_pdb_ids": [
+            "9U47",
+            "9U48"
+          ],
+          "n_entries": 2,
+          "n_post_2025_07_01": 2,
+          "representative_emdb_id": "EMD-63834",
+          "representative_pdb_id": "9U48",
+          "representative_prot_lens": [
+            421
+          ],
+          "representative_release_date": "2025-08-06",
+          "representative_resolution_A": 2.99,
+          "representative_rna_lens": [
+            99
+          ],
+          "representative_title": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA and SAM",
+          "representative_total_est_tokens": 547
+        },
+        {
+          "family_rank": 6,
+          "member_pdb_ids": [
+            "43YH"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-82388",
+          "representative_pdb_id": "43YH",
+          "representative_prot_lens": [
+            808
+          ],
+          "representative_release_date": "2026-11-11",
+          "representative_resolution_A": 2.85,
+          "representative_rna_lens": [
+            75
+          ],
+          "representative_title": "Cryo-EM structure of enterohemorrhagic Escherichia coli CdiA-CT:Tu(GTP):Ts:tRNA complex",
+          "representative_total_est_tokens": 917
+        },
+        {
+          "family_rank": 7,
+          "member_pdb_ids": [
+            "9J5O"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-61148",
+          "representative_pdb_id": "9J5O",
+          "representative_prot_lens": [
+            352
+          ],
+          "representative_release_date": "2026-01-21",
+          "representative_resolution_A": 3.04,
+          "representative_rna_lens": [
+            76
+          ],
+          "representative_title": "Cryo-EM structure of TrhO from B. subtilis complexed with tRNA Ala",
+          "representative_total_est_tokens": 429
+        },
+        {
+          "family_rank": 8,
+          "member_pdb_ids": [
+            "9QWN"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-53417",
+          "representative_pdb_id": "9QWN",
+          "representative_prot_lens": [
+            800
+          ],
+          "representative_release_date": "2025-12-03",
+          "representative_resolution_A": 3.6,
+          "representative_rna_lens": [
+            38
+          ],
+          "representative_title": "Human UPF1 in complex with the histone stem loop RNA",
+          "representative_total_est_tokens": 839
+        },
+        {
+          "family_rank": 9,
+          "member_pdb_ids": [
+            "9XRG"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-67145",
+          "representative_pdb_id": "9XRG",
+          "representative_prot_lens": [
+            392
+          ],
+          "representative_release_date": "2026-11-25",
+          "representative_resolution_A": 2.4,
+          "representative_rna_lens": [
+            239
+          ],
+          "representative_title": "TnpB-omegaRNA complex from CboIStron",
+          "representative_total_est_tokens": 632
+        },
+        {
+          "family_rank": 10,
+          "member_pdb_ids": [
+            "9XZR"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-72369",
+          "representative_pdb_id": "9XZR",
+          "representative_prot_lens": [
+            293
+          ],
+          "representative_release_date": "2026-01-14",
+          "representative_resolution_A": 3.37,
+          "representative_rna_lens": [
+            71
+          ],
+          "representative_title": "Trm10-tRNA complex (open conformation)",
+          "representative_total_est_tokens": 392
+        },
+        {
+          "family_rank": 11,
+          "member_pdb_ids": [
+            "9YMD"
+          ],
+          "n_entries": 1,
+          "n_post_2025_07_01": 1,
+          "representative_emdb_id": "EMD-73103",
+          "representative_pdb_id": "9YMD",
+          "representative_prot_lens": [
+            864
+          ],
+          "representative_release_date": "2026-06-03",
+          "representative_resolution_A": 3.45,
+          "representative_rna_lens": [
+            23
+          ],
+          "representative_title": "Structure of AGO2 mature RISC (mat-RISC)",
+          "representative_total_est_tokens": 887
+        }
+      ],
+      "gate0a_G_ge_6_pass": true,
+      "resolution_bins": {
+        "3.0-4.0A": 36,
+        "<=3.0A": 18
+      },
+      "stoichiometry_bins": {
+        "1P+1R": 54
+      },
+      "token_max": 1019,
+      "token_median": 547,
+      "token_min": 392
+    }
+  },
+  "total_halfmap_rows_input": 175
+}
