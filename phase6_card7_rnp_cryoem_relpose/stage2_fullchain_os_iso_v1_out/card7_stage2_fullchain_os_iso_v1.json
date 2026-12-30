@@ -1,0 +1,17 @@
+{
+  "ALL_CARD7_STAGE2_FULLCHAIN_OS_ISO_V1_PASS": true,
+  "a1_a2_a4_suffix_rng_bit_exact": true,
+  "a3_mismap_fallback_byte_identical": true,
+  "a3_mismap_forced_status": "FORCED_NO_PROTEIN_CANDIDATE",
+  "a3_raw_rna_rmsd_A": 23.4992,
+  "a3_recovered_rna_rmsd_A": 0.083,
+  "a4_zero_jump_bypass_max_abs_vs_a1": 0.0,
+  "jy_and_all_completions_counterexamples_passed": true,
+  "os_isolation_dual_bundle_bit_exact": true,
+  "os_isolation_vault_permission_denied": true,
+  "postgen_eval_reg_work_cc": 0.902626,
+  "schema": "phase6_card7_stage2_fullchain_os_iso_v1",
+  "t_hat_step_125": 24.767868,
+  "utc": "2026-12-30T21:30:49Z",
+  "wall_s": 125.139
+}
