@@ -1,0 +1,26 @@
+{
+  "ALL_CARD7_STAGE3_GATE1_OFFLINE_UT_V1_PASS": true,
+  "g0_confirmatory_status": "EMPTY_ESTIMAND",
+  "g5_confirmatory_status": "CONFIRMATORY_SUSPENDED_G_LT_6_DESCRIPTIVE_ONLY",
+  "g6_confirmatory_status": "ELIGIBLE_G_GE_6",
+  "g6_enrolled_reps": {
+    "9F01": "EMD-9999",
+    "9F03": "EMD-60030",
+    "9F04": "EMD-60040",
+    "9F05": "EMD-60050",
+    "9F06": "EMD-60060",
+    "9F2A": "EMD-9998"
+  },
+  "g6_mmseqs2_audit": {
+    "n_raw_tsv_rows": 121,
+    "n_unique_prots": 11,
+    "query_fa_sha256": "2d763ef137ed01ed392490c36a4b814586b9c8a518157d15a57557861fabcb19",
+    "tsv_sha256": "1eac93c99bbdf151caf765cfb305e2587c00dbdfcc058d455c62027d803db2c1"
+  },
+  "network_hard_blocked": true,
+  "protenix_1024_boundary_topo_sha256": "703cc5fd8d2809089f6325de5494c34153a1c434fa8af91e871266aff03d7e69",
+  "schema": "phase6_card7_stage3_gate1_offline_unit_test_v1",
+  "utc": "2026-12-30T22:35:21Z",
+  "wall_s": 21.759,
+  "zero_real_cohort_data_touched": true
+}
