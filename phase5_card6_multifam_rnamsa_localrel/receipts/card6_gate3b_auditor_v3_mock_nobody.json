@@ -1,0 +1,9 @@
+{
+  "ALL_GATE3B_AUDITOR_MOCK_V2_PASS": true,
+  "all_20_lrel_failed_20_raw_recomputed_20_failed_ok": true,
+  "clean_40_40_geom_recomputed": true,
+  "partial_nan_raw_32_recomputed_8_failed_ok": true,
+  "root_dir_stray_file_caught": true,
+  "schema": "phase5_card6_gate3b_blind_lock_auditor_mock_v2",
+  "t09_external_pilot_canonical_sha_verified_and_mismatch_caught": true
+}

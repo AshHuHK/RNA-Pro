@@ -1,0 +1,21 @@
+{
+  "cuda_visible_devices": "0",
+  "end_utc": "2026-12-30T05:46:19Z",
+  "external_wall_s": 661.917841,
+  "lrel_workers": 5,
+  "network_hard_blocked": true,
+  "pilot_anchor_sha256": "d807b5e152d6827ece5e54da7073cb1869d82cb812265b006135775b9692e532",
+  "pilot_receipt_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3_v3_h800_parity_pilot_T09_out/card6_gate3_h800_parity_pilot_T09_v3_nobody.json",
+  "pilot_receipt_sha256": "cd3f373d8eb917d1732e742aad750684118f0d61f00bb0299b55dbfc89c606d3",
+  "pilot_receipt_size_bytes": 78579,
+  "python_flags": "-I -B",
+  "returncode": 0,
+  "run1_wall_s": 325.021,
+  "run2_wall_s": 316.992,
+  "schema": "phase5_card6_gate3_v3_h800_parity_pilot_external_ledger",
+  "script": "run_phase5_card6_gate3_h800_blind_v3.py",
+  "script_sha256": "2acaf559cd2a72aa8923e384553aab57caa291638cd5b627ade3c992ddddb869",
+  "start_utc": "2026-12-30T05:35:17Z",
+  "target_id": "T09",
+  "uid_gid": "65534:65534"
+}

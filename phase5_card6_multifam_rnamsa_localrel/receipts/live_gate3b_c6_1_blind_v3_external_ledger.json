@@ -1,0 +1,16 @@
+{
+  "bound_pilot_receipt_sha256": "cd3f373d8eb917d1732e742aad750684118f0d61f00bb0299b55dbfc89c606d3",
+  "cuda_visible_devices": "0",
+  "end_utc": "2026-12-30T10:41:15Z",
+  "external_wall_s": 17574.916847,
+  "lrel_workers": 5,
+  "network_hard_blocked": true,
+  "python_flags": "-I -B",
+  "returncode": 1,
+  "schema": "phase5_card6_gate3b_c6_1_blind_v3_external_ledger",
+  "script": "run_phase5_card6_gate3_h800_blind_v3.py",
+  "script_sha256": "2acaf559cd2a72aa8923e384553aab57caa291638cd5b627ade3c992ddddb869",
+  "start_utc": "2026-12-30T05:48:20Z",
+  "status": "FAILED",
+  "uid_gid": "65534:65534"
+}

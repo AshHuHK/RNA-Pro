@@ -1,0 +1,13 @@
+{
+  "commit_published": false,
+  "completed_groups": [],
+  "completed_slots_by_group": {},
+  "contains_source_pdb_ids_or_dates_or_clusters": false,
+  "disposition_on_abort": "UNEXECUTED_OR_PRE_SELECTION_FAILED",
+  "failed_utc": "2026-12-30T10:41:11Z",
+  "failure_stage": "RAW_INFERENCE",
+  "opaque_target_id": "T06",
+  "raw_frozen_first_snapshot_sha256": null,
+  "schema": "phase5_card6_gate3b_target_failure_receipt_v3",
+  "unknown_reason": "OutOfMemoryError"
+}

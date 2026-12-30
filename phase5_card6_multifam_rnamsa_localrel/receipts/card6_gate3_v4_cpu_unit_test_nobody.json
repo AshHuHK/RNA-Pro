@@ -1,0 +1,24 @@
+{
+  "ALL_CARD6_GATE3_V4_CPU_UNIT_TEST_PASS": true,
+  "aug_200step_189step_np_drift_caught": true,
+  "evaluation_state": "NOT_YET_EXECUTED",
+  "mandatory_t09_pilot_binding_guards": {
+    "missing_receipt": true,
+    "non_t09_target": true,
+    "null_anchor": true,
+    "wrong_external_sha": true
+  },
+  "pilot_anchor_catches_nonselected_slot4_score_mutation": true,
+  "schema": "phase5_card6_gate3_v4_cpu_unit_test",
+  "signed_zero_raw_byte_sha_distinguished": true,
+  "single_target_5x4_missing_score_e6_nonfinite_rank": true,
+  "single_target_pool_crash_preserves_raw_and_writes_fail_receipt": true,
+  "single_target_proven_4slot_dict_partial": true,
+  "single_target_shape_4x4_and_0x0_fail_receipts": {
+    "0x0_shape": true,
+    "4x4_shape": true
+  },
+  "v4_transition_chunk16_bit_exact_fp32": true,
+  "v4_transition_chunk8_bit_exact_fp32": true,
+  "v4_tri_att_chunk_32_16_bit_exact_fp32": true
+}
