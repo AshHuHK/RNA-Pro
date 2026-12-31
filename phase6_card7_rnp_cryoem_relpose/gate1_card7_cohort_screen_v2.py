@@ -1,0 +1,1957 @@
+#!/usr/bin/env python3
+"""
+Phase 6 Card #7 — Stage III Gate 1 Unified Cohort Construction & Metadata Screening Pipeline (`v2`)
+(Closes 100% of Codex #1 `§307.3 #1–#5` findings cleanly while retaining frozen `v1` `17b7eddc` untouched!)
+
+Closures over `v1` (`17b7eddc`):
+  1. **Rfam 14.9 `cmscan` Provenance & Query-Coverage Closure (`§307.3 #1`)**:
+     - Reads `frozen_dir` from pinned `gate2_rfam14_9_provenance_ledger.json` (`3d288954...`), verifies
+       exact `bytes` AND `sha256` of ALL 5 CM/index files (`Rfam.cm`, `.i1f`, `.i1i`, `.i1m`, `.i1p`),
+       runs `cmscan --rfam --nohmmonly --cpu 1 -E 1e-5 --incE 1e-5 --tblout ...`, verifies terminal
+       `[ok]` / `# [ok]` and exact `Query: <id> [L=<len>]` stdout coverage + strict 18-col tblout parsing.
+  2. **Historical-80 Complete Graph Accounting, Per-Batch Reconciliation & MMseqs2 Guard (`§307.3 #2`)**:
+     - Removes blind exemption for missing historical-80 IDs: ALL 80 canonical IDs MUST resolve with
+       non-empty valid protein graph evidence (either active entry OR explicitly verified superseding
+       replacement from `obs_spr`/holdings; missing or empty-entity historical node halts Gate 1 with
+       `ERR_HISTORICAL_80_INCOMPLETE_OR_EMPTY_PROTEIN_GRAPH_EVIDENCE`!).
+     - Reconciles EVERY GraphQL batch strictly against requested IDs (rejecting unexpected extra IDs!).
+     - Raises MMseqs2 `--max-seqs` dynamically above `max(10000, n_unique + 100)` AND fails closed if
+       ANY query returns `>= max_seqs` rows (`ERR_MMSEQS_MAX_SEQS_TRUNCATION`).
+     - Persists complete per-node graph, components, exposed80 hits, quarantine, and per-entry dispositions.
+  3. **Strict Taxonomy (`nodes.dmp`), Calendar/Snapshot Bounds & Full BA1 Reconciliation (`§307.3 #3`)**:
+     - Requires EVERY source organism `ncbi_taxonomy_id` to exist in pinned `nodes.dmp` (`tid in parents`);
+       mixed lists containing `None` or uncatalogued IDs (`999999999`) quarantine to `QUARANTINED_UNKNOWN_TAXONOMY`.
+     - Validates exact calendar date via `datetime.strptime` AND enforces `release_date <= snapshot_date_utc`.
+     - Rejects duplicate BA1, missing `rcsb_entry_info`/`rcsb_assembly_info` counts, DNA count vs entity
+       list contradiction, `rcsb_sample_sequence_length != len(seq)`, `polymer_monomer_count != BA1 sum`,
+       instance `asym_id` absent from parent entity `asym_ids`, and listed `nonpolymer_entity_instances`
+       contradicting `nonpolymer_entity_instance_count == 0`!
+  4. **Airtight EMDB Evidence Binding (`§307.3 #4`)**:
+     - Binds `ed["emdb_id"] == expected_emdb_id`, official `emd_{num}_half_map_[12].(map|mrc)(.gz)?` pair,
+       explicit Angstrom resolution units (rejecting `nm`/missing), strict FSC-0.143 method allowlist
+       (rejecting `OTHER 0.143` / `FSC 0.1439`), ALL `structure_determination`/`image_processing`/`final_reconstruction`
+       records (rejecting 2nd C2/helical/focused reconstruction), focused checks on half-map `annotation_details`,
+       both theoretical & experimental MW agreement, EMDB sample copy-count check, and physical box volume
+       consistency (`box_vol >= 4 * mol_vol` and min edge `>= 25 Å`).
+     - Preserves full linked EMDB audit results across ALL candidates (including all-failed & non-rep entries!).
+  5. **Hardened Metadata-Only HTTP Transport (`§307.3 #5`)**:
+     - Prohibits HTTP redirects (`_NoRedirectHandler`), enforces `application/json` `Content-Type`, caps
+       streamed response bytes (`<= 64 MiB`), and validates Clash proxy env + `127.0.0.1:7890` availability
+       at live startup (fail-closed, zero direct fallback!).
+"""
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
+from datetime import date, datetime, timezone
+from decimal import Decimal, InvalidOperation
+from fractions import Fraction
+import hashlib
+import importlib.util
+import json
+import math
+import os
+from pathlib import Path
+import re
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.request
+from typing import Any, Callable, Dict, List, Optional, Sequence, Set, Tuple
+
+if not __debug__:
+    raise RuntimeError("ERR_PYTHON_OPTIMIZE_FORBIDDEN")
+
+os.environ["HF_HUB_OFFLINE"] = "1"
+os.environ["PYTHONHASHSEED"] = "0"
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["NUMEXPR_NUM_THREADS"] = "1"
+os.environ.setdefault("MPLCONFIGDIR", "/tmp/mpl_nobody")
+os.environ.setdefault(
+    "PROTENIX_ROOT_DIR",
+    "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase3_rnp_wetlab/protenix_ccd_root",
+)
+
+ROOT = Path("/inspire/ssd/project/sais-lifescience/public/linzq_hzh")
+PROTENIX_ROOT = ROOT / "Protenix"
+CARD5_DIR = ROOT / "RFM_rnp_exec" / "phase5_card5_rna_msa_2d_directx0"
+CARD6_DIR = ROOT / "RFM_rnp_exec" / "phase5_card6_multifam_rnamsa_localrel"
+
+CLASH_PROXY = "http://127.0.0.1:7890"
+ALLOWED_NO_PROXY_ENTRIES = frozenset({"localhost", "127.0.0.1", "::1"})
+MAX_HTTP_RESPONSE_BYTES = 64 * 1024 * 1024  # 64 MiB hard cap
+
+# Cryptographically pinned local tools & historical exposure ledgers
+PINNED_NODES_DMP = CARD5_DIR / "gate1_ncbi_taxonomy_ref" / "nodes.dmp"
+PINNED_NODES_DMP_SHA256 = "8730c6884e1264b128b9b6c273a0529e0dea4483a150a105d5c662497988ea96"
+
+PINNED_MMSEQS_BIN = ROOT / "3078-linziqian" / "miniconda" / "envs" / "openfold3" / "bin" / "mmseqs"
+PINNED_MMSEQS_SHA256 = "d6d1bf1b50c095eb0cb66f685a7fb1d9b8b69497e1e88416fd48f28e313cc773"
+
+PINNED_CMSCAN_BIN = ROOT / "rmsa" / "builds" / "infernal-1.1.3-native" / "bin" / "cmscan"
+PINNED_CMSCAN_SHA256 = "e66dfff14a8398ff5c9c358984a31f45d673ffd469a7db79799e244f49755b23"
+
+PINNED_RFAM_LEDGER = CARD5_DIR / "gate2_rfam14_9_provenance_ledger.json"
+PINNED_RFAM_LEDGER_SHA256 = "3d2889549d36d41ce2d37f988f07a5a6adfa9f6d6c5c46a0d9acee0a74039a92"
+REQUIRED_RFAM_CM_FILES: Tuple[str, ...] = ("Rfam.cm", "Rfam.cm.i1f", "Rfam.cm.i1i", "Rfam.cm.i1m", "Rfam.cm.i1p")
+
+PINNED_LOCALREL_V3_PY = CARD6_DIR / "localrel_v3_card6_v3.py"
+PINNED_LOCALREL_V3_SHA256 = "26fdef6bec7e67c91976630842c5c94f925d1c46b9f4fb61054baf1a812908ce"
+
+PINNED_EXP56_JSON = CARD5_DIR / "live_enrich56_v4_out" / "exposed56_enrichment_live_v4_nobody.json"
+PINNED_EXP56_SHA256 = "79dc8e77f5dc099333446890264a827c60b137dcbc451222ff58031362cf499f"
+
+PINNED_CARD5_G1_JSON = CARD5_DIR / "live_gate1_v6_out" / "gate1_full_window_live_v6_nobody.json"
+PINNED_CARD5_G1_SHA256 = "b6ff10614c8324234cab3f1bda1e1668bbf7bde043f90509ba45451d454c6cff"
+
+PINNED_CARD6_2A_JSON = CARD6_DIR / "live_gate2_step2a_v5_out" / "card6_gate2_reconciliation_and_cluster_graph_v2_nobody.json"
+PINNED_CARD6_2A_SHA256 = "4f95ad9773e9a798b75387704fb4b36cf5a00c9c36e94a12489723c8ef17bbff"
+
+CARD7_WINDOW_START_DATE = "2021-10-01"
+CARD7_TRACK1_MIN_DATE = "2025-07-01"
+CARD7_MAX_TOTAL_TOKENS = 1024
+CARD7_MIN_RNA_LEN = 15
+CARD7_MAX_FSC0143_RES_A = Fraction(9, 2)  # exact 4.5 Å
+CARD7_MAX_EVAL_VOXEL_A = Fraction(3, 1)   # exact 3.0 Å
+CARD7_MW_RATIO_MIN = Fraction(1, 2)       # exact 0.50
+CARD7_MW_RATIO_MAX = Fraction(2, 1)       # exact 2.00
+CARD7_MIN_BOX_EDGE_A = 25.0
+CARD7_MIN_CONFIRMATORY_G = 6
+CARD7_PROT_MIN_FIDENT = 0.30
+CARD7_PROT_MIN_COV_NUM = 1
+CARD7_PROT_MIN_COV_DEN = 2
+CARD7_RNA_MIN_IDENT_NUM = 7
+CARD7_RNA_MIN_IDENT_DEN = 10
+CARD7_RNA_MIN_LEN_RATIO_NUM = 7
+CARD7_RNA_MIN_LEN_RATIO_DEN = 10
+CARD7_RFAM_MAX_EVALUE = 1e-5
+
+CANONICAL_AA_20 = frozenset("ACDEFGHIKLMNPQRSTVWY")
+CANONICAL_RNA_4 = frozenset("ACGU")
+_AA1_TO_AA3: Dict[str, str] = {
+    "A": "ALA", "C": "CYS", "D": "ASP", "E": "GLU", "F": "PHE",
+    "G": "GLY", "H": "HIS", "I": "ILE", "K": "LYS", "L": "LEU",
+    "M": "MET", "N": "ASN", "P": "PRO", "Q": "GLN", "R": "ARG",
+    "S": "SER", "T": "THR", "V": "VAL", "W": "TRP", "Y": "TYR",
+}
+_AA_RES_MASS_DA: Dict[str, float] = {
+    "A": 71.0788, "R": 156.1875, "N": 114.1038, "D": 115.0886, "C": 103.1388,
+    "E": 129.1155, "Q": 128.1307, "G": 57.0519, "H": 137.1411, "I": 113.1594,
+    "L": 113.1594, "K": 128.1741, "M": 131.1926, "F": 147.1766, "P": 97.1167,
+    "S": 87.0782, "T": 101.1051, "W": 186.2132, "Y": 163.1760, "V": 99.1326,
+}
+_RNA_RES_MASS_DA: Dict[str, float] = {"A": 329.206, "C": 305.181, "G": 345.205, "U": 306.166}
+
+_RE_EMDB_ID = re.compile(r"^EMD-(\d+)$")
+_RE_STRICT_FSC0143_METHOD = re.compile(
+    r"^(GOLD[- ]?STANDARD\s+)?FSC\s*0\.143(\s+CUT[- ]?OFF)?$",
+    re.IGNORECASE,
+)
+_RE_RFAM_ACC = re.compile(r"^RF[0-9]{5}$")
+_RE_CMSCAN_QUERY = re.compile(r"^Query:\s+(\S+)\s+\[L=(\d+)\]\s*$")
+_RE_ALLOWED_URLS = re.compile(
+    r"^(https://search\.rcsb\.org/rcsbsearch/v2/query"
+    r"|https://data\.rcsb\.org/graphql"
+    r"|https://www\.ebi\.ac\.uk/emdb/api/entry/EMD-\d+)$"
+)
+_ALLOWED_ANGSTROM_UNITS = frozenset({"å", "a", "angstrom", "angstroms"})
+
+VIRAL_RE = re.compile(
+    r"\b(virus|viral|phage|bacteriophage|coronavirus|sars-cov|hiv-?1|influenza|ebola|"
+    r"dengue|zika|hepatitis|poliovirus|reovirus|rotavirus|flavivirus|retrovirus|"
+    r"lentivirus|paramyxovirus|rhabdovirus|arenavirus|bunyavirus|filovirus|poxvirus|"
+    r"herpesvirus|adenovirus|picornavirus|alphavirus|togavirus|calicivirus|norovirus|"
+    r"tobacco mosaic|turnip yellow|brome mosaic|vesicular stomatitis|rabies|measles|"
+    r"mumps|nipah|hendra|lassa|machupo|hantaan|marburg|chikungunya|sindbis|semliki|"
+    r"bluetongue|orbivirus|cypovirus|birnavirus|totivirus|levivirus|ms2|qbeta|phi29|"
+    r"phi6|t7 phage|lambda phage)\b",
+    re.IGNORECASE,
+)
+
+ANTIBODY_FAB_RE = re.compile(
+    r"\b(fab|f\(ab'\)|antibody|immunoglobulin|nanobody|scfv|vhh|monobody|megabody|"
+    r"legobody|sybody|heavy\s+chain|light\s+chain|ig[gmakde])\b",
+    re.IGNORECASE,
+)
+
+FOCUSED_MAP_RE = re.compile(
+    r"\b(focused|local\s+refinement|locally\s+refined|signal\s+subtract|subtracted|"
+    r"composite\s+map|consensus\s+mask|body\s+\d+|sub-?region|masked\s+refinement|"
+    r"multibody|multi-body)\b",
+    re.IGNORECASE,
+)
+
+GQL_ENTRY_QUERY = """
+query($ids: [String!]!) {
+  entries(entry_ids: $ids) {
+    rcsb_id
+    rcsb_accession_info { initial_release_date }
+    pdbx_database_PDB_obs_spr { id pdb_id replace_pdb_id }
+    rcsb_entry_container_identifiers { emdb_ids }
+    rcsb_entry_info {
+      resolution_combined
+      polymer_entity_count_protein
+      polymer_entity_count_RNA
+      polymer_entity_count_DNA
+      assembly_count
+    }
+    struct { title }
+    struct_keywords { pdbx_keywords text }
+    assemblies {
+      rcsb_assembly_container_identifiers { assembly_id }
+      rcsb_assembly_info {
+        polymer_entity_count
+        polymer_entity_count_protein
+        polymer_entity_count_RNA
+        polymer_entity_count_DNA
+        polymer_entity_instance_count
+        polymer_entity_instance_count_protein
+        polymer_entity_instance_count_RNA
+        polymer_entity_instance_count_DNA
+        nonpolymer_entity_instance_count
+        polymer_monomer_count
+      }
+      polymer_entity_instances {
+        rcsb_polymer_entity_instance_container_identifiers { entity_id asym_id }
+      }
+      nonpolymer_entity_instances {
+        rcsb_nonpolymer_entity_instance_container_identifiers { entity_id asym_id comp_id }
+      }
+    }
+    polymer_entities {
+      rcsb_polymer_entity_container_identifiers {
+        entity_id
+        asym_ids
+        uniprot_ids
+      }
+      entity_poly {
+        type
+        rcsb_sample_sequence_length
+        rcsb_non_std_monomer_count
+        pdbx_seq_one_letter_code
+        pdbx_seq_one_letter_code_can
+      }
+      rcsb_polymer_entity { pdbx_description }
+      rcsb_entity_source_organism { ncbi_taxonomy_id scientific_name }
+      rcsb_cluster_membership { cluster_id identity }
+      rcsb_polymer_entity_annotation { type annotation_id }
+    }
+    nonpolymer_entities {
+      rcsb_nonpolymer_entity_container_identifiers { entity_id }
+      nonpolymer_comp {
+        chem_comp { id }
+        rcsb_chem_comp_info { atom_count_heavy }
+      }
+    }
+  }
+}
+"""
+
+
+class Gate1Card7Error(RuntimeError):
+    pass
+
+
+def sha256_bytes(b: bytes) -> str:
+    return hashlib.sha256(b).hexdigest()
+
+
+def sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with p.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def is_clean_nonws_id(val: Any) -> bool:
+    return type(val) is str and len(val) > 0 and (val == val.strip()) and (not any(ch.isspace() for ch in val))
+
+
+def strict_nonneg_int(val: Any, label: str) -> int:
+    if isinstance(val, bool) or not isinstance(val, int) or val < 0:
+        raise Gate1Card7Error(f"ERR_INVALID_NONNEG_INT_{label}: {val!r}")
+    return int(val)
+
+
+def parse_strict_iso_day(val: Any) -> Optional[date]:
+    if not isinstance(val, str) or len(val) < 10:
+        return None
+    s = val[:10]
+    if len(s) != 10 or s[4] != "-" or s[7] != "-":
+        return None
+    try:
+        return datetime.strptime(s, "%Y-%m-%d").date()
+    except ValueError:
+        return None
+
+
+def parse_exact_positive_fraction(val: Any) -> Optional[Fraction]:
+    if isinstance(val, dict):
+        val = val.get("valueOf_")
+    if val is None or isinstance(val, bool):
+        return None
+    try:
+        d = Decimal(str(val).strip())
+    except (InvalidOperation, ValueError):
+        return None
+    if not d.is_finite() or d <= 0:
+        return None
+    return Fraction(d)
+
+
+def parse_emdb_numeric_id(emdb_id: str) -> Optional[int]:
+    if not is_clean_nonws_id(emdb_id):
+        return None
+    m = _RE_EMDB_ID.fullmatch(emdb_id.upper())
+    return int(m.group(1)) if m else None
+
+
+def install_offline_network_block() -> None:
+    class _BlockedSocket:
+        def __init__(self, *args, **kwargs):
+            raise Gate1Card7Error("ERR_NETWORK_BLOCKED_IN_OFFLINE_MOCK")
+
+    def _blocked_fn(*args, **kwargs):
+        raise Gate1Card7Error("ERR_NETWORK_BLOCKED_IN_OFFLINE_MOCK")
+
+    socket.socket = _BlockedSocket  # type: ignore[assignment]
+    socket.create_connection = _blocked_fn  # type: ignore[assignment]
+    urllib.request.urlopen = _blocked_fn  # type: ignore[assignment]
+
+
+def assert_metadata_only_url(url: str) -> None:
+    if not isinstance(url, str) or not _RE_ALLOWED_URLS.fullmatch(url):
+        raise Gate1Card7Error(f"ERR_URL_FORBIDDEN_BY_METADATA_ALLOWLIST: {url!r}")
+
+
+class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise Gate1Card7Error(f"ERR_HTTP_REDIRECT_FORBIDDEN: code={code} target={newurl!r}")
+
+
+def verify_clash_proxy_env_strict(env: Optional[Dict[str, str]] = None, *, probe_tcp: bool = True) -> None:
+    """Enforces mandatory Clash proxy configuration & localhost-only NO_PROXY (§307.3 #5)."""
+    e = os.environ if env is None else env
+    for k in ("http_proxy", "https_proxy"):
+        v = e.get(k) or e.get(k.upper()) or ""
+        if v != CLASH_PROXY:
+            raise Gate1Card7Error(f"ERR_CLASH_PROXY_ENV_REQUIRED:{k}={v!r}")
+    np_raw = e.get("NO_PROXY") or e.get("no_proxy") or ""
+    np_items = [x.strip() for x in np_raw.split(",") if x.strip()]
+    if not np_items or any(x not in ALLOWED_NO_PROXY_ENTRIES for x in np_items):
+        raise Gate1Card7Error(f"ERR_INVALID_NO_PROXY_BYPASS_LIST:{np_raw!r}")
+    if probe_tcp:
+        s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        s.settimeout(3.0)
+        try:
+            rc = s.connect_ex(("127.0.0.1", 7890))
+        finally:
+            s.close()
+        if rc != 0:
+            raise Gate1Card7Error(f"ERR_CLASH_PROXY_UNAVAILABLE_127_0_0_1_7890_RC_{rc}")
+
+
+def read_bounded_json_response(resp: Any, *, max_bytes: int = MAX_HTTP_RESPONSE_BYTES) -> Any:
+    """Validates HTTP 200, JSON Content-Type, and bounded read <= max_bytes before parsing."""
+    status = getattr(resp, "status", None)
+    if status is not None and int(status) != 200:
+        raise Gate1Card7Error(f"ERR_HTTP_NON_200_STATUS:{status}")
+    headers = getattr(resp, "headers", None)
+    ctype = str(headers.get("Content-Type", "") if headers is not None else "").lower()
+    if "application/json" not in ctype:
+        raise Gate1Card7Error(f"ERR_HTTP_UNEXPECTED_CONTENT_TYPE:{ctype!r}")
+    buf = bytearray()
+    while True:
+        chunk = resp.read(65536)
+        if not chunk:
+            break
+        buf.extend(chunk)
+        if len(buf) > int(max_bytes):
+            raise Gate1Card7Error(f"ERR_HTTP_RESPONSE_TOO_LARGE:>{max_bytes}")
+    return json.loads(bytes(buf).decode("utf-8", errors="strict"))
+
+
+def build_clash_http_transport() -> Callable[[str, Optional[Dict[str, Any]]], Any]:
+    verify_clash_proxy_env_strict(probe_tcp=True)
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler({"http": CLASH_PROXY, "https": CLASH_PROXY}),
+        _NoRedirectHandler(),
+    )
+
+    def _transport(url: str, payload: Optional[Dict[str, Any]] = None) -> Any:
+        assert_metadata_only_url(url)
+        data = json.dumps(payload).encode("utf-8") if payload is not None else None
+        headers = {"Accept": "application/json", "User-Agent": "card7-gate1-v2/1.0"}
+        if data is not None:
+            headers["Content-Type"] = "application/json"
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, data=data, headers=headers)
+                with opener.open(req, timeout=45) as resp:
+                    return read_bounded_json_response(resp, max_bytes=MAX_HTTP_RESPONSE_BYTES)
+            except Gate1Card7Error:
+                raise
+            except Exception as exc:
+                if attempt == 2:
+                    raise Gate1Card7Error(f"ERR_HTTP_FETCH_FAILED: {url} -> {exc}") from exc
+                time.sleep(1.0 * (attempt + 1))
+
+    return _transport
+
+
+def load_ncbi_nodes_dmp(nodes_path: Path = PINNED_NODES_DMP, expected_sha: Optional[str] = PINNED_NODES_DMP_SHA256) -> Dict[int, int]:
+    if expected_sha is not None and sha256_file(nodes_path) != expected_sha.lower():
+        raise Gate1Card7Error("ERR_NODES_DMP_SHA_MISMATCH")
+    parents: Dict[int, int] = {}
+    with nodes_path.open("r", encoding="utf-8") as f:
+        for line in f:
+            parts = line.split("\t|\t", 2)
+            if len(parts) >= 2:
+                parents[int(parts[0].strip())] = int(parts[1].strip())
+    return parents
+
+
+def is_viral_taxid(tid: int, parents: Dict[int, int]) -> bool:
+    cur = int(tid)
+    if cur not in parents:
+        raise Gate1Card7Error(f"ERR_UNKNOWN_TAXID_NOT_IN_NODES_DMP:{cur}")
+    seen: Set[int] = set()
+    while cur not in seen:
+        if cur == 10239:
+            return True
+        if cur == 1:
+            return False
+        seen.add(cur)
+        if cur not in parents:
+            raise Gate1Card7Error(f"ERR_BROKEN_TAXONOMY_PARENT_CHAIN:{cur}")
+        cur = parents[cur]
+    return False
+
+
+def load_pinned_historical_80_ledger(
+    exp56_path: Path = PINNED_EXP56_JSON,
+    card5_path: Path = PINNED_CARD5_G1_JSON,
+    card6_path: Path = PINNED_CARD6_2A_JSON,
+    *,
+    verify_shas: bool = True,
+) -> Dict[str, Any]:
+    if verify_shas:
+        if sha256_file(exp56_path) != PINNED_EXP56_SHA256:
+            raise Gate1Card7Error("ERR_EXP56_SHA_MISMATCH")
+        if sha256_file(card5_path) != PINNED_CARD5_G1_SHA256:
+            raise Gate1Card7Error("ERR_CARD5_G1_SHA_MISMATCH")
+        if sha256_file(card6_path) != PINNED_CARD6_2A_SHA256:
+            raise Gate1Card7Error("ERR_CARD6_2A_SHA_MISMATCH")
+    e56_d = json.loads(exp56_path.read_text(encoding="utf-8"))
+    c5_d = json.loads(card5_path.read_text(encoding="utf-8"))
+    c6_d = json.loads(card6_path.read_text(encoding="utf-8"))
+
+    s56: Set[str] = set()
+    aliases_by_canon: Dict[str, Set[str]] = defaultdict(set)
+    for r in e56_d["enriched_entries"]:
+        cid = str(r["canonical_pdb_id"]).upper()
+        s56.add(cid)
+        for edge in (r.get("obs_spr_alias_edges") or []):
+            if isinstance(edge, (list, tuple)):
+                for x in edge:
+                    if is_clean_nonws_id(x) and x.upper() != cid:
+                        aliases_by_canon[cid].add(x.upper())
+            elif isinstance(edge, dict):
+                for k in ("obsolete_id", "superseding_id", "from_id", "to_id", "pdb_id"):
+                    v = edge.get(k)
+                    if is_clean_nonws_id(v) and str(v).upper() != cid:
+                        aliases_by_canon[cid].add(str(v).upper())
+            elif is_clean_nonws_id(edge) and str(edge).upper() != cid:
+                aliases_by_canon[cid].add(str(edge).upper())
+
+    s5 = {str(x).upper() for x in c5_d["track2_ledger56_desc"]["enrolled_ids"]}
+    s6 = {str(x).upper() for x in c6_d["full_frame_cluster_and_quota"]["enrolled_ids"]}
+    if len(s56) != 56 or len(s5) != 12 or len(s6) != 12:
+        raise Gate1Card7Error(f"ERR_HISTORICAL_LEDGER_COUNTS_INVALID: {len(s56)}/{len(s5)}/{len(s6)}")
+    canonical_80 = s56 | s5 | s6
+    if len(canonical_80) != 80:
+        raise Gate1Card7Error(f"ERR_HISTORICAL_LEDGER_UNION_NOT_80: {len(canonical_80)}")
+    all_aliases = set().union(*aliases_by_canon.values()) if aliases_by_canon else set()
+    return {
+        "exposed56": sorted(s56),
+        "card5_12": sorted(s5),
+        "card6_12": sorted(s6),
+        "canonical_80": sorted(canonical_80),
+        "aliases_by_canonical": {k: sorted(v) for k, v in sorted(aliases_by_canon.items())},
+        "all_ids_including_aliases": sorted(canonical_80 | all_aliases),
+    }
+
+
+def fetch_exhaustive_rcsb_rnp_ids(
+    transport: Callable[[str, Optional[Dict[str, Any]]], Any],
+    *,
+    rows_per_page: int = 500,
+) -> Tuple[List[str], Dict[str, Any]]:
+    url = "https://search.rcsb.org/rcsbsearch/v2/query"
+    collected: List[str] = []
+    seen: Set[str] = set()
+    start = 0
+    expected_total: Optional[int] = None
+    pages = 0
+
+    while True:
+        payload = {
+            "query": {
+                "type": "group",
+                "logical_operator": "and",
+                "nodes": [
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "exptl.method", "operator": "exact_match", "value": "ELECTRON MICROSCOPY"}},
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_accession_info.initial_release_date", "operator": "greater", "value": "2021-09-30T23:59:59Z"}},
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater_or_equal", "value": 1}},
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_RNA", "operator": "greater_or_equal", "value": 1}},
+                ],
+            },
+            "return_type": "entry",
+            "request_options": {
+                "paginate": {"start": start, "rows": int(rows_per_page)},
+                "sort": [{"sort_by": "rcsb_accession_info.initial_release_date", "direction": "asc"}],
+            },
+        }
+        resp = transport(url, payload)
+        if not isinstance(resp, dict):
+            raise Gate1Card7Error("ERR_RCSB_SEARCH_NON_DICT")
+        tot = resp.get("total_count")
+        if isinstance(tot, bool) or not isinstance(tot, int) or tot < 0:
+            raise Gate1Card7Error(f"ERR_RCSB_SEARCH_BAD_TOTAL_COUNT: {tot!r}")
+        if expected_total is None:
+            expected_total = tot
+        elif tot != expected_total:
+            raise Gate1Card7Error(f"ERR_RCSB_SEARCH_DRIFTING_TOTAL_COUNT: {expected_total} -> {tot}")
+        rset = resp.get("result_set")
+        if rset is None and tot == 0:
+            rset = []
+        if not isinstance(rset, list):
+            raise Gate1Card7Error("ERR_RCSB_SEARCH_BAD_RESULT_SET")
+        pages += 1
+        for item in rset:
+            if not isinstance(item, dict) or not is_clean_nonws_id(item.get("identifier")):
+                raise Gate1Card7Error(f"ERR_RCSB_SEARCH_BAD_ID: {item!r}")
+            pid = item["identifier"].upper()
+            if pid in seen:
+                raise Gate1Card7Error(f"ERR_RCSB_SEARCH_DUPLICATE_ID: {pid}")
+            seen.add(pid)
+            collected.append(pid)
+        start += len(rset)
+        if start >= expected_total:
+            break
+        if len(rset) == 0:
+            raise Gate1Card7Error(f"ERR_RCSB_SEARCH_PREMATURE_EMPTY_PAGE: {start}/{expected_total}")
+
+    if len(collected) != expected_total:
+        raise Gate1Card7Error(f"ERR_RCSB_SEARCH_INCOMPLETE_RECONCILIATION: {len(collected)} != {expected_total}")
+    return sorted(collected), {"total_count": expected_total, "pages_fetched": pages, "rows_per_page": int(rows_per_page)}
+
+
+def fetch_reconciled_graphql_entries(
+    transport: Callable[[str, Optional[Dict[str, Any]]], Any],
+    ids: Sequence[str],
+    *,
+    batch_size: int = 50,
+    allow_missing_ids: Optional[Set[str]] = None,
+) -> Dict[str, Dict[str, Any]]:
+    """
+    Strictly reconciles EVERY GraphQL batch against its exact requested IDs:
+      * Rejects unexpected extra IDs returned outside the batch (`ERR_GQL_UNEXPECTED_EXTRA_ID`);
+      * Rejects duplicates and non-clean IDs;
+      * Fails closed on any missing ID not explicitly in `allow_missing_ids` (which is EMPTY by default!).
+    """
+    url = "https://data.rcsb.org/graphql"
+    req_ids = sorted({str(x).upper() for x in ids})
+    for x in req_ids:
+        if not is_clean_nonws_id(x):
+            raise Gate1Card7Error(f"ERR_BAD_GQL_REQ_ID: {x!r}")
+    allow_miss = set(allow_missing_ids or set())
+    out: Dict[str, Dict[str, Any]] = {}
+
+    for i in range(0, len(req_ids), int(batch_size)):
+        batch = req_ids[i : i + int(batch_size)]
+        batch_set = set(batch)
+        resp = transport(url, {"query": GQL_ENTRY_QUERY, "variables": {"ids": batch}})
+        if not isinstance(resp, dict) or not isinstance(resp.get("data"), dict):
+            raise Gate1Card7Error("ERR_GQL_MALFORMED_RESPONSE")
+        if resp.get("errors"):
+            raise Gate1Card7Error(f"ERR_GQL_ERRORS: {str(resp['errors'])[:200]}")
+        entries = resp["data"].get("entries")
+        if not isinstance(entries, list):
+            raise Gate1Card7Error("ERR_GQL_ENTRIES_NOT_LIST")
+
+        seen_in_batch: Set[str] = set()
+        for ent in entries:
+            if ent is None:
+                continue
+            pid = ent.get("rcsb_id")
+            if not is_clean_nonws_id(pid):
+                raise Gate1Card7Error(f"ERR_GQL_BAD_RCSB_ID: {pid!r}")
+            pid_u = pid.upper()
+            if pid_u not in batch_set:
+                raise Gate1Card7Error(f"ERR_GQL_UNEXPECTED_EXTRA_ID:{pid_u}")
+            if pid_u in seen_in_batch or pid_u in out:
+                raise Gate1Card7Error(f"ERR_GQL_DUPLICATE_ENTRY:{pid_u}")
+            seen_in_batch.add(pid_u)
+            out[pid_u] = ent
+
+        missing_batch = sorted(batch_set - seen_in_batch - allow_miss)
+        if missing_batch:
+            raise Gate1Card7Error(f"ERR_GRAPHQL_MISSING_IDS: {missing_batch[:10]} (n={len(missing_batch)})")
+
+    return out
+
+
+def compute_exact_ba1_mw_kda(prot_seq: str, rna_seq: str) -> float:
+    mw_prot = sum(_AA_RES_MASS_DA[c] for c in prot_seq) + 18.015
+    mw_rna = sum(_RNA_RES_MASS_DA[c] for c in rna_seq) + 18.015
+    return (mw_prot + mw_rna) / 1000.0
+
+
+def parse_and_screen_entry_metadata(
+    ent: Dict[str, Any],
+    ncbi_parents: Dict[int, int],
+    *,
+    snapshot_date: date,
+) -> Dict[str, Any]:
+    """
+    Strict fail-closed metadata validator closing ALL Codex #1 `§307.3 #3` catches:
+      * Exact calendar date + `<= snapshot_date` bound;
+      * Every source organism `ncbi_taxonomy_id` must exist in `nodes.dmp` (zero uncatalogued/mixed None);
+      * Full entry-vs-entity, sequence-vs-length, BA1-duplicate, asym-membership, monomer-sum, and
+        nonpolymer-list-vs-count reconciliation!
+    """
+    pid = str(ent["rcsb_id"]).upper()
+    acc = ent.get("rcsb_accession_info") or {}
+    rel_d = parse_strict_iso_day(acc.get("initial_release_date"))
+    rel_day = rel_d.isoformat() if rel_d is not None else ""
+    rel_date_future = bool(rel_d is not None and rel_d > snapshot_date)
+    rel_day_valid = bool(rel_d is not None and not rel_date_future and rel_d >= date(1970, 1, 1))
+
+    # Extract live obs_spr alias edges for exposure graph accounting
+    obs_spr_aliases: Set[str] = set()
+    for obs in (ent.get("pdbx_database_PDB_obs_spr") or []):
+        if isinstance(obs, dict):
+            for k in ("pdb_id", "replace_pdb_id"):
+                v = obs.get(k)
+                if is_clean_nonws_id(v) and str(v).upper() != pid:
+                    obs_spr_aliases.add(str(v).upper())
+
+    cid_blk = ent.get("rcsb_entry_container_identifiers") or {}
+    raw_emdbs = cid_blk.get("emdb_ids") or []
+    emdb_ids: List[str] = []
+    for x in raw_emdbs:
+        if is_clean_nonws_id(x) and parse_emdb_numeric_id(x) is not None:
+            emdb_ids.append(x.upper())
+    emdb_ids = sorted(set(emdb_ids), key=lambda s: parse_emdb_numeric_id(s) or 0)
+
+    title = str((ent.get("struct") or {}).get("title") or "")
+    kw_blk = ent.get("struct_keywords") or {}
+    kw_txt = str(kw_blk.get("pdbx_keywords") or "") + " " + str(kw_blk.get("text") or "")
+
+    poly_ents = ent.get("polymer_entities")
+    if not isinstance(poly_ents, list) or len(poly_ents) == 0:
+        return {
+            "pdb_id": pid, "release_date": rel_day, "post_2025_07_01": False, "emdb_ids": emdb_ids,
+            "obs_spr_aliases": sorted(obs_spr_aliases),
+            "pre_emdb_status": "ELIGIBILITY_UNKNOWN_MISSING_POLYMER_ENTITIES",
+            "prot_seqs_by_eid": {}, "rna_seqs_by_eid": {},
+            "prot_clusters_30": [], "prot_pfams": [], "prot_uniprots": [],
+            "prot_annotated_externally": False, "has_valid_prot_seq": False,
+        }
+
+    prot_seqs_by_eid: Dict[str, str] = {}
+    rna_seqs_by_eid: Dict[str, str] = {}
+    prot_raw_seqs_by_eid: Dict[str, str] = {}
+    rna_raw_seqs_by_eid: Dict[str, str] = {}
+    prot_nonstd_by_eid: Dict[str, int] = {}
+    rna_nonstd_by_eid: Dict[str, int] = {}
+    asym_owner_by_asym: Dict[str, str] = {}
+    entity_asyms_by_eid: Dict[str, Set[str]] = {}
+
+    prot_clusters_30: Set[int] = set()
+    prot_pfams: Set[str] = set()
+    prot_uniprots: Set[str] = set()
+
+    n_ent_prot = 0
+    n_ent_rna = 0
+    n_ent_dna = 0
+    has_forbidden_poly_type = False
+    is_viral = bool(VIRAL_RE.search(title) or VIRAL_RE.search(kw_txt))
+    is_antibody_fab = bool(ANTIBODY_FAB_RE.search(title) or ANTIBODY_FAB_RE.search(kw_txt))
+    unknown_taxonomy = False
+    seq_len_contradiction = False
+    missing_seq_or_len = False
+    bad_entity_asym = False
+    seen_eids: Set[str] = set()
+
+    for pe in poly_ents:
+        if not isinstance(pe, dict):
+            missing_seq_or_len = True
+            continue
+        pcid = pe.get("rcsb_polymer_entity_container_identifiers") or {}
+        eid = pcid.get("entity_id")
+        if not is_clean_nonws_id(eid) or eid in seen_eids:
+            return {
+                "pdb_id": pid, "release_date": rel_day, "post_2025_07_01": False, "emdb_ids": emdb_ids,
+                "obs_spr_aliases": sorted(obs_spr_aliases),
+                "pre_emdb_status": "ELIGIBILITY_UNKNOWN_INVALID_OR_DUP_ENTITY_ID",
+                "prot_seqs_by_eid": {}, "rna_seqs_by_eid": {},
+                "prot_clusters_30": [], "prot_pfams": [], "prot_uniprots": [],
+                "prot_annotated_externally": False, "has_valid_prot_seq": False,
+            }
+        seen_eids.add(eid)
+
+        # Record entity asym_ids & detect cross-entity collisions
+        e_asyms = pcid.get("asym_ids")
+        if not isinstance(e_asyms, list) or len(e_asyms) == 0:
+            bad_entity_asym = True
+            entity_asyms_by_eid[eid] = set()
+        else:
+            aset: Set[str] = set()
+            for a_id in e_asyms:
+                if not is_clean_nonws_id(a_id) or a_id in aset or a_id in asym_owner_by_asym:
+                    bad_entity_asym = True
+                else:
+                    aset.add(a_id)
+                    asym_owner_by_asym[a_id] = eid
+            entity_asyms_by_eid[eid] = aset
+
+        ep = pe.get("entity_poly") or {}
+        ptype = str(ep.get("type") or "")
+        desc = str((pe.get("rcsb_polymer_entity") or {}).get("pdbx_description") or "")
+        if VIRAL_RE.search(desc):
+            is_viral = True
+        if ANTIBODY_FAB_RE.search(desc):
+            is_antibody_fab = True
+
+        # Strict taxonomy: EVERY source organism entry MUST have valid taxid present in nodes.dmp!
+        orgs = pe.get("rcsb_entity_source_organism")
+        if not isinstance(orgs, list) or len(orgs) == 0:
+            unknown_taxonomy = True
+        else:
+            for org in orgs:
+                if not isinstance(org, dict):
+                    unknown_taxonomy = True
+                    continue
+                sname = str(org.get("scientific_name") or "")
+                if VIRAL_RE.search(sname):
+                    is_viral = True
+                tid = org.get("ncbi_taxonomy_id")
+                if tid is None or isinstance(tid, bool) or not isinstance(tid, int) or tid <= 0 or (tid not in ncbi_parents):
+                    unknown_taxonomy = True
+                else:
+                    if is_viral_taxid(tid, ncbi_parents):
+                        is_viral = True
+
+        seq_can = ep.get("pdbx_seq_one_letter_code_can")
+        seq_raw = ep.get("pdbx_seq_one_letter_code")
+        seq_len_field = ep.get("rcsb_sample_sequence_length")
+        nonstd_cnt = ep.get("rcsb_non_std_monomer_count")
+
+        clean_can = re.sub(r"\s+", "", str(seq_can or "")).upper()
+        clean_raw = re.sub(r"\s+", "", str(seq_raw or "")).upper()
+        if not clean_can or isinstance(seq_len_field, bool) or not isinstance(seq_len_field, int) or seq_len_field <= 0:
+            missing_seq_or_len = True
+        elif len(clean_can) != int(seq_len_field):
+            seq_len_contradiction = True
+
+        nonstd_int = int(nonstd_cnt) if (not isinstance(nonstd_cnt, bool) and isinstance(nonstd_cnt, int) and nonstd_cnt >= 0) else -1
+
+        if ptype == "polypeptide(L)":
+            n_ent_prot += 1
+            if clean_can:
+                prot_seqs_by_eid[eid] = clean_can
+            prot_raw_seqs_by_eid[eid] = clean_raw
+            prot_nonstd_by_eid[eid] = nonstd_int
+            for cm in (pe.get("rcsb_cluster_membership") or []):
+                if isinstance(cm, dict) and cm.get("identity") == 30 and isinstance(cm.get("cluster_id"), int):
+                    prot_clusters_30.add(int(cm["cluster_id"]))
+            for up in (pcid.get("uniprot_ids") or []):
+                if is_clean_nonws_id(up):
+                    prot_uniprots.add(up.upper())
+            for ann in (pe.get("rcsb_polymer_entity_annotation") or []):
+                if isinstance(ann, dict) and str(ann.get("type") or "").upper() == "PFAM" and is_clean_nonws_id(ann.get("annotation_id")):
+                    prot_pfams.add(str(ann["annotation_id"]).upper())
+        elif ptype == "polyribonucleotide":
+            n_ent_rna += 1
+            if clean_can:
+                rna_seqs_by_eid[eid] = clean_can
+            rna_raw_seqs_by_eid[eid] = clean_raw
+            rna_nonstd_by_eid[eid] = nonstd_int
+        elif ptype == "polydeoxyribonucleotide":
+            n_ent_dna += 1
+            has_forbidden_poly_type = True
+        else:
+            has_forbidden_poly_type = True
+
+    base_rec: Dict[str, Any] = {
+        "pdb_id": pid,
+        "release_date": rel_day,
+        "post_2025_07_01": (rel_day_valid and rel_day >= CARD7_TRACK1_MIN_DATE),
+        "emdb_ids": emdb_ids,
+        "obs_spr_aliases": sorted(obs_spr_aliases),
+        "title": title[:200],
+        "prot_seqs_by_eid": prot_seqs_by_eid,
+        "rna_seqs_by_eid": rna_seqs_by_eid,
+        "prot_clusters_30": sorted(prot_clusters_30),
+        "prot_pfams": sorted(prot_pfams),
+        "prot_uniprots": sorted(prot_uniprots),
+        "prot_annotated_externally": bool(prot_clusters_30 or prot_pfams or prot_uniprots),
+        "has_valid_prot_seq": bool(len(prot_seqs_by_eid) > 0),
+        "is_viral": is_viral,
+        "is_antibody_fab": is_antibody_fab,
+        "unknown_taxonomy": unknown_taxonomy,
+    }
+
+    # Priority-ordered screening for Track-1 candidacy
+    if rel_d is None:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_INVALID_RELEASE_DATE"
+        return base_rec
+    if rel_date_future or not rel_day_valid:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_FUTURE_OR_OOB_RELEASE_DATE"
+        return base_rec
+    if is_viral:
+        base_rec["pre_emdb_status"] = "EXCLUDED_VIRAL"
+        return base_rec
+    if unknown_taxonomy:
+        base_rec["pre_emdb_status"] = "QUARANTINED_UNKNOWN_TAXONOMY"
+        return base_rec
+    if is_antibody_fab:
+        base_rec["pre_emdb_status"] = "EXCLUDED_ANTIBODY_FAB_BINDER"
+        return base_rec
+
+    # Reconcile entry-level polymer counts against actual entity list!
+    einfo = ent.get("rcsb_entry_info") or {}
+    try:
+        ei_p = strict_nonneg_int(einfo.get("polymer_entity_count_protein"), "ei_prot")
+        ei_r = strict_nonneg_int(einfo.get("polymer_entity_count_RNA"), "ei_rna")
+        ei_d = strict_nonneg_int(einfo.get("polymer_entity_count_DNA"), "ei_dna")
+    except Gate1Card7Error:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BAD_ENTRY_POLY_COUNTS"
+        return base_rec
+    if ei_d > 0 or has_forbidden_poly_type:
+        base_rec["pre_emdb_status"] = "EXCLUDED_DNA_OR_FORBIDDEN_POLYMER"
+        return base_rec
+    if ei_p != n_ent_prot or ei_r != n_ent_rna or ei_d != n_ent_dna:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_ENTRY_VS_ENTITY_COUNT_CONTRADICTION"
+        return base_rec
+    if missing_seq_or_len:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_MISSING_SEQ_OR_LEN"
+        return base_rec
+    if seq_len_contradiction:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_DECLARED_SEQ_LEN_CONTRADICTION"
+        return base_rec
+    if bad_entity_asym:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BAD_OR_COLLIDING_ENTITY_ASYM_IDS"
+        return base_rec
+    if not emdb_ids:
+        base_rec["pre_emdb_status"] = "EXCLUDED_NO_EMDB_ID"
+        return base_rec
+
+    # Strict unique BA1 lookup (reject duplicate assembly_id == "1"!)
+    ba1_matches = [
+        a for a in (ent.get("assemblies") or [])
+        if isinstance(a, dict) and str((a.get("rcsb_assembly_container_identifiers") or {}).get("assembly_id")) == "1"
+    ]
+    if len(ba1_matches) == 0:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_NO_BA1"
+        return base_rec
+    if len(ba1_matches) > 1:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_DUPLICATE_BA1"
+        return base_rec
+    ba1_obj = ba1_matches[0]
+
+    ainfo = ba1_obj.get("rcsb_assembly_info") or {}
+    try:
+        a_ent_tot = strict_nonneg_int(ainfo.get("polymer_entity_count"), "ba1_ent_tot")
+        a_ent_p = strict_nonneg_int(ainfo.get("polymer_entity_count_protein"), "ba1_ent_p")
+        a_ent_r = strict_nonneg_int(ainfo.get("polymer_entity_count_RNA"), "ba1_ent_r")
+        a_ent_d = strict_nonneg_int(ainfo.get("polymer_entity_count_DNA"), "ba1_ent_d")
+        n_p_inst = strict_nonneg_int(ainfo.get("polymer_entity_instance_count_protein"), "ba1_prot_inst")
+        n_r_inst = strict_nonneg_int(ainfo.get("polymer_entity_instance_count_RNA"), "ba1_rna_inst")
+        n_d_inst = strict_nonneg_int(ainfo.get("polymer_entity_instance_count_DNA"), "ba1_dna_inst")
+        n_tot_inst = strict_nonneg_int(ainfo.get("polymer_entity_instance_count"), "ba1_tot_inst")
+        n_nonpoly_inst = strict_nonneg_int(ainfo.get("nonpolymer_entity_instance_count"), "ba1_nonpoly_inst")
+        ba1_mono_cnt = strict_nonneg_int(ainfo.get("polymer_monomer_count"), "ba1_mono_cnt")
+    except Gate1Card7Error:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BAD_BA1_COUNTS"
+        return base_rec
+
+    if a_ent_d > 0 or n_d_inst > 0:
+        base_rec["pre_emdb_status"] = "EXCLUDED_BA1_CONTAINS_DNA"
+        return base_rec
+    if a_ent_tot != (a_ent_p + a_ent_r) or n_tot_inst != (n_p_inst + n_r_inst):
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_POLYMER_COUNT_CONTRADICTION"
+        return base_rec
+
+    # Reconcile BA1 polymer_entity_instances against entity asym_ids & exact monomer sum!
+    p_insts = ba1_obj.get("polymer_entity_instances")
+    if not isinstance(p_insts, list) or len(p_insts) != n_tot_inst:
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_INSTANCE_MISMATCH"
+        return base_rec
+
+    ba1_prot_eids: List[str] = []
+    ba1_rna_eids: List[str] = []
+    seen_asyms: Set[str] = set()
+    computed_mono_sum = 0
+    for inst in p_insts:
+        ic = (inst or {}).get("rcsb_polymer_entity_instance_container_identifiers") or {}
+        ieid = ic.get("entity_id")
+        iasym = ic.get("asym_id")
+        if not is_clean_nonws_id(ieid) or not is_clean_nonws_id(iasym) or iasym in seen_asyms:
+            base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_BAD_INSTANCE_ID"
+            return base_rec
+        if ieid not in entity_asyms_by_eid or iasym not in entity_asyms_by_eid[ieid]:
+            base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_ASYM_NOT_IN_ENTITY"
+            return base_rec
+        seen_asyms.add(iasym)
+        if ieid in prot_seqs_by_eid:
+            ba1_prot_eids.append(ieid)
+            computed_mono_sum += len(prot_seqs_by_eid[ieid])
+        elif ieid in rna_seqs_by_eid:
+            ba1_rna_eids.append(ieid)
+            computed_mono_sum += len(rna_seqs_by_eid[ieid])
+        else:
+            base_rec["pre_emdb_status"] = "EXCLUDED_BA1_UNKNOWN_OR_FORBIDDEN_ENTITY"
+            return base_rec
+
+    if (
+        len(ba1_prot_eids) != n_p_inst
+        or len(ba1_rna_eids) != n_r_inst
+        or len(set(ba1_prot_eids)) != a_ent_p
+        or len(set(ba1_rna_eids)) != a_ent_r
+        or computed_mono_sum != ba1_mono_cnt
+    ):
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_STOICH_OR_MONOMER_CONTRADICTION"
+        return base_rec
+
+    # Reconcile BA1 nonpolymer_entity_instances strictly against nonpolymer_entity_instance_count!
+    np_insts = ba1_obj.get("nonpolymer_entity_instances")
+    if np_insts is None:
+        if n_nonpoly_inst > 0:
+            base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_NONPOLY_LIST_MISSING"
+            return base_rec
+        np_insts_clean: List[Any] = []
+    elif not isinstance(np_insts, list):
+        base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_NONPOLY_LIST_MALFORMED"
+        return base_rec
+    else:
+        np_insts_clean = np_insts
+        if len(np_insts_clean) != n_nonpoly_inst:
+            base_rec["pre_emdb_status"] = "ELIGIBILITY_UNKNOWN_BA1_NONPOLY_COUNT_CONTRADICTION"
+            return base_rec
+
+    base_rec["ba1_prot_chains"] = n_p_inst
+    base_rec["ba1_rna_chains"] = n_r_inst
+    base_rec["ba1_nonpoly_instance_count"] = n_nonpoly_inst
+    if n_nonpoly_inst > 0:
+        base_rec["ba1_nonpoly_ccd_ids"] = sorted(
+            str(((npi or {}).get("rcsb_nonpolymer_entity_instance_container_identifiers") or {}).get("comp_id") or "")
+            for npi in np_insts_clean
+        )
+
+    if not (n_p_inst == 1 and n_r_inst == 1):
+        base_rec["pre_emdb_status"] = f"EXCLUDED_NON_1P1R_STOICH_{n_p_inst}P_{n_r_inst}R"
+        return base_rec
+
+    p_eid = ba1_prot_eids[0]
+    r_eid = ba1_rna_eids[0]
+    p_seq = prot_seqs_by_eid[p_eid]
+    r_seq = rna_seqs_by_eid[r_eid]
+    p_raw = prot_raw_seqs_by_eid[p_eid]
+    r_raw = rna_raw_seqs_by_eid[r_eid]
+    base_rec["ba1_prot_eid"] = p_eid
+    base_rec["ba1_rna_eid"] = r_eid
+    base_rec["ba1_prot_seq"] = p_seq
+    base_rec["ba1_rna_seq"] = r_seq
+    base_rec["ba1_prot_len"] = len(p_seq)
+    base_rec["ba1_rna_len"] = len(r_seq)
+
+    if len(r_seq) < CARD7_MIN_RNA_LEN:
+        base_rec["pre_emdb_status"] = "EXCLUDED_RNA_LT_15_NT"
+        return base_rec
+
+    if (
+        prot_nonstd_by_eid.get(p_eid, -1) != 0
+        or rna_nonstd_by_eid.get(r_eid, -1) != 0
+        or p_raw != p_seq
+        or r_raw != r_seq
+        or any(ch not in CANONICAL_AA_20 for ch in p_seq)
+        or any(ch not in CANONICAL_RNA_4 for ch in r_seq)
+    ):
+        base_rec["pre_emdb_status"] = "EXCLUDED_MODIFIED_OR_NONCANONICAL_RESIDUE"
+        return base_rec
+
+    if n_nonpoly_inst > 0:
+        base_rec["pre_emdb_status"] = "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3"
+        return base_rec
+
+    if (len(p_seq) + len(r_seq)) > CARD7_MAX_TOTAL_TOKENS:
+        base_rec["pre_emdb_status"] = "EXCLUDED_EXACT_TOKENS_GT_1024"
+        return base_rec
+
+    base_rec["ba1_mw_kda"] = round(compute_exact_ba1_mw_kda(p_seq, r_seq), 4)
+    base_rec["pre_emdb_status"] = "PASS_PRE_TOKENIZATION_AND_EMDB"
+    return base_rec
+
+
+def verify_protenix_tokenization_and_localrel_v3(
+    prot_seq: str,
+    rna_seq: str,
+    *,
+    localrel_mod: Any,
+    sample_dict_to_features_cls: Any,
+) -> Dict[str, Any]:
+    sample = {
+        "name": "card7_gate1_tokcheck",
+        "sequences": [
+            {"proteinChain": {"sequence": prot_seq, "count": 1}},
+            {"rnaSequence": {"sequence": rna_seq, "count": 1}},
+        ],
+    }
+    s2f = sample_dict_to_features_cls(sample)
+    feat, atom_arr, tok_arr = s2f.get_feature_dict()
+    n_tokens = int(len(tok_arr))
+    n_atoms = int(len(atom_arr))
+    if n_tokens > CARD7_MAX_TOTAL_TOKENS:
+        return {"ok": False, "reason": "EXCLUDED_EXACT_TOKENS_GT_1024", "n_tokens": n_tokens, "n_atoms": n_atoms}
+
+    chain_ids = [str(c).strip() for c in atom_arr.chain_id]
+    uniq_cids: List[str] = []
+    for c in chain_ids:
+        if c not in uniq_cids:
+            uniq_cids.append(c)
+    if len(uniq_cids) != 2:
+        return {"ok": False, "reason": "ERR_PROTENIX_CHAIN_COUNT_NE_2", "n_tokens": n_tokens, "n_atoms": n_atoms}
+    c_p, c_r = uniq_cids[0], uniq_cids[1]
+    exp_specs = {c_p: ("PROT", len(prot_seq)), c_r: ("RNA", len(rna_seq))}
+    exp_seqs = {c_p: ("PROT", [_AA1_TO_AA3[ch] for ch in prot_seq]), c_r: ("RNA", list(rna_seq))}
+
+    try:
+        topo = localrel_mod.build_canonical_topology_v3(
+            chain_ids=chain_ids,
+            res_ids=[int(r) for r in atom_arr.res_id],
+            res_names=[str(r).strip().upper() for r in atom_arr.res_name],
+            atom_names=[str(a).strip() for a in atom_arr.atom_name],
+            is_prot_atom=[bool(x) for x in feat["is_protein"].cpu().numpy().tolist()],
+            is_rna_atom=[bool(x) for x in feat["is_rna"].cpu().numpy().tolist()],
+            ccd_bonds_array=atom_arr.bonds.as_array().tolist(),
+            require_terminal_caps=True,
+            expected_chain_specs=exp_specs,
+            expected_chain_sequences=exp_seqs,
+        )
+    except Exception as exc:
+        return {"ok": False, "reason": f"EXCLUDED_LOCALREL_V3_TOPO_FAIL:{exc}", "n_tokens": n_tokens, "n_atoms": n_atoms}
+
+    return {
+        "ok": True, "reason": "OK", "n_tokens": n_tokens, "n_atoms": n_atoms,
+        "topology_sha256": str(topo["topology_sha256"]),
+    }
+
+
+def run_mmseqs2_prot_edges(
+    prot_seqs_by_ek: Dict[str, str],
+    *,
+    mmseqs_bin: Path = PINNED_MMSEQS_BIN,
+    expected_sha: str = PINNED_MMSEQS_SHA256,
+) -> Dict[str, Any]:
+    """
+    Pinned MMseqs2 (`d6d1bf1b`) all-vs-all protein search with dynamic `--max-seqs > n_unique`
+    AND explicit truncation fail-closed guard (`max_hits_per_query < max_seqs`)!
+    """
+    if sha256_file(mmseqs_bin) != expected_sha.lower():
+        raise Gate1Card7Error("ERR_MMSEQS_SHA_MISMATCH")
+    if not prot_seqs_by_ek:
+        return {"edges_ek": [], "n_unique_prots": 0, "n_raw_tsv_rows": 0, "max_seqs_cap": 0, "max_hits_per_query": 0, "query_fa_sha256": None, "tsv_sha256": None}
+
+    unique_seq_by_uid: Dict[str, str] = {}
+    ek_by_uid: Dict[str, List[str]] = defaultdict(list)
+    for ek in sorted(prot_seqs_by_ek.keys()):
+        seq = prot_seqs_by_ek[ek]
+        uid = "PSEQ_" + hashlib.sha256(seq.encode("utf-8")).hexdigest()[:16]
+        unique_seq_by_uid[uid] = seq
+        ek_by_uid[uid].append(ek)
+
+    max_seqs_cap = max(10000, len(unique_seq_by_uid) + 100)
+    with tempfile.TemporaryDirectory(prefix="c7_g1v2_mmseqs_") as td_s:
+        td = Path(td_s)
+        fa_txt = "".join(f">{u}\n{unique_seq_by_uid[u]}\n" for u in sorted(unique_seq_by_uid.keys()))
+        fa = td / "unique_prots.fa"
+        fa.write_text(fa_txt, encoding="utf-8")
+        out_tsv = td / "res.tsv"
+        tmp_sub = td / "tmp"
+        tmp_sub.mkdir()
+        cmd = [
+            str(mmseqs_bin), "easy-search", str(fa), str(fa), str(out_tsv), str(tmp_sub),
+            "--threads", "1", "--prefilter-mode", "1", "--min-ungapped-score", "1",
+            "-e", "1e9", "--max-seqs", str(max_seqs_cap), "--mask", "0", "--comp-bias-corr", "0",
+            "--format-output", "query,target,fident,alnlen,qstart,qend,qlen,tstart,tend,tlen,evalue,bits",
+        ]
+        p = subprocess.run(cmd, capture_output=True, text=True)
+        if p.returncode != 0 or not out_tsv.is_file():
+            raise Gate1Card7Error(f"ERR_MMSEQS_EXEC_FAILED: rc={p.returncode} {p.stderr[:200]}")
+        tsv_txt = out_tsv.read_text(encoding="utf-8")
+
+    self_ok: Set[str] = set()
+    hits_per_q: Dict[str, int] = defaultdict(int)
+    qualifying_uid_pairs: Set[Tuple[str, str]] = set()
+    n_rows = 0
+    for line in tsv_txt.splitlines():
+        if not line.strip():
+            continue
+        n_rows += 1
+        parts = line.split("\t")
+        if len(parts) != 12:
+            raise Gate1Card7Error(f"ERR_MMSEQS_BAD_COLS: {len(parts)}")
+        q, t = parts[0], parts[1]
+        if q not in unique_seq_by_uid or t not in unique_seq_by_uid:
+            raise Gate1Card7Error(f"ERR_MMSEQS_UNKNOWN_ID: {q}/{t}")
+        hits_per_q[q] += 1
+        fident = float(parts[2])
+        qstart, qend, qlen = int(parts[4]), int(parts[5]), int(parts[6])
+        tstart, tend, tlen = int(parts[7]), int(parts[8]), int(parts[9])
+        ev = float(parts[10])
+        if not (math.isfinite(fident) and math.isfinite(ev) and ev >= 0.0):
+            raise Gate1Card7Error("ERR_MMSEQS_NONFINITE_ROW")
+        if qlen != len(unique_seq_by_uid[q]) or tlen != len(unique_seq_by_uid[t]):
+            raise Gate1Card7Error("ERR_MMSEQS_LEN_MISMATCH")
+        if qstart < 1 or qend > qlen or qend < qstart or tstart < 1 or tend > tlen or tend < tstart:
+            raise Gate1Card7Error("ERR_MMSEQS_COORD_OOB")
+        if q == t and fident == 1.0 and qstart == 1 and qend == qlen and tstart == 1 and tend == tlen:
+            self_ok.add(q)
+        q_span = qend - qstart + 1
+        t_span = tend - tstart + 1
+        if (
+            fident >= CARD7_PROT_MIN_FIDENT
+            and (q_span * CARD7_PROT_MIN_COV_DEN >= qlen * CARD7_PROT_MIN_COV_NUM)
+            and (t_span * CARD7_PROT_MIN_COV_DEN >= tlen * CARD7_PROT_MIN_COV_NUM)
+        ):
+            a, b = (q, t) if q <= t else (t, q)
+            qualifying_uid_pairs.add((a, b))
+
+    missing_self = sorted(set(unique_seq_by_uid.keys()) - self_ok)
+    if missing_self:
+        raise Gate1Card7Error(f"ERR_MMSEQS_MISSING_SELF_HIT: {missing_self[:10]}")
+    max_hits = max(hits_per_q.values()) if hits_per_q else 0
+    if max_hits >= max_seqs_cap:
+        raise Gate1Card7Error(f"ERR_MMSEQS_MAX_SEQS_TRUNCATION:{max_hits}>={max_seqs_cap}")
+
+    edges_ek: List[Tuple[str, str]] = []
+    for u, v in sorted(qualifying_uid_pairs):
+        if u == v:
+            eks = ek_by_uid[u]
+            for i in range(len(eks)):
+                for j in range(i + 1, len(eks)):
+                    edges_ek.append((eks[i], eks[j]))
+        else:
+            for e1 in ek_by_uid[u]:
+                for e2 in ek_by_uid[v]:
+                    edges_ek.append((e1, e2) if e1 <= e2 else (e2, e1))
+
+    return {
+        "edges_ek": sorted(set(edges_ek)),
+        "n_unique_prots": len(unique_seq_by_uid),
+        "n_raw_tsv_rows": n_rows,
+        "max_seqs_cap": max_seqs_cap,
+        "max_hits_per_query": max_hits,
+        "query_fa_sha256": sha256_bytes(fa_txt.encode("utf-8")),
+        "tsv_sha256": sha256_bytes(tsv_txt.encode("utf-8")),
+    }
+
+
+def build_unified_protein_homology_graph(
+    entries_by_pdb: Dict[str, Dict[str, Any]],
+    exposed_all_ids: Set[str],
+    *,
+    mmseqs_bin: Path = PINNED_MMSEQS_BIN,
+    mmseqs_sha: str = PINNED_MMSEQS_SHA256,
+) -> Dict[str, Any]:
+    all_pids = sorted(entries_by_pdb.keys())
+    prot_seqs_by_ek: Dict[str, str] = {}
+    for pid in all_pids:
+        for eid, seq in entries_by_pdb[pid]["prot_seqs_by_eid"].items():
+            prot_seqs_by_ek[f"{pid}|{eid}"] = seq
+
+    mm_res = run_mmseqs2_prot_edges(prot_seqs_by_ek, mmseqs_bin=mmseqs_bin, expected_sha=mmseqs_sha)
+    parent = {pid: pid for pid in all_pids}
+
+    def find(x: str) -> str:
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    edge_reasons: Dict[Tuple[str, str], Set[str]] = defaultdict(set)
+
+    def union(a: str, b: str, kind: str) -> None:
+        if a == b:
+            return
+        k = (a, b) if a <= b else (b, a)
+        edge_reasons[k].add(kind)
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            if ra < rb:
+                parent[rb] = ra
+            else:
+                parent[ra] = rb
+
+    for ek1, ek2 in mm_res["edges_ek"]:
+        p1, p2 = ek1.split("|", 1)[0], ek2.split("|", 1)[0]
+        union(p1, p2, "mmseqs2_30_cov50")
+
+    for key_field, kind in [
+        ("prot_clusters_30", "rcsb_30"),
+        ("prot_pfams", "pfam"),
+        ("prot_uniprots", "uniprot"),
+    ]:
+        buckets: Dict[Any, List[str]] = defaultdict(list)
+        for pid in all_pids:
+            for val in entries_by_pdb[pid][key_field]:
+                buckets[val].append(pid)
+        for pids in buckets.values():
+            if len(pids) >= 2:
+                p0 = pids[0]
+                for px in pids[1:]:
+                    union(p0, px, kind)
+
+    # Also propagate live obs_spr alias matches to exposed_all_ids!
+    exposed_expanded = set(exposed_all_ids)
+    for pid in all_pids:
+        if set(entries_by_pdb[pid].get("obs_spr_aliases") or []) & exposed_all_ids:
+            exposed_expanded.add(pid)
+
+    comps_raw: Dict[str, List[str]] = defaultdict(list)
+    for pid in all_pids:
+        comps_raw[find(pid)].append(pid)
+
+    comp_list = sorted((sorted(members) for members in comps_raw.values()), key=lambda m: (-len(m), m[0]))
+    pdb_to_comp_id: Dict[str, str] = {}
+    comp_meta: Dict[str, Dict[str, Any]] = {}
+    for idx, members in enumerate(comp_list, 1):
+        cid = f"UFAM_{idx:04d}"
+        exp_hits = sorted(m for m in members if m in exposed_expanded)
+        comp_meta[cid] = {
+            "component_id": cid,
+            "size": len(members),
+            "members": members,
+            "exposed80_hits": exp_hits,
+            "is_exposed80_component": bool(len(exp_hits) > 0),
+        }
+        for m in members:
+            pdb_to_comp_id[m] = cid
+
+    quarantined_unannotated: List[str] = []
+    for pid in all_pids:
+        rec = entries_by_pdb[pid]
+        cid = pdb_to_comp_id[pid]
+        if (not rec["has_valid_prot_seq"]) or (
+            (not rec["prot_annotated_externally"]) and comp_meta[cid]["size"] == 1
+        ):
+            quarantined_unannotated.append(pid)
+
+    return {
+        "n_graph_nodes": len(all_pids),
+        "n_components": len(comp_list),
+        "n_exposed80_components": sum(1 for c in comp_meta.values() if c["is_exposed80_component"]),
+        "mmseqs2_audit": {k: v for k, v in mm_res.items() if k != "edges_ek"},
+        "n_inter_pdb_edges": len(edge_reasons),
+        "pdb_to_comp_id": pdb_to_comp_id,
+        "components": comp_meta,
+        "quarantined_unannotated_protein_pdbs": sorted(quarantined_unannotated),
+    }
+
+
+def _rna_global_align_ident_frac(s1: str, s2: str) -> Tuple[int, int]:
+    n, m = len(s1), len(s2)
+    if min(n, m) * CARD7_RNA_MIN_LEN_RATIO_DEN < max(n, m) * CARD7_RNA_MIN_LEN_RATIO_NUM:
+        return 0, max(n, m)
+    dp = [(-j, 0) for j in range(m + 1)]
+    for i in range(1, n + 1):
+        ndp = [(-i, 0)] + [(0, 0)] * m
+        c1 = s1[i - 1]
+        for j in range(1, m + 1):
+            is_m = 1 if c1 == s2[j - 1] else 0
+            cand1 = (dp[j - 1][0] + (1 if is_m else -1), dp[j - 1][1] + is_m)
+            cand2 = (dp[j][0] - 1, dp[j][1])
+            cand3 = (ndp[j - 1][0] - 1, ndp[j - 1][1])
+            ndp[j] = max(cand1, cand2, cand3)
+        dp = ndp
+    return int(dp[m][1]), max(n, m)
+
+
+def parse_cmscan_rfam_strict(
+    tbl_text: str,
+    stdout_text: str,
+    expected_query_lens: Dict[str, int],
+    *,
+    cmscan_exit_code: int,
+    max_evalue: float = CARD7_RFAM_MAX_EVALUE,
+) -> Dict[str, Dict[str, Any]]:
+    if cmscan_exit_code != 0:
+        raise Gate1Card7Error(f"ERR_CMSCAN_NONZERO_RC:{cmscan_exit_code}")
+    stdout_ne = [ln.strip() for ln in stdout_text.splitlines() if ln.strip()]
+    if [i for i, ln in enumerate(stdout_ne) if ln == "[ok]"] != [len(stdout_ne) - 1]:
+        raise Gate1Card7Error("ERR_CMSCAN_STDOUT_MISSING_TERMINAL_OK")
+    exec_q: Dict[str, int] = {}
+    for ln in stdout_ne:
+        m = _RE_CMSCAN_QUERY.match(ln)
+        if m:
+            qid, ql = m.group(1), int(m.group(2))
+            if qid in exec_q:
+                raise Gate1Card7Error(f"ERR_CMSCAN_DUP_QUERY:{qid}")
+            exec_q[qid] = ql
+    if exec_q != expected_query_lens:
+        raise Gate1Card7Error(f"ERR_CMSCAN_QUERY_COVERAGE_MISMATCH:{exec_q}!={expected_query_lens}")
+
+    tbl_ne = [ln.strip() for ln in tbl_text.splitlines() if ln.strip()]
+    if [i for i, ln in enumerate(tbl_ne) if ln == "# [ok]"] != [len(tbl_ne) - 1]:
+        raise Gate1Card7Error("ERR_CMSCAN_TBLOUT_MISSING_TERMINAL_OK")
+
+    hits_by_q: Dict[str, Dict[str, float]] = {q: {} for q in expected_query_lens}
+    for s in tbl_ne[:-1]:
+        if s.startswith("#"):
+            continue
+        toks = s.split()
+        if len(toks) < 18:
+            raise Gate1Card7Error("ERR_CMSCAN_TBLOUT_MALFORMED_ROW")
+        acc, qname, inc = toks[1], toks[2], toks[16]
+        if not _RE_RFAM_ACC.fullmatch(acc) or inc not in ("!", "?"):
+            raise Gate1Card7Error(f"ERR_CMSCAN_BAD_ROW_TOKENS:{acc}/{inc}")
+        sc_f, ev_f = float(toks[14]), float(toks[15])
+        if (not math.isfinite(sc_f)) or (not math.isfinite(ev_f)) or ev_f < 0.0:
+            raise Gate1Card7Error("ERR_CMSCAN_NONFINITE_SCORE_OR_EVALUE")
+        if qname not in expected_query_lens:
+            raise Gate1Card7Error(f"ERR_CMSCAN_UNEXPECTED_QUERY_ID:{qname}")
+        if ev_f <= max_evalue:
+            prev = hits_by_q[qname].get(acc)
+            if prev is None or ev_f < prev:
+                hits_by_q[qname][acc] = ev_f
+
+    return {
+        q: {
+            "status": "RFAM_HIT_NONEMPTY" if hits_by_q[q] else "RFAM_CONFIRMED_ZERO_HITS",
+            "rfam_accessions": sorted(hits_by_q[q].keys()),
+            "best_evalue_by_acc": {k: hits_by_q[q][k] for k in sorted(hits_by_q[q].keys())},
+            "stdout_query_len_verified": expected_query_lens[q],
+        }
+        for q in expected_query_lens
+    }
+
+
+def annotate_separate_rna_homology(
+    track1_rnas_by_pdb: Dict[str, str],
+    exposed80_rnas_by_pdb: Dict[str, List[str]],
+    *,
+    run_cmscan: bool = False,
+    cmscan_bin: Path = PINNED_CMSCAN_BIN,
+    cmscan_sha: str = PINNED_CMSCAN_SHA256,
+    rfam_ledger_path: Path = PINNED_RFAM_LEDGER,
+    rfam_ledger_sha: str = PINNED_RFAM_LEDGER_SHA256,
+) -> Dict[str, Any]:
+    """
+    Pre-Lock v1.3 §2.3 separate RNA annotation column (closes `§307.3 #1` cleanly!):
+      * Reads `frozen_dir` from `gate2_rfam14_9_provenance_ledger.json`, verifies ALL 5 CM/index
+        files against exact `bytes` & `sha256` in `ledger["files"]`, runs `cmscan --rfam --nohmmonly`,
+        and verifies 100% stdout query coverage + terminal `[ok]` / `# [ok]`!
+    """
+    rfam_hits_by_uid: Dict[str, Dict[str, Any]] = {}
+    uid_by_label: Dict[str, str] = {}
+    cmscan_audit: Dict[str, Any] = {"status": "SKIPPED_MOCK_OR_EMPTY"}
+
+    if run_cmscan and track1_rnas_by_pdb:
+        if sha256_file(cmscan_bin) != cmscan_sha.lower():
+            raise Gate1Card7Error("ERR_CMSCAN_SHA_MISMATCH")
+        if sha256_file(rfam_ledger_path) != rfam_ledger_sha.lower():
+            raise Gate1Card7Error("ERR_RFAM_LEDGER_SHA_MISMATCH")
+        rfam_led = json.loads(rfam_ledger_path.read_text(encoding="utf-8"))
+        rfam_dir = Path(rfam_led["frozen_dir"])
+        led_files = rfam_led["files"]
+        verified_cm_shas: Dict[str, str] = {}
+        for req_f in REQUIRED_RFAM_CM_FILES:
+            fp = rfam_dir / req_f
+            if not fp.is_file():
+                raise Gate1Card7Error(f"ERR_MISSING_RFAM_FILE_{req_f}")
+            exp_sz = int(led_files[req_f]["bytes"])
+            exp_sh = str(led_files[req_f]["sha256"]).lower()
+            if fp.stat().st_size != exp_sz or sha256_file(fp) != exp_sh:
+                raise Gate1Card7Error(f"ERR_RFAM_FILE_INTEGRITY_MISMATCH_{req_f}")
+            verified_cm_shas[req_f] = exp_sh
+
+        unique_seq: Dict[str, str] = {}
+        unique_len: Dict[str, int] = {}
+        for p, s in sorted(track1_rnas_by_pdb.items()):
+            uid = "RSEQ_" + hashlib.sha256(s.encode("utf-8")).hexdigest()[:16]
+            unique_seq[uid] = s; unique_len[uid] = len(s); uid_by_label[f"T1_{p}"] = uid
+        for ep, slist in sorted(exposed80_rnas_by_pdb.items()):
+            for idx, s in enumerate(slist):
+                if len(s) >= 10:
+                    uid = "RSEQ_" + hashlib.sha256(s.encode("utf-8")).hexdigest()[:16]
+                    unique_seq[uid] = s; unique_len[uid] = len(s); uid_by_label[f"EXP_{ep}_{idx}"] = uid
+
+        with tempfile.TemporaryDirectory(prefix="c7_g1v2_cmscan_") as td_s:
+            td = Path(td_s)
+            fa = td / "unique_rnas.fa"
+            fa_txt = "".join(f">{u}\n{unique_seq[u]}\n" for u in sorted(unique_seq.keys()))
+            fa.write_text(fa_txt, encoding="utf-8")
+            tbl = td / "cmscan.tblout"
+            cmd = [
+                str(cmscan_bin), "--rfam", "--nohmmonly", "--cpu", "1",
+                "-E", "1e-5", "--incE", "1e-5", "--tblout", str(tbl),
+                str(rfam_dir / "Rfam.cm"), str(fa),
+            ]
+            proc = subprocess.run(cmd, capture_output=True, text=True)
+            tbl_txt = tbl.read_text(encoding="utf-8") if tbl.is_file() else ""
+            rfam_hits_by_uid = parse_cmscan_rfam_strict(
+                tbl_txt, proc.stdout, unique_len, cmscan_exit_code=proc.returncode,
+            )
+            tbl_data_rows = "\n".join(ln for ln in tbl_txt.splitlines() if ln.strip() and not ln.startswith("#"))
+            cmscan_audit = {
+                "status": "COMPLETED_PINNED_RFAM_14_9",
+                "frozen_dir": str(rfam_dir),
+                "verified_cm_files_sha256": verified_cm_shas,
+                "n_unique_rnas_queried": len(unique_seq),
+                "n_hit_nonempty": sum(1 for v in rfam_hits_by_uid.values() if v["status"] == "RFAM_HIT_NONEMPTY"),
+                "n_confirmed_zero_hits": sum(1 for v in rfam_hits_by_uid.values() if v["status"] == "RFAM_CONFIRMED_ZERO_HITS"),
+                "query_fa_sha256": sha256_bytes(fa_txt.encode("utf-8")),
+                "tblout_data_rows_sha256": sha256_bytes(tbl_data_rows.encode("utf-8")),
+                "tblout_raw_sha256": sha256_bytes(tbl_txt.encode("utf-8")),
+            }
+
+    exp_rfams: Dict[str, Set[str]] = defaultdict(set)
+    for lbl, uid in uid_by_label.items():
+        if lbl.startswith("EXP_") and uid in rfam_hits_by_uid:
+            ep = lbl.split("_")[1]
+            exp_rfams[ep].update(rfam_hits_by_uid[uid]["rfam_accessions"])
+
+    annotations: Dict[str, Dict[str, Any]] = {}
+    t1_pids = sorted(track1_rnas_by_pdb.keys())
+    for p1 in t1_pids:
+        s1 = track1_rnas_by_pdb[p1]
+        u1 = uid_by_label.get(f"T1_{p1}")
+        r1_rfams = list(rfam_hits_by_uid[u1]["rfam_accessions"]) if (u1 and u1 in rfam_hits_by_uid) else []
+        t1_seq_peers: List[str] = []
+        t1_rfam_peers: List[str] = []
+        for p2 in t1_pids:
+            if p2 == p1:
+                continue
+            m_cnt, max_l = _rna_global_align_ident_frac(s1, track1_rnas_by_pdb[p2])
+            if max_l > 0 and (m_cnt * CARD7_RNA_MIN_IDENT_DEN >= max_l * CARD7_RNA_MIN_IDENT_NUM):
+                t1_seq_peers.append(p2)
+            u2 = uid_by_label.get(f"T1_{p2}")
+            r2_rfams = set(rfam_hits_by_uid[u2]["rfam_accessions"]) if (u2 and u2 in rfam_hits_by_uid) else set()
+            if r1_rfams and (set(r1_rfams) & r2_rfams):
+                t1_rfam_peers.append(p2)
+
+        exp_seq_hits: List[str] = []
+        exp_rfam_hits: List[str] = []
+        for ep, slist in sorted(exposed80_rnas_by_pdb.items()):
+            for es in slist:
+                m_cnt, max_l = _rna_global_align_ident_frac(s1, es)
+                if max_l > 0 and (m_cnt * CARD7_RNA_MIN_IDENT_DEN >= max_l * CARD7_RNA_MIN_IDENT_NUM):
+                    exp_seq_hits.append(ep)
+                    break
+            if r1_rfams and (set(r1_rfams) & exp_rfams.get(ep, set())):
+                exp_rfam_hits.append(ep)
+
+        annotations[p1] = {
+            "rfam_accessions": r1_rfams,
+            "rfam_query_status": rfam_hits_by_uid[u1]["status"] if (u1 and u1 in rfam_hits_by_uid) else "NOT_QUERIED",
+            "track1_rna_seq70_peers": sorted(set(t1_seq_peers)),
+            "track1_rna_rfam_peers": sorted(set(t1_rfam_peers)),
+            "exposed80_rna_seq70_hits": sorted(set(exp_seq_hits)),
+            "exposed80_rna_rfam_hits": sorted(set(exp_rfam_hits)),
+            "note": "SEPARATE_RNA_ANNOTATION_ONLY_NOT_MERGED_INTO_PROTEIN_GRAPH",
+        }
+    return {"cmscan_audit": cmscan_audit, "by_pdb_id": annotations}
+
+
+def _extract_mw_kda(obj: Any) -> Tuple[Optional[float], Optional[str]]:
+    if not isinstance(obj, dict):
+        return None, None
+    val = obj.get("valueOf_")
+    unit = str(obj.get("units") or "").strip()
+    if val is None or isinstance(val, bool):
+        return None, None
+    try:
+        fv = float(val)
+    except (TypeError, ValueError):
+        return None, None
+    if not math.isfinite(fv) or fv <= 0.0:
+        return None, None
+    u_lo = unit.lower()
+    if u_lo == "mda":
+        return fv * 1000.0, "MDa"
+    if u_lo == "kda":
+        return fv, "kDa"
+    if u_lo == "da":
+        return fv / 1000.0, "Da"
+    return None, f"UNKNOWN_UNIT:{unit}"
+
+
+def evaluate_emdb_entry_qc(
+    emdb_id: str,
+    ed: Dict[str, Any],
+    *,
+    expected_pdb_id: str,
+    expected_ba1_mw_kda: float,
+) -> Dict[str, Any]:
+    """
+    Airtight Pre-Lock v1.3 §2.4 EMDB metadata QC closing ALL Codex #1 `§307.3 #4` findings!
+    """
+    if not isinstance(ed, dict):
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_MALFORMED_JSON"}
+    emdb_num = parse_emdb_numeric_id(emdb_id)
+    if emdb_num is None:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_INVALID_EMDB_ID"}
+
+    # 1. Response body emdb_id MUST match requested emdb_id!
+    resp_id = str(ed.get("emdb_id") or "").strip().upper()
+    if resp_id != emdb_id.upper():
+        return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_RESPONSE_ID_MISMATCH:{resp_id}"}
+
+    # 2. Official paired half-map files MUST belong to THIS emdb_num and be exact {1, 2} pair!
+    hlist = ((ed.get("interpretation") or {}).get("half_map_list") or {}).get("half_map") or []
+    if not isinstance(hlist, list) or len(hlist) != 2:
+        return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_HALF_MAP_COUNT_NE_2:{len(hlist) if isinstance(hlist, list) else 'bad'}"}
+    pat_hm = re.compile(rf"^emd_{emdb_num}_half_map_([12])\.(map|mrc)(\.gz)?$", re.IGNORECASE)
+    h_files: List[str] = []
+    h_indices: Set[str] = set()
+    h_details: List[str] = []
+    for h in hlist:
+        if not isinstance(h, dict):
+            return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_HALF_MAP_MALFORMED_ITEM"}
+        fn = str(h.get("file") or "").strip()
+        m = pat_hm.fullmatch(fn)
+        if not m:
+            return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_HALF_MAP_FILE_NOT_OFFICIAL_OWN_PAIR:{fn}"}
+        h_files.append(fn)
+        h_indices.add(m.group(1))
+        h_details.append(str(h.get("annotation_details") or ""))
+    if h_indices != {"1", "2"}:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_HALF_MAP_PAIR_NOT_1_AND_2"}
+
+    # 3. Inspect ALL structure_determination / image_processing / final_reconstruction entries!
+    sd_list = (ed.get("structure_determination_list") or {}).get("structure_determination") or []
+    if not isinstance(sd_list, list) or len(sd_list) == 0:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_NO_STRUCT_DET"}
+
+    res_fracs: List[Fraction] = []
+    res_methods: List[str] = []
+    all_fr_details: List[str] = []
+    for sd in sd_list:
+        if not isinstance(sd, dict):
+            return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_MALFORMED_STRUCT_DET"}
+        method = str(sd.get("method") or "").strip()
+        if method.lower() != "singleparticle":
+            return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_NON_SINGLE_PARTICLE:{method}"}
+        ip_list = sd.get("image_processing") or []
+        if not isinstance(ip_list, list) or len(ip_list) == 0:
+            return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_NO_IMAGE_PROC"}
+        for ip in ip_list:
+            fr = (ip or {}).get("final_reconstruction") or {}
+            res_obj = fr.get("resolution")
+            if not isinstance(res_obj, dict):
+                return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_RESOLUTION_MISSING_UNIT_OBJ"}
+            res_unit = str(res_obj.get("units") or "").strip().lower()
+            if res_unit not in _ALLOWED_ANGSTROM_UNITS:
+                return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_BAD_RESOLUTION_UNIT:{res_unit}"}
+            res_frac = parse_exact_positive_fraction(res_obj)
+            res_method = str(fr.get("resolution_method") or "").strip()
+            if res_frac is None or not _RE_STRICT_FSC0143_METHOD.fullmatch(res_method):
+                return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_UNCERTAIN_OR_NON_FSC0143_METHOD:{res_method}"}
+            if res_frac > CARD7_MAX_FSC0143_RES_A:
+                return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_RESOLUTION_GT_4_5A:{float(res_frac):.3f}"}
+            sym = fr.get("applied_symmetry") or {}
+            pg = str(sym.get("point_group") or "").strip().upper()
+            if pg != "C1" or sym.get("helical_parameters") is not None:
+                return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_NON_C1_OR_HELICAL_SYMMETRY:{pg or 'MISSING'}"}
+            res_fracs.append(res_frac)
+            res_methods.append(res_method)
+            all_fr_details.append(str(fr.get("details") or ""))
+
+    if len(set(res_fracs)) > 1:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_CONFLICTING_MULTI_RECONSTRUCTION_RESOLUTIONS"}
+    res_frac_final = res_fracs[0]
+
+    # 4. Focused / subtracted / composite map check across title, map details, ALL half-map details & ALL rec details!
+    title_txt = str((ed.get("admin") or {}).get("title") or "")
+    map_blk = ed.get("map") or {}
+    map_det = str(map_blk.get("annotation_details") or "")
+    for txt in [title_txt, map_det, *h_details, *all_fr_details]:
+        if FOCUSED_MAP_RE.search(txt):
+            return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_FOCUSED_SUBTRACTED_OR_COMPOSITE_MAP"}
+
+    # 5. Map spacing, dimensions & physical box volume consistency!
+    sp = map_blk.get("spacing") or {}
+    sp_fracs = [parse_exact_positive_fraction(sp.get(ax)) for ax in ("x", "y", "z")]
+    if any(x is None for x in sp_fracs):
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_MAP_SPACING"}
+    if any(x > CARD7_MAX_EVAL_VOXEL_A for x in sp_fracs if x is not None):
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_MAP_VOXEL_GT_3A"}
+    dims = map_blk.get("dimensions") or {}
+    try:
+        dim_vals = [strict_nonneg_int(dims.get(ax), f"dim_{ax}") for ax in ("col", "row", "sec")]
+        if any(v < 16 for v in dim_vals):
+            return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_MAP_DIM_TOO_SMALL"}
+    except Gate1Card7Error:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_MAP_DIMENSIONS"}
+    box_edges_A = [dim_vals[i] * float(sp_fracs[i]) for i in range(3)]  # type: ignore[arg-type]
+    box_vol_A3 = box_edges_A[0] * box_edges_A[1] * box_edges_A[2]
+    est_mol_vol_A3 = expected_ba1_mw_kda * 1210.0  # standard partial specific volume ~1.21 A^3/Da
+    if min(box_edges_A) < CARD7_MIN_BOX_EDGE_A or box_vol_A3 < (4.0 * est_mol_vol_A3):
+        return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_BOX_VOLUME_TOO_SMALL:edges={[round(x,1) for x in box_edges_A]}"}
+
+    # 6. Dual-sided PDB cross-reference, sample copy-count consistency & theoretical/experimental MW consistency!
+    xref_pdbs = [
+        str((x or {}).get("pdb_id") or "").upper()
+        for x in (((ed.get("crossreferences") or {}).get("pdb_list") or {}).get("pdb_reference") or [])
+    ]
+    if expected_pdb_id.upper() not in xref_pdbs:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_PDB_CROSSREF_MISMATCH"}
+
+    sample = ed.get("sample") or {}
+    # Check optional supramolecule/macromolecule copy counts if declared (must not contradict 1P+1R!)
+    supras = (sample.get("supramolecule_list") or {}).get("supramolecule") or []
+    if isinstance(supras, list):
+        for sup in supras:
+            if isinstance(sup, dict) and sup.get("number_of_copies") is not None:
+                nc = sup.get("number_of_copies")
+                if isinstance(nc, bool) or not isinstance(nc, int) or nc != 1:
+                    return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_SAMPLE_SUPRAMOL_COPY_CONFLICT:{nc}"}
+    macros = (sample.get("macromolecule_list") or {}).get("macromolecule") or []
+    if isinstance(macros, list) and len(macros) > 0:
+        tot_copies = 0
+        for mac in macros:
+            if isinstance(mac, dict) and mac.get("number_of_copies") is not None:
+                nc = mac.get("number_of_copies")
+                if isinstance(nc, bool) or not isinstance(nc, int) or nc < 1:
+                    return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_SAMPLE_MACROMOL_BAD_COPY:{nc}"}
+                tot_copies += nc
+        if tot_copies > 0 and tot_copies != 2:
+            return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_SAMPLE_MACROMOL_COPY_SUM_NE_2:{tot_copies}"}
+
+    mw_blk = sample.get("molecular_weight") or {}
+    mw_th, u_th = _extract_mw_kda(mw_blk.get("theoretical"))
+    mw_ex, u_ex = _extract_mw_kda(mw_blk.get("experimental"))
+    if (u_th and u_th.startswith("UNKNOWN_UNIT:")) or (u_ex and u_ex.startswith("UNKNOWN_UNIT:")):
+        return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_UNCERTAIN_MW_UNIT:{u_th}/{u_ex}"}
+    if mw_th is None and mw_ex is None:
+        return {"ok": False, "emdb_id": emdb_id, "reason": "EMDB_QC_UNCERTAIN_MISSING_SAMPLE_MW"}
+    if mw_th is not None and mw_ex is not None:
+        if (mw_ex / mw_th) < float(CARD7_MW_RATIO_MIN) or (mw_ex / mw_th) > float(CARD7_MW_RATIO_MAX):
+            return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_THEORETICAL_VS_EXPERIMENTAL_MW_CONFLICT:{mw_th:.2f}_vs_{mw_ex:.2f}"}
+    for lbl_mw, mw_v in [("theoretical", mw_th), ("experimental", mw_ex)]:
+        if mw_v is not None:
+            r_mw = mw_v / expected_ba1_mw_kda
+            if r_mw < float(CARD7_MW_RATIO_MIN) or r_mw > float(CARD7_MW_RATIO_MAX):
+                return {"ok": False, "emdb_id": emdb_id, "reason": f"EMDB_QC_SAMPLE_{lbl_mw.upper()}_MW_INCONSISTENT:ratio={r_mw:.3f}"}
+
+    emdb_mw_primary = mw_th if mw_th is not None else float(mw_ex)  # type: ignore[arg-type]
+    return {
+        "ok": True,
+        "emdb_id": emdb_id.upper(),
+        "emdb_num": emdb_num,
+        "resolution_fsc0143_exact": str(res_frac_final),
+        "resolution_fsc0143_A": round(float(res_frac_final), 4),
+        "resolution_method": res_methods[0],
+        "half_map_files": sorted(h_files),
+        "point_group": "C1",
+        "emdb_sample_mw_kda": round(emdb_mw_primary, 4),
+        "mw_ratio_emdb_over_ba1": round(emdb_mw_primary / expected_ba1_mw_kda, 4),
+        "spacing_xyz_A": [round(float(x), 4) for x in sp_fracs if x is not None],
+        "dimensions_crs": dim_vals,
+        "box_edges_A": [round(x, 2) for x in box_edges_A],
+    }
+
+
+def run_gate1_pipeline(
+    transport: Callable[[str, Optional[Dict[str, Any]]], Any],
+    *,
+    historical_ledger: Dict[str, Any],
+    ncbi_parents: Dict[int, int],
+    localrel_mod: Any,
+    sample_dict_to_features_cls: Any,
+    snapshot_date: Optional[date] = None,
+    rows_per_page: int = 500,
+    run_cmscan: bool = False,
+) -> Dict[str, Any]:
+    t0 = time.perf_counter()
+    snap_d = snapshot_date if snapshot_date is not None else datetime.now(timezone.utc).date()
+    window_ids, search_meta = fetch_exhaustive_rcsb_rnp_ids(transport, rows_per_page=rows_per_page)
+    exp_canon_80 = sorted(historical_ledger["canonical_80"])
+    exp_aliases_by_canon: Dict[str, List[str]] = historical_ledger.get("aliases_by_canonical") or {}
+    exp_all_ids = set(historical_ledger["all_ids_including_aliases"])
+
+    # Fetch GraphQL for ALL full-window IDs + ALL 80 canonical historical IDs (ZERO silent missing exemption!)
+    all_fetch_ids = sorted(set(window_ids) | set(exp_canon_80))
+    gql_by_pdb = fetch_reconciled_graphql_entries(transport, all_fetch_ids, batch_size=50, allow_missing_ids=set())
+
+    parsed_by_pdb: Dict[str, Dict[str, Any]] = {}
+    for pid in sorted(gql_by_pdb.keys()):
+        parsed_by_pdb[pid] = parse_and_screen_entry_metadata(gql_by_pdb[pid], ncbi_parents, snapshot_date=snap_d)
+
+    # Strict 80-item Historical Exposure Graph Integrity Check (§307.3 #2!):
+    # EVERY single historical-80 ID MUST have valid protein sequence evidence in the unified graph!
+    hist_80_accounting: List[Dict[str, Any]] = []
+    hist_failures: List[str] = []
+    for hid in exp_canon_80:
+        rec_h = parsed_by_pdb.get(hid)
+        has_prot = bool(rec_h is not None and rec_h["has_valid_prot_seq"])
+        hist_80_accounting.append({
+            "canonical_pdb_id": hid,
+            "known_aliases": exp_aliases_by_canon.get(hid, []),
+            "live_obs_spr_aliases": rec_h["obs_spr_aliases"] if rec_h is not None else [],
+            "n_prot_entities_in_graph": len(rec_h["prot_seqs_by_eid"]) if rec_h is not None else 0,
+            "has_valid_prot_graph_evidence": has_prot,
+        })
+        if not has_prot:
+            hist_failures.append(hid)
+    if hist_failures:
+        raise Gate1Card7Error(
+            f"ERR_HISTORICAL_80_INCOMPLETE_OR_EMPTY_PROTEIN_GRAPH_EVIDENCE: {hist_failures[:10]} (n={len(hist_failures)})"
+        )
+
+    # BUILD UNIFIED FULL-FRAME PROTEIN HOMOLOGY GRAPH BEFORE ANY FILTERING (§2.3)!
+    graph = build_unified_protein_homology_graph(parsed_by_pdb, exp_all_ids)
+    quarantined_set = set(graph["quarantined_unannotated_protein_pdbs"])
+
+    funnel = defaultdict(int)
+    funnel["full_window_rcsb_cryoem_rnp_entries"] = len(window_ids)
+    funnel["unified_graph_total_nodes_with_hist80"] = graph["n_graph_nodes"]
+    funnel["unified_graph_total_components"] = graph["n_components"]
+    funnel["unified_graph_exposed80_components"] = graph["n_exposed80_components"]
+
+    track1_verified_entries: List[Dict[str, Any]] = []
+    per_entry_dispositions: Dict[str, Dict[str, Any]] = {}
+    per_entry_emdb_audit: Dict[str, Dict[str, Any]] = {}
+    descriptive_non_track1_strata = defaultdict(int)
+    emdb_cache: Dict[str, Dict[str, Any]] = {}
+
+    for pid in window_ids:
+        rec = parsed_by_pdb[pid]
+        cid = graph["pdb_to_comp_id"][pid]
+        comp = graph["components"][cid]
+
+        if comp["is_exposed80_component"]:
+            funnel["drop_unified_graph_exposed80_component"] += 1
+            per_entry_dispositions[pid] = {"status": "EXCLUDED_UNIFIED_GRAPH_EXPOSED80_COMPONENT", "component_id": cid, "exposed80_hits": comp["exposed80_hits"]}
+            continue
+        if pid in quarantined_set:
+            funnel["drop_quarantined_unannotated_protein"] += 1
+            per_entry_dispositions[pid] = {"status": "QUARANTINED_UNANNOTATED_PROTEIN", "component_id": cid}
+            continue
+
+        st = rec["pre_emdb_status"]
+        if not rec["post_2025_07_01"]:
+            if st == "PASS_PRE_TOKENIZATION_AND_EMDB":
+                descriptive_non_track1_strata["pre_2025_07_01_unexposed_1p1r_le1024_canonical_NEVER_POOLED"] += 1
+            funnel["drop_pre_2025_07_01_window_bridge_only"] += 1
+            per_entry_dispositions[pid] = {"status": "EXCLUDED_PRE_2025_07_01_BRIDGE_ONLY", "component_id": cid, "pre_emdb_status": st}
+            continue
+
+        funnel["post_2025_07_01_unexposed_annotated_entries"] += 1
+        if st != "PASS_PRE_TOKENIZATION_AND_EMDB":
+            funnel[f"drop_post2025_{st}"] += 1
+            if st == "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3":
+                descriptive_non_track1_strata["post_2025_07_01_unexposed_1p1r_excluded_for_ba1_nonpoly_NEVER_DROPPED"] += 1
+            per_entry_dispositions[pid] = {"status": st, "component_id": cid}
+            continue
+
+        tok_chk = verify_protenix_tokenization_and_localrel_v3(
+            rec["ba1_prot_seq"], rec["ba1_rna_seq"],
+            localrel_mod=localrel_mod, sample_dict_to_features_cls=sample_dict_to_features_cls,
+        )
+        if not tok_chk["ok"]:
+            funnel[f"drop_post2025_{tok_chk['reason']}"] += 1
+            per_entry_dispositions[pid] = {"status": tok_chk["reason"], "component_id": cid, "n_tokens": tok_chk["n_tokens"]}
+            continue
+        funnel["post_2025_07_01_pass_protenix_tok_and_localrel_v3"] += 1
+
+        passing_emdbs: List[Dict[str, Any]] = []
+        failed_emdbs: List[Dict[str, Any]] = []
+        for emd_id in rec["emdb_ids"]:
+            if emd_id not in emdb_cache:
+                emdb_cache[emd_id] = transport(f"https://www.ebi.ac.uk/emdb/api/entry/{emd_id}", None)
+            qc = evaluate_emdb_entry_qc(
+                emd_id, emdb_cache[emd_id],
+                expected_pdb_id=pid, expected_ba1_mw_kda=float(rec["ba1_mw_kda"]),
+            )
+            if qc["ok"]:
+                passing_emdbs.append(qc)
+            else:
+                failed_emdbs.append(qc)
+
+        per_entry_emdb_audit[pid] = {
+            "linked_emdb_ids": rec["emdb_ids"],
+            "passed": passing_emdbs,
+            "failed": failed_emdbs,
+        }
+        if not passing_emdbs:
+            funnel["drop_post2025_failed_all_linked_emdb_qc"] += 1
+            per_entry_dispositions[pid] = {"status": "EXCLUDED_FAILED_ALL_LINKED_EMDB_QC", "component_id": cid}
+            continue
+
+        passing_emdbs.sort(key=lambda q: (Fraction(q["resolution_fsc0143_exact"]), int(q["emdb_num"])))
+        best_emdb = passing_emdbs[0]
+        funnel["post_2025_07_01_pass_all_track1_gates"] += 1
+        per_entry_dispositions[pid] = {"status": "PASS_TRACK1_ELIGIBLE_CANDIDATE", "component_id": cid, "best_emdb_id": best_emdb["emdb_id"]}
+
+        track1_verified_entries.append({
+            "pdb_id": pid,
+            "unified_component_id": cid,
+            "release_date": rec["release_date"],
+            "title": rec["title"],
+            "ba1_prot_len": rec["ba1_prot_len"],
+            "ba1_rna_len": rec["ba1_rna_len"],
+            "exact_protenix_tokens": tok_chk["n_tokens"],
+            "exact_protenix_atoms": tok_chk["n_atoms"],
+            "localrel_v3_topology_sha256": tok_chk["topology_sha256"],
+            "ba1_mw_kda": rec["ba1_mw_kda"],
+            "best_verified_emdb": best_emdb,
+            "n_linked_emdbs_total": len(rec["emdb_ids"]),
+            "n_linked_emdbs_passed": len(passing_emdbs),
+            "failed_linked_emdb_reasons": {q["emdb_id"]: q["reason"] for q in failed_emdbs},
+            "ba1_prot_seq_sha256": sha256_bytes(rec["ba1_prot_seq"].encode("utf-8")),
+            "ba1_rna_seq_sha256": sha256_bytes(rec["ba1_rna_seq"].encode("utf-8")),
+        })
+
+    by_comp: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for row in track1_verified_entries:
+        by_comp[row["unified_component_id"]].append(row)
+
+    enrolled_reps: List[Dict[str, Any]] = []
+    for cid in sorted(by_comp.keys()):
+        members = by_comp[cid]
+        members.sort(key=lambda r: (
+            Fraction(r["best_verified_emdb"]["resolution_fsc0143_exact"]),
+            -int(r["release_date"].replace("-", "")),
+            str(r["pdb_id"]).upper(),
+            int(r["best_verified_emdb"]["emdb_num"]),
+        ))
+        rep = dict(members[0])
+        rep["family_track1_candidate_count"] = len(members)
+        rep["family_track1_member_pdb_ids"] = sorted(m["pdb_id"] for m in members)
+        enrolled_reps.append(rep)
+
+    enrolled_reps.sort(key=lambda r: (r["unified_component_id"], r["pdb_id"]))
+    g_families = len(enrolled_reps)
+
+    if g_families >= CARD7_MIN_CONFIRMATORY_G:
+        confirmatory_status = "ELIGIBLE_G_GE_6"
+        confirmatory_allowed = True
+    elif g_families > 0:
+        confirmatory_status = "CONFIRMATORY_SUSPENDED_G_LT_6_DESCRIPTIVE_ONLY"
+        confirmatory_allowed = False
+    else:
+        confirmatory_status = "EMPTY_ESTIMAND"
+        confirmatory_allowed = False
+
+    t1_rnas = {r["pdb_id"]: parsed_by_pdb[r["pdb_id"]]["ba1_rna_seq"] for r in enrolled_reps}
+    exp80_rnas = {
+        pid: list(parsed_by_pdb[pid]["rna_seqs_by_eid"].values())
+        for pid in exp_canon_80
+        if pid in parsed_by_pdb
+    }
+    rna_ann = annotate_separate_rna_homology(t1_rnas, exp80_rnas, run_cmscan=run_cmscan)
+
+    return {
+        "schema": "phase6_card7_stage3_gate1_cohort_screen_v2",
+        "utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "snapshot_date_utc": snap_d.isoformat(),
+        "wall_s": round(time.perf_counter() - t0, 3),
+        "rcsb_search_meta": search_meta,
+        "historical_80_graph_accounting": {
+            "n_canonical_historical_ids": len(exp_canon_80),
+            "all_resolved_with_valid_prot_graph_evidence": True,
+            "per_id": hist_80_accounting,
+        },
+        "unified_protein_graph_full_evidence": graph,
+        "per_entry_dispositions": per_entry_dispositions,
+        "per_entry_emdb_audit": per_entry_emdb_audit,
+        "screening_funnel": dict(sorted(funnel.items())),
+        "descriptive_non_track1_strata_NEVER_POOLED": dict(sorted(descriptive_non_track1_strata.items())),
+        "track1_summary": {
+            "N_entries_enrolled": g_families,
+            "G_families_enrolled": g_families,
+            "one_vote_per_family": True,
+            "zero_backfill_enforced": True,
+            "confirmatory_status": confirmatory_status,
+            "confirmatory_allowed": confirmatory_allowed,
+        },
+        "track1_enrolled_representatives": enrolled_reps,
+        "separate_rna_homology_annotation": rna_ann,
+        "four_part_provenance_disclosure": {
+            "1_release_window": f"Track-1 strictly release_date >= {CARD7_TRACK1_MIN_DATE} and <= {snap_d.isoformat()}; full-frame homology bridges span {CARD7_WINDOW_START_DATE}..{snap_d.isoformat()}",
+            "2_protenix_v2_cutoff_provenance": "Raw protenix-v2.pt (8f931f97) declared training cutoff 2025-06-30",
+            "3_local_historical_80_exposure_ledger": "Exact 80-ID union (exposed56=56 U card5_12=12 U card6_12=12 + verified obs_spr aliases); 100% resolved with valid protein graph evidence; designated historical ledger scope ONLY",
+            "4_contemporary_msa_db_cutoff": "Contemporary ColabFold protein MSA DB cutoff is UNKNOWN -> Track-1 is strictly a conditional post-release cohort",
+        },
+    }
+
+
+def _load_localrel_v3() -> Any:
+    if sha256_file(PINNED_LOCALREL_V3_PY) != PINNED_LOCALREL_V3_SHA256:
+        raise Gate1Card7Error("ERR_LOCALREL_V3_SHA_MISMATCH")
+    spec = importlib.util.spec_from_file_location("localrel_v3_card7_g1v2", str(PINNED_LOCALREL_V3_PY))
+    if spec is None or spec.loader is None:
+        raise Gate1Card7Error("ERR_LOCALREL_V3_IMPORT")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["localrel_v3_card7_g1v2"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _load_protenix_s2f() -> Any:
+    if str(PROTENIX_ROOT) not in sys.path:
+        sys.path.insert(0, str(PROTENIX_ROOT))
+    from protenix.data.inference.json_to_feature import SampleDictToFeatures
+    return SampleDictToFeatures
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--run_gate1_live", action="store_true")
+    ap.add_argument("--confirm_gate1_clash_only", action="store_true")
+    ap.add_argument("--out_dir", type=str, required=True)
+    args = ap.parse_args()
+
+    if not (args.run_gate1_live and args.confirm_gate1_clash_only):
+        raise Gate1Card7Error("ERR_LIVE_GATE1_REQUIRES_BOTH_RUN_AND_CONFIRM_FLAGS_USE_TEST_SUITE_FOR_OFFLINE_MOCK")
+    if os.getuid() != 65534 or os.getgid() != 65534:
+        raise Gate1Card7Error(f"ERR_LIVE_GATE1_MUST_RUN_AS_NOBODY_GOT_{os.getuid()}:{os.getgid()}")
+    if os.environ.get("CUDA_VISIBLE_DEVICES", None) != "":
+        raise Gate1Card7Error("ERR_CUDA_VISIBLE_DEVICES_MUST_BE_EMPTY")
+
+    out_dir = Path(args.out_dir)
+    if not out_dir.is_dir() or any(out_dir.iterdir()):
+        raise Gate1Card7Error("ERR_OUT_DIR_MUST_EXIST_AND_BE_EMPTY")
+
+    hist = load_pinned_historical_80_ledger(verify_shas=True)
+    parents = load_ncbi_nodes_dmp(PINNED_NODES_DMP, PINNED_NODES_DMP_SHA256)
+    lr_mod = _load_localrel_v3()
+    s2f_cls = _load_protenix_s2f()
+    transport = build_clash_http_transport()
+
+    rep = run_gate1_pipeline(
+        transport,
+        historical_ledger=hist,
+        ncbi_parents=parents,
+        localrel_mod=lr_mod,
+        sample_dict_to_features_cls=s2f_cls,
+        snapshot_date=datetime.now(timezone.utc).date(),
+        rows_per_page=500,
+        run_cmscan=True,
+    )
+    out_p = out_dir / "card7_stage3_gate1_cohort_screen_v2_nobody.json"
+    out_p.write_text(json.dumps(rep, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"CARD7_STAGE3_GATE1_V2_LIVE_DONE G={rep['track1_summary']['G_families_enrolled']} status={rep['track1_summary']['confirmatory_status']} sha256={sha256_file(out_p)}")
+
+
+if __name__ == "__main__":
+    main()

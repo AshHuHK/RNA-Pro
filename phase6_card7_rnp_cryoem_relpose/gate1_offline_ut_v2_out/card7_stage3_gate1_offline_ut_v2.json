@@ -1,0 +1,22 @@
+{
+  "ALL_CARD7_STAGE3_GATE1_OFFLINE_UT_V2_PASS": true,
+  "historical_80_missing_and_empty_fail_closed_verified": true,
+  "n_emdb_counterexamples_rejected": 13,
+  "n_meta_ba1_tax_contradiction_guards_verified": 11,
+  "network_hard_blocked": true,
+  "protenix_1024_boundary_topo_sha256": "703cc5fd8d2809089f6325de5494c34153a1c434fa8af91e871266aff03d7e69",
+  "real_rfam14_9_cmscan_verified": {
+    "n_cm_files_sha_verified": 5,
+    "status": "COMPLETED_PINNED_RFAM_14_9",
+    "synth_rand_status": "RFAM_CONFIRMED_ZERO_HITS",
+    "synth_trna_rfam_hits": [
+      "RF00005"
+    ],
+    "tblout_data_rows_sha256": "e38466f02bcd66eab0527d0c07c8d3ae843dc3a876b2540e44baa1b3afad7cf8"
+  },
+  "schema": "phase6_card7_stage3_gate1_offline_unit_test_v2",
+  "transport_guards_verified": true,
+  "utc": "2026-12-31T07:12:38Z",
+  "wall_s": 19.239,
+  "zero_real_cohort_data_touched": true
+}
