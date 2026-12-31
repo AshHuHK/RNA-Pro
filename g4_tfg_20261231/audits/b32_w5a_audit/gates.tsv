@@ -1,0 +1,13 @@
+pool	rule	role	all_delta_path	all_delta_ring	all_gain	all_lost	clean_delta_path	clean_delta_ring	clean_gain	clean_lost	meets_numeric_thresholds	verdict
+P6	R_SelfCmd	primary	0	1	[]	[]	0	1	[]	[]	False	KILL
+P6	R_SelfUnmasked_WithF	diagnostic	1	2	"[""7SXP""]"	[]	1	2	"[""7SXP""]"	[]	True	diagnostic
+P6	R_SelfPlusRFM	diagnostic	0	1	[]	[]	0	1	[]	[]	False	diagnostic
+P6	R_Conf3D	diagnostic	0	0	[]	[]	0	0	[]	[]	False	diagnostic
+P6	R_RFM2D_Only	diagnostic	0	1	[]	[]	0	1	[]	[]	False	diagnostic
+P6	R_Slot1_ABCD	diagnostic	0	1	[]	[]	0	1	[]	[]	False	diagnostic
+P6plus2	R_SelfCmd	new_hypothesis	1	2	"[""7SXP""]"	[]	1	2	"[""7SXP""]"	[]	True	PASS
+P6plus2	R_SelfUnmasked_WithF	diagnostic	1	2	"[""7SXP""]"	[]	1	2	"[""7SXP""]"	[]	True	diagnostic
+P6plus2	R_SelfPlusRFM	diagnostic	1	2	"[""7SXP""]"	[]	1	2	"[""7SXP""]"	[]	True	diagnostic
+P6plus2	R_Conf3D	diagnostic	0	0	[]	[]	0	0	[]	[]	False	diagnostic
+P6plus2	R_RFM2D_Only	diagnostic	-1	-1	[]	"[""8U5J_A""]"	0	1	[]	[]	False	diagnostic
+P6plus2	R_Slot1_ABCD	diagnostic	0	1	[]	[]	0	1	[]	[]	False	diagnostic

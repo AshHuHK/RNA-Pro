@@ -1,0 +1,586 @@
+{
+ "controls": [
+  {
+   "Jrev": [
+    [
+     0,
+     19,
+     12,
+     8
+    ],
+    [
+     1,
+     20,
+     13,
+     9
+    ],
+    [
+     2,
+     21,
+     14,
+     10
+    ]
+   ],
+   "Jrev_in_pool": [
+    6
+   ],
+   "Jswap": [
+    [
+     9,
+     8,
+     12,
+     19
+    ],
+    [
+     1,
+     0,
+     13,
+     20
+    ],
+    [
+     2,
+     10,
+     14,
+     21
+    ]
+   ],
+   "id": "7Q48",
+   "slot": 1,
+   "tape_sha": "b3d4e762583f15c01e0633e85c7f5b356d188826b62c0b1e552ca6b58223ab63"
+  },
+  {
+   "Jrev": [
+    [
+     1,
+     20,
+     10,
+     5
+    ],
+    [
+     3,
+     18,
+     12,
+     8
+    ],
+    [
+     4,
+     14,
+     13,
+     9
+    ]
+   ],
+   "Jrev_in_pool": [],
+   "Jswap": [
+    [
+     8,
+     5,
+     10,
+     20
+    ],
+    [
+     3,
+     1,
+     12,
+     18
+    ],
+    [
+     4,
+     9,
+     13,
+     14
+    ]
+   ],
+   "id": "7SXP",
+   "slot": 8,
+   "tape_sha": "915fc42378f266065291666da313c1b83c98b8cf7c90b9809b461958fb5c0e94"
+  },
+  {
+   "Jrev": [
+    [
+     17,
+     31,
+     26,
+     21
+    ],
+    [
+     19,
+     32,
+     28,
+     23
+    ],
+    [
+     20,
+     34,
+     29,
+     24
+    ]
+   ],
+   "Jrev_in_pool": [
+    6
+   ],
+   "Jswap": [
+    [
+     23,
+     21,
+     26,
+     31
+    ],
+    [
+     19,
+     17,
+     28,
+     32
+    ],
+    [
+     20,
+     24,
+     29,
+     34
+    ]
+   ],
+   "id": "8F0N_A",
+   "slot": 1,
+   "tape_sha": "4b0678e429a5501448b86682b9f97c31a2f7f81c7f5a083b5dfea10b0414fac9"
+  },
+  {
+   "Jrev": [
+    [
+     9,
+     24,
+     19,
+     14
+    ],
+    [
+     10,
+     25,
+     20,
+     15
+    ],
+    [
+     12,
+     28,
+     22,
+     17
+    ]
+   ],
+   "Jrev_in_pool": [
+    6
+   ],
+   "Jswap": [
+    [
+     15,
+     14,
+     19,
+     24
+    ],
+    [
+     10,
+     9,
+     20,
+     25
+    ],
+    [
+     12,
+     17,
+     22,
+     28
+    ]
+   ],
+   "id": "8U5R_A",
+   "slot": 1,
+   "tape_sha": "0bc95254ee60eb01cce56649a8189fd69424a373e99894c5a6a7282bcddd9c55"
+  }
+ ],
+ "inputs": "4eca471c8a5bb638c76419df3d71342a40ff3031d8e6b9ea5d1dbcc1c29bf11f",
+ "master": "16838f73db57b667b8bb3a1de6a13f90b18529fdc389d6e018654f28d1930419",
+ "nchoice": 144,
+ "selected": {
+  "7Q48": {
+   "P6": {
+    "R_Conf3D": 2,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 2,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "7Q6L": {
+   "P6": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 5,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 8,
+    "R_RFM2D_Only": 7,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "7QA2": {
+   "P6": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 5,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 5,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 8,
+    "R_RFM2D_Only": 7,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 5,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "7SXP": {
+   "P6": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 2,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 8,
+    "R_SelfPlusRFM": 7,
+    "R_SelfUnmasked_WithF": 2,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8EYU_A": {
+   "P6": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 4,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 8,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 4,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8F0N_A": {
+   "P6": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 7,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8FYH": {
+   "P6": {
+    "R_Conf3D": 0,
+    "R_RFM2D_Only": 0,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 0
+   },
+   "P6plus2": {
+    "R_Conf3D": 0,
+    "R_RFM2D_Only": 0,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 0
+   }
+  },
+  "8K7W_A": {
+   "P6": {
+    "R_Conf3D": 2,
+    "R_RFM2D_Only": 2,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 2,
+    "R_RFM2D_Only": 7,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8Q4O": {
+   "P6": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 5,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 5,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8TNS": {
+   "P6": {
+    "R_Conf3D": 3,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 3,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 0,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8U5J_A": {
+   "P6": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 2,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 6,
+    "R_RFM2D_Only": 7,
+    "R_SelfCmd": 0,
+    "R_SelfPlusRFM": 0,
+    "R_SelfUnmasked_WithF": 2,
+    "R_Slot1_ABCD": 1
+   }
+  },
+  "8U5R_A": {
+   "P6": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   },
+   "P6plus2": {
+    "R_Conf3D": 5,
+    "R_RFM2D_Only": 1,
+    "R_SelfCmd": 1,
+    "R_SelfPlusRFM": 1,
+    "R_SelfUnmasked_WithF": 1,
+    "R_Slot1_ABCD": 1
+   }
+  }
+ },
+ "selection": "8ea37e042eb66ac9b18e83053778d967be75901b8c5f8ede59939bf8a3636084",
+ "slots": 88,
+ "wrong": {
+  "7QA2": {
+   "S": [
+    0,
+    1,
+    2,
+    7,
+    8,
+    9,
+    13,
+    14,
+    16,
+    19,
+    20,
+    21
+   ],
+   "pre": 5,
+   "scores": {
+    "1": -30.692068099975586,
+    "2": -33.33155059814453,
+    "3": -33.93621826171875,
+    "4": -30.73312759399414,
+    "5": -26.81107521057129,
+    "6": -34.656394958496094
+   }
+  },
+  "7SXP": {
+   "S": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    19,
+    20
+   ],
+   "pre": 1,
+   "scores": {
+    "1": -35.71043395996094,
+    "2": -45.2618408203125,
+    "3": -42.890594482421875,
+    "4": -44.533485412597656,
+    "5": -39.8199462890625,
+    "6": -39.306602478027344
+   }
+  },
+  "8EYU_A": {
+   "S": [
+    0,
+    2,
+    5,
+    6,
+    10,
+    11,
+    14,
+    17,
+    40,
+    44,
+    45,
+    47
+   ],
+   "pre": 5,
+   "scores": {
+    "1": -56.39300537109375,
+    "2": -58.285194396972656,
+    "3": -56.062679290771484,
+    "4": -60.43473815917969,
+    "5": -55.75445556640625,
+    "6": -57.796112060546875
+   }
+  },
+  "8F0N_A": {
+   "S": [
+    0,
+    2,
+    5,
+    10,
+    11,
+    14,
+    16,
+    37,
+    40,
+    44,
+    45,
+    47
+   ],
+   "pre": 3,
+   "scores": {
+    "1": -51.93177795410156,
+    "2": -56.39518356323242,
+    "3": -48.48328399658203,
+    "4": -55.411781311035156,
+    "5": -50.34306716918945,
+    "6": -50.66816711425781
+   }
+  },
+  "8K7W_A": {
+   "S": [
+    0,
+    1,
+    11,
+    16,
+    32,
+    43,
+    44,
+    45
+   ],
+   "pre": 2,
+   "scores": {
+    "1": -29.743736267089844,
+    "2": -29.402271270751953,
+    "3": -29.51324462890625,
+    "4": -30.090234756469727,
+    "5": -29.710548400878906,
+    "6": -30.841270446777344
+   }
+  },
+  "8U5J_A": {
+   "S": [
+    0,
+    4,
+    8,
+    11,
+    23,
+    24,
+    27,
+    32
+   ],
+   "pre": 3,
+   "scores": {
+    "1": -29.987306594848633,
+    "2": -31.253990173339844,
+    "3": -28.053388595581055,
+    "4": -32.027400970458984,
+    "5": -30.768274307250977,
+    "6": -28.847003936767578
+   }
+  },
+  "8U5R_A": {
+   "S": [
+    0,
+    2,
+    6,
+    10,
+    12,
+    15,
+    17,
+    19,
+    25,
+    28,
+    30,
+    34
+   ],
+   "pre": 5,
+   "scores": {
+    "1": -40.37663269042969,
+    "2": -44.489158630371094,
+    "3": -40.69818878173828,
+    "4": -44.29371643066406,
+    "5": -39.3918342590332,
+    "6": -42.78752136230469
+   }
+  }
+ }
+}

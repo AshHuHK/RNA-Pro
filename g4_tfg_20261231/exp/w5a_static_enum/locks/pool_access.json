@@ -1,0 +1,249 @@
+{
+  "P6": 66,
+  "P6plus2": 88,
+  "cuda_visible_devices": "",
+  "extra_slots_bits_BCD_and_order_ordinal": {
+    "7Q48": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        5
+      ]
+    ],
+    "7Q6L": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        5
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        5
+      ]
+    ],
+    "7QA2": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        5
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        1
+      ]
+    ],
+    "7SXP": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        1
+      ]
+    ],
+    "8EYU_A": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        1
+      ]
+    ],
+    "8F0N_A": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ]
+    ],
+    "8K7W_A": [
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "8Q4O": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        5
+      ]
+    ],
+    "8TNS": [
+      [
+        [
+          1,
+          1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ]
+    ],
+    "8U5J_A": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        1
+      ]
+    ],
+    "8U5R_A": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        1
+      ]
+    ]
+  },
+  "order": "ascending A, BCD bits 0 ascending 1 descending, directed edge i to j",
+  "output_hashes": {
+    "candidates_P6.json": "44dc364612272bc85234d37eda21f7ac4e5976f91ada381140fdabb11086ccab",
+    "candidates_P6plus2.json": "61264c38d57c7b549a78b8b8afc628e3ef0e860103c7c42a14a1abc2644618c0",
+    "cwh_scores.json": "e9af2895076ffe9a3f909a2c1442c7a82027d7228356ea35b4835bb73290eb98",
+    "rfm2d_only_prelocked.json": "670d809ab4409e95d7700e5bbb08f7d294751eeec8092f1f82164449b6c07ee8"
+  },
+  "permitted_writes": [
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/locks/pool_access.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/candidates_P6.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/candidates_P6plus2.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/cwh_scores.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/rfm2d_only_prelocked.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w5a_static_enum/inputs.sha256"
+  ],
+  "precision": "float32",
+  "read_events": [
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_rfm/rfm_sets_locked.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_a1/m.json",
+    "team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/runlist_Post21.tsv",
+    "work_rfmcofold_v4_g4_20261230/results/routes.tsv",
+    "work_rfmcofold_v4_g4_20261230/results/cwh.npz"
+  ],
+  "read_manifest": {
+    "team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/runlist_Post21.tsv": "36400c0fcac6474b47fd504bd98ff90ac20c9b9b3b8fb8e57b89470960aa1343",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_a1/m.json": "3c91786664175bd1cb2704f604775f3a264ecff39116108b31816a892f09c929",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_rfm/rfm_sets_locked.json": "86ad7f6a07104954425b9da0a229c62dd88604b3572f05dab94ed5f29b2b6c08",
+    "work_rfmcofold_v4_g4_20261230/results/cwh.npz": "a9fabe3217275578bf51bbe77d58eaf09d1d094c990b72c32fc8bacad4254aa7",
+    "work_rfmcofold_v4_g4_20261230/results/routes.tsv": "c8ccb3b1b219342890c03ce51cc7a88c624209e98d17ab53778721d0b471521e"
+  },
+  "status": "PASS",
+  "unpacked_members": [
+    "fold2_7Q48.npy",
+    "fold1_7Q6L.npy",
+    "fold2_7QA2.npy",
+    "fold1_7SXP.npy",
+    "fold2_8EYU_A.npy",
+    "fold1_8F0N_A.npy",
+    "fold1_8K7W_A.npy",
+    "fold1_8Q4O.npy",
+    "fold2_8TNS.npy",
+    "fold2_8U5J_A.npy",
+    "fold3_8U5R_A.npy"
+  ]
+}

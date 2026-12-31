@@ -1,0 +1,85 @@
+id	uid	arm	phase	steps	agree	transitions	ordered_change	unordered_change	safe	true_edges	safe_rings	safe_path
+ALL	-	C	all	858	230	845	451	451				
+ALL	-	C	early	403	105	390	260	260				
+ALL	-	C	late	455	125	442	184	184				
+7Q48	u01	C	all	66	0	65	51	51	True	0	0	False
+7Q48	u01	C	early	31	0	30	27	27				
+7Q48	u01	C	late	35	0	34	23	23				
+7Q6L	u04	C	all	66	0	65	59	59	True	0	0	False
+7Q6L	u04	C	early	31	0	30	29	29				
+7Q6L	u04	C	late	35	0	34	29	29				
+7QA2	u06	C	all	66	3	65	56	56	True	2	0	False
+7QA2	u06	C	early	31	0	30	26	26				
+7QA2	u06	C	late	35	3	34	29	29				
+7QA2	u07	C	all	66	0	65	43	43	True	2	0	False
+7QA2	u07	C	early	31	0	30	27	27				
+7QA2	u07	C	late	35	0	34	16	16				
+7SXP	u09	C	all	66	51	65	16	16	True	11	2	False
+7SXP	u09	C	early	31	19	30	12	12				
+7SXP	u09	C	late	35	32	34	3	3				
+7SXP	u11	C	all	66	66	65	0	0	True	12	3	True
+7SXP	u11	C	early	31	31	30	0	0				
+7SXP	u11	C	late	35	35	34	0	0				
+8EYU_A	u12	C	all	66	0	65	36	36	True	4	0	False
+8EYU_A	u12	C	early	31	0	30	24	24				
+8EYU_A	u12	C	late	35	0	34	12	12				
+8EYU_A	u13	C	all	66	2	65	36	36	True	5	0	False
+8EYU_A	u13	C	early	31	0	30	26	26				
+8EYU_A	u13	C	late	35	2	34	9	9				
+8F0N_A	u15	C	all	66	0	65	37	37	True	1	0	False
+8F0N_A	u15	C	early	31	0	30	19	19				
+8F0N_A	u15	C	late	35	0	34	18	18				
+8FYH	u17	C	all	66	66	65	0	0	True	12	3	True
+8FYH	u17	C	early	31	31	30	0	0				
+8FYH	u17	C	late	35	35	34	0	0				
+8Q4O	u19	C	all	66	0	65	50	50	True	0	0	False
+8Q4O	u19	C	early	31	0	30	30	30				
+8Q4O	u19	C	late	35	0	34	19	19				
+8TNS	u21	C	all	66	42	65	16	16	True	0	0	False
+8TNS	u21	C	early	31	24	30	11	11				
+8TNS	u21	C	late	35	18	34	5	5				
+8U5R_A	u25	C	all	66	0	65	51	51	True	3	0	False
+8U5R_A	u25	C	early	31	0	30	29	29				
+8U5R_A	u25	C	late	35	0	34	21	21				
+ALL	-	T	all	858	252	845	486	486				
+ALL	-	T	early	403	105	390	260	260				
+ALL	-	T	late	455	147	442	219	219				
+7Q48	u01	T	all	66	0	65	61	61	True	0	0	False
+7Q48	u01	T	early	31	0	30	27	27				
+7Q48	u01	T	late	35	0	34	33	33				
+7Q6L	u04	T	all	66	2	65	62	62	True	1	0	False
+7Q6L	u04	T	early	31	0	30	29	29				
+7Q6L	u04	T	late	35	2	34	32	32				
+7QA2	u06	T	all	66	10	65	50	50	True	3	0	False
+7QA2	u06	T	early	31	0	30	26	26				
+7QA2	u06	T	late	35	10	34	23	23				
+7QA2	u07	T	all	66	5	65	55	55	True	2	0	False
+7QA2	u07	T	early	31	0	30	27	27				
+7QA2	u07	T	late	35	5	34	28	28				
+7SXP	u09	T	all	66	51	65	16	16	True	12	3	True
+7SXP	u09	T	early	31	19	30	12	12				
+7SXP	u09	T	late	35	32	34	3	3				
+7SXP	u11	T	all	66	66	65	0	0	True	12	3	True
+7SXP	u11	T	early	31	31	30	0	0				
+7SXP	u11	T	late	35	35	34	0	0				
+8EYU_A	u12	T	all	66	0	65	44	44	True	5	0	False
+8EYU_A	u12	T	early	31	0	30	24	24				
+8EYU_A	u12	T	late	35	0	34	20	20				
+8EYU_A	u13	T	all	66	0	65	37	37	True	6	0	False
+8EYU_A	u13	T	early	31	0	30	26	26				
+8EYU_A	u13	T	late	35	0	34	10	10				
+8F0N_A	u15	T	all	66	0	65	38	38	True	3	0	False
+8F0N_A	u15	T	early	31	0	30	19	19				
+8F0N_A	u15	T	late	35	0	34	19	19				
+8FYH	u17	T	all	66	66	65	0	0	True	12	3	True
+8FYH	u17	T	early	31	31	30	0	0				
+8FYH	u17	T	late	35	35	34	0	0				
+8Q4O	u19	T	all	66	0	65	48	48	True	0	0	False
+8Q4O	u19	T	early	31	0	30	30	30				
+8Q4O	u19	T	late	35	0	34	17	17				
+8TNS	u21	T	all	66	52	65	16	16	True	0	0	False
+8TNS	u21	T	early	31	24	30	11	11				
+8TNS	u21	T	late	35	28	34	5	5				
+8U5R_A	u25	T	all	66	0	65	59	59	True	0	0	False
+8U5R_A	u25	T	early	31	0	30	29	29				
+8U5R_A	u25	T	late	35	0	34	29	29				
