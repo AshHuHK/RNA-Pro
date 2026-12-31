@@ -1,0 +1,20 @@
+{
+  "ALL_ADDENDUM_V6_LIFECYCLE_TESTS_PASS": true,
+  "eval_v6_sha256": "d4f2427a3b20247648b048a9b2f20b9ca17cbad6c88db72606d620129bbcc0c8",
+  "full_480_slot_real_nobody_reducer_verified": true,
+  "launcher_preflight_fail_child_fail_and_ok_0444_verified": true,
+  "pp_full_untruncated_diffs_count": 40,
+  "pp_tamper_cases_rejected": 6,
+  "protocol_v2_sha256": "3da08c39ce08b3f4e7ce73264da5b5ef85c1d0ecb922242d8f435687b7b71f70",
+  "proxy_env_unmodified": true,
+  "schema": "phase5_card6_addendum_v6_full_lifecycle_ut",
+  "seccomp_bpf_inherited_across_protenix_and_alphalink2_t22": true,
+  "slot_structure_type_ieee754_cases_rejected": 5,
+  "synth_v4_D": "2/3",
+  "synth_v6_D_with_residual_T12_missing": "11/12",
+  "three_file_ref_parse_and_tamper_verified": true,
+  "utc": "2026-12-31T08:23:13Z",
+  "wall_s": 8.432,
+  "worker_v3_sha256": "13f6526183c5306a0aa200efdd11a03f556c92ce641f0427247d58c44baa4aa2",
+  "zero_real_card6_data_touched": true
+}
