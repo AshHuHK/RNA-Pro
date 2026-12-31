@@ -1,0 +1,15 @@
+{
+  "end_utc": "2026-12-31T07:42:00Z",
+  "eval_script_sha256": "6d1a9f7a2935b173815394352b63e540facb921dfc0e004b6c4705ff1f94518c",
+  "external_wall_s": 786.198538,
+  "global_lock_v4_exists": true,
+  "global_lock_v4_sha256": "a8c76c1ccdcf7e8e44d35dbf3a5d0568226ec7d8cb9c513e46ec1f2c47d416f4",
+  "output_report_exists": true,
+  "output_report_sha256": "14fc0ce322997f095c6feec5b91c3ed92355c50bc91bb7808beb22e2fe9aec58",
+  "prior_v3_lock_sha256": "c2e245bd292af714c6936b6a2a6e6fb2391a76c371fa0b66c3f0f768d388dc6e",
+  "refs_v4_root_mode": "0o500",
+  "returncode": 0,
+  "schema": "phase5_card6_gate3c_c6_1_eval_v4_external_ledger",
+  "start_utc": "2026-12-31T07:28:54Z",
+  "status": "COMPLETED_ONCE_FROZEN"
+}

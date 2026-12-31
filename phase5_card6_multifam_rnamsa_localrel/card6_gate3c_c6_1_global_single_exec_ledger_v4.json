@@ -1,0 +1,36 @@
+{
+  "batch_id": "PHASE5_CARD6_C6_1_LOCKED_ONCE_V2_20261230",
+  "bound_anchors": {
+    "blind_audit_json_sha256": "c2cf1f90b13cbb97b92bf4987717984e80bce223bf0e83b531dab97370c2a7ae",
+    "blind_auditor_v2_sha256": "dcef34059e9e3238ef1dd8969fa0497b69c231d2072aee3b09e7e39d9084a3f4",
+    "blind_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_c6_1_blind_v4_out",
+    "bound_pilot_receipt_sha256": "cd3f4a02d26ea32a41f14910f26e35165a26456d13e4e7ebdee2594ce811d270",
+    "dockq_worker_v2_sha256": "5bd6799e8d6f3233d28d664e33db8a01bce63424a84fb4e7b8a57fef0c93ccc7",
+    "eval_script_v2_sha256": "6d1a9f7a2935b173815394352b63e540facb921dfc0e004b6c4705ff1f94518c",
+    "gate3_engine_v3_sha256": "3755cf0f0ef00cc5766d5a3711e6e74e4e4760875348b7d6a775c1ce768fa544",
+    "master_blind_lock_sha256": "4d5c6c795822074339725b3c30091657812ae3ecf4da765a54eb9079d37f4e1e",
+    "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3c_c6_1_eval_v4_out",
+    "refs_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3c_c6_1_refs_v4_root"
+  },
+  "completed_tids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12"
+  ],
+  "eval_finished_utc": "2026-12-31T07:41:57Z",
+  "fetch_started_utc": "2026-12-31T07:28:58Z",
+  "first_ref_downloaded_utc": "2026-12-31T07:28:59Z",
+  "first_score_visible_utc": "2026-12-31T07:30:14Z",
+  "report_sha256": "14fc0ce322997f095c6feec5b91c3ed92355c50bc91bb7808beb22e2fe9aec58",
+  "schema": "phase5_card6_gate3c_global_single_exec_ledger_v2",
+  "state": "COMPLETED_ONCE"
+}
