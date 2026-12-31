@@ -1,0 +1,1853 @@
+{
+  "authorization": "Codex #1 §337.4 single-shot read-only metadata GET for fixed EMD-63833",
+  "emdb_id": "EMD-63833",
+  "http_audit": {
+    "attempts": 1,
+    "content_type": "application/json",
+    "elapsed_s": 1.322232,
+    "final_url": "https://www.ebi.ac.uk/emdb/api/entry/EMD-63833",
+    "http_status": 200,
+    "media_type": "application/json",
+    "raw_bytes": 32011,
+    "raw_sha256": "f613d498b0327971713c023a061e80814ad09929555e274a1d2e787e2ba5ec10",
+    "redirects_allowed": false,
+    "request_utc": "2026-12-31T10:19:03Z",
+    "retries_allowed": false,
+    "url": "https://www.ebi.ac.uk/emdb/api/entry/EMD-63833"
+  },
+  "runtime": {
+    "cuda_visible_devices": "",
+    "gid": 65534,
+    "groups": [],
+    "proxy_env_snapshot": {
+      "ALL_PROXY": "socks5h://127.0.0.1:7891",
+      "HTTPS_PROXY": "http://127.0.0.1:7890",
+      "HTTP_PROXY": "http://127.0.0.1:7890",
+      "NO_PROXY": "localhost,127.0.0.1,::1",
+      "all_proxy": "socks5h://127.0.0.1:7891",
+      "http_proxy": "http://127.0.0.1:7890",
+      "https_proxy": "http://127.0.0.1:7890",
+      "no_proxy": "localhost,127.0.0.1,::1"
+    },
+    "sys_flags_dont_write_bytecode": true,
+    "sys_flags_isolated": true,
+    "uid": 65534
+  },
+  "schema": "phase6_card7b_emd63833_single_shot_schema_probe_v1",
+  "schema_extracts": {
+    "admin": {
+      "authors_list": {
+        "author": {
+          "items": [
+            {
+              "instance_type": {
+                "len": 6,
+                "type": "str",
+                "value": "author"
+              },
+              "valueOf_": {
+                "len": 4,
+                "type": "str",
+                "value": "Ju J"
+              }
+            },
+            {
+              "instance_type": {
+                "len": 6,
+                "type": "str",
+                "value": "author"
+              },
+              "valueOf_": {
+                "len": 8,
+                "type": "str",
+                "value": "Tomita K"
+              }
+            }
+          ],
+          "len": 2,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "current_status": {
+        "code": {
+          "valueOf_": {
+            "len": 3,
+            "type": "str",
+            "value": "REL"
+          }
+        },
+        "date": {
+          "len": 19,
+          "type": "str",
+          "value": "2025-09-24T00:00:00"
+        },
+        "processing_site": {
+          "len": 4,
+          "type": "str",
+          "value": "PDBj"
+        }
+      },
+      "grant_support": {
+        "grant_reference": {
+          "items": [
+            {
+              "code": {
+                "len": 8,
+                "type": "str",
+                "value": "23H00368"
+              },
+              "country": {
+                "len": 5,
+                "type": "str",
+                "value": "Japan"
+              },
+              "funding_body": {
+                "len": 49,
+                "type": "str",
+                "value": "Japan Society for the Promotion of Science (JSPS)"
+              },
+              "instance_type": {
+                "len": 15,
+                "type": "str",
+                "value": "grant_reference"
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "key_dates": {
+        "deposition": {
+          "len": 19,
+          "type": "str",
+          "value": "2025-03-19T00:00:00"
+        },
+        "header_release": {
+          "len": 19,
+          "type": "str",
+          "value": "2025-08-06T00:00:00"
+        },
+        "map_release": {
+          "len": 19,
+          "type": "str",
+          "value": "2025-08-06T00:00:00"
+        },
+        "update": {
+          "len": 19,
+          "type": "str",
+          "value": "2025-09-24T00:00:00"
+        }
+      },
+      "keywords": {
+        "len": 100,
+        "type": "str",
+        "value": "m6A methyltransferase, U6 snRNA, protein-RNA complex, splicing, TRANSFERASE, TRANSFERASE-RNA complex"
+      },
+      "revision_history": {
+        "revision": {
+          "items": [
+            {
+              "change_list": {
+                "revision_change_sub_group": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "part": "<int:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "part": "<int:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "part": "<int:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "provider": "<str:max_depth>",
+                      "revision_type": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 8,
+                  "truncated": false,
+                  "type": "list"
+                }
+              },
+              "date": {
+                "len": 19,
+                "type": "str",
+                "value": "2025-08-06T00:00:00"
+              },
+              "instance_type": {
+                "len": 8,
+                "type": "str",
+                "value": "revision"
+              },
+              "version": {
+                "len": 3,
+                "type": "str",
+                "value": "1.0"
+              }
+            },
+            {
+              "change_list": {
+                "revision_change_sub_group": {
+                  "items": [
+                    {
+                      "categories": "<dict:max_depth>",
+                      "instance_type": "<str:max_depth>",
+                      "items": "<dict:max_depth>",
+                      "revision_group": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 1,
+                  "truncated": false,
+                  "type": "list"
+                }
+              },
+              "date": {
+                "len": 19,
+                "type": "str",
+                "value": "2025-09-24T00:00:00"
+              },
+              "instance_type": {
+                "len": 8,
+                "type": "str",
+                "value": "revision"
+              },
+              "version": {
+                "len": 3,
+                "type": "str",
+                "value": "1.1"
+              }
+            }
+          ],
+          "len": 2,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "sites": {
+        "deposition": {
+          "len": 4,
+          "type": "str",
+          "value": "PDBj"
+        },
+        "last_processing": {
+          "len": 4,
+          "type": "str",
+          "value": "PDBj"
+        }
+      },
+      "title": {
+        "len": 63,
+        "type": "str",
+        "value": "Cryo-EM structure of spMETTL16 in complex with U6 snRNA_delta17"
+      }
+    },
+    "crossreferences": {
+      "citation_list": {
+        "primary_citation": {
+          "citation_type": {
+            "author": {
+              "items": [
+                {
+                  "ORCID": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "0000-0003-3660-3375"
+                  },
+                  "instance_type": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "author"
+                  },
+                  "order": {
+                    "type": "int",
+                    "value": 1
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "Ju J"
+                  }
+                },
+                {
+                  "ORCID": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "0000-0002-7374-3898"
+                  },
+                  "instance_type": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "author"
+                  },
+                  "order": {
+                    "type": "int",
+                    "value": 2
+                  },
+                  "valueOf_": {
+                    "len": 8,
+                    "type": "str",
+                    "value": "Tomita K"
+                  }
+                }
+              ],
+              "len": 2,
+              "truncated": false,
+              "type": "list"
+            },
+            "country": {
+              "len": 2,
+              "type": "str",
+              "value": "UK"
+            },
+            "external_references": {
+              "items": [
+                {
+                  "instance_type": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "external_references"
+                  },
+                  "type_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "PUBMED"
+                  },
+                  "valueOf_": {
+                    "len": 8,
+                    "type": "str",
+                    "value": "40841561"
+                  }
+                },
+                {
+                  "instance_type": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "external_references"
+                  },
+                  "type_": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "DOI"
+                  },
+                  "valueOf_": {
+                    "len": 30,
+                    "type": "str",
+                    "value": "doi:10.1038/s41467-025-63021-0"
+                  }
+                },
+                {
+                  "instance_type": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "external_references"
+                  },
+                  "type_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "ISSN"
+                  },
+                  "valueOf_": {
+                    "len": 9,
+                    "type": "str",
+                    "value": "2041-1723"
+                  }
+                }
+              ],
+              "len": 3,
+              "truncated": false,
+              "type": "list"
+            },
+            "first_page": {
+              "len": 4,
+              "type": "str",
+              "value": "7708"
+            },
+            "journal": {
+              "len": 10,
+              "type": "str",
+              "value": "Nat Commun"
+            },
+            "journal_abbreviation": {
+              "len": 10,
+              "type": "str",
+              "value": "Nat Commun"
+            },
+            "last_page": {
+              "len": 4,
+              "type": "str",
+              "value": "7708"
+            },
+            "published": {
+              "type": "bool",
+              "value": true
+            },
+            "title": {
+              "len": 68,
+              "type": "str",
+              "value": "Structures and mechanisms of U6 snRNA m 6 A modification by METTL16."
+            },
+            "volume": {
+              "len": 2,
+              "type": "str",
+              "value": "16"
+            },
+            "year": {
+              "len": 4,
+              "type": "str",
+              "value": "2025"
+            }
+          }
+        }
+      },
+      "other_db_list": {
+        "db_reference": {
+          "items": [
+            {
+              "accession_id": {
+                "len": 4,
+                "type": "str",
+                "value": "9M86"
+              },
+              "content_type": {
+                "len": 11,
+                "type": "str",
+                "value": "unspecified"
+              },
+              "db_name": {
+                "len": 3,
+                "type": "str",
+                "value": "PDB"
+              },
+              "details": {
+                "len": 13,
+                "type": "str",
+                "value": "Same citation"
+              },
+              "instance_type": {
+                "len": 12,
+                "type": "str",
+                "value": "db_reference"
+              }
+            },
+            {
+              "accession_id": {
+                "len": 9,
+                "type": "str",
+                "value": "EMD-63833"
+              },
+              "content_type": {
+                "len": 20,
+                "type": "str",
+                "value": "associated EM volume"
+              },
+              "db_name": {
+                "len": 4,
+                "type": "str",
+                "value": "EMDB"
+              },
+              "details": {
+                "len": 63,
+                "type": "str",
+                "value": "Cryo-EM structure of SpMETTL16 in complex with U6 snRNA_delta17"
+              },
+              "instance_type": {
+                "len": 12,
+                "type": "str",
+                "value": "db_reference"
+              }
+            }
+          ],
+          "len": 2,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "pdb_list": {
+        "pdb_reference": {
+          "items": [
+            {
+              "instance_type": {
+                "len": 13,
+                "type": "str",
+                "value": "pdb_reference"
+              },
+              "pdb_id": {
+                "len": 4,
+                "type": "str",
+                "value": "9u47"
+              },
+              "relationship": {
+                "in_frame": {
+                  "len": 11,
+                  "type": "str",
+                  "value": "FULLOVERLAP"
+                }
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      }
+    },
+    "interpretation": {
+      "half_map_list": {
+        "half_map": {
+          "items": [
+            {
+              "axis_order": {
+                "fast": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "X"
+                },
+                "medium": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "Y"
+                },
+                "slow": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "Z"
+                }
+              },
+              "cell": {
+                "a": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "alpha": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                },
+                "b": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "beta": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                },
+                "c": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "gamma": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                }
+              },
+              "contour_list": {
+                "contour": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "primary": "<bool:max_depth>",
+                      "source": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 1,
+                  "truncated": false,
+                  "type": "list"
+                }
+              },
+              "data_type": {
+                "len": 47,
+                "type": "str",
+                "value": "IMAGE STORED AS FLOATING POINT NUMBER (4 BYTES)"
+              },
+              "dimensions": {
+                "col": {
+                  "type": "int",
+                  "value": 288
+                },
+                "row": {
+                  "type": "int",
+                  "value": 288
+                },
+                "sec": {
+                  "type": "int",
+                  "value": 288
+                }
+              },
+              "file": {
+                "len": 27,
+                "type": "str",
+                "value": "emd_63833_half_map_2.map.gz"
+              },
+              "format": {
+                "len": 4,
+                "type": "str",
+                "value": "CCP4"
+              },
+              "instance_type": {
+                "len": 8,
+                "type": "str",
+                "value": "half_map"
+              },
+              "label": {
+                "len": 35,
+                "type": "str",
+                "value": "::::EMDATABANK.org::::EMD-63833::::"
+              },
+              "origin": {
+                "col": {
+                  "type": "int",
+                  "value": 0
+                },
+                "row": {
+                  "type": "int",
+                  "value": 0
+                },
+                "sec": {
+                  "type": "int",
+                  "value": 0
+                }
+              },
+              "pixel_spacing": {
+                "x": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                },
+                "y": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                },
+                "z": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                }
+              },
+              "size_kbytes": {
+                "type": "int",
+                "value": 95552
+              },
+              "spacing": {
+                "x": {
+                  "type": "int",
+                  "value": 288
+                },
+                "y": {
+                  "type": "int",
+                  "value": 288
+                },
+                "z": {
+                  "type": "int",
+                  "value": 288
+                }
+              },
+              "statistics": {
+                "average": {
+                  "type": "float",
+                  "value": 0.00013291798
+                },
+                "maximum": {
+                  "type": "float",
+                  "value": 0.17083049
+                },
+                "minimum": {
+                  "type": "float",
+                  "value": -0.08246246
+                },
+                "std": {
+                  "type": "float",
+                  "value": 0.0049802787
+                }
+              },
+              "symmetry": {
+                "space_group": {
+                  "type": "int",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "axis_order": {
+                "fast": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "X"
+                },
+                "medium": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "Y"
+                },
+                "slow": {
+                  "len": 1,
+                  "type": "str",
+                  "value": "Z"
+                }
+              },
+              "cell": {
+                "a": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "alpha": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                },
+                "b": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "beta": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                },
+                "c": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 6,
+                    "type": "str",
+                    "value": "239.04"
+                  }
+                },
+                "gamma": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "deg"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "90.0"
+                  }
+                }
+              },
+              "contour_list": {
+                "contour": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "primary": "<bool:max_depth>",
+                      "source": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 1,
+                  "truncated": false,
+                  "type": "list"
+                }
+              },
+              "data_type": {
+                "len": 47,
+                "type": "str",
+                "value": "IMAGE STORED AS FLOATING POINT NUMBER (4 BYTES)"
+              },
+              "dimensions": {
+                "col": {
+                  "type": "int",
+                  "value": 288
+                },
+                "row": {
+                  "type": "int",
+                  "value": 288
+                },
+                "sec": {
+                  "type": "int",
+                  "value": 288
+                }
+              },
+              "file": {
+                "len": 27,
+                "type": "str",
+                "value": "emd_63833_half_map_1.map.gz"
+              },
+              "format": {
+                "len": 4,
+                "type": "str",
+                "value": "CCP4"
+              },
+              "instance_type": {
+                "len": 8,
+                "type": "str",
+                "value": "half_map"
+              },
+              "label": {
+                "len": 35,
+                "type": "str",
+                "value": "::::EMDATABANK.org::::EMD-63833::::"
+              },
+              "origin": {
+                "col": {
+                  "type": "int",
+                  "value": 0
+                },
+                "row": {
+                  "type": "int",
+                  "value": 0
+                },
+                "sec": {
+                  "type": "int",
+                  "value": 0
+                }
+              },
+              "pixel_spacing": {
+                "x": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                },
+                "y": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                },
+                "z": {
+                  "units": {
+                    "len": 1,
+                    "type": "str",
+                    "value": "Å"
+                  },
+                  "valueOf_": {
+                    "len": 4,
+                    "type": "str",
+                    "value": "0.83"
+                  }
+                }
+              },
+              "size_kbytes": {
+                "type": "int",
+                "value": 95552
+              },
+              "spacing": {
+                "x": {
+                  "type": "int",
+                  "value": 288
+                },
+                "y": {
+                  "type": "int",
+                  "value": 288
+                },
+                "z": {
+                  "type": "int",
+                  "value": 288
+                }
+              },
+              "statistics": {
+                "average": {
+                  "type": "float",
+                  "value": 0.00013061435
+                },
+                "maximum": {
+                  "type": "float",
+                  "value": 0.17558515
+                },
+                "minimum": {
+                  "type": "float",
+                  "value": -0.09487737
+                },
+                "std": {
+                  "type": "float",
+                  "value": 0.004977146
+                }
+              },
+              "symmetry": {
+                "space_group": {
+                  "type": "int",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "len": 2,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "modelling_list": {
+        "modelling": {
+          "items": [
+            {
+              "initial_model": {
+                "items": [
+                  {
+                    "chain": {
+                      "initial_model_type": "<str:max_depth>",
+                      "source_name": "<str:max_depth>"
+                    },
+                    "instance_type": {
+                      "len": 13,
+                      "type": "str",
+                      "value": "initial_model"
+                    }
+                  }
+                ],
+                "len": 1,
+                "truncated": false,
+                "type": "list"
+              },
+              "instance_type": {
+                "len": 9,
+                "type": "str",
+                "value": "modelling"
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "segmentation_list": {
+        "segmentation": {
+          "items": [
+            {
+              "file": {
+                "len": 19,
+                "type": "str",
+                "value": "emd_63833_msk_1.map"
+              },
+              "instance_type": {
+                "len": 12,
+                "type": "str",
+                "value": "segmentation"
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      }
+    },
+    "map": {
+      "annotation_details": {
+        "len": 26,
+        "type": "str",
+        "value": "Processed by DeepEMhancer."
+      },
+      "axis_order": {
+        "fast": {
+          "len": 1,
+          "type": "str",
+          "value": "X"
+        },
+        "medium": {
+          "len": 1,
+          "type": "str",
+          "value": "Y"
+        },
+        "slow": {
+          "len": 1,
+          "type": "str",
+          "value": "Z"
+        }
+      },
+      "cell": {
+        "a": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 6,
+            "type": "str",
+            "value": "239.04"
+          }
+        },
+        "alpha": {
+          "units": {
+            "len": 3,
+            "type": "str",
+            "value": "deg"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "90.0"
+          }
+        },
+        "b": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 6,
+            "type": "str",
+            "value": "239.04"
+          }
+        },
+        "beta": {
+          "units": {
+            "len": 3,
+            "type": "str",
+            "value": "deg"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "90.0"
+          }
+        },
+        "c": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 6,
+            "type": "str",
+            "value": "239.04"
+          }
+        },
+        "gamma": {
+          "units": {
+            "len": 3,
+            "type": "str",
+            "value": "deg"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "90.0"
+          }
+        }
+      },
+      "contour_list": {
+        "contour": {
+          "items": [
+            {
+              "instance_type": {
+                "len": 7,
+                "type": "str",
+                "value": "contour"
+              },
+              "level": {
+                "type": "float",
+                "value": 0.0411
+              },
+              "primary": {
+                "type": "bool",
+                "value": true
+              },
+              "source": {
+                "len": 6,
+                "type": "str",
+                "value": "AUTHOR"
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "data_type": {
+        "len": 47,
+        "type": "str",
+        "value": "IMAGE STORED AS FLOATING POINT NUMBER (4 BYTES)"
+      },
+      "dimensions": {
+        "col": {
+          "type": "int",
+          "value": 288
+        },
+        "row": {
+          "type": "int",
+          "value": 288
+        },
+        "sec": {
+          "type": "int",
+          "value": 288
+        }
+      },
+      "file": {
+        "len": 16,
+        "type": "str",
+        "value": "emd_63833.map.gz"
+      },
+      "format": {
+        "len": 4,
+        "type": "str",
+        "value": "CCP4"
+      },
+      "label": {
+        "len": 35,
+        "type": "str",
+        "value": "::::EMDATABANK.org::::EMD-63833::::"
+      },
+      "origin": {
+        "col": {
+          "type": "int",
+          "value": 0
+        },
+        "row": {
+          "type": "int",
+          "value": 0
+        },
+        "sec": {
+          "type": "int",
+          "value": 0
+        }
+      },
+      "pixel_spacing": {
+        "x": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "0.83"
+          }
+        },
+        "y": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "0.83"
+          }
+        },
+        "z": {
+          "units": {
+            "len": 1,
+            "type": "str",
+            "value": "Å"
+          },
+          "valueOf_": {
+            "len": 4,
+            "type": "str",
+            "value": "0.83"
+          }
+        }
+      },
+      "size_kbytes": {
+        "type": "int",
+        "value": 95552
+      },
+      "spacing": {
+        "x": {
+          "type": "int",
+          "value": 288
+        },
+        "y": {
+          "type": "int",
+          "value": 288
+        },
+        "z": {
+          "type": "int",
+          "value": 288
+        }
+      },
+      "statistics": {
+        "average": {
+          "type": "float",
+          "value": 0.0006548961
+        },
+        "maximum": {
+          "type": "float",
+          "value": 2.4385934
+        },
+        "minimum": {
+          "type": "float",
+          "value": -0.0017254734
+        },
+        "std": {
+          "type": "float",
+          "value": 0.01923361
+        }
+      },
+      "symmetry": {
+        "space_group": {
+          "type": "int",
+          "value": 1
+        }
+      }
+    },
+    "sample": {
+      "macromolecule_list": {
+        "macromolecule": {
+          "items": [
+            {
+              "instance_type": {
+                "len": 3,
+                "type": "str",
+                "value": "rna"
+              },
+              "macromolecule_id": {
+                "type": "int",
+                "value": 1
+              },
+              "molecular_weight": {
+                "theoretical": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "MDa"
+                  },
+                  "valueOf_": {
+                    "len": 11,
+                    "type": "str",
+                    "value": "0.026476871"
+                  }
+                }
+              },
+              "name": {
+                "valueOf_": {
+                  "len": 20,
+                  "type": "str",
+                  "value": "U6 small nuclear RNA"
+                }
+              },
+              "natural_source": {
+                "database": {
+                  "len": 4,
+                  "type": "str",
+                  "value": "NCBI"
+                },
+                "organism": {
+                  "ncbi": {
+                    "type": "int",
+                    "value": 4896
+                  },
+                  "valueOf_": {
+                    "len": 25,
+                    "type": "str",
+                    "value": "Schizosaccharomyces pombe"
+                  }
+                }
+              },
+              "number_of_copies": {
+                "len": 1,
+                "type": "str",
+                "value": "1"
+              },
+              "sequence": {
+                "external_references": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "type_": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 1,
+                  "truncated": false,
+                  "type": "list"
+                },
+                "string": {
+                  "len": 83,
+                  "type": "str",
+                  "value": "GGUCAAAUUGAAACGAUACAGAGAAGAUUAGCAUGGCCCCUGCACAAGGAUGACACUGCGACAUUGAGAGAAAACCCAUU UU"
+                }
+              }
+            },
+            {
+              "details": {
+                "len": 160,
+                "type": "str",
+                "value": "Residues MET A -22 to SER A 0 are expression tags. MET A 1 to PHE A 23 are part of the protein sequence, based on pub..."
+              },
+              "ec_number": {
+                "items": [
+                  {
+                    "len": 9,
+                    "type": "str",
+                    "value": "2.1.1.346"
+                  }
+                ],
+                "len": 1,
+                "truncated": false,
+                "type": "list"
+              },
+              "enantiomer": {
+                "len": 4,
+                "type": "str",
+                "value": "LEVO"
+              },
+              "instance_type": {
+                "len": 18,
+                "type": "str",
+                "value": "protein_or_peptide"
+              },
+              "macromolecule_id": {
+                "type": "int",
+                "value": 2
+              },
+              "molecular_weight": {
+                "theoretical": {
+                  "units": {
+                    "len": 3,
+                    "type": "str",
+                    "value": "MDa"
+                  },
+                  "valueOf_": {
+                    "len": 19,
+                    "type": "str",
+                    "value": "0.04844222299999999"
+                  }
+                }
+              },
+              "name": {
+                "valueOf_": {
+                  "len": 58,
+                  "type": "str",
+                  "value": "U6 small nuclear RNA (adenine-(43)-N(6))-methyltransferase"
+                }
+              },
+              "natural_source": {
+                "database": {
+                  "len": 4,
+                  "type": "str",
+                  "value": "NCBI"
+                },
+                "organism": {
+                  "ncbi": {
+                    "type": "int",
+                    "value": 4896
+                  },
+                  "valueOf_": {
+                    "len": 25,
+                    "type": "str",
+                    "value": "Schizosaccharomyces pombe"
+                  }
+                },
+                "strain": {
+                  "len": 5,
+                  "type": "str",
+                  "value": "ED668"
+                }
+              },
+              "number_of_copies": {
+                "len": 1,
+                "type": "str",
+                "value": "1"
+              },
+              "recombinant_expression": {
+                "database": {
+                  "len": 4,
+                  "type": "str",
+                  "value": "NCBI"
+                },
+                "recombinant_organism": {
+                  "ncbi": {
+                    "type": "int",
+                    "value": 469008
+                  },
+                  "valueOf_": {
+                    "len": 26,
+                    "type": "str",
+                    "value": "Escherichia coli BL21(DE3)"
+                  }
+                }
+              },
+              "sequence": {
+                "external_references": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "type_": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    }
+                  ],
+                  "len": 1,
+                  "truncated": false,
+                  "type": "list"
+                },
+                "string": {
+                  "len": 426,
+                  "type": "str",
+                  "value": "MGSSHHHHHHSSGLVPRGSHMASMTDKTDIINFDSLARDYPDLRSFVKNGRIDFWNEDAIRTLGKAILDRDYSLRVEFPE NRLCPMVPNRATYIRYIHDLLSSTSGQKDKKRIIGL..."
+                }
+              }
+            }
+          ],
+          "len": 2,
+          "truncated": false,
+          "type": "list"
+        }
+      },
+      "name": {
+        "valueOf_": {
+          "len": 103,
+          "type": "str",
+          "value": "Schizosaccharomyces pombe N6-methyladenosine methyltransferase METTL16 in complex with U6 snRNA_delta17"
+        }
+      },
+      "supramolecule_list": {
+        "supramolecule": {
+          "items": [
+            {
+              "instance_type": {
+                "len": 21,
+                "type": "str",
+                "value": "complex_supramolecule"
+              },
+              "macromolecule_list": {
+                "macromolecule": {
+                  "items": [
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "macromolecule_id": "<int:max_depth>"
+                    },
+                    {
+                      "instance_type": "<str:max_depth>",
+                      "macromolecule_id": "<int:max_depth>"
+                    }
+                  ],
+                  "len": 2,
+                  "truncated": false,
+                  "type": "list"
+                }
+              },
+              "name": {
+                "valueOf_": {
+                  "len": 103,
+                  "type": "str",
+                  "value": "Schizosaccharomyces pombe N6-methyladenosine methyltransferase METTL16 in complex with U6 snRNA_delta17"
+                }
+              },
+              "natural_source": {
+                "items": [
+                  {
+                    "database": {
+                      "len": 4,
+                      "type": "str",
+                      "value": "NCBI"
+                    },
+                    "instance_type": {
+                      "len": 14,
+                      "type": "str",
+                      "value": "natural_source"
+                    },
+                    "organism": {
+                      "ncbi": "<int:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    }
+                  }
+                ],
+                "len": 1,
+                "truncated": false,
+                "type": "list"
+              },
+              "parent": {
+                "type": "int",
+                "value": 0
+              },
+              "supramolecule_id": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "len": 1,
+          "truncated": false,
+          "type": "list"
+        }
+      }
+    },
+    "structure_determination_list": {
+      "structure_determination": {
+        "items": [
+          {
+            "aggregation_state": {
+              "len": 8,
+              "type": "str",
+              "value": "particle"
+            },
+            "image_processing": {
+              "items": [
+                {
+                  "ctf_correction": {
+                    "software_list": {
+                      "software": "<list:max_depth>"
+                    },
+                    "type_": {
+                      "len": 39,
+                      "type": "str",
+                      "value": "PHASE FLIPPING AND AMPLITUDE CORRECTION"
+                    }
+                  },
+                  "final_angle_assignment": {
+                    "software_list": {
+                      "software": "<list:max_depth>"
+                    },
+                    "type_": {
+                      "len": 18,
+                      "type": "str",
+                      "value": "MAXIMUM LIKELIHOOD"
+                    }
+                  },
+                  "final_reconstruction": {
+                    "applied_symmetry": {
+                      "point_group": "<str:max_depth>"
+                    },
+                    "number_images_used": {
+                      "type": "int",
+                      "value": 173139
+                    },
+                    "resolution": {
+                      "res_type": "<str:max_depth>",
+                      "units": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    },
+                    "resolution_method": {
+                      "len": 17,
+                      "type": "str",
+                      "value": "FSC 0.143 CUT-OFF"
+                    },
+                    "software_list": {
+                      "software": "<list:max_depth>"
+                    }
+                  },
+                  "image_processing_id": {
+                    "type": "int",
+                    "value": 1
+                  },
+                  "image_recording_id": {
+                    "type": "int",
+                    "value": 1
+                  },
+                  "initial_angle_assignment": {
+                    "software_list": {
+                      "software": "<list:max_depth>"
+                    },
+                    "type_": {
+                      "len": 18,
+                      "type": "str",
+                      "value": "MAXIMUM LIKELIHOOD"
+                    }
+                  },
+                  "instance_type": {
+                    "len": 25,
+                    "type": "str",
+                    "value": "singleparticle_processing"
+                  },
+                  "particle_selection": {
+                    "items": [
+                      {
+                        "instance_type": "<str:max_depth>",
+                        "number_selected": "<int:max_depth>"
+                      }
+                    ],
+                    "len": 1,
+                    "truncated": false,
+                    "type": "list"
+                  },
+                  "startup_model": {
+                    "items": [
+                      {
+                        "instance_type": "<str:max_depth>",
+                        "type_of_model": "<str:max_depth>"
+                      }
+                    ],
+                    "len": 1,
+                    "truncated": false,
+                    "type": "list"
+                  }
+                }
+              ],
+              "len": 1,
+              "truncated": false,
+              "type": "list"
+            },
+            "instance_type": {
+              "len": 23,
+              "type": "str",
+              "value": "structure_determination"
+            },
+            "method": {
+              "len": 14,
+              "type": "str",
+              "value": "singleParticle"
+            },
+            "microscopy_list": {
+              "microscopy": {
+                "items": [
+                  {
+                    "acceleration_voltage": {
+                      "units": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    },
+                    "cooling_holder_cryogen": {
+                      "len": 8,
+                      "type": "str",
+                      "value": "NITROGEN"
+                    },
+                    "electron_source": {
+                      "len": 18,
+                      "type": "str",
+                      "value": "FIELD EMISSION GUN"
+                    },
+                    "illumination_mode": {
+                      "len": 10,
+                      "type": "str",
+                      "value": "FLOOD BEAM"
+                    },
+                    "image_recording_list": {
+                      "image_recording": "<list:max_depth>"
+                    },
+                    "imaging_mode": {
+                      "len": 12,
+                      "type": "str",
+                      "value": "BRIGHT FIELD"
+                    },
+                    "instance_type": {
+                      "len": 26,
+                      "type": "str",
+                      "value": "single_particle_microscopy"
+                    },
+                    "microscope": {
+                      "len": 9,
+                      "type": "str",
+                      "value": "TFS KRIOS"
+                    },
+                    "microscopy_id": {
+                      "type": "int",
+                      "value": 1
+                    },
+                    "nominal_cs": {
+                      "units": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    },
+                    "nominal_defocus_max": {
+                      "units": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    },
+                    "nominal_defocus_min": {
+                      "units": "<str:max_depth>",
+                      "valueOf_": "<str:max_depth>"
+                    },
+                    "nominal_magnification": {
+                      "type": "float",
+                      "value": 105000.0
+                    }
+                  }
+                ],
+                "len": 1,
+                "truncated": false,
+                "type": "list"
+              }
+            },
+            "specimen_preparation_list": {
+              "specimen_preparation": {
+                "items": [
+                  {
+                    "buffer": {
+                      "ph": "<float:max_depth>"
+                    },
+                    "grid": {
+                      "material": "<str:max_depth>",
+                      "mesh": "<int:max_depth>",
+                      "model": "<str:max_depth>",
+                      "pretreatment": "<dict:max_depth>"
+                    },
+                    "instance_type": {
+                      "len": 27,
+                      "type": "str",
+                      "value": "single_particle_preparation"
+                    },
+                    "preparation_id": {
+                      "type": "int",
+                      "value": 1
+                    },
+                    "vitrification": {
+                      "chamber_humidity": "<dict:max_depth>",
+                      "chamber_temperature": "<dict:max_depth>",
+                      "cryogen_name": "<str:max_depth>",
+                      "instrument": "<str:max_depth>"
+                    }
+                  }
+                ],
+                "len": 1,
+                "truncated": false,
+                "type": "list"
+              }
+            },
+            "structure_determination_id": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "len": 1,
+        "truncated": false,
+        "type": "list"
+      }
+    }
+  },
+  "scope_disclaimer": "Independent public metadata schema verification ONLY; NOT a Pre-Lock v1.3 re-screen and confers ZERO eligibility status to 9U47.",
+  "top_level_keys": [
+    "_id",
+    "admin",
+    "crossreferences",
+    "emdb_id",
+    "interpretation",
+    "map",
+    "sample",
+    "structure_determination_list",
+    "version"
+  ],
+  "utc_completed": "2026-12-31T10:19:04Z"
+}

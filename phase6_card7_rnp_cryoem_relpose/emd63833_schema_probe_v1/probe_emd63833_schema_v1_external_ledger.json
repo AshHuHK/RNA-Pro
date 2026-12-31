@@ -1,0 +1,42 @@
+{
+  "codex1_authorization_section": 337,
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/probe_emd63833_schema_v1.py",
+    "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/out_nobody"
+  ],
+  "end_utc": "2026-12-31T10:19:04Z",
+  "external_wall_s": 1.433725,
+  "log_content": "EMD63833_SCHEMA_PROBE_V1_DONE status=200 raw_bytes=32011 raw_sha256=f613d498b0327971713c023a061e80814ad09929555e274a1d2e787e2ba5ec10 audit_sha256=5d56b3bb75a0b8ec10d77ba2d3339850964c94e42debf07b80c118e4ad06ffbc\n",
+  "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/out_nobody",
+  "proxy_env_snapshot": {
+    "ALL_PROXY": "socks5h://127.0.0.1:7891",
+    "HTTPS_PROXY": "http://127.0.0.1:7890",
+    "HTTP_PROXY": "http://127.0.0.1:7890",
+    "NO_PROXY": "localhost,127.0.0.1,::1",
+    "all_proxy": "socks5h://127.0.0.1:7891",
+    "http_proxy": "http://127.0.0.1:7890",
+    "https_proxy": "http://127.0.0.1:7890",
+    "no_proxy": "localhost,127.0.0.1,::1"
+  },
+  "raw_metadata_bytes": 32011,
+  "raw_metadata_exists": true,
+  "raw_metadata_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/out_nobody/emd63833_raw_metadata.json",
+  "raw_metadata_sha256": "f613d498b0327971713c023a061e80814ad09929555e274a1d2e787e2ba5ec10",
+  "returncode": 0,
+  "run_log_bytes": 211,
+  "run_log_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/probe_emd63833_schema_v1_run.log",
+  "run_log_sha256": "f5d24f735b4d94bc824987fdbedb12ddfda274d29416d9dd0b9d2ea3ce8c1ccc",
+  "schema": "phase6_card7b_emd63833_schema_probe_v1_external_ledger",
+  "schema_audit_bytes": 52407,
+  "schema_audit_exists": true,
+  "schema_audit_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/out_nobody/emd63833_schema_audit.json",
+  "schema_audit_sha256": "5d56b3bb75a0b8ec10d77ba2d3339850964c94e42debf07b80c118e4ad06ffbc",
+  "script_bytes": 11155,
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/emd63833_schema_probe_v1/probe_emd63833_schema_v1.py",
+  "script_sha256": "bc9989055f2eb58110148167c170984efac0f3a71f85f57c725d2af5358a6182",
+  "start_utc": "2026-12-31T10:19:03Z",
+  "status": "COMPLETED_ONCE_FROZEN"
+}
