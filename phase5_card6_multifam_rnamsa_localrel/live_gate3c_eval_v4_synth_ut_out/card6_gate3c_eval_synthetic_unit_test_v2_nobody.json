@@ -1,0 +1,13 @@
+{
+  "ALL_CARD6_EVAL_V2_SYNTHETIC_UNIT_TESTS_PASS": true,
+  "cryoem_structure_model_revision_filter_verified": true,
+  "dockq_v2_cross_class_6of7_no_swap_verified": true,
+  "dockq_v2_intraclass_pp_vs_pr_conflict_verified": true,
+  "dockq_v2_self_nan_nonshrinking_verified": true,
+  "intra_and_interchain_3d_bp_separated_verified": true,
+  "process_isolation_parent_socket_unblocked_offline_blocked": true,
+  "same_raw_top1_preserves_24_denominator_on_missing_sstar": true,
+  "schema": "phase5_card6_gate3c_eval_synthetic_unit_test_v2",
+  "single_exec_lock_atomic_replace_and_repeat_block_ok": true,
+  "zero_real_card6_files_read_or_statted": true
+}

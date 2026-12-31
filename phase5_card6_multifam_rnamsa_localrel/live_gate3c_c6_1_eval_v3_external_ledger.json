@@ -1,0 +1,10 @@
+{
+  "end_utc": "2026-12-31T07:14:32Z",
+  "external_wall_s": 5.386485,
+  "global_lock_exists": false,
+  "global_lock_sha256": null,
+  "returncode": 1,
+  "schema": "phase5_card6_gate3c_c6_1_eval_v3_external_ledger",
+  "start_utc": "2026-12-31T07:14:27Z",
+  "status": "HALTED_FAILED_NO_AUTO_RETRY"
+}
