@@ -1,0 +1,22 @@
+{
+  "ALL_CARD7_STAGE3_GATE1_OFFLINE_UT_V7_PASS": true,
+  "live_v5_polypeptide_d_and_mmseqs_xuo_audit_verified": true,
+  "network_hard_blocked": true,
+  "protenix_1024_boundary_topo_sha256": "0abf3d8368a134f30226eb7fa1eb03db044d9bee917e9d58ef0721479abead79",
+  "real_rfam14_9_cmscan_verified": {
+    "n_cm_files_sha_verified": 5,
+    "status": "COMPLETED_PINNED_RFAM_14_9",
+    "tblout_data_rows_sha256": "e38466f02bcd66eab0527d0c07c8d3ae843dc3a876b2540e44baa1b3afad7cf8"
+  },
+  "schema": "phase6_card7_stage3_gate1_offline_unit_test_v7",
+  "section_315_3_item1_equal_len_raw_vs_can_and_mse_bridge_verified": true,
+  "section_315_3_item2_alias_collapsed_quarantine_verified": true,
+  "section_315_4_project_clash_7890_7891_combo_verified": true,
+  "section_319_3_passing_qc_sample_type_audit_verified": true,
+  "section_319_3_unified_nested_type_and_d_prot_conflict_verified": 23,
+  "section_327_4_all_4_d_entity_corruption_traps_and_role_disclosure_verified": true,
+  "section_327_4_source_aware_hist_self_hit_and_illegal_aa_verified": true,
+  "utc": "2026-12-31T08:58:13Z",
+  "wall_s": 38.731,
+  "zero_real_cohort_data_touched": true
+}
