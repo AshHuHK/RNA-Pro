@@ -1,0 +1,19 @@
+{
+  "ALL_CARD7_STAGE3_GATE1_OFFLINE_UT_V3_PASS": true,
+  "network_hard_blocked": true,
+  "protenix_1024_boundary_topo_sha256": "0abf3d8368a134f30226eb7fa1eb03db044d9bee917e9d58ef0721479abead79",
+  "real_rfam14_9_cmscan_verified": {
+    "n_cm_files_sha_verified": 5,
+    "status": "COMPLETED_PINNED_RFAM_14_9",
+    "tblout_data_rows_sha256": "e38466f02bcd66eab0527d0c07c8d3ae843dc3a876b2540e44baa1b3afad7cf8"
+  },
+  "schema": "phase6_card7_stage3_gate1_offline_unit_test_v3",
+  "section_311_3_item1_full_frame_per_entity_completeness_verified": true,
+  "section_311_3_item2_bidirectional_transitive_obs_spr_verified": true,
+  "section_311_3_item3_snapshot_bounds_pre_graph_verified": true,
+  "section_311_3_item4_emdb_1p1r_mapgz_nm_subtraction_rawid_verified": 12,
+  "section_311_3_item5_allcase_proxy_and_exact_media_type_verified": true,
+  "utc": "2026-12-31T07:35:33Z",
+  "wall_s": 27.276,
+  "zero_real_cohort_data_touched": true
+}
