@@ -1,0 +1,16 @@
+{
+  "ALL_CARD7_STAGE3_GATE3C_OFFLINE_UT_V1_PASS": true,
+  "adj_6of6_p_exact": 0.03125,
+  "adj_6w_plus_techfail_p_max": 0.125,
+  "cf_identity_max_err": 0.0,
+  "half2_unseal_integrity_guards_verified": true,
+  "network_hard_blocked": true,
+  "schema": "phase6_card7_stage3_gate3c_offline_unit_test_v1",
+  "single_exec_lock_verified": true,
+  "utc": "2026-12-31T00:59:41Z",
+  "wall_s": 25.284,
+  "zero_refit_rscc_free_bad_global": 0.829147,
+  "zero_refit_rscc_free_bad_local_rna": 0.595368,
+  "zero_refit_rscc_free_true_global": 0.902554,
+  "zero_refit_rscc_free_true_local_rna": 0.991026
+}
