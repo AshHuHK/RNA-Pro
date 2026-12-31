@@ -1,0 +1,128 @@
+{
+  "all_pass": true,
+  "blocks": [
+    {
+      "block": "block1_runtime_prelock_proxy_decimal_json",
+      "ok": true,
+      "prelock_sha": "fda23a4fc5bdc6590de2818615ec0f24115dddbf5fbc167dd8f6029ef578df0d"
+    },
+    {
+      "block": "block2_typed_normalization_and_v7_nonstd",
+      "n_bad_rejected": 15,
+      "ok": true
+    },
+    {
+      "block": "block3_emdb_qc_and_all_343_regressions",
+      "n_neg_checked": 23,
+      "ok": true
+    },
+    {
+      "G_R2": 8,
+      "R2_reps": [
+        "C2HP",
+        "CM20",
+        "CTA1",
+        "CTB2",
+        "DEMO",
+        "DFRE",
+        "SHMA",
+        "TRA1"
+      ],
+      "block": "block4_5_graph_2hop_alias_bad_emdb_and_proxy_propagation",
+      "four_rule_G": {
+        "R1_S_H_union_P_H": 9,
+        "R2_S_H_union_S_P_S_H_PRIMARY": 8,
+        "R3_FULL_ENTITY_S_U_P_CLOSURE": 7,
+        "R4_SAME_SNAPSHOT_WHOLE_PDB_PROJECTION": 6
+      },
+      "hist_closure_rounds": 3,
+      "ok": true
+    },
+    {
+      "block": "block6_derangement_64_masks_oracle",
+      "feasible": 37,
+      "infeasible": 27,
+      "ok": true
+    },
+    {
+      "block": "block7_real_pinned_local_dependencies_integration",
+      "hist80_count": 80,
+      "ncbi_nodes_count": 3473629,
+      "ok": true,
+      "protenix_20_16_atoms": 509,
+      "protenix_20_16_tokens": 36,
+      "protenix_20_16_topo_sha256": "b3b443be024d1e298261372db2d1da351479d0511b53cd321ccddda6c89ea83e",
+      "real_cmscan_status_G0": "SKIPPED_EMPTY_ENROLLED_COHORT",
+      "real_cmscan_status_G1": "COMPLETED_PINNED_RFAM_14_9"
+    },
+    {
+      "article_G_same_cit_AND_stack": 5,
+      "article_G_same_cit_only": 6,
+      "article_G_same_stack_only": 5,
+      "block": "block8_all_345_counterexamples_end_to_end",
+      "f6_filtering_applied_G": 5,
+      "f6_missing_prov_G": 6,
+      "f6_missing_prov_mismap": "UNIDENTIFIED_NO_DERANGEMENT",
+      "obs_spr_1to2_ambiguous_pairs": 1,
+      "obs_spr_1to2_unique_edges": 0,
+      "ok": true,
+      "votes_G_not_derived_from": 6
+    },
+    {
+      "ambiguous_cue_blocked_distinct_and_halted_R2": true,
+      "block": "block9_all_347_wording_lineage_and_transport_whitelist",
+      "ok": true,
+      "proxy_death_before_retry_raises_ClashProxyError": true,
+      "transport_non_retryable_cases_checked": 9,
+      "transport_retryable_codes_checked": 5,
+      "wording_G_derived_unrelated_dataset": 6,
+      "wording_G_particles_shared_with": 5,
+      "wording_G_same_particle_stack": 5,
+      "wording_G_same_particles_plural": 5
+    },
+    {
+      "G_different_map_same_particles": 5,
+      "G_different_recon_same_particles": 5,
+      "G_not_derived_same_particles_control": 6,
+      "G_not_same_particles_control": 6,
+      "block": "block10_349_negation_scope_and_conflict",
+      "conflicting_scope_same_and_cross_clause_halted_R2": true,
+      "ok": true
+    },
+    {
+      "block": "block11_cmscan_hardening_sanitization_stderr_and_isolation",
+      "full_recovery_matches_batch_digests": true,
+      "n_sanitized_chars_untruncated": 25,
+      "ok": true,
+      "partial_recovery_adopted_vs_failed": [
+        3,
+        1
+      ],
+      "sanitized_real_cmscan_status": "COMPLETED_PINNED_RFAM_14_9",
+      "short_lt10nt_unscreened_pdbs": [
+        "H009"
+      ],
+      "untruncated_stderr_and_parse_distinction_ok": true
+    }
+  ],
+  "deterministic_fields_sha256": "9a213be6f99b6bdd34b4b86f4eb8a9ebc4c8dd7af86b3d8b912436bafb7825c2",
+  "gate1_script_sha256": "16d2c4653eaf1812577df88180f12837cd6efbc896629a15709103d5b0cec958",
+  "prelock_v2_0_sha256": "fda23a4fc5bdc6590de2818615ec0f24115dddbf5fbc167dd8f6029ef578df0d",
+  "runtime_env_deterministic": {
+    "cuda_visible_devices": "",
+    "gid": 65534,
+    "groups": [],
+    "sys_flags_dont_write_bytecode": true,
+    "sys_flags_isolated": true,
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "uid": 65534
+  },
+  "schema": "phase6_card7b_gate1_v7_offline_synthetic_ut",
+  "utc": "2026-12-31T12:57:26Z",
+  "wall_s": 46.0949
+}

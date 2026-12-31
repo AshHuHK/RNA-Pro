@@ -1,0 +1,161 @@
+{
+  "authorization": "Codex #1 v7 Single-Shot Gate 1 Authorization + Frozen Pre-Lock v2.0 (fda23a4f...)",
+  "cmscan_status": "PARTIAL_HIST80_CMSCAN_EXPLICITLY_UNSCREENED",
+  "consistency_checks": {
+    "out_mode_0444": true,
+    "out_owner_65534": true,
+    "prelock_sha_matches_frozen": true,
+    "schema_matches_v7": true,
+    "snapshot_date_matches_ledger": true,
+    "worker_uid_65534_groups_empty": true
+  },
+  "controller_exit_code": 0,
+  "end_utc": "2026-12-31T14:04:50Z",
+  "exception": null,
+  "four_rule_summary_G": {
+    "R1_S_H_union_P_H": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "n_conflict_components": 10,
+      "n_vcand_entries": 26
+    },
+    "R2_S_H_union_S_P_S_H_PRIMARY": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "n_conflict_components": 8,
+      "n_vcand_entries": 10
+    },
+    "R3_FULL_ENTITY_S_U_P_CLOSURE": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "n_conflict_components": 8,
+      "n_vcand_entries": 10
+    },
+    "R4_SAME_SNAPSHOT_WHOLE_PDB_PROJECTION": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "n_conflict_components": 5,
+      "n_vcand_entries": 7
+    }
+  },
+  "mismap_status": "UNIDENTIFIED_NO_DERANGEMENT",
+  "out_dir": {
+    "gid": 65534,
+    "mode": "0o555",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_card7b_v7_out",
+    "uid": 65534
+  },
+  "output_json": {
+    "bytes": 70431296,
+    "gid": 65534,
+    "mode": "0o444",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_card7b_v7_out/card7b_stage3_gate1_cohort_screen_v7_nobody.json",
+    "sha256": "359b6b7ad2893751375b42ef42273a2eea03a266fa069cb746763c5fb5988fa3",
+    "uid": 65534
+  },
+  "pinned_inputs": {
+    "gate1_v7_script": {
+      "bytes": 232780,
+      "gid": 0,
+      "mode": "0o444",
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7b_cohort_screen_v7.py",
+      "sha256": "16d2c4653eaf1812577df88180f12837cd6efbc896629a15709103d5b0cec958",
+      "uid": 0
+    },
+    "prelock_v2_0": {
+      "bytes": 42368,
+      "gid": 0,
+      "mode": "0o444",
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/PHASE6_CARD7B_PRELOCK_V2_0.md",
+      "sha256": "fda23a4fc5bdc6590de2818615ec0f24115dddbf5fbc167dd8f6029ef578df0d",
+      "uid": 0
+    },
+    "test_v7_script": {
+      "bytes": 100123,
+      "gid": 0,
+      "mode": "0o444",
+      "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/test_gate1_card7b_cohort_screen_v7.py",
+      "sha256": "d1558224c53837f11adbb11980fcd613cc168c5bc528696757acbabfe7ac03cf",
+      "uid": 0
+    }
+  },
+  "returncode": 0,
+  "run_log": {
+    "bytes": 1196,
+    "mode": "0o444",
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_card7b_v7_run.log",
+    "sha256": "c74603bd7a2f3eaa3872a1581123424fdd8cc574d51d36936d9b9f7d4298806a"
+  },
+  "schema": "phase6_card7b_stage3_gate1_v7_external_ledger",
+  "single_shot_whole_run_zero_auto_rerun": true,
+  "snapshot_date_utc": "2026-12-31",
+  "start_utc": "2026-12-31T13:03:39Z",
+  "status": "COMPLETED_VERIFIED",
+  "timeout_s": 7200,
+  "track1_summary": {
+    "G_families_enrolled": 1,
+    "N_entries_enrolled": 1,
+    "confirmatory_necessary_G_ge_6_met": false,
+    "confirmatory_status": "FINITE_COHORT_DESCRIPTIVE_ONLY_G_LT_6",
+    "one_vote_per_family": true,
+    "primary_deexposure_rule": "R2_S_H_union_S_P_S_H_PRIMARY",
+    "s2_expansion_forbidden": true,
+    "scope": "S1_PURE_CANONICAL_1P1R_LE1024_ONLY",
+    "zero_backfill_enforced": true
+  },
+  "transport_audit": {
+    "n_attempts_total": 83,
+    "n_proxy_checks_before_retry": 0,
+    "n_requests": 83,
+    "n_transient_retries": 0,
+    "per_request_transient_retry_policy": "WHITELIST_ONLY_HTTP_429_500_502_503_504_AND_DIRECT_OR_WRAPPED_TIMEOUT_MAX_3_ATTEMPTS_WITH_CLASH_RECHECK_BEFORE_EVERY_RETRY",
+    "retried_events": [],
+    "whole_run_rerun_policy": "SINGLE_RUN_ZERO_AUTO_RERUN"
+  },
+  "wall_s": 3671.3618,
+  "worker_invocation": {
+    "argv": [
+      "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+      "-I",
+      "-B",
+      "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7b_cohort_screen_v7.py",
+      "--out-json",
+      "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_card7b_v7_out/card7b_stage3_gate1_cohort_screen_v7_nobody.json",
+      "--snapshot-date",
+      "2026-12-31"
+    ],
+    "close_fds": true,
+    "cuda_visible_devices": "",
+    "gid": 65534,
+    "groups": [],
+    "proxy_env": {
+      "ALL_PROXY": "socks5h://127.0.0.1:7891",
+      "HTTPS_PROXY": "http://127.0.0.1:7890",
+      "HTTP_PROXY": "http://127.0.0.1:7890",
+      "NO_PROXY": "localhost,127.0.0.1,::1",
+      "all_proxy": "socks5h://127.0.0.1:7891",
+      "http_proxy": "http://127.0.0.1:7890",
+      "https_proxy": "http://127.0.0.1:7890",
+      "no_proxy": "localhost,127.0.0.1,::1"
+    },
+    "single_thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "uid": 65534
+  }
+}

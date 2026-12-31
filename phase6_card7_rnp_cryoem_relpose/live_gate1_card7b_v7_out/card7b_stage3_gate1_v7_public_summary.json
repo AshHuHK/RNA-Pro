@@ -1,0 +1,3768 @@
+{
+  "_excerpt_notice": {
+    "omitted_heavy_keys": [
+      "background_polypeptide_d_audit",
+      "entity_full_reconstructible_evidence",
+      "historical_80_graph_accounting",
+      "per_entry_dispositions",
+      "entity_level_protein_graph_summary.mmseqs2_audit.qualifying_uid_pairs",
+      "entity_level_protein_graph_summary.mmseqs2_audit.uid_to_entity_keys",
+      "entity_level_protein_graph_summary.mmseqs2_audit.partial_non20_local_self_hit_audit"
+    ],
+    "purpose": "Compact lossless summary excerpt of frozen full primary JSON omitted from git (>50 MB GitHub recommendation).",
+    "source_bytes": 70431296,
+    "source_filename": "live_gate1_card7b_v7_out/card7b_stage3_gate1_cohort_screen_v7_nobody.json",
+    "source_sha256": "359b6b7ad2893751375b42ef42273a2eea03a266fa069cb746763c5fb5988fa3"
+  },
+  "background_polypeptide_d_graph_role_policy": "Only polypeptide(L) sequences enter MMseqs2 sequence-alignment homology edges, identical-sequence S edges, and verified obs_spr entity-replacement edges. Verified background polypeptide(D) entities are accounted in rcsb_entry_info.polymer_entity_count_protein (declared == n_L + n_D), undergo full string/length/token/nonstd integrity validation, retain canonical SHA-256 digests, are strictly excluded from Track-1 and historical-80/aliases, and contribute ONLY verified non-empty external RCSB cluster30/UniProt/Pfam links.",
+  "comparator_emdb_fetch_unavailable": {},
+  "current_phase_actual_contacts": "Gate 1 metadata-only screening (public RCSB Search/GraphQL + public EMDB REST entry JSON metadata for V_cand(R1..R4) linked EMDBs ONLY; zero atomic coordinates, zero primary/half density maps, zero GPU inference).",
+  "descriptive_non_track1_strata_NEVER_POOLED": {
+    "post_2025_07_01_R2_unexposed_1p1r_excluded_for_ba1_nonpoly_NEVER_DROPPED": [
+      "9EBU",
+      "9SWO",
+      "9U48",
+      "9XRG"
+    ],
+    "pre_2025_07_01_R2_unexposed_1p1r_pre_tokenization_NEVER_POOLED": [
+      "8AXB",
+      "8BF8",
+      "8FTI"
+    ]
+  },
+  "emdb_provenance_cache_audit": {
+    "EMD-47892": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Chou CW",
+        "Finkelstein IJ"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2024-11-13",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1126/sciadv.aec4221"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-47892",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS GLACIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        192389
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9EBU"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42616864"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-48337": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Ganguly C",
+        "Thomas LM",
+        "Aribam SD",
+        "Martin L",
+        "Rajan R"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2024-12-18",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41467-026-68657-0"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-48337",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        65864
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9MKT"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "41605928"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-53417": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Machado de Amorim A",
+        "Loll B",
+        "Hilal T",
+        "Chakrabarti S"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-04-14",
+      "deposition_site": "PDBe",
+      "dois": [
+        "10.1038/s41467-025-67991-z"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-53417",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        300222
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9QWN"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "41484129"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-55322": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Hu H",
+        "Franco-Echevarria E",
+        "Nguyen THD",
+        "Ahsan B",
+        "Oluwole A",
+        "Peak-Chew S",
+        "Robinson CV",
+        "Nguyen THD"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-10-07",
+      "deposition_site": "PDBe",
+      "dois": [
+        "10.1126/science.adz5344"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-55322",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        125104
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9SWO"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "41886584"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-57136": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Leroy EC",
+        "Lassandro M",
+        "Casanal A"
+      ],
+      "citation_status": "NO_CITATION",
+      "deposition_date": "2026-03-09",
+      "deposition_site": "PDBe",
+      "dois": [],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-57136",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        33531
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "29FB"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-59181": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Yip MCJ",
+        "Naydenova K",
+        "Randow F"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2026-07-26",
+      "deposition_site": "PDBe",
+      "dois": [
+        "10.1016/j.molcel.2026.09.002"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-59181",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        134177
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "32UM"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42822417"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-59271": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Leroy EC",
+        "Lassandro M",
+        "Casanal A"
+      ],
+      "citation_status": "NO_CITATION",
+      "deposition_date": "2026-07-31",
+      "deposition_site": "PDBe",
+      "dois": [],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-59271",
+      "error": null,
+      "lineage_clause_audit": [
+        {
+          "clause": "EM volume of the crosslinked sample",
+          "ref_emdb_id": "EMD-57136",
+          "status": "UNRELATED_OR_CITATION_NOTE"
+        }
+      ],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        182859
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "32YK"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-61148": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Shin K",
+        "Kim J"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2024-08-13",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1038/s41589-025-02129-2"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-61148",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "FEI TITAN KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        118262
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9J5O"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "41554887"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-62471": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Shen PP",
+        "Lu XY",
+        "Huang J-W",
+        "Chen C-C",
+        "Gut R-T"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2024-11-20",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1021/acscatal.5c02993"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-62471",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        270781
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9KO9"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-62607": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Zhang MF"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2024-12-05",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1038/s41467-025-61094-5"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-62607",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "FEI MORGAGNI"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        84400
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9KWC"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "40593724"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-63833": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Ju J",
+        "Tomita K"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-03-19",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1038/s41467-025-63021-0"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-63833",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        173139
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9U47"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "40841561"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-63834": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Ju J",
+        "Tomita K"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-03-19",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1038/s41467-025-63021-0"
+      ],
+      "emdb_entry_version": "3.0.11.0",
+      "emdb_id": "EMD-63834",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        425927
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9U48"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "40841561"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-67145": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Fan B",
+        "Ma J"
+      ],
+      "citation_status": "NO_CITATION",
+      "deposition_date": "2025-11-19",
+      "deposition_site": "PDBj",
+      "dois": [],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-67145",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        244604
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9XRG"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-68111": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Hu Q",
+        "Yang W",
+        "Li S",
+        "Zhang K"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2026-01-04",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1007/s11427-026-3373-3"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-68111",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        67546
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "21ZH"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42258135"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-68140": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Hu Q",
+        "Yang W",
+        "Li S",
+        "Zhang K"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2026-01-05",
+      "deposition_site": "PDBj",
+      "dois": [
+        "10.1007/s11427-026-3373-3"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-68140",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        112021
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "22AX"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42258135"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73772": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73772",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        243000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2N"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73773": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73773",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        186000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2O"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73774": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73774",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        96000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2P"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73775": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73775",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        92000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2Q"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73776": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73776",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        32000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2R"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73777": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73777",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        31000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2T"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73778": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73778",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        239000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2U"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73780": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-05",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73780",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        173000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z2W"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-73784": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Canepa J",
+        "Ruiz-Arroyo VM",
+        "Nam Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2025-11-06",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41586-026-10582-9"
+      ],
+      "emdb_entry_version": "3.0.11.4",
+      "emdb_id": "EMD-73784",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        65000
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "9Z3D"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42203868"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-75570": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Oladeji SJ",
+        "Gao Y"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2026-02-13",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1016/j.chembiol.2026.09.012"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-75570",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        131452
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "10ZP"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42869024"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    },
+    "EMD-77051": {
+      "ambiguous_lineage_refs": [],
+      "authors": [
+        "Wang F",
+        "He Q",
+        "Li H"
+      ],
+      "citation_status": "OK",
+      "deposition_date": "2026-05-04",
+      "deposition_site": "RCSB",
+      "dois": [
+        "10.1038/s41467-026-78145-0"
+      ],
+      "emdb_entry_version": "3.0.11.7",
+      "emdb_id": "EMD-77051",
+      "error": null,
+      "lineage_clause_audit": [],
+      "microscopes": [
+        "TFS KRIOS"
+      ],
+      "missing_provenance_fields": [],
+      "number_images_used": [
+        263896
+      ],
+      "parsed_ok": true,
+      "pdb_fulloverlap_ids": [
+        "13FU"
+      ],
+      "pdb_non_fulloverlap_refs": {},
+      "pmids": [
+        "42934243"
+      ],
+      "provenance_metadata_complete": true,
+      "shared_lineage_emdb_ids": []
+    }
+  },
+  "entity_level_protein_graph_summary": {
+    "alias_closure_provenance": [
+      {
+        "source": "live_obs_spr:SPRSDE:44BB",
+        "u": "44BB",
+        "v": "9VTJ"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:8P5D",
+        "u": "8P5D",
+        "v": "8BR3"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:8P60",
+        "u": "8P60",
+        "v": "7QJH"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9MKK",
+        "u": "9MKK",
+        "v": "8Q4F"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P6Z",
+        "u": "9P6Z",
+        "v": "8UIY"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P72",
+        "u": "9P72",
+        "v": "8UIZ"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P73",
+        "u": "9P73",
+        "v": "9B0W"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7A",
+        "u": "9P7A",
+        "v": "9B0R"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7C",
+        "u": "9P7C",
+        "v": "9B0F"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7D",
+        "u": "9P7D",
+        "v": "9B0G"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7E",
+        "u": "9P7E",
+        "v": "9B0H"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7F",
+        "u": "9P7F",
+        "v": "8UJJ"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7G",
+        "u": "9P7G",
+        "v": "8UJK"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7K",
+        "u": "9P7K",
+        "v": "9AZS"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7L",
+        "u": "9P7L",
+        "v": "9B0N"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P7N",
+        "u": "9P7N",
+        "v": "9B0O"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P8H",
+        "u": "9P8H",
+        "v": "9AZN"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P9H",
+        "u": "9P9H",
+        "v": "9B0J"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P9I",
+        "u": "9P9I",
+        "v": "9B11"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P9J",
+        "u": "9P9J",
+        "v": "8UJC"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9P9K",
+        "u": "9P9K",
+        "v": "8UJD"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9PA7",
+        "u": "9PA7",
+        "v": "8UJB"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9PKB",
+        "u": "9PKB",
+        "v": "8UKB"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9PKG",
+        "u": "9PKG",
+        "v": "8UJ9"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9ROT",
+        "u": "9ROT",
+        "v": "9IGT"
+      },
+      {
+        "source": "live_obs_spr:SPRSDE:9ROV",
+        "u": "9ROV",
+        "v": "9IGU"
+      }
+    ],
+    "exposed_transitive_ids_in_graph": [
+      "1B7F",
+      "1Q2R",
+      "1Q2S",
+      "1SDS",
+      "1UN6",
+      "21CB",
+      "21WE",
+      "2ATW",
+      "2ERR",
+      "2GJE",
+      "2PY9",
+      "2W2H",
+      "3O3I",
+      "3O6E",
+      "3O7V",
+      "3QJJ",
+      "3R2D",
+      "4NGB",
+      "4NGC",
+      "4NGD",
+      "4NGG",
+      "4NH3",
+      "4NH5",
+      "4NH6",
+      "4QQB",
+      "4YCP",
+      "4Z7L",
+      "4ZT0",
+      "5AFI",
+      "5E08",
+      "5I9G",
+      "5KL1",
+      "6FDF",
+      "6FQ3",
+      "6FQL",
+      "6YYM",
+      "7ZLQ",
+      "8CBO",
+      "8FZR",
+      "8UAU",
+      "8VUO",
+      "8VZ6",
+      "8W2S",
+      "8Y9L",
+      "8Z1F",
+      "8ZMI",
+      "8ZQ9",
+      "8ZQB",
+      "8ZZE",
+      "9A0D",
+      "9AA8",
+      "9C3I",
+      "9CY7",
+      "9GBZ",
+      "9H1K",
+      "9J8P",
+      "9KBY",
+      "9LKJ",
+      "9LV7",
+      "9M7U",
+      "9N9C",
+      "9NEP",
+      "9PMM",
+      "9PQV",
+      "9PQW",
+      "9PSA",
+      "9PSB",
+      "9PSC",
+      "9PTG",
+      "9PTJ",
+      "9S0Z",
+      "9SHP",
+      "9UJU",
+      "9V7X",
+      "9VVA",
+      "9W4R",
+      "9XZQ",
+      "9XZS",
+      "9YM9",
+      "9ZIF"
+    ],
+    "full_entity_closure_largest_component_entities": 84543,
+    "mmseqs2_audit": {
+      "max_hits_per_query": 10216,
+      "max_seqs_cap": 10316,
+      "n_partial_non20_local_self_hit_uids": 87,
+      "n_raw_tsv_rows": 104362384,
+      "n_unalignable_all_xuo_entities": 221,
+      "n_unique_prots": 10216,
+      "partial_non20_local_self_hit_audit": [
+        {
+          "entity_keys": [
+            "9XJH|29"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 126,
+          "qlen": 126,
+          "qstart": 2,
+          "span": 125,
+          "tend": 126,
+          "tstart": 2,
+          "uid": "PSEQ_001c37df4cd5059c"
+        },
+        {
+          "entity_keys": [
+            "32VG|44",
+            "9QQA|42",
+            "9QQB|6",
+            "9RHU|19"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 413,
+          "qlen": 413,
+          "qstart": 2,
+          "span": 412,
+          "tend": 413,
+          "tstart": 2,
+          "uid": "PSEQ_047fe63496b5d454"
+        },
+        {
+          "entity_keys": [
+            "7PKS|33"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 6,
+          "qlen": 27,
+          "qstart": 6,
+          "span": 1,
+          "tend": 6,
+          "tstart": 6,
+          "uid": "PSEQ_09b6905064f1a04e"
+        },
+        {
+          "entity_keys": [
+            "9Y44|9"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 363,
+          "qlen": 363,
+          "qstart": 2,
+          "span": 362,
+          "tend": 363,
+          "tstart": 2,
+          "uid": "PSEQ_0a2e0c2a5eae3d90"
+        },
+        {
+          "entity_keys": [
+            "8OM3|8",
+            "8OM4|8"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 155,
+          "qlen": 155,
+          "qstart": 2,
+          "span": 154,
+          "tend": 155,
+          "tstart": 2,
+          "uid": "PSEQ_0bf71707522533e6"
+        },
+        {
+          "entity_keys": [
+            "8A22|76",
+            "8APN|78",
+            "8APO|76"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 114,
+          "qlen": 167,
+          "qstart": 1,
+          "span": 114,
+          "tend": 114,
+          "tstart": 1,
+          "uid": "PSEQ_104f9f3f6f97a39b"
+        },
+        {
+          "entity_keys": [
+            "7PUA|30"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 812,
+          "qlen": 812,
+          "qstart": 18,
+          "span": 795,
+          "tend": 812,
+          "tstart": 18,
+          "uid": "PSEQ_141560a2d2631d4a"
+        },
+        {
+          "entity_keys": [
+            "9YWB|43"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 110,
+          "qlen": 165,
+          "qstart": 1,
+          "span": 110,
+          "tend": 110,
+          "tstart": 1,
+          "uid": "PSEQ_15b2c2be093e9b10"
+        },
+        {
+          "entity_keys": [
+            "7PKT|41"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 477,
+          "qlen": 653,
+          "qstart": 1,
+          "span": 477,
+          "tend": 477,
+          "tstart": 1,
+          "uid": "PSEQ_1749d8630885295e"
+        },
+        {
+          "entity_keys": [
+            "9Y42|41",
+            "9Y44|44"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 127,
+          "qlen": 127,
+          "qstart": 2,
+          "span": 126,
+          "tend": 127,
+          "tstart": 2,
+          "uid": "PSEQ_1c74aa8c71c72faa"
+        },
+        {
+          "entity_keys": [
+            "7SUK|21"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 425,
+          "qlen": 431,
+          "qstart": 1,
+          "span": 425,
+          "tend": 425,
+          "tstart": 1,
+          "uid": "PSEQ_1d89aa06bedef5d5"
+        },
+        {
+          "entity_keys": [
+            "7SUK|19"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 123,
+          "qlen": 123,
+          "qstart": 36,
+          "span": 88,
+          "tend": 123,
+          "tstart": 36,
+          "uid": "PSEQ_24317a4b21f15ab3"
+        },
+        {
+          "entity_keys": [
+            "7PKT|18"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 173,
+          "qlen": 173,
+          "qstart": 7,
+          "span": 167,
+          "tend": 173,
+          "tstart": 7,
+          "uid": "PSEQ_255d36199d1e7d01"
+        },
+        {
+          "entity_keys": [
+            "7PKS|19"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 616,
+          "qlen": 616,
+          "qstart": 26,
+          "span": 591,
+          "tend": 616,
+          "tstart": 26,
+          "uid": "PSEQ_27b38417537b91a6"
+        },
+        {
+          "entity_keys": [
+            "8CEP|15",
+            "8CEU|31"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 6,
+          "qlen": 6,
+          "qstart": 2,
+          "span": 5,
+          "tend": 6,
+          "tstart": 2,
+          "uid": "PSEQ_2bea8f54aad76167"
+        },
+        {
+          "entity_keys": [
+            "8BPO|4"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 17,
+          "qlen": 29,
+          "qstart": 17,
+          "span": 1,
+          "tend": 17,
+          "tstart": 17,
+          "uid": "PSEQ_2f96aedce18db340"
+        },
+        {
+          "entity_keys": [
+            "9MR4|84"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 33,
+          "qlen": 33,
+          "qstart": 11,
+          "span": 23,
+          "tend": 33,
+          "tstart": 11,
+          "uid": "PSEQ_30488c4aa2da2566"
+        },
+        {
+          "entity_keys": [
+            "8I0R|22"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 18,
+          "qlen": 122,
+          "qstart": 16,
+          "span": 3,
+          "tend": 18,
+          "tstart": 16,
+          "uid": "PSEQ_3230b56e31a6c6c9"
+        },
+        {
+          "entity_keys": [
+            "7Z2Z|14"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 422,
+          "qlen": 422,
+          "qstart": 195,
+          "span": 228,
+          "tend": 422,
+          "tstart": 195,
+          "uid": "PSEQ_3c69a8d3d469ca6c"
+        },
+        {
+          "entity_keys": [
+            "32VG|10",
+            "9QQA|10",
+            "9QQB|63",
+            "9RHU|31"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 295,
+          "qlen": 295,
+          "qstart": 2,
+          "span": 294,
+          "tend": 295,
+          "tstart": 2,
+          "uid": "PSEQ_3e24cde9d143a7ee"
+        },
+        {
+          "entity_keys": [
+            "8RRI|79",
+            "9G5E|3",
+            "9HFM|3",
+            "9HFN|3",
+            "9OLF|14",
+            "9PG8|89",
+            "9PGF|87",
+            "9PGI|90",
+            "9PGL|88",
+            "9PGM|88",
+            "9PRD|86",
+            "9PRQ|85",
+            "9PRX|88",
+            "9PS0|14",
+            "9PS7|87",
+            "9PSI|89",
+            "9PSM|81",
+            "9RPF|3",
+            "9RU6|30",
+            "9S7B|83",
+            "9S7C|83",
+            "9S7D|82",
+            "9S7E|82",
+            "9SL3|30",
+            "9UWH|53",
+            "9VXM|74"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 118,
+          "qlen": 118,
+          "qstart": 2,
+          "span": 117,
+          "tend": 118,
+          "tstart": 2,
+          "uid": "PSEQ_492dbda7b7efd8cb"
+        },
+        {
+          "entity_keys": [
+            "9IF7|44",
+            "9IF8|40"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 131,
+          "qlen": 131,
+          "qstart": 2,
+          "span": 130,
+          "tend": 131,
+          "tstart": 2,
+          "uid": "PSEQ_4a2bb8933e533513"
+        },
+        {
+          "entity_keys": [
+            "8BWS|12"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 76,
+          "qlen": 76,
+          "qstart": 7,
+          "span": 70,
+          "tend": 76,
+          "tstart": 7,
+          "uid": "PSEQ_4b14a39276eab61e"
+        },
+        {
+          "entity_keys": [
+            "9HQV|33"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 51,
+          "qlen": 72,
+          "qstart": 45,
+          "span": 7,
+          "tend": 51,
+          "tstart": 45,
+          "uid": "PSEQ_4b2efded006b38bc"
+        },
+        {
+          "entity_keys": [
+            "7PKT|36"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 523,
+          "qlen": 876,
+          "qstart": 1,
+          "span": 523,
+          "tend": 523,
+          "tstart": 1,
+          "uid": "PSEQ_4dcf64109ca9415c"
+        },
+        {
+          "entity_keys": [
+            "8A22|54",
+            "8APN|56",
+            "8APO|54"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 385,
+          "qlen": 410,
+          "qstart": 1,
+          "span": 385,
+          "tend": 385,
+          "tstart": 1,
+          "uid": "PSEQ_4f740576fbb63a17"
+        },
+        {
+          "entity_keys": [
+            "8A22|38",
+            "8APN|38",
+            "8APO|38"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 46,
+          "qlen": 47,
+          "qstart": 1,
+          "span": 46,
+          "tend": 46,
+          "tstart": 1,
+          "uid": "PSEQ_4f9a7e8a2fd51faa"
+        },
+        {
+          "entity_keys": [
+            "28LN|53",
+            "30HI|56",
+            "9C3H|50",
+            "9MNC|46",
+            "9O3V|49",
+            "9O3W|49",
+            "9O3Y|49",
+            "9RPV|65",
+            "9RUC|45",
+            "9SPF|81",
+            "9SYR|61",
+            "9T3I|49",
+            "9Z4K|3",
+            "9Z4L|3",
+            "9Z4M|3",
+            "9Z4N|3"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 295,
+          "qlen": 295,
+          "qstart": 2,
+          "span": 294,
+          "tend": 295,
+          "tstart": 2,
+          "uid": "PSEQ_5b9eee00e94b431d"
+        },
+        {
+          "entity_keys": [
+            "8RRI|7",
+            "9OLF|58",
+            "9PG8|18",
+            "9PGF|18",
+            "9PGI|19",
+            "9PGL|19",
+            "9PGM|18",
+            "9PR4|19",
+            "9PRA|21",
+            "9PRD|18",
+            "9PRQ|18",
+            "9PRX|19",
+            "9PS0|53",
+            "9PS7|18",
+            "9PSI|18",
+            "9PSM|19",
+            "9RU6|44",
+            "9S7B|9",
+            "9S7C|9",
+            "9S7D|9",
+            "9S7E|9",
+            "9SL3|44",
+            "9UWH|9",
+            "9VXM|18"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 178,
+          "qlen": 178,
+          "qstart": 2,
+          "span": 177,
+          "tend": 178,
+          "tstart": 2,
+          "uid": "PSEQ_5c7cedcec3598a83"
+        },
+        {
+          "entity_keys": [
+            "8RBX|39"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 613,
+          "qlen": 613,
+          "qstart": 34,
+          "span": 580,
+          "tend": 613,
+          "tstart": 34,
+          "uid": "PSEQ_5da6385c667007ef"
+        },
+        {
+          "entity_keys": [
+            "7QQ3|29"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 15,
+          "qlen": 16,
+          "qstart": 3,
+          "span": 13,
+          "tend": 15,
+          "tstart": 3,
+          "uid": "PSEQ_6b0315e402c8c884"
+        },
+        {
+          "entity_keys": [
+            "8Q7Z|66",
+            "8Q87|78"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 296,
+          "qlen": 296,
+          "qstart": 2,
+          "span": 295,
+          "tend": 296,
+          "tstart": 2,
+          "uid": "PSEQ_6c025d4aa961f285"
+        },
+        {
+          "entity_keys": [
+            "9N74|66"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 28,
+          "qlen": 30,
+          "qstart": 28,
+          "span": 1,
+          "tend": 28,
+          "tstart": 28,
+          "uid": "PSEQ_6de1f0db6864800b"
+        },
+        {
+          "entity_keys": [
+            "7PKQ|38"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 324,
+          "qlen": 324,
+          "qstart": 44,
+          "span": 281,
+          "tend": 324,
+          "tstart": 44,
+          "uid": "PSEQ_705582e90688e040"
+        },
+        {
+          "entity_keys": [
+            "32VG|83",
+            "9QQA|80",
+            "9QQB|45",
+            "9RHU|83"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 137,
+          "qlen": 137,
+          "qstart": 2,
+          "span": 136,
+          "tend": 137,
+          "tstart": 2,
+          "uid": "PSEQ_76a712a26d5d76ed"
+        },
+        {
+          "entity_keys": [
+            "28LN|71",
+            "30HI|74",
+            "32VG|28",
+            "9QQA|28",
+            "9QQB|81",
+            "9RHU|66",
+            "9SYR|44"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 152,
+          "qlen": 152,
+          "qstart": 2,
+          "span": 151,
+          "tend": 152,
+          "tstart": 2,
+          "uid": "PSEQ_7d2f2cfdfc8cc067"
+        },
+        {
+          "entity_keys": [
+            "8R6C|57",
+            "8R8M|56"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 7,
+          "qlen": 8,
+          "qstart": 7,
+          "span": 1,
+          "tend": 7,
+          "tstart": 7,
+          "uid": "PSEQ_857efdb429ec2e94"
+        },
+        {
+          "entity_keys": [
+            "7TM3|16",
+            "7TUT|15"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 187,
+          "qlen": 188,
+          "qstart": 1,
+          "span": 187,
+          "tend": 187,
+          "tstart": 1,
+          "uid": "PSEQ_8928e63eef701fbd"
+        },
+        {
+          "entity_keys": [
+            "9HFO|3"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 117,
+          "qlen": 117,
+          "qstart": 2,
+          "span": 116,
+          "tend": 117,
+          "tstart": 2,
+          "uid": "PSEQ_89c8a2ed17578a4f"
+        },
+        {
+          "entity_keys": [
+            "8E41|11"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 5,
+          "qlen": 7,
+          "qstart": 2,
+          "span": 4,
+          "tend": 5,
+          "tstart": 2,
+          "uid": "PSEQ_8b0b141a8f8f0307"
+        },
+        {
+          "entity_keys": [
+            "7QI5|70",
+            "7QI6|68",
+            "8ANY|67",
+            "8OIR|48",
+            "8OIT|48",
+            "8PK0|24",
+            "8QSJ|36",
+            "9S7B|38",
+            "9S7C|41",
+            "9S7D|41",
+            "9S7E|41",
+            "9UWH|69",
+            "9VXM|34"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 215,
+          "qlen": 215,
+          "qstart": 2,
+          "span": 214,
+          "tend": 215,
+          "tstart": 2,
+          "uid": "PSEQ_8e565f6b90f58c72"
+        },
+        {
+          "entity_keys": [
+            "8I0W|48"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 4,
+          "qlen": 37,
+          "qstart": 4,
+          "span": 1,
+          "tend": 4,
+          "tstart": 4,
+          "uid": "PSEQ_8ed9a8f3703ad2fc"
+        },
+        {
+          "entity_keys": [
+            "28JW|26",
+            "28LU|52",
+            "9TVU|26"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 111,
+          "qlen": 111,
+          "qstart": 17,
+          "span": 95,
+          "tend": 111,
+          "tstart": 17,
+          "uid": "PSEQ_8ee4b8c420eed2e6"
+        },
+        {
+          "entity_keys": [
+            "28LN|74",
+            "29IZ|56",
+            "30HI|77",
+            "9NPX|10",
+            "9O3V|70",
+            "9O3W|70",
+            "9O3Y|70",
+            "9RPV|86",
+            "9RUC|64",
+            "9SYR|45"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 84,
+          "qlen": 84,
+          "qstart": 2,
+          "span": 83,
+          "tend": 84,
+          "tstart": 2,
+          "uid": "PSEQ_927b9942d44edeb9"
+        },
+        {
+          "entity_keys": [
+            "7Z2Z|12"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 70,
+          "qlen": 70,
+          "qstart": 27,
+          "span": 44,
+          "tend": 70,
+          "tstart": 27,
+          "uid": "PSEQ_93fa91ca0aeef75a"
+        },
+        {
+          "entity_keys": [
+            "9I1W|19",
+            "9I78|20"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 204,
+          "qlen": 204,
+          "qstart": 2,
+          "span": 203,
+          "tend": 204,
+          "tstart": 2,
+          "uid": "PSEQ_98722211acb6991b"
+        },
+        {
+          "entity_keys": [
+            "7TOO|47",
+            "7TOP|46"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 198,
+          "qlen": 221,
+          "qstart": 1,
+          "span": 198,
+          "tend": 198,
+          "tstart": 1,
+          "uid": "PSEQ_9c5be70c36e307e8"
+        },
+        {
+          "entity_keys": [
+            "9Y42|71",
+            "9Y44|61"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 145,
+          "qlen": 145,
+          "qstart": 2,
+          "span": 144,
+          "tend": 145,
+          "tstart": 2,
+          "uid": "PSEQ_9d5b7ac0a12e9335"
+        },
+        {
+          "entity_keys": [
+            "9Q7Q|2"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 32,
+          "qlen": 32,
+          "qstart": 13,
+          "span": 20,
+          "tend": 32,
+          "tstart": 13,
+          "uid": "PSEQ_a2ddc88c86125d5c"
+        },
+        {
+          "entity_keys": [
+            "32VG|31",
+            "9QQA|31",
+            "9QQB|84",
+            "9RHU|72"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 84,
+          "qlen": 84,
+          "qstart": 2,
+          "span": 83,
+          "tend": 84,
+          "tstart": 2,
+          "uid": "PSEQ_a36d37d3045bfb9c"
+        },
+        {
+          "entity_keys": [
+            "8P7X|32",
+            "8P7Y|32",
+            "8P8B|12",
+            "8P8V|33",
+            "8P8W|31",
+            "9SMD|38"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 36,
+          "qlen": 36,
+          "qstart": 33,
+          "span": 4,
+          "tend": 36,
+          "tstart": 33,
+          "uid": "PSEQ_a3e7ca0ded964a47"
+        },
+        {
+          "entity_keys": [
+            "9IF7|33"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 150,
+          "qlen": 150,
+          "qstart": 2,
+          "span": 149,
+          "tend": 150,
+          "tstart": 2,
+          "uid": "PSEQ_a9a21480f8797a1a"
+        },
+        {
+          "entity_keys": [
+            "7PKT|32"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 113,
+          "qlen": 134,
+          "qstart": 1,
+          "span": 113,
+          "tend": 113,
+          "tstart": 1,
+          "uid": "PSEQ_ac35fe486129eeed"
+        },
+        {
+          "entity_keys": [
+            "8A22|106",
+            "8APN|111",
+            "8APO|110"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 18,
+          "qlen": 32,
+          "qstart": 18,
+          "span": 1,
+          "tend": 18,
+          "tstart": 18,
+          "uid": "PSEQ_ac603cb092a8363b"
+        },
+        {
+          "entity_keys": [
+            "9HQV|42"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 30,
+          "qlen": 32,
+          "qstart": 30,
+          "span": 1,
+          "tend": 30,
+          "tstart": 30,
+          "uid": "PSEQ_adaa6fb7ccd44c5b"
+        },
+        {
+          "entity_keys": [
+            "8RRI|44",
+            "9OLF|85",
+            "9PG8|91",
+            "9PGF|89",
+            "9PGI|44",
+            "9PGL|43",
+            "9PGM|42",
+            "9PR4|42",
+            "9PRA|42",
+            "9PRD|41",
+            "9PRQ|41",
+            "9PRX|42",
+            "9PS0|80",
+            "9PS7|42",
+            "9PSI|42",
+            "9PSM|44",
+            "9RU6|80",
+            "9S7B|47",
+            "9S7C|50",
+            "9S7D|49",
+            "9S7E|49",
+            "9SL3|80",
+            "9VXM|40"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 112,
+          "qlen": 112,
+          "qstart": 2,
+          "span": 111,
+          "tend": 112,
+          "tstart": 2,
+          "uid": "PSEQ_aedc2a5e18b04b8f"
+        },
+        {
+          "entity_keys": [
+            "9Y42|3"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 363,
+          "qlen": 363,
+          "qstart": 2,
+          "span": 362,
+          "tend": 363,
+          "tstart": 2,
+          "uid": "PSEQ_b1764c563f0937a8"
+        },
+        {
+          "entity_keys": [
+            "9EVS|5",
+            "9EVT|6",
+            "9GYT|7",
+            "9TRS|9",
+            "9TRT|10",
+            "9TRV|8",
+            "9TS7|57"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 157,
+          "qlen": 157,
+          "qstart": 11,
+          "span": 147,
+          "tend": 157,
+          "tstart": 11,
+          "uid": "PSEQ_b1ec4500ae1ab7aa"
+        },
+        {
+          "entity_keys": [
+            "9WMW|31"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 941,
+          "qlen": 965,
+          "qstart": 1,
+          "span": 941,
+          "tend": 941,
+          "tstart": 1,
+          "uid": "PSEQ_b2e85b4219c7dc56"
+        },
+        {
+          "entity_keys": [
+            "8APO|84"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 349,
+          "qlen": 351,
+          "qstart": 1,
+          "span": 349,
+          "tend": 349,
+          "tstart": 1,
+          "uid": "PSEQ_b9386601b5494fc2"
+        },
+        {
+          "entity_keys": [
+            "8RPZ|32",
+            "8RQ0|32",
+            "8RQ2|32"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 17,
+          "qlen": 18,
+          "qstart": 1,
+          "span": 17,
+          "tend": 17,
+          "tstart": 1,
+          "uid": "PSEQ_bb5895c9076d8a1e"
+        },
+        {
+          "entity_keys": [
+            "9V1L|44",
+            "9V21|44"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 2,
+          "qlen": 14,
+          "qstart": 2,
+          "span": 1,
+          "tend": 2,
+          "tstart": 2,
+          "uid": "PSEQ_bbf699eb0794c317"
+        },
+        {
+          "entity_keys": [
+            "7PKQ|5"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 271,
+          "qlen": 271,
+          "qstart": 19,
+          "span": 253,
+          "tend": 271,
+          "tstart": 19,
+          "uid": "PSEQ_bd9104618114876f"
+        },
+        {
+          "entity_keys": [
+            "8RRI|67",
+            "9H51|13",
+            "9H52|12",
+            "9H54|17",
+            "9H55|17",
+            "9HFM|23",
+            "9OLF|35",
+            "9PG8|90",
+            "9PGF|88",
+            "9PGI|91",
+            "9PGL|89",
+            "9PGM|89",
+            "9PRD|87",
+            "9PRQ|86",
+            "9PRX|89",
+            "9PS0|33",
+            "9PS7|88",
+            "9PSI|90",
+            "9PSM|82",
+            "9ROR|26",
+            "9ROT|16",
+            "9ROV|17",
+            "9RPF|19",
+            "9RU6|18",
+            "9S7B|71",
+            "9S7C|71",
+            "9S7D|70",
+            "9S7E|70",
+            "9SL3|18",
+            "9UWH|41",
+            "9VXM|62"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 87,
+          "qlen": 87,
+          "qstart": 2,
+          "span": 86,
+          "tend": 87,
+          "tstart": 2,
+          "uid": "PSEQ_bfbbc88d7c9a0508"
+        },
+        {
+          "entity_keys": [
+            "7PKT|38"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 596,
+          "qlen": 688,
+          "qstart": 1,
+          "span": 596,
+          "tend": 596,
+          "tstart": 1,
+          "uid": "PSEQ_c515408759d3873f"
+        },
+        {
+          "entity_keys": [
+            "8RRI|17",
+            "9RU6|54",
+            "9S7B|19",
+            "9S7C|19",
+            "9S7D|19",
+            "9S7E|19",
+            "9SL3|54",
+            "9UWH|19",
+            "9VXM|28"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 153,
+          "qlen": 153,
+          "qstart": 2,
+          "span": 152,
+          "tend": 153,
+          "tstart": 2,
+          "uid": "PSEQ_c69510132d47599f"
+        },
+        {
+          "entity_keys": [
+            "8PKL|50"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 36,
+          "qlen": 36,
+          "qstart": 31,
+          "span": 6,
+          "tend": 36,
+          "tstart": 31,
+          "uid": "PSEQ_c8a5b345c97f9de8"
+        },
+        {
+          "entity_keys": [
+            "9NPX|16"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 295,
+          "qlen": 295,
+          "qstart": 2,
+          "span": 294,
+          "tend": 295,
+          "tstart": 2,
+          "uid": "PSEQ_cb0628a7f1daac57"
+        },
+        {
+          "entity_keys": [
+            "9ESI|37"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 24,
+          "qlen": 56,
+          "qstart": 22,
+          "span": 3,
+          "tend": 24,
+          "tstart": 22,
+          "uid": "PSEQ_cf05dd6d65031ce3"
+        },
+        {
+          "entity_keys": [
+            "8OIN|48",
+            "8OIQ|48"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 159,
+          "qlen": 159,
+          "qstart": 2,
+          "span": 158,
+          "tend": 159,
+          "tstart": 2,
+          "uid": "PSEQ_cf7b117a0022f836"
+        },
+        {
+          "entity_keys": [
+            "9N9J|69"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 803,
+          "qlen": 846,
+          "qstart": 1,
+          "span": 803,
+          "tend": 803,
+          "tstart": 1,
+          "uid": "PSEQ_d1395f04c7b61ec4"
+        },
+        {
+          "entity_keys": [
+            "7PKS|18"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 614,
+          "qlen": 614,
+          "qstart": 35,
+          "span": 580,
+          "tend": 614,
+          "tstart": 35,
+          "uid": "PSEQ_d3792feab90dd6ab"
+        },
+        {
+          "entity_keys": [
+            "7ST7|59"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 4,
+          "qlen": 6,
+          "qstart": 2,
+          "span": 3,
+          "tend": 4,
+          "tstart": 2,
+          "uid": "PSEQ_d75cbf4d209eac6e"
+        },
+        {
+          "entity_keys": [
+            "9Y42|64",
+            "9Y44|51"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 214,
+          "qlen": 214,
+          "qstart": 2,
+          "span": 213,
+          "tend": 214,
+          "tstart": 2,
+          "uid": "PSEQ_d8abf6114094ded9"
+        },
+        {
+          "entity_keys": [
+            "8TPU|63",
+            "9BUP|63",
+            "9BUQ|63",
+            "9BUS|63",
+            "9BUT|31",
+            "9BUU|31"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 154,
+          "qlen": 173,
+          "qstart": 1,
+          "span": 154,
+          "tend": 154,
+          "tstart": 1,
+          "uid": "PSEQ_d97284542844c27b"
+        },
+        {
+          "entity_keys": [
+            "8A22|86",
+            "8APN|88"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 78,
+          "qlen": 80,
+          "qstart": 1,
+          "span": 78,
+          "tend": 78,
+          "tstart": 1,
+          "uid": "PSEQ_d9b7373b222f899e"
+        },
+        {
+          "entity_keys": [
+            "7SUK|6"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 119,
+          "qlen": 127,
+          "qstart": 1,
+          "span": 119,
+          "tend": 119,
+          "tstart": 1,
+          "uid": "PSEQ_e26a98e8902c984a"
+        },
+        {
+          "entity_keys": [
+            "8Q7Z|62",
+            "8Q87|73"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 84,
+          "qlen": 84,
+          "qstart": 2,
+          "span": 83,
+          "tend": 84,
+          "tstart": 2,
+          "uid": "PSEQ_e402bbd01e336a50"
+        },
+        {
+          "entity_keys": [
+            "7PKT|16"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 180,
+          "qlen": 309,
+          "qstart": 1,
+          "span": 180,
+          "tend": 180,
+          "tstart": 1,
+          "uid": "PSEQ_e693debd4f19b2c3"
+        },
+        {
+          "entity_keys": [
+            "32VG|45"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 297,
+          "qlen": 297,
+          "qstart": 2,
+          "span": 296,
+          "tend": 297,
+          "tstart": 2,
+          "uid": "PSEQ_e789a0c0582f41be"
+        },
+        {
+          "entity_keys": [
+            "29IZ|68"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 207,
+          "qlen": 207,
+          "qstart": 2,
+          "span": 206,
+          "tend": 207,
+          "tstart": 2,
+          "uid": "PSEQ_eb07c5962747cb12"
+        },
+        {
+          "entity_keys": [
+            "9O3V|46",
+            "9O3W|46"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 19,
+          "qlen": 19,
+          "qstart": 14,
+          "span": 6,
+          "tend": 19,
+          "tstart": 14,
+          "uid": "PSEQ_ecc426a83d1aca79"
+        },
+        {
+          "entity_keys": [
+            "28LN|47",
+            "30HI|47",
+            "9C3H|40",
+            "9MNC|39",
+            "9O3V|45",
+            "9O3W|45",
+            "9O3Y|45",
+            "9RPV|62",
+            "9RUC|43",
+            "9T3I|47",
+            "9XJA|29"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 137,
+          "qlen": 137,
+          "qstart": 2,
+          "span": 136,
+          "tend": 137,
+          "tstart": 2,
+          "uid": "PSEQ_ed9998ea34b44d92"
+        },
+        {
+          "entity_keys": [
+            "9O3Y|46"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 17,
+          "qlen": 17,
+          "qstart": 14,
+          "span": 4,
+          "tend": 17,
+          "tstart": 14,
+          "uid": "PSEQ_eec8abd78176f945"
+        },
+        {
+          "entity_keys": [
+            "8PEG|51"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 18,
+          "qlen": 18,
+          "qstart": 14,
+          "span": 5,
+          "tend": 18,
+          "tstart": 14,
+          "uid": "PSEQ_efcf434bf97a96d0"
+        },
+        {
+          "entity_keys": [
+            "7PKT|40"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 693,
+          "qlen": 820,
+          "qstart": 1,
+          "span": 693,
+          "tend": 693,
+          "tstart": 1,
+          "uid": "PSEQ_f3bbb87c43a40299"
+        },
+        {
+          "entity_keys": [
+            "7SUK|24"
+          ],
+          "fident": 1.0,
+          "non20_chars": [
+            "X"
+          ],
+          "qend": 325,
+          "qlen": 420,
+          "qstart": 1,
+          "span": 325,
+          "tend": 325,
+          "tstart": 1,
+          "uid": "PSEQ_f94b84fe46fe9b21"
+        }
+      ],
+      "qualifying_uid_pairs_count": 164483,
+      "qualifying_uid_pairs_sorted": "<omitted list len=154283>",
+      "query_fa_sha256": "5513e29c2653c93e09254524dd7389b1907faaf6c8ec00c0365565154fb3dd46",
+      "tsv_sha256": "344cafe114af928304f02798ca4895b038cdbb457c64446a371d00025fb29477",
+      "uid_to_entity_keys": "<omitted dict len=10216>",
+      "unalignable_all_xuo_entities": "<omitted list len=221>"
+    },
+    "n_exposed_entities_R1": 79070,
+    "n_exposed_entities_R2": 84164,
+    "n_exposed_entities_R3": 84681,
+    "n_exposed_entities_S_H": 77409,
+    "n_exposed_s_components_S_H": 55,
+    "n_graph_entities": 90444,
+    "n_graph_pdbs": 3893,
+    "n_s_components": 1848,
+    "obs_spr_ambiguous_pairs": [],
+    "obs_spr_entity_replacement_edges": [],
+    "polypeptide_d_graph_role_disclosure": "Only polypeptide(L) sequences enter MMseqs2 sequence-alignment homology edges, identical-sequence S edges, and verified obs_spr entity-replacement edges. Verified background polypeptide(D) entities are accounted in rcsb_entry_info.polymer_entity_count_protein (declared == n_L + n_D), undergo full string/length/token/nonstd integrity validation, retain canonical SHA-256 digests, are strictly excluded from Track-1 and historical-80/aliases, and contribute ONLY verified non-empty external RCSB cluster30/UniProt/Pfam links.",
+    "s_edge_counts_by_reason": {
+      "entity_identical_alignable_L_seq": 79994,
+      "entity_mmseqs2_30_bilat_cov50": 23484374,
+      "entity_uniprot": 79507
+    },
+    "s_layer_largest_component_entities": 75671,
+    "whole_pdb_r4_largest_component_pdbs": 3340
+  },
+  "fixed_representative_sensitivities": {
+    "R3_full_entity_closure_strict_drop_fixed_reps": [
+      "9U47"
+    ],
+    "R4_same_snapshot_whole_pdb_strict_drop_fixed_reps": [
+      "9U47"
+    ],
+    "citation_merged_fixed_reps": [
+      "9U47"
+    ],
+    "positive_raw_evidence_both_halfmaps_fixed_reps": [],
+    "primary_R2_enrolled_reps": [
+      "9U47"
+    ]
+  },
+  "four_part_provenance_disclosure": {
+    "1_release_window_verbatim": "Primary Track-1 release window [2025-07-01, 2026-12-31] with full-frame homology bridge window [2021-10-01, 2026-12-31] (fetch-time upper bound does not guarantee absence of subsequent same-day releases; snapshot_date_utc must match consistently between primary JSON and external ledger);",
+    "2_protenix_v2_cutoff_provenance_verbatim": "Raw protenix-v2.pt (8f931f97) declared training cutoff 2025-06-30;",
+    "3_local_historical_80_exposure_ledger_verbatim": "Designated local historical-80 exposure ledger (exposed56=56 U card5_12=12 U card6_12=12) + bidirectional obs_spr alias closure (designated scope only; not claimed exhaustive of external literature or benchmarks);",
+    "4_contemporary_msa_db_cutoff_verbatim": "Contemporary ColabFold protein MSA DB cutoff is UNKNOWN -> Track-1 is strictly a conditional post-release cohort."
+  },
+  "four_rule_same_snapshot_sensitivity": {
+    "R1_S_H_union_P_H": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "largest_conflict_component_entries": 13,
+      "n_additional_fams_fetch_unavailable": 0,
+      "n_conflict_components": 10,
+      "n_vcand_entries": 26,
+      "n_window_exposed_excluded": 2889,
+      "rule": "R1_S_H_union_P_H",
+      "unverifiable_source_pairs": [],
+      "vcand_pdb_ids": [
+        "10ZP",
+        "13FU",
+        "21ZH",
+        "22AX",
+        "29FB",
+        "32UM",
+        "32YK",
+        "9EBU",
+        "9J5O",
+        "9KO9",
+        "9KWC",
+        "9MKT",
+        "9QWN",
+        "9SWO",
+        "9U47",
+        "9U48",
+        "9XRG",
+        "9Z2N",
+        "9Z2O",
+        "9Z2P",
+        "9Z2Q",
+        "9Z2R",
+        "9Z2T",
+        "9Z2U",
+        "9Z2W",
+        "9Z3D"
+      ]
+    },
+    "R2_S_H_union_S_P_S_H_PRIMARY": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "largest_conflict_component_entries": 2,
+      "n_additional_fams_fetch_unavailable": 0,
+      "n_conflict_components": 8,
+      "n_vcand_entries": 10,
+      "n_window_exposed_excluded": 3004,
+      "rule": "R2_S_H_union_S_P_S_H_PRIMARY",
+      "unverifiable_source_pairs": [],
+      "vcand_pdb_ids": [
+        "10ZP",
+        "9EBU",
+        "9J5O",
+        "9KO9",
+        "9KWC",
+        "9MKT",
+        "9SWO",
+        "9U47",
+        "9U48",
+        "9XRG"
+      ]
+    },
+    "R3_FULL_ENTITY_S_U_P_CLOSURE": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "largest_conflict_component_entries": 2,
+      "n_additional_fams_fetch_unavailable": 0,
+      "n_conflict_components": 8,
+      "n_vcand_entries": 10,
+      "n_window_exposed_excluded": 3096,
+      "rule": "R3_FULL_ENTITY_S_U_P_CLOSURE",
+      "unverifiable_source_pairs": [],
+      "vcand_pdb_ids": [
+        "10ZP",
+        "9EBU",
+        "9J5O",
+        "9KO9",
+        "9KWC",
+        "9MKT",
+        "9SWO",
+        "9U47",
+        "9U48",
+        "9XRG"
+      ]
+    },
+    "R4_SAME_SNAPSHOT_WHOLE_PDB_PROJECTION": {
+      "G_upper_bound_if_unavail_passed": 1,
+      "G_verified_eligible": 1,
+      "enrolled_rep_pdb_ids": [
+        "9U47"
+      ],
+      "largest_conflict_component_entries": 2,
+      "n_additional_fams_fetch_unavailable": 0,
+      "n_conflict_components": 5,
+      "n_vcand_entries": 7,
+      "n_window_exposed_excluded": 3378,
+      "rule": "R4_SAME_SNAPSHOT_WHOLE_PDB_PROJECTION",
+      "unverifiable_source_pairs": [],
+      "vcand_pdb_ids": [
+        "9EBU",
+        "9J5O",
+        "9KO9",
+        "9KWC",
+        "9MKT",
+        "9U47",
+        "9U48"
+      ]
+    }
+  },
+  "historical_alias_closure_rounds": 1,
+  "historical_design_phase_disclosure": "Phase 6 Card #7 (Pre-Lock v1.3) permanently closed at Stage III Gate 1 v7 with N=G=0 (EMPTY_ESTIMAND), zero backfill, and Gate 2/3/3C permanently unexecuted. Card #7B (Pre-Lock v2.0, frozen 2026-12-31T10:53:19Z, sha256=fda23a4fc5bdc6590de2818615ec0f24115dddbf5fbc167dd8f6029ef578df0d) is a separate protocol formulated after observing v1.3 Gate 1 metadata funnel, G=0, 9U47/EMD-63833 parser failure, UFAM_0001 size, and a single-shot read-only public metadata GET of EMD-63833 (f613d498...). As of design freeze 2026-12-31T10:53:19Z, strictly regarding the design phase of Card #7/#7B and its candidate outcomes, zero atomic coordinates, zero cryo-EM density maps/half-maps, zero model predictions, and zero candidate response/outcome variables Y were downloaded, inspected, or computed; non-contact with Y during design does NOT eliminate feasibility-driven design selection, and Card #7B is NOT an independent fresh sample relative to v1.3's metadata frame.",
+  "mismap_derangement_feasibility": {
+    "assignment": null,
+    "status": "UNIDENTIFIED_NO_DERANGEMENT",
+    "total_log_cost": null
+  },
+  "pairwise_enrolled_source_provenance": [],
+  "per_entry_emdb_audit": {
+    "10ZP": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-75570"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-75570"
+      ],
+      "terminal_status": "EXCLUDED_EXACT_TOKENS_GT_1024",
+      "unavailable": []
+    },
+    "9EBU": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-47892"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-47892"
+      ],
+      "terminal_status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3",
+      "unavailable": []
+    },
+    "9J5O": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-61148"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-61148"
+      ],
+      "terminal_status": "EXCLUDED_MODIFIED_OR_NONCANONICAL_RESIDUE",
+      "unavailable": []
+    },
+    "9KO9": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-62471"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-62471"
+      ],
+      "terminal_status": "EXCLUDED_EXACT_TOKENS_GT_1024",
+      "unavailable": []
+    },
+    "9KWC": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-62607"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-62607"
+      ],
+      "terminal_status": "EXCLUDED_EXACT_TOKENS_GT_1024",
+      "unavailable": []
+    },
+    "9MKT": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-48337"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-48337"
+      ],
+      "terminal_status": "EXCLUDED_EXACT_TOKENS_GT_1024",
+      "unavailable": []
+    },
+    "9SWO": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-55322"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-55322"
+      ],
+      "terminal_status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3",
+      "unavailable": []
+    },
+    "9U47": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-63833"
+      ],
+      "passed": [
+        {
+          "axis_order": {
+            "fast": "X",
+            "medium": "Y",
+            "slow": "Z"
+          },
+          "box_edges_xyz_A": [
+            239.04,
+            239.04,
+            239.04
+          ],
+          "dimensions_crs": [
+            288,
+            288,
+            288
+          ],
+          "emdb_endpoint_url": "https://www.ebi.ac.uk/emdb/api/entry/EMD-63833",
+          "emdb_entry_version": "3.0.11.0",
+          "emdb_id": "EMD-63833",
+          "emdb_num": 63833,
+          "half_map_1_file": "emd_63833_half_map_1.map.gz",
+          "half_map_2_file": "emd_63833_half_map_2.map.gz",
+          "half_map_raw_status": "UNKNOWN",
+          "ok": true,
+          "operational_halfmap_label": "metadata_checked_no_prohibited_halfmap_processing_observed",
+          "origin_crs": [
+            0,
+            0,
+            0
+          ],
+          "pixel_spacing_xyz_A": [
+            0.83,
+            0.83,
+            0.83
+          ],
+          "point_group": "C1",
+          "primary_map_file": "emd_63833.map.gz",
+          "primary_map_postprocessed_flag": true,
+          "resolution_fsc0143_A": 3.4,
+          "resolution_fsc0143_exact": "17/5",
+          "resolution_method": "FSC 0.143 CUT-OFF",
+          "sample_and_mw_audit": {
+            "mw_absent_sources": [
+              "macromolecule_sum.experimental",
+              "root_supramolecule.experimental",
+              "root_supramolecule.theoretical",
+              "sample.experimental",
+              "sample.theoretical"
+            ],
+            "mw_all_sources_kda_exact": {
+              "macromolecule_sum.theoretical": "7491909399999999/100000000000000"
+            },
+            "mw_primary_kda": 74.919094,
+            "mw_primary_kda_exact": "7491909399999999/100000000000000",
+            "mw_primary_source": "macromolecule_sum.theoretical",
+            "mw_ratio_over_ba1": 1.000065,
+            "type_audit": [
+              {
+                "container_key": "macromolecule",
+                "macromolecule_id": 1,
+                "number_of_copies": 1,
+                "observed_type_tokens": [
+                  "rna"
+                ],
+                "resolved_kind": "RNA"
+              },
+              {
+                "container_key": "macromolecule",
+                "macromolecule_id": 2,
+                "number_of_copies": 1,
+                "observed_type_tokens": [
+                  "protein_or_peptide"
+                ],
+                "resolved_kind": "PROT"
+              }
+            ]
+          }
+        }
+      ],
+      "raw_emdb_ids": [
+        "EMD-63833"
+      ],
+      "terminal_status": "ELIGIBLE_VERIFIED",
+      "unavailable": []
+    },
+    "9U48": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-63834"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-63834"
+      ],
+      "terminal_status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3",
+      "unavailable": []
+    },
+    "9XRG": {
+      "failed": [],
+      "linked_emdb_ids": [
+        "EMD-67145"
+      ],
+      "passed": [],
+      "raw_emdb_ids": [
+        "EMD-67145"
+      ],
+      "terminal_status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3",
+      "unavailable": []
+    }
+  },
+  "prelock_binding": {
+    "path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/PHASE6_CARD7B_PRELOCK_V2_0.md",
+    "sha256": "fda23a4fc5bdc6590de2818615ec0f24115dddbf5fbc167dd8f6029ef578df0d"
+  },
+  "primary_R2_conflict_graph": {
+    "edge_witnesses": [
+      {
+        "reason": "shared_s_comp:SCOMP_00091",
+        "u": "9KWC",
+        "v": "9MKT"
+      },
+      {
+        "reason": "shared_s_comp:SCOMP_01185",
+        "u": "9U47",
+        "v": "9U48"
+      }
+    ],
+    "family_members": {
+      "C7B_FAM_0001": [
+        "9KWC",
+        "9MKT"
+      ],
+      "C7B_FAM_0002": [
+        "9U47",
+        "9U48"
+      ],
+      "C7B_FAM_0003": [
+        "10ZP"
+      ],
+      "C7B_FAM_0004": [
+        "9EBU"
+      ],
+      "C7B_FAM_0005": [
+        "9J5O"
+      ],
+      "C7B_FAM_0006": [
+        "9KO9"
+      ],
+      "C7B_FAM_0007": [
+        "9SWO"
+      ],
+      "C7B_FAM_0008": [
+        "9XRG"
+      ]
+    },
+    "largest_conflict_component_entries": 2,
+    "n_conflict_components": 8,
+    "n_vcand_entries": 10,
+    "pdb_to_family_id": {
+      "10ZP": "C7B_FAM_0003",
+      "9EBU": "C7B_FAM_0004",
+      "9J5O": "C7B_FAM_0005",
+      "9KO9": "C7B_FAM_0006",
+      "9KWC": "C7B_FAM_0001",
+      "9MKT": "C7B_FAM_0001",
+      "9SWO": "C7B_FAM_0007",
+      "9U47": "C7B_FAM_0002",
+      "9U48": "C7B_FAM_0002",
+      "9XRG": "C7B_FAM_0008"
+    },
+    "unverifiable_source_pairs": [],
+    "vcand_pdb_ids": [
+      "10ZP",
+      "9EBU",
+      "9J5O",
+      "9KO9",
+      "9KWC",
+      "9MKT",
+      "9SWO",
+      "9U47",
+      "9U48",
+      "9XRG"
+    ]
+  },
+  "rcsb_search_meta": {
+    "page_lengths": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      342
+    ],
+    "pages_fetched": 8,
+    "rows_per_page": 500,
+    "total_count": 3842,
+    "window_end": "2026-12-31T23:59:59Z",
+    "window_start": "2021-10-01T00:00:00Z"
+  },
+  "runtime_env_audit": {
+    "cuda_visible_devices": "",
+    "egid": 65534,
+    "euid": 65534,
+    "gid": 65534,
+    "groups": [],
+    "proxy_env_snapshot": {
+      "ALL_PROXY": "socks5h://127.0.0.1:7891",
+      "HTTPS_PROXY": "http://127.0.0.1:7890",
+      "HTTP_PROXY": "http://127.0.0.1:7890",
+      "NO_PROXY": "localhost,127.0.0.1,::1",
+      "all_proxy": "socks5h://127.0.0.1:7891",
+      "http_proxy": "http://127.0.0.1:7890",
+      "https_proxy": "http://127.0.0.1:7890",
+      "no_proxy": "localhost,127.0.0.1,::1"
+    },
+    "python_executable": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python",
+    "sys_flags_dont_write_bytecode": true,
+    "sys_flags_isolated": true,
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "uid": 65534
+  },
+  "schema": "phase6_card7b_stage3_gate1_cohort_screen_v7",
+  "screening_funnel": {
+    "V_cand_R2_1p1r_entries": 10,
+    "drop_pre_2025_07_01_bridge_only": 460,
+    "drop_pre_vcand_ELIGIBILITY_UNKNOWN_BA1_BAD_INSTANCE_ID": 1,
+    "drop_pre_vcand_ELIGIBILITY_UNKNOWN_BA1_INSTANCE_MISMATCH": 1,
+    "drop_pre_vcand_EXCLUDED_DNA_OR_FORBIDDEN_POLYMER": 85,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_10P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_12P_2R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_13P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_14P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_16P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_1P_2R": 8,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_20P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_26P_1R": 2,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_2P_1R": 3,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_2P_2R": 7,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_30P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_3P_1R": 4,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_4P_1R": 4,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_4P_2R": 2,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_4P_4R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_6P_1R": 10,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_6P_2R": 4,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_6P_3R": 2,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_6P_4R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_6P_6R": 2,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_7P_1R": 2,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_8P_1R": 1,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_9P_1R": 6,
+    "drop_pre_vcand_EXCLUDED_NON_1P1R_STOICH_9P_2R": 3,
+    "drop_pre_vcand_EXCLUDED_VIRAL": 84,
+    "drop_primary_R2_exposed_entity_or_alias": 3004,
+    "drop_quarantined_unannotated_or_unalignable_protein": 128,
+    "drop_terminal_EXCLUDED_EXACT_TOKENS_GT_1024": 4,
+    "drop_terminal_EXCLUDED_MODIFIED_OR_NONCANONICAL_RESIDUE": 1,
+    "drop_terminal_EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3": 4,
+    "full_window_rcsb_cryoem_rnp_entries": 3842,
+    "post_2025_07_01_fully_eligible_entries": 1,
+    "post_2025_07_01_unexposed_nonquarantined_entries": 250
+  },
+  "separate_rna_homology_annotation": {
+    "by_pdb_id": {
+      "9U47": {
+        "rfam_hits": [
+          "RF00026"
+        ],
+        "rfam_shared_with_hist80": [
+          "9J8P"
+        ],
+        "rfam_unscreened_hist80_pdbs": [
+          "2ERR",
+          "2GJE",
+          "9PMM",
+          "9S0Z",
+          "9SHP"
+        ],
+        "seq_ge70pct_shared_with_hist80": []
+      }
+    },
+    "cmscan_audit": {
+      "cmscan_invocations_audit": [
+        {
+          "adopted": true,
+          "error": null,
+          "failure_kind": null,
+          "mode": "track1_batch",
+          "n_queries": 1,
+          "query_fa_sha256": "2279a08f92229e9da65e840c49d77111c3fc6e530a37a0fdde73d09e5e4d9201",
+          "returncode": 0,
+          "stderr_full": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tag": "track1_rnas",
+          "tblout_data_rows_sha256": "80ec0b92cb1634542ea092a43ac2c94ec3843fa75fa6609996705566c96b6473",
+          "uids": [
+            "RSEQ_cb22bca88b873a32"
+          ]
+        },
+        {
+          "adopted": true,
+          "error": null,
+          "failure_kind": null,
+          "mode": "hist80_batch",
+          "n_queries": 80,
+          "query_fa_sha256": "cf323b0c9e25fe43ce71b589f4514104c192db6ae666f147d41a996f6dddf01b",
+          "returncode": 0,
+          "stderr_full": "",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "tag": "hist80_rnas",
+          "tblout_data_rows_sha256": "538e73a67a99850104ef78175e207be97d44a962ff210691f715717cf1d90a5a",
+          "uids": [
+            "RSEQ_010c5aff0028664d",
+            "RSEQ_013a2cfcdf41ad18",
+            "RSEQ_023e7590aaac9be2",
+            "RSEQ_0da8850cefce106c",
+            "RSEQ_203adc514c76b6fd",
+            "RSEQ_2740817d9dfc6b83",
+            "RSEQ_359875ab1a618315",
+            "RSEQ_38f6e459eeb9c053",
+            "RSEQ_3b77086a91b35d45",
+            "RSEQ_3f286f1627aef10d",
+            "RSEQ_41fc6d003ad096ff",
+            "RSEQ_426faa79f76f3831",
+            "RSEQ_428aa18f1232aabe",
+            "RSEQ_449bd43e5672020e",
+            "RSEQ_4b9019b2c2887296",
+            "RSEQ_4c156db8e462feba",
+            "RSEQ_4fa8e2bf984bbbfb",
+            "RSEQ_50eca25481f90436",
+            "RSEQ_5236b829a94d3ccb",
+            "RSEQ_53cd7dab61855889",
+            "RSEQ_53f4a34b7dc2e41b",
+            "RSEQ_59b6695452903aff",
+            "RSEQ_5a0e1365822dfa45",
+            "RSEQ_5dc973518667241e",
+            "RSEQ_60681dc8c666c4c9",
+            "RSEQ_66bb22d4a49053cf",
+            "RSEQ_66c27c2811520659",
+            "RSEQ_69a67a14a59d13b0",
+            "RSEQ_6da25d6e465e4533",
+            "RSEQ_70b87ba580636097",
+            "RSEQ_762faddcd1f7e785",
+            "RSEQ_7bdecd4c66a3881a",
+            "RSEQ_7c1cadb27aabafaa",
+            "RSEQ_7cfa2e16028a0d52",
+            "RSEQ_7d48180483ca28b9",
+            "RSEQ_8268dc1ad7967f15",
+            "RSEQ_84babca4e4add897",
+            "RSEQ_869c060c4e15bbb4",
+            "RSEQ_88a645245e0def73",
+            "RSEQ_8b1d2f0ff960be1a",
+            "RSEQ_8f5d74b47de8f6dd",
+            "RSEQ_9067f2ee3ddebde6",
+            "RSEQ_93dbf685a3f93430",
+            "RSEQ_9515c17f889c5324",
+            "RSEQ_975394a367877c23",
+            "RSEQ_97cf0987b24f275b",
+            "RSEQ_9b7da197f51efdd6",
+            "RSEQ_9d380e69e5baddac",
+            "RSEQ_9e87a384722b7410",
+            "RSEQ_a37bdbef25fbe06b",
+            "RSEQ_a40360f24cc3a712",
+            "RSEQ_a5caeeb8eb98e8fd",
+            "RSEQ_a8b8c93e525d95e1",
+            "RSEQ_ade52fb6344efaca",
+            "RSEQ_afce341674ec65d9",
+            "RSEQ_b524270ea38a0fab",
+            "RSEQ_bb580d8c19ddbaac",
+            "RSEQ_be7203db71b97ee8",
+            "RSEQ_bfa63b2daf7ea4c2",
+            "RSEQ_c2a2e8fda1aaafb3",
+            "RSEQ_c3c271f3dafc6aca",
+            "RSEQ_c4bb1c706b174dcb",
+            "RSEQ_c5ef6c5871f0c5fa",
+            "RSEQ_d00e74605124be75",
+            "RSEQ_d0b04a3e27ffb4d6",
+            "RSEQ_d7014ca95ff072fa",
+            "RSEQ_d968023c402e3a48",
+            "RSEQ_e1f863bcc2769485",
+            "RSEQ_e34679240e7121a5",
+            "RSEQ_e3f44bf458ff42c2",
+            "RSEQ_e684aa1c21a35224",
+            "RSEQ_e880b15ff3ca2949",
+            "RSEQ_efb491aeefdc7acc",
+            "RSEQ_f2e08365167e9e0e",
+            "RSEQ_f5573b37fe89c1a7",
+            "RSEQ_f60aa91e9dc87e78",
+            "RSEQ_facc8c81dbb460ac",
+            "RSEQ_fb07cf7d4143ec42",
+            "RSEQ_fcd7cb181184f81d",
+            "RSEQ_fd9eba5417e06e0a"
+          ]
+        }
+      ],
+      "cmscan_mxsize_mb": 2048,
+      "cmscan_smxsize_mb": 2048,
+      "failed_query_fa_sha256": null,
+      "frozen_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card5_rna_msa_2d_directx0/gate2_rfam14_9_ref",
+      "hist80_batch_failure": null,
+      "hist80_failed_isolation_audit": [],
+      "hist80_non_iupac_sanitization_audit": [
+        {
+          "entity_idx": 3,
+          "n_chars_mapped_to_N": 1,
+          "pdb_id": "5AFI",
+          "raw_seq_sha256": "ac6e6f95eb4a7269017ff3266d4c7eaf83d9365ad7243ea36d69ab4f20b49cf0",
+          "replacements": [
+            {
+              "mapped_to": "N",
+              "orig_char": "F",
+              "pos": 76
+            }
+          ],
+          "replacements_sha256": "bd2811a2ef63ac1d3b5d31379d839cbaf1926e4489d5c3d25b9e429277cdf41a",
+          "seq_len": 77
+        }
+      ],
+      "hist80_short_skipped_rnas": [
+        {
+          "entity_idx": 0,
+          "pdb_id": "2ERR",
+          "raw_seq_sha256": "5ddc16bc652e312e84e7decb03e39c34fc5a8199398ed85b9e63e405b83b99f4",
+          "seq_len": 7,
+          "status": "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+        },
+        {
+          "entity_idx": 1,
+          "pdb_id": "2GJE",
+          "raw_seq_sha256": "33d162384d69c12c977199b12503148e3f90d6d5a65e9a7e27dec3757e79cc6d",
+          "seq_len": 5,
+          "status": "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+        },
+        {
+          "entity_idx": 0,
+          "pdb_id": "9PMM",
+          "raw_seq_sha256": "ace581d089babc6aea8b7aed50360ea0217d6d20bde050c6f7ce4291578257f9",
+          "seq_len": 9,
+          "status": "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+        },
+        {
+          "entity_idx": 0,
+          "pdb_id": "9S0Z",
+          "raw_seq_sha256": "01a2609b30d5484360bb5d3337f9ef36e445f2c63c7dd0cff35fdfd344bc9d4c",
+          "seq_len": 5,
+          "status": "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+        },
+        {
+          "entity_idx": 0,
+          "pdb_id": "9SHP",
+          "raw_seq_sha256": "08a95584085fa5a13f414f35ab56d1b385883e06eb817de335917fb95fac2921",
+          "seq_len": 6,
+          "status": "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+        }
+      ],
+      "hist80_unsearchable_rnas_excluded": [],
+      "n_adopted_tblout_data_rows": 51,
+      "n_confirmed_zero_hits": 50,
+      "n_hist80_failed_unknown": 0,
+      "n_hist80_short_skipped_lt_10nt": 5,
+      "n_hist80_unique_rnas_queried": 80,
+      "n_hist80_unsearchable_no_bases": 0,
+      "n_hit_nonempty": 31,
+      "n_track1_unique_rnas_queried": 1,
+      "n_unique_rnas_adopted": 81,
+      "n_unique_rnas_failed": 0,
+      "n_unique_rnas_queried": 81,
+      "query_fa_sha256": "454b7a92f68f0d869bea82a71e5428b9323f715569e8c81d169b8bc1b386e4e1",
+      "rfam_unscreened_hist80_pdbs": [
+        "2ERR",
+        "2GJE",
+        "9PMM",
+        "9S0Z",
+        "9SHP"
+      ],
+      "status": "PARTIAL_HIST80_CMSCAN_EXPLICITLY_UNSCREENED",
+      "tblout_data_rows_sha256": "256646fecfe384a10de784172535efdd7d403acdb5629d683bd1157c10ac2545",
+      "verified_cm_files_sha256": {
+        "Rfam.cm": "d924c56a9a1e60c02cd7146eb4bf47f43a7c72e93d6f4023347176a71cc2a4b2",
+        "Rfam.cm.i1f": "7687aebd91a76e4dde848015fa2c06e5f67b43a91de29d71382b2a289ead5eb4",
+        "Rfam.cm.i1i": "1b3eafbc5ff03b7f13d4d2bcaf39dcbfda9db033b07cff29be08837857e9d72f",
+        "Rfam.cm.i1m": "6d063bae394c460f162d43601a4cceae6e7487da1e38f6b4d0cdf0cf48c4a917",
+        "Rfam.cm.i1p": "fa4e16b767e532066306b0f7889e602fe57d5555923e149802dbbb784e48213a"
+      }
+    }
+  },
+  "snapshot_date_utc": "2026-12-31",
+  "track1_enrolled_representatives": [
+    {
+      "ba1_mw_kda": 74.914251,
+      "ba1_mw_kda_exact": "74914251/1000000",
+      "ba1_prot_eid": "2",
+      "ba1_prot_len": 421,
+      "ba1_prot_seq_sha256": "a5b9c9cbaa5c7a6d5df788795b11203ffc588f7eea82183eba3e3e0c6897f64f",
+      "ba1_rna_eid": "1",
+      "ba1_rna_len": 82,
+      "ba1_rna_seq_sha256": "cb22bca88b873a325ad35dfb0d8827fcce73dd6f01bc1d9b7a21a0b31abbe873",
+      "best_verified_emdb": {
+        "axis_order": {
+          "fast": "X",
+          "medium": "Y",
+          "slow": "Z"
+        },
+        "box_edges_xyz_A": [
+          239.04,
+          239.04,
+          239.04
+        ],
+        "dimensions_crs": [
+          288,
+          288,
+          288
+        ],
+        "emdb_endpoint_url": "https://www.ebi.ac.uk/emdb/api/entry/EMD-63833",
+        "emdb_entry_version": "3.0.11.0",
+        "emdb_id": "EMD-63833",
+        "emdb_num": 63833,
+        "half_map_1_file": "emd_63833_half_map_1.map.gz",
+        "half_map_2_file": "emd_63833_half_map_2.map.gz",
+        "half_map_raw_status": "UNKNOWN",
+        "ok": true,
+        "operational_halfmap_label": "metadata_checked_no_prohibited_halfmap_processing_observed",
+        "origin_crs": [
+          0,
+          0,
+          0
+        ],
+        "pixel_spacing_xyz_A": [
+          0.83,
+          0.83,
+          0.83
+        ],
+        "point_group": "C1",
+        "primary_map_file": "emd_63833.map.gz",
+        "primary_map_postprocessed_flag": true,
+        "resolution_fsc0143_A": 3.4,
+        "resolution_fsc0143_exact": "17/5",
+        "resolution_method": "FSC 0.143 CUT-OFF",
+        "sample_and_mw_audit": {
+          "mw_absent_sources": [
+            "macromolecule_sum.experimental",
+            "root_supramolecule.experimental",
+            "root_supramolecule.theoretical",
+            "sample.experimental",
+            "sample.theoretical"
+          ],
+          "mw_all_sources_kda_exact": {
+            "macromolecule_sum.theoretical": "7491909399999999/100000000000000"
+          },
+          "mw_primary_kda": 74.919094,
+          "mw_primary_kda_exact": "7491909399999999/100000000000000",
+          "mw_primary_source": "macromolecule_sum.theoretical",
+          "mw_ratio_over_ba1": 1.000065,
+          "type_audit": [
+            {
+              "container_key": "macromolecule",
+              "macromolecule_id": 1,
+              "number_of_copies": 1,
+              "observed_type_tokens": [
+                "rna"
+              ],
+              "resolved_kind": "RNA"
+            },
+            {
+              "container_key": "macromolecule",
+              "macromolecule_id": 2,
+              "number_of_copies": 1,
+              "observed_type_tokens": [
+                "protein_or_peptide"
+              ],
+              "resolved_kind": "PROT"
+            }
+          ]
+        }
+      },
+      "contracted_pfam_dist_to_H": "UNREACHABLE",
+      "contracted_pfam_path_witness": null,
+      "emdb_ids_all": [
+        "EMD-63833"
+      ],
+      "exact_protenix_tokens": 503,
+      "exposed_under_R1": false,
+      "exposed_under_R2": false,
+      "exposed_under_R3": false,
+      "exposed_under_R4": false,
+      "family_eligible_count": 1,
+      "family_eligible_pdb_ids": [
+        "9U47"
+      ],
+      "family_id": "C7B_FAM_0002",
+      "family_vcand_members": [
+        "9U47",
+        "9U48"
+      ],
+      "localrel_topology_sha256": "4172d38e8ded5e50a8a1614c784d44a77281c3bdf6cb5dfb0867f0f05fdcd8d6",
+      "pdb_id": "9U47",
+      "prot_s_comp": "SCOMP_01185",
+      "raw_entity_1hop_pfam_to_H": false,
+      "release_date": "2025-08-06",
+      "shared_primary_citation_flag": false,
+      "shared_primary_citation_with_other_reps": []
+    }
+  ],
+  "track1_summary": {
+    "G_families_enrolled": 1,
+    "N_entries_enrolled": 1,
+    "confirmatory_necessary_G_ge_6_met": false,
+    "confirmatory_status": "FINITE_COHORT_DESCRIPTIVE_ONLY_G_LT_6",
+    "one_vote_per_family": true,
+    "primary_deexposure_rule": "R2_S_H_union_S_P_S_H_PRIMARY",
+    "s2_expansion_forbidden": true,
+    "scope": "S1_PURE_CANONICAL_1P1R_LE1024_ONLY",
+    "zero_backfill_enforced": true
+  },
+  "transport_audit": {
+    "n_attempts_total": 83,
+    "n_proxy_checks_before_retry": 0,
+    "n_requests": 83,
+    "n_transient_retries": 0,
+    "per_request_transient_retry_policy": "WHITELIST_ONLY_HTTP_429_500_502_503_504_AND_DIRECT_OR_WRAPPED_TIMEOUT_MAX_3_ATTEMPTS_WITH_CLASH_RECHECK_BEFORE_EVERY_RETRY",
+    "retried_events": [],
+    "whole_run_rerun_policy": "SINGLE_RUN_ZERO_AUTO_RERUN"
+  },
+  "utc": "2026-12-31T14:04:46Z",
+  "v1_3_frame_overlap_audit": {
+    "card7b_snapshot_date_utc": "2026-12-31",
+    "card7b_window_start": "2021-10-01",
+    "note": "Overlapping RCSB Cryo-EM RNP release window [2021-10-01, snapshot_date_utc]; exact PDB overlap vs v1.3 v7 JSON computed in Gate 1 live report.",
+    "v1_3_window_start": "2021-10-01"
+  },
+  "vcand_R1_per_entry_dispositions_subset": {
+    "10ZP": {
+      "conflict_family_id": "C7B_FAM_0003",
+      "status": "EXCLUDED_EXACT_TOKENS_GT_1024"
+    },
+    "13FU": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "21ZH": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "22AX": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "29FB": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "32UM": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "32YK": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9EBU": {
+      "conflict_family_id": "C7B_FAM_0004",
+      "status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3"
+    },
+    "9J5O": {
+      "conflict_family_id": "C7B_FAM_0005",
+      "status": "EXCLUDED_MODIFIED_OR_NONCANONICAL_RESIDUE"
+    },
+    "9KO9": {
+      "conflict_family_id": "C7B_FAM_0006",
+      "status": "EXCLUDED_EXACT_TOKENS_GT_1024"
+    },
+    "9KWC": {
+      "conflict_family_id": "C7B_FAM_0001",
+      "status": "EXCLUDED_EXACT_TOKENS_GT_1024"
+    },
+    "9MKT": {
+      "conflict_family_id": "C7B_FAM_0001",
+      "status": "EXCLUDED_EXACT_TOKENS_GT_1024"
+    },
+    "9QWN": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9SWO": {
+      "conflict_family_id": "C7B_FAM_0007",
+      "status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3"
+    },
+    "9U47": {
+      "best_emdb_id": "EMD-63833",
+      "conflict_family_id": "C7B_FAM_0002",
+      "status": "ELIGIBLE_VERIFIED"
+    },
+    "9U48": {
+      "conflict_family_id": "C7B_FAM_0002",
+      "status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3"
+    },
+    "9XRG": {
+      "conflict_family_id": "C7B_FAM_0008",
+      "status": "EXCLUDED_UNSUPPORTED_BA1_NONPOLYMER_LOCALREL_V3"
+    },
+    "9Z2N": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2O": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2P": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2Q": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2R": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2T": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2U": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z2W": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    },
+    "9Z3D": {
+      "status": "EXCLUDED_PRIMARY_R2_EXPOSED"
+    }
+  },
+  "wall_s": 3663.1188
+}
