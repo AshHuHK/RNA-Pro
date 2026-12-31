@@ -1,0 +1,45 @@
+{
+  "ALL_12_WORKER_V3_SYNTH_CASES_PASS": true,
+  "cases_verified": 12,
+  "dockq_py_sha256": "7b9d112c9abd18711de43f1f56145301944460dc59b8bc52853b464cf6d7a887",
+  "network_hard_blocked": true,
+  "schema": "phase5_card6_dockq_worker_v3_synth_ut",
+  "summary": {
+    "case12_tiebreak_cm_key": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "case1_prot_first_v2_eq_v3": 0.9934134228494576,
+    "case2_rna_first_v2_fail_v3_pass": 0.9970057843710617,
+    "case3_nonalpha_native_order_BA": 0.9992318755774562,
+    "case4_equal_len_ab_vs_ba": [
+      0.8774968524965646,
+      0.8780796302683576
+    ],
+    "case5_interleaved_prpr_v3": {
+      "ifaces": [
+        "AB",
+        "AD",
+        "BC",
+        "CD"
+      ],
+      "pr_dockq": 0.9999999999997642
+    },
+    "case6_multicopy_3fact_t08like": 0.9999999999998509,
+    "case7_ppr_pr_identical_pp_key_normalized": {
+      "pr_dockq": 0.9999999999999949,
+      "v2_pp": [
+        "B:A"
+      ],
+      "v3_pp": [
+        "A:B"
+      ]
+    }
+  },
+  "utc": "2026-12-31T08:00:05Z",
+  "wall_s": 7.793,
+  "worker_v2_sha256": "5bd6799e8d6f3233d28d664e33db8a01bce63424a84fb4e7b8a57fef0c93ccc7",
+  "worker_v3_sha256": "13f6526183c5306a0aa200efdd11a03f556c92ce641f0427247d58c44baa4aa2",
+  "zero_real_card6_files_touched": true
+}

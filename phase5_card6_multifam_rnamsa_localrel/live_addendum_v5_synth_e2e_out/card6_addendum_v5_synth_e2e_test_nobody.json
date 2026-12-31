@@ -1,0 +1,15 @@
+{
+  "ALL_ADDENDUM_V5_SYNTH_E2E_CHECKS_PASS": true,
+  "lock_duplicate_done_and_halt_rejected": true,
+  "network_hard_blocked": true,
+  "schema": "phase5_card6_addendum_v5_synth_e2e_test",
+  "synth_t1_pp_key_diffs_logged": 8,
+  "synth_t1_ppr_reconciled_zero_pr_drift": true,
+  "synth_t2_rna_first_recovered_pr_dockq": 0.9999999999997898,
+  "tampered_frozen_ref_sha_caught": true,
+  "tampered_pr_drift_caught": true,
+  "utc": "2026-12-31T08:03:53Z",
+  "wall_s": 4.115,
+  "worker_v3_sha256": "13f6526183c5306a0aa200efdd11a03f556c92ce641f0427247d58c44baa4aa2",
+  "zero_real_card6_files_touched": true
+}
