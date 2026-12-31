@@ -1,0 +1,217 @@
+{
+  "active": 5,
+  "arm_audit": {
+    "true_geom": {
+      "clip_rate": 0.0,
+      "max_root": "1y26",
+      "roots": {
+        "1t4l": {
+          "assemblies": 1,
+          "inner": -1.6001402637884299e-09,
+          "norm": 1.3402199514813274e-05,
+          "share": 0.00437951755021426,
+          "sum_norm": 1.3402199514813274e-05
+        },
+        "1y26": {
+          "assemblies": 1,
+          "inner": 2.131057886551559e-06,
+          "norm": 0.001391837166515227,
+          "share": 0.45481902362791765,
+          "sum_norm": 0.001391837166515227
+        },
+        "2ad9": {
+          "assemblies": 2,
+          "inner": 8.70765064480939e-07,
+          "norm": 0.0011181502358962832,
+          "share": 0.365384694987673,
+          "sum_norm": 0.0011181502358962832
+        },
+        "4e8k": {
+          "assemblies": 1,
+          "inner": 3.180661329870337e-07,
+          "norm": 0.0005368103769863294,
+          "share": 0.175416763834195,
+          "sum_norm": 0.0005368103769863294
+        }
+      },
+      "skips": 1,
+      "updates": 2
+    },
+    "zero_geom": {
+      "clip_rate": 0.0,
+      "max_root": "1y26",
+      "roots": {
+        "1t4l": {
+          "assemblies": 1,
+          "inner": -1.5702643997754532e-09,
+          "norm": 1.6022630254254785e-05,
+          "share": 0.00534248198625755,
+          "sum_norm": 1.6022630254254785e-05
+        },
+        "1y26": {
+          "assemblies": 1,
+          "inner": 1.8076004433959647e-06,
+          "norm": 0.0012841166710848076,
+          "share": 0.4281675402015743,
+          "sum_norm": 0.0012841166710848076
+        },
+        "2ad9": {
+          "assemblies": 2,
+          "inner": 8.795072808687879e-07,
+          "norm": 0.0011654886030898,
+          "share": 0.38861296606044243,
+          "sum_norm": 0.0011654886030898
+        },
+        "4e8k": {
+          "assemblies": 1,
+          "inner": 3.111294365133198e-07,
+          "norm": 0.0005334706972079324,
+          "share": 0.17787701175172577,
+          "sum_norm": 0.0005334706972079324
+        }
+      },
+      "skips": 1,
+      "updates": 2
+    }
+  },
+  "clock": 2,
+  "frozen_after": "585d3dca4e4b892bdd3e16a81288c2edc2e59b84372accff76fa72a7de5c4cad",
+  "frozen_before": "585d3dca4e4b892bdd3e16a81288c2edc2e59b84372accff76fa72a7de5c4cad",
+  "frozen_zero_drift": true,
+  "off_unchanged": true,
+  "paired_slots": 24,
+  "peak_allocated": 17340914176,
+  "peak_reserved": 18492686336,
+  "scope": "NATIVE_V1_0630_SMOKE_ONLY",
+  "status": "PASS",
+  "steps": 3,
+  "timing": [
+    {
+      "ranks": [
+        {
+          "allocated": 17340914176,
+          "bridge_calls": {
+            "true_geom": 8,
+            "zero_geom": 8
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 76.12103869020939,
+          "free": 64864649216,
+          "rank": 0,
+          "reserved": 18492686336,
+          "sync_opt_ema": 1.5643851943314075,
+          "total": 84929216512,
+          "wait": 2.4059185720980167
+        },
+        {
+          "allocated": 13812279808,
+          "bridge_calls": {
+            "true_geom": 4,
+            "zero_geom": 4
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 76.12102591246367,
+          "free": 68513693696,
+          "rank": 1,
+          "reserved": 14843641856,
+          "sync_opt_ema": 0.06114083155989647,
+          "total": 84929216512,
+          "wait": 3.024985909461975
+        }
+      ],
+      "slowest": 76.12103869020939,
+      "step": 1
+    },
+    {
+      "ranks": [
+        {
+          "allocated": 6816499200,
+          "bridge_calls": {
+            "true_geom": 8,
+            "zero_geom": 8
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 36.05670037865639,
+          "free": 64864649216,
+          "rank": 0,
+          "reserved": 18492686336,
+          "sync_opt_ema": 0.016387809067964554,
+          "total": 84929216512,
+          "wait": 2.7707936130464077
+        },
+        {
+          "allocated": 7084656640,
+          "bridge_calls": {
+            "true_geom": 4,
+            "zero_geom": 4
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 36.05673277750611,
+          "free": 68513693696,
+          "rank": 1,
+          "reserved": 14843641856,
+          "sync_opt_ema": 0.4707195311784744,
+          "total": 84929216512,
+          "wait": 2.2700461968779564
+        }
+      ],
+      "slowest": 36.05673277750611,
+      "step": 2
+    },
+    {
+      "ranks": [
+        {
+          "allocated": 8825175552,
+          "bridge_calls": {
+            "true_geom": 14,
+            "zero_geom": 14
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 55.89683806523681,
+          "free": 64862552064,
+          "rank": 0,
+          "reserved": 18492686336,
+          "sync_opt_ema": 0.03770919144153595,
+          "total": 84929216512,
+          "wait": 2.725003980100155
+        },
+        {
+          "allocated": 4944392192,
+          "bridge_calls": {
+            "true_geom": 4,
+            "zero_geom": 4
+          },
+          "cap_hits": {
+            "true_geom": 0,
+            "zero_geom": 0
+          },
+          "elapsed": 55.89700920134783,
+          "free": 68511596544,
+          "rank": 1,
+          "reserved": 14843641856,
+          "sync_opt_ema": 21.016438890248537,
+          "total": 84929216512,
+          "wait": 1.6844878382980824
+        }
+      ],
+      "slowest": 55.89700920134783,
+      "step": 3
+    }
+  ],
+  "wall": 263.1296398565173
+}

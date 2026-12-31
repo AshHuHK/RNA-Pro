@@ -1,0 +1,55 @@
+{
+  "catalog": "5085487120dfb0ac289c7f6d11ae26a6049028dc35bce20e32de4141398fbe0a",
+  "feature_index": "f50f8ac7bbe403e8eb4dbdbdd88c7aaa54393405451da78e708fe1352828e29b",
+  "folds": "e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438",
+  "manifests": "223daa236e5977b704007b9d70f5197d4b7d54423aabceeb9f0632c5a669c312",
+  "source": "§349 keep8515 and §350 8515 manifest / 8516 catalog",
+  "teachers": {
+    "fold0": {
+      "checked_contract": "0ca3979c1a71b1fc4936ee8d5dc04f1b97ab8b464b823e1f07e39303ef6a2d93",
+      "digest": "52ab199e2a954c6a70a1726f527ed72eb07cf027bd508028ecb1f269c3ba53a6",
+      "eligible_export": 383,
+      "fit_sha256": "41a81489e001f53356338da968a01d57f5d5dc6372cb878364aa71edf748c077",
+      "ids": "36d2ed591afadf450a0f25ea0f72d4192572f68762d80ceccbe063941f12f2e4",
+      "n_pdb": 4940,
+      "raw": "eefa20020665527d1cfad6d92e11af4c3a19a027967b41f20ac17d15c7b4989f",
+      "size": 12650,
+      "steps": 14000
+    },
+    "fold1": {
+      "digest": "a38c3342a3f8be96db187fc7eb1f0582215e39e6a857b943b94668dd8458a2d4",
+      "eligible_export": 1908,
+      "ids": "a618035acdf9d1341a358aeb610548fabf38f758306aeaa45ff44564d22ae35a",
+      "n_pdb": 4649,
+      "raw": "8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628",
+      "size": 12890
+    },
+    "fold2": {
+      "digest": "0a9ed1c34372f499ff759f7de68dab62641ff83938ae7629885bc874250f472a",
+      "eligible_export": 1909,
+      "ids": "e6b8b0e5d153583df98282f358a83959ab26e9a873456bdfbcdaa437e18afc78",
+      "n_pdb": 4349,
+      "raw": "bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46",
+      "size": 12639
+    },
+    "fold3": {
+      "digest": "7d1f4019cdaf7f01cf216721b52c41475abf0f52a70f94a5895c2e45aa68a3b6",
+      "eligible_export": 1907,
+      "ids": "a61ea58ee925136f3e661f68ac2d47fd14c30d5c941f425b9efd7c1d75b155ed",
+      "n_pdb": 4396,
+      "raw": "e8f6cbc1b92c669129e77826e9ce9edc95b8815b237e550943de59463d2632bf",
+      "size": 12255
+    },
+    "full": {
+      "checked_contract": "93407cad6cd4bbfae7a0060ef92ed0fa22dd1de7adec9158285213b6fc917563",
+      "digest": "fcff02fb5aa0686c73e7f2904a01521cedebf4b24ca7604ea54937b45fbaad0b",
+      "eligible_export": 6107,
+      "fit_sha256": "4a5a6ca72aa7d8c82e6c49aebec643cdd8fd705af91d2154c18cf352d0087d8b",
+      "ids": "e98f4f9283d6c9f2438b7aed7a8770d84cfc09cdecfbf4e175a6e596ef0303c0",
+      "n_pdb": 6702,
+      "raw": "412ecfbab2d69c7a860c9f2a78d87150e28e39646163ad1f5f183037f3a300a5",
+      "size": 18193,
+      "steps": 24000
+    }
+  }
+}

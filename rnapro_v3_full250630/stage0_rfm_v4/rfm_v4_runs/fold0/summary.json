@@ -1,0 +1,24 @@
+{
+  "steps": 14000,
+  "n_rows": 12650,
+  "n_eff": 2689.8690747399337,
+  "p50_s": 0.6105,
+  "p95_s": 0.7919,
+  "mean_s": 0.6369,
+  "total_hours": 2.479,
+  "peak_reserved_gib": 30.072,
+  "nomsa_telemetry": {
+    "msa_files_opened": 0,
+    "msa_arrays_loaded": 0,
+    "msa_nonzero_mask_count": 0,
+    "msa_nonzero_value_count": 0,
+    "clean_files_opened": 35723,
+    "unique_clean_files_opened": 7944,
+    "keys_loaded": {
+      "emb": 35723,
+      "ens_pair": 35723,
+      "ens_res": 35723,
+      "reactivity": 35723
+    }
+  }
+}

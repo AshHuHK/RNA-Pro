@@ -1,0 +1,227 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "all_passed": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "authorized_rnet2_max_rms_ratio": 0.25,
+  "authorized_rnet2_max_rms_ratio_hex": "0x1.0000000000000p-2",
+  "authorized_student_debug_sizes": [
+    [
+      384,
+      384
+    ],
+    [
+      512,
+      512
+    ]
+  ],
+  "debug_parent": {
+    "directory": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage1_2gpu_official_20261230/smoke3_2gpu/smoke_ckpt_step_0002",
+    "rnet2_max_rms_ratio": 0.25,
+    "step": 2
+  },
+  "generated_utc": "2026-12-31T03:23:00Z",
+  "gpu_hardware": "2x NVIDIA GeForce RTX 4090 24GB",
+  "h800_student_dryrun_disclosure": "Historical C-W1-6 2x H800 3-step student dry-run was 384/384 with peak_alloc_gib_by_rank [8.03, 21.85] (step 1), [25.03, 27.10] (step 2), [28.50, 27.10] (step 3) (> RTX 4090 24 GB). 512/512 2x H800 peak VRAM and step latency are UNMEASURED and reserved for an authorized 2x H800 window. Debug parent remains smoke_ckpt_step_0002 / 0.25; Stage 1 Step 2,500 is ONLY a scheduled machine window, never automatically treated as a debug parent.",
+  "historical_h800_student_vram_attribution": {
+    "exceeds_rtx_4090_24gb": true,
+    "historical_max_peak_gib": 28.5,
+    "historical_student_size": {
+      "crop_size": 384,
+      "full_max_tokens": 384
+    },
+    "peak_alloc_gib_by_step_and_rank": [
+      [
+        8.03,
+        21.85
+      ],
+      [
+        25.03,
+        27.1
+      ],
+      [
+        28.5,
+        27.1
+      ]
+    ],
+    "source_dir": "nodeC_wave1/c_w1_6_w14c_stage2_closure/gpu/NON_PRODUCTION_DEBUG_h800_02_student/NON_PRODUCTION_DEBUG_ddp"
+  },
+  "phase1_teachers": {
+    "rfam_gpu0": {
+      "accept_ids": [
+        "rfam15_rf00167"
+      ],
+      "elapsed_s": 100.42,
+      "label": "rfam_gpu0",
+      "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_rfam_gpu0.log",
+      "log_sha256": "b57ec7c33f49068c83dc11a39f24f0c0cba870c337eb02f57c2a7e3cf7dd18bb",
+      "manifest_sha256": "aebc34db178c2459809899f168579839e5166990ae98d1d22d6523f49a1d42cb",
+      "outcomes": {
+        "RF00167": "ACCEPT"
+      },
+      "rc": 0,
+      "reused_from_same_w17d_run": true,
+      "summary_sha256": "516ec356819e6ab7bc86699aeb19db6dc875522bc6a25b29f8fe56e5c9d17106"
+    },
+    "tfg_gpu1": {
+      "accept_ids": [
+        "tfg_t1_rmdb_classic_002_add71_std_0001_dms_guided_top1"
+      ],
+      "elapsed_s": 171.96,
+      "label": "tfg_gpu1",
+      "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_tfg_gpu1.log",
+      "log_sha256": "f953332e0d8226da7608364f37f177bff95c02f5ac0d64f6c43c6bc9fe667997",
+      "manifest_sha256": "8622e77033a0b267e377c16c7678a81113855fef4f8b052b06ffc9457a8f4859",
+      "outcomes": {
+        "tfg_t1_rmdb_classic_002_add71_std_0001_dms_guided_top1": "ACCEPT",
+        "tfg_t1_rmdb_classic_032_neil1_dms_0002_dms_guided_top1": "REJECT",
+        "tfg_t1_rmdb_classic_033_rnapz11_std_0002_dms_guided_top1": "REJECT",
+        "tfg_t1_rmdb_classic_039_trnaph_dms_0001_dms_guided_top1": "REJECT"
+      },
+      "rc": 0,
+      "reused_from_same_w17d_run": true,
+      "summary_sha256": "8b11d39a0246ae36bad5682622295d03bcfcd3e42b5a8fb88c1c64d7ea8d0e19"
+    }
+  },
+  "phase2_w17d_schedule": {
+    "built": true,
+    "run": {
+      "elapsed_s": 6.82,
+      "label": "schedule_cpu",
+      "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_w17d_plan/NON_PRODUCTION_DEBUG_schedule.log",
+      "log_sha256": "98d2813a833429954d25245c0f3749251a46429be312c1c3ab3f9f171eab09eb",
+      "rc": 0
+    },
+    "schedule_dir": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_w17d_plan/NON_PRODUCTION_DEBUG_schedule",
+    "shas": {
+      "schedule": "3cffb93e7c74fea103721193592d74458d03fe06f5431a7e5065bc3651c48826",
+      "source": "bec193ea43c799396ef5bdbb78a4a59a8eabe84b053f8ed7d80b0f834c475653",
+      "steps": "bc98b7c9c912d9085f48f6582dedf2db4d386dfc4ecb5fe7ede5da8e51465ff8"
+    }
+  },
+  "phase3_dual_4090_6u79_eval": {
+    "all_11_arrays_byte_identical_gpu0_vs_gpu1": true,
+    "arrays": {
+      "gpde": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "iptm": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "plddt_mean_0_100": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "pred_coords": {
+        "byte_identical": true,
+        "dtype": "float32",
+        "max_abs": 0.0,
+        "shape": [
+          5,
+          787,
+          3
+        ]
+      },
+      "pred_iface_mean_pae": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "pred_iface_p25_pae": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "pred_iface_pae_present": {
+        "byte_identical": true,
+        "dtype": "bool",
+        "max_abs": 0.0,
+        "shape": []
+      },
+      "ptm": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "ranking_scores": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "rna_mean_plddt": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      },
+      "rna_prot_mean_pae": {
+        "byte_identical": true,
+        "dtype": "float64",
+        "max_abs": 0.0,
+        "shape": [
+          5
+        ]
+      }
+    },
+    "cross_hardware_vs_h800_eval03": {
+      "coord_max_abs_diff_4090_vs_h800_angstrom": 0.0003108978271484375,
+      "coord_mean_abs_diff_4090_vs_h800_angstrom": 3.068876645635468e-05,
+      "h800_pred_npz_sha256": "1aec0aedd3e8d3b81d129368993d8dbdb2ad299e613480734e3ee6accfb0fd2d",
+      "h800_ref_present": true
+    },
+    "gpu0": {
+      "elapsed_s": 80.18,
+      "label": "eval6u79_gpu0",
+      "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_eval6u79_gpu0.log",
+      "log_sha256": "e9e527e0caf04d99ae0b6d6a1effc7b91da7b79ae7e5e8d0a812a7a5f5c7a96e",
+      "n_cycles": 10,
+      "pred_npz_sha256": "dcb0435a225892e541d7fa25e88eabbf1162953960ca5edd9547417e39c58919",
+      "rc": 0,
+      "rna_nonq_depth": 1,
+      "rnet2_valid_tokens": 37
+    },
+    "gpu1": {
+      "elapsed_s": 79.18,
+      "label": "eval6u79_gpu1",
+      "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_eval6u79_gpu1.log",
+      "log_sha256": "56c397249ae72e50cc7d2bf3fa1627bb6acf8ef288cea277fb6b60037a4481d0",
+      "n_cycles": 10,
+      "pred_npz_sha256": "dcb0435a225892e541d7fa25e88eabbf1162953960ca5edd9547417e39c58919",
+      "rc": 0,
+      "rna_nonq_depth": 1,
+      "rnet2_valid_tokens": 37
+    },
+    "n_arrays_compared": 11,
+    "pred_coords_max_abs_angstrom_gpu0_vs_gpu1": 0.0
+  },
+  "production_authorized": false,
+  "schema_version": "w17d_gpu4090_verification_v1",
+  "student_512_h800_vram_status": "UNMEASURED"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog": "5085487120dfb0ac289c7f6d11ae26a6049028dc35bce20e32de4141398fbe0a",
+  "mismatch_pdb": 28,
+  "mismatch_slots": 28,
+  "pdb": 1446,
+  "pkl_earlier": 28,
+  "pkl_later": 0,
+  "protein_mismatch_slots": 21,
+  "protein_slots": 2610,
+  "schedule": "19fe7aafe7a98e5ff1c98ee445856557ad9052ad3d4c4420c8835751e02aa73d",
+  "scope": "physical query dates only; selected templates checked separately",
+  "slots": 4000
+}

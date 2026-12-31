@@ -1,0 +1,26 @@
+{
+  "stageA": {
+    "canonical_acgu_chains": 710,
+    "elapsed_s": 459.54,
+    "msa357_hits": 28,
+    "msa357_nonq_ge1": 27,
+    "rfam149_nhmmer_nonq_ge1": 635,
+    "rfam15_cmalign_nonq_ge1": 606,
+    "rfam15_cmscan_matched_chains": 589,
+    "rfam15_unique_families": 17,
+    "stageA_low_lt32_count": 105,
+    "stageA_still_zero_count": 63,
+    "stageA_union_nonq_ge1": 647,
+    "stageA_union_nonq_ge16": 612,
+    "stageA_union_nonq_ge64": 597,
+    "total_unique_chains": 711
+  },
+  "stageB_rnacentral": {
+    "db": "rnacentral",
+    "db_path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+    "elapsed_s": 3497.24,
+    "max_prev_nonq": 15,
+    "n_hits_nonq_ge1": 36,
+    "n_searched": 92
+  }
+}

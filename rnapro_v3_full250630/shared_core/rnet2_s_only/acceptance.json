@@ -1,0 +1,195 @@
+{
+  "cache_manifest_sha256": "cc168819737621b534011d8d55559a1dbb8816abad03cf02cf4a1ec6563d5811",
+  "module_sha256": "1eac9563f53da8cf44f5f57a634994a7b16f83ec13eba7b0f511aa0c62b5f655",
+  "ranks": [
+    {
+      "active_ranks": [
+        [
+          0,
+          1
+        ],
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "backend": "nccl",
+      "checkpoint_sha256": "d12555d4a996d9c02b98eabe0ee96fe69fc0c90257945df116c03fe92c11fe02",
+      "device": "NVIDIA H800",
+      "drop": 0.25,
+      "drop_count_of_2000": 511,
+      "empty_no_drift": true,
+      "eval_drop_count": 0,
+      "first_W_grad": 0.6133530735969543,
+      "keys": [
+        "rnet2_s_inj.ff.0.weight",
+        "rnet2_s_inj.ff.1.bias",
+        "rnet2_s_inj.ff.1.weight",
+        "rnet2_s_inj.ff.3.weight",
+        "rnet2_s_inj.ff.4.bias",
+        "rnet2_s_inj.ff.4.weight",
+        "rnet2_s_inj.logit",
+        "rnet2_s_inj.out.weight"
+      ],
+      "lr": 5e-05,
+      "n_params": 444288,
+      "nonzero_gate_initial": 1.0,
+      "rank": 0,
+      "replay": {
+        "enabled": [
+          true,
+          true
+        ],
+        "grad_sha256": "648d90f258f8d6f4c796db50b4f3abab7297345235e5a8ca068f45cbe0b7fc99",
+        "identity_bit_exact": null,
+        "loss": 5.080198764801025,
+        "nontarget_bit_exact": true,
+        "number": 5,
+        "optimizer_skipped": false,
+        "output_sha256": "7730eb4b5ddc390ea7b52622f846ed979f01f88fd5b4f3635a669d85ec003fc6",
+        "post": {
+          "ema": "3a5160f3913eff5f14bec9f151bd811c7295b82024cd9e67527737f17235e172",
+          "model": "15ee0bc0c5b2033806ceaeda63e4070d3360700844b975fda226e8ca851789ba",
+          "optimizer": "dd16e0512c0bb12f8c2792588edd303beb818565567e3d17d7149718d018c5e0",
+          "scheduler": "9ecb7485d6da62567d431439cc043a1ca10b7cc262eb778c05e09c922cc234a9"
+        },
+        "preclip_norm": 0.6228063106536865,
+        "rms": [
+          {
+            "active": 6,
+            "cycle": 0,
+            "host_rms": 1.0068970918655396,
+            "layer": "L308",
+            "ratio": 0.018263785130821,
+            "residual_rms": 0.018389752134680748
+          },
+          {
+            "active": 6,
+            "cycle": 1,
+            "host_rms": 1.0068970918655396,
+            "layer": "L308",
+            "ratio": 0.018263785130821,
+            "residual_rms": 0.018389752134680748
+          },
+          {
+            "active": 6,
+            "cycle": 2,
+            "host_rms": 1.0069063901901245,
+            "layer": "L308",
+            "ratio": 0.01826361647303518,
+            "residual_rms": 0.018389752134680748
+          }
+        ],
+        "rng_sha256": "308caa38fdecc08c66c5f77b5ae40323199b7c5a8370776b559bb89e98509a49",
+        "w_grad": 0.6228048205375671
+      },
+      "replay_bit_exact": true,
+      "rms_guard_trip_test": true,
+      "step0_bit_exact_fp32_bf16": true,
+      "torch": "2.7.1+cu126"
+    },
+    {
+      "active_ranks": [
+        [
+          0,
+          1
+        ],
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "backend": "nccl",
+      "checkpoint_sha256": "2ee792b8f3a3b9b44ef41df21fc5f6853584d9c56a371127a2ec87fd4a1fafc4",
+      "device": "NVIDIA H800",
+      "drop": 0.25,
+      "drop_count_of_2000": 511,
+      "empty_no_drift": true,
+      "eval_drop_count": 0,
+      "first_W_grad": 0.6133530735969543,
+      "keys": [
+        "rnet2_s_inj.ff.0.weight",
+        "rnet2_s_inj.ff.1.bias",
+        "rnet2_s_inj.ff.1.weight",
+        "rnet2_s_inj.ff.3.weight",
+        "rnet2_s_inj.ff.4.bias",
+        "rnet2_s_inj.ff.4.weight",
+        "rnet2_s_inj.logit",
+        "rnet2_s_inj.out.weight"
+      ],
+      "lr": 5e-05,
+      "n_params": 444288,
+      "nonzero_gate_initial": 1.0,
+      "rank": 1,
+      "replay": {
+        "enabled": [
+          true,
+          true
+        ],
+        "grad_sha256": "648d90f258f8d6f4c796db50b4f3abab7297345235e5a8ca068f45cbe0b7fc99",
+        "identity_bit_exact": null,
+        "loss": 1.4576835632324219,
+        "nontarget_bit_exact": true,
+        "number": 5,
+        "optimizer_skipped": false,
+        "output_sha256": "6a72c7844570e9ef7c54415419342522f0ae52bc776853773e9916a748d54662",
+        "post": {
+          "ema": "3a5160f3913eff5f14bec9f151bd811c7295b82024cd9e67527737f17235e172",
+          "model": "15ee0bc0c5b2033806ceaeda63e4070d3360700844b975fda226e8ca851789ba",
+          "optimizer": "dd16e0512c0bb12f8c2792588edd303beb818565567e3d17d7149718d018c5e0",
+          "scheduler": "9ecb7485d6da62567d431439cc043a1ca10b7cc262eb778c05e09c922cc234a9"
+        },
+        "preclip_norm": 0.6228063106536865,
+        "rms": [
+          {
+            "active": 6,
+            "cycle": 0,
+            "host_rms": 1.0010888576507568,
+            "layer": "L308",
+            "ratio": 0.018369750091750854,
+            "residual_rms": 0.018389752134680748
+          },
+          {
+            "active": 6,
+            "cycle": 1,
+            "host_rms": 1.0010888576507568,
+            "layer": "L308",
+            "ratio": 0.018369750091750854,
+            "residual_rms": 0.018389752134680748
+          },
+          {
+            "active": 6,
+            "cycle": 2,
+            "host_rms": 1.0011425018310547,
+            "layer": "L308",
+            "ratio": 0.018368765786135874,
+            "residual_rms": 0.018389752134680748
+          }
+        ],
+        "rng_sha256": "8812a002c50c2385e015c1bb2ae03c9191589dc814454f223c66e1aab02255ee",
+        "w_grad": 0.6228048205375671
+      },
+      "replay_bit_exact": true,
+      "rms_guard_trip_test": true,
+      "step0_bit_exact_fp32_bf16": true,
+      "torch": "2.7.1+cu126"
+    }
+  ],
+  "scope": "isolated 384-channel host injection at L308, real cache inputs and synthetic host activations",
+  "status": "PASS",
+  "utc": "2026-12-30T07:42:47.819374+00:00"
+}

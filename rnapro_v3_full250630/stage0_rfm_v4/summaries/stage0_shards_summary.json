@@ -1,0 +1,31 @@
+{
+  "catalog_total": 8473,
+  "rnapolis_reusable_exact": 1310,
+  "rnapolis_to_annotate_total": 7163,
+  "shard_nodeA_even_total": 3582,
+  "shard_nodeA_even_le1500": 2515,
+  "shard_nodeC_odd_total": 3581,
+  "shard_nodeC_odd_le1500": 2515,
+  "unique_rna_chains_total": 5162,
+  "chain_length_buckets": {
+    "le1024": 4484,
+    "gt1500_off": 641,
+    "1025_1500_window": 37
+  },
+  "rnet2_already_cached_le1024": 3805,
+  "rnet2_missing_for_nodeC_total": 716,
+  "rnet2_missing_le1024": 679,
+  "rnet2_missing_1025_1500_window": 37,
+  "rfm_v4_already_in_nomsa_cache": 4089,
+  "rfm_v4_missing_chains_le1500": 432,
+  "rna_msa_covered_chains": 5128,
+  "rna_msa_missing_chains": 34,
+  "sha256": {
+    "reusable_exact_rnapolis.jsonl": "b18a660a5e7a89f3a9bb26fca1b1b8625d7cd56664d5b0a5a75eff44e0b8140a",
+    "shard_nodeA_even.jsonl": "7ff41bcd469df571dd8ae7110a9bb9ed186cafe6cb6d23b5264119e7fdf0141e",
+    "shard_nodeC_odd.jsonl": "bf01ee537928cf150834d1f68d72685af01211162aa86c5d0ae678b947d61228",
+    "rnet2_missing_for_nodeC.jsonl": "49a4435ed6644f3a5da696d3857bf9399e8f949237dfd3c87fc2b9f7c2aebdff",
+    "rfm_v4_missing_chains.jsonl": "976fd457401f02e906dfa8db6e0760a13d72dd3b792e5ceb147db095befbea38",
+    "rna_msa_index_v3_8473.json": "9255f26f1145f9e7f9f956a825e90f98f253bbec8f130e7549803ed968594fd9"
+  }
+}

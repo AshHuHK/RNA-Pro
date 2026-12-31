@@ -1,0 +1,75 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "batch_sealed": true,
+  "conservation_ok": true,
+  "contract_version": "S2-FIX-369.1",
+  "manifest_jsonl": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_rfam_teacher/NON_PRODUCTION_DEBUG_rfam_teacher_manifest_shard0.jsonl",
+  "manifest_sha256": "aebc34db178c2459809899f168579839e5166990ae98d1d22d6523f49a1d42cb",
+  "n_planned": 1,
+  "num_shards": 1,
+  "outcome_counts": {
+    "ACCEPT": 1
+  },
+  "package_edition": "W14c_S2FIX391_W17D",
+  "pins": {
+    "code_sha256": "efc67c882d02724cda411549ca1e3156441cf7b53e9a4fa2d69bc55f5aa51b8f",
+    "confidence_head_sha256": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+    "contract_sha256": "30e12f1cdc6074cf219ecaeaf390731bd3567c9d2f9a77453f2e722233158d74",
+    "frozen_sha256": "b73db21807db4d2ceb81c379465f4fbb859c0a6649806c97204e375023a8cc71",
+    "host_sha256": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+    "msa_manifest_sha256": "1bc52fcc94324443f3743f46f48e2511717fa1ca0aa4b1e1c646653a2ee80a1c",
+    "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+    "query_manifest_sha256": "71b428907924a70d0a9a4884750ce78510f762ba1b30778f0c71f1378ab00cc8",
+    "rfm_v4_full_bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+    "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+    "sampler_policy_sha256": "724d88530174b1d6668a7883c6b186cb8e11be04163651e7c7c577d4cc339d4b",
+    "selector_policy": "ranking_scores_desc_then_draw_id_asc",
+    "tbm_policy": "OFF",
+    "template_sha256": "PROTEIN_TEMPLATE_OFF_PURE_RNA"
+  },
+  "schema_version": "rfam_teacher_summary_s2fix369_2",
+  "seed_prefix": "W14B_GPU_SMOKE_RFAM_ACC",
+  "shard_id": 0,
+  "teacher_signature": {
+    "arm": "rfam15_s4_debug",
+    "files": {
+      "rfam_index": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w4_pae_and_stage2_prep/rfam15_distill_3000.jsonl",
+        "sha256": "71b428907924a70d0a9a4884750ce78510f762ba1b30778f0c71f1378ab00cc8"
+      },
+      "rfm_bindings": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w12_rfm_v4_full_stage2_3711/rfm_v4_full_stage2_bindings.json",
+        "sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf"
+      },
+      "w4_sha256sums": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w4_pae_and_stage2_prep/SHA256SUMS",
+        "sha256": "1bc52fcc94324443f3743f46f48e2511717fa1ca0aa4b1e1c646653a2ee80a1c"
+      }
+    },
+    "head": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+    "pins": {
+      "code_sha256": "efc67c882d02724cda411549ca1e3156441cf7b53e9a4fa2d69bc55f5aa51b8f",
+      "confidence_head_sha256": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+      "contract_sha256": "30e12f1cdc6074cf219ecaeaf390731bd3567c9d2f9a77453f2e722233158d74",
+      "frozen_sha256": "b73db21807db4d2ceb81c379465f4fbb859c0a6649806c97204e375023a8cc71",
+      "host_sha256": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+      "msa_manifest_sha256": "1bc52fcc94324443f3743f46f48e2511717fa1ca0aa4b1e1c646653a2ee80a1c",
+      "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+      "query_manifest_sha256": "71b428907924a70d0a9a4884750ce78510f762ba1b30778f0c71f1378ab00cc8",
+      "rfm_v4_full_bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+      "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+      "sampler_policy_sha256": "724d88530174b1d6668a7883c6b186cb8e11be04163651e7c7c577d4cc339d4b",
+      "selector_policy": "ranking_scores_desc_then_draw_id_asc",
+      "tbm_policy": "OFF",
+      "template_sha256": "PROTEIN_TEMPLATE_OFF_PURE_RNA"
+    },
+    "rfm_role": "eval_full_w12",
+    "route_id": "rfam15_strong_teacher_v3",
+    "scalar_map": "per_atom_fp32_to_binary64_fsum_100",
+    "selector": "ranking_scores_desc_then_draw_id_asc",
+    "state_key": "ema",
+    "step": 2,
+    "template_mode": "OFF"
+  }
+}

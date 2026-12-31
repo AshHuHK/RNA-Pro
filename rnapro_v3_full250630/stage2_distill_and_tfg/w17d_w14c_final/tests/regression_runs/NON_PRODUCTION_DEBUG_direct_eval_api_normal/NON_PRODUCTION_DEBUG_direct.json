@@ -1,0 +1,84 @@
+{
+  "authority": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "cases": [
+    {
+      "name": "out_dir",
+      "observed": "W14c: isolated debug destination",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "panel",
+      "observed": "signed evaluation panel mismatch",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "seed_prefix",
+      "observed": "evaluation scope/tag/seed",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "n_cycle",
+      "observed": "evaluation procedure",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "n_sample",
+      "observed": "evaluation procedure",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "n_step",
+      "observed": "evaluation procedure",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "enable_rna_msa",
+      "observed": "approved evaluation MSA required",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "allow_custom_rna_msa_index",
+      "observed": "approved evaluation MSA required",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "tbm_attach",
+      "observed": "evaluation branches",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "model_meta",
+      "observed": "evaluation parent",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "model_meta_ratio_meta",
+      "observed": "evaluation rnet2_max_rms_ratio",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "model",
+      "observed": "evaluation rnet2_max_rms_ratio",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "req_rna_msa=False",
+      "observed": "approved RNA MSA was not requested",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "req_rna_msa=1",
+      "observed": "approved RNA MSA was not requested",
+      "prod_file_emitted": false
+    },
+    {
+      "name": "rna_nonq_depth=0",
+      "observed": "no nonquery sequence for signed eval target",
+      "prod_file_emitted": false
+    }
+  ],
+  "code": "1249b74992fcba8b8450b4417883485d5b55191880a47679c418684b99b55bda",
+  "n_cases": 15,
+  "opened": [],
+  "optimized": 0
+}

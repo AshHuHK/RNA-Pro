@@ -1,0 +1,843 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "all_passed": true,
+  "allowed_student_debug_sizes": [
+    [
+      384,
+      384
+    ],
+    [
+      512,
+      512
+    ]
+  ],
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "cases": [
+    {
+      "actual": "PASS",
+      "case_id": "F1_01_02_preserve_69_real_and_7og4_earlier_query_date",
+      "evidence": {
+        "7og4_dates": [
+          "2021-06-23",
+          "2021-05-05",
+          "2021-03-06"
+        ],
+        "checked_chains": 19,
+        "checked_templates": 69,
+        "per_slot_selection_shas": {
+          "10": "b129c8d9478543d30f8b105a684f1f433a83bf4221f196ee945b7ed67e710541",
+          "13": "fce8ed5d4466cf961319446d0b5e77b53317cfc6910258873c3cbf66f88c8cf0",
+          "15": "5862f1df6e28b46154859a34c33171e7e4bb7c2bc76c23de0876087474a3af30",
+          "19": "a506f11bd76cf3abcadf8ed9397ff91d7d76a0b5ae0bf9bd4653dcfc1d342903",
+          "21": "f71f860371c7c82a5429902494a44fd53dd4b68d415b05364c4a4febc937b599",
+          "24": "42cb5eb4032407a13736936611e1fb6283f2b019a85607b58e6c0b281d37d07f",
+          "25": "5e9e3be444f76cabb52032b6be66cc2d0da16c7c65dffd226c2f3587f30cfb41",
+          "4": "fb73e929bb63d90c59a7ddea018c5b9d0bdd16ad92e0d18d6db34cc918bb1bb5",
+          "8": "6a5e95a685984678b2aaada73d84bc4dd64c54a35f0f0569f79d7896cdc8cbc2"
+        }
+      },
+      "expected": "PASS",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_03_repro383_4as1_4v49_unproven_early_2003_rejected",
+      "expected": "REJECT(unapproved template version date)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template version date on 4v49_BM: reported=2003-07-15 != effective=2014-07-09"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_04_repro383_4as1_4v49_actual_2014_after_cutoff_rejected",
+      "expected": "REJECT(unapproved template after cutoff)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template after cutoff on 4v49_BM: 2014-07-09 > 2012-04-14"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_05_unproven_early_below_limit_still_rejected",
+      "expected": "REJECT(unapproved template version date)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template version date on 4v49_BM: reported=2003-07-15 != effective=2014-07-09"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F1_06_exact_boundary_date_pass",
+      "evidence": "baddb2b4b28f26088f5be8765797bc7c963f902a278cb5069b2fb577c3f95a13",
+      "expected": "PASS",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_07_one_day_late_rejected",
+      "expected": "REJECT(after cutoff)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template after cutoff on 1p1a_A: 2012-04-15 > 2012-04-14"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_08_missing_release_date_rejected",
+      "expected": "REJECT(missing release_date)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template missing release_date"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_09_mmcif_missing_revision_date_rejected",
+      "expected": "REJECT(missing _pdbx_audit_revision_history.revision_date)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: mmCIF missing _pdbx_audit_revision_history.revision_date: /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/ops/tmp/NON_PRODUCTION_DEBUG_w17d_fixes_bjo3ato5/NON_PRODUCTION_DEBUG_syn_f1/mmcif/1nra.cif"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_10a_obsolete_old_id_synthetic_rejected",
+      "expected": "REJECT(obsolete ID)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template obsolete ID: 1old"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_10b_obsolete_old_id_real_1ddq_rejected",
+      "expected": "REJECT(obsolete ID)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template obsolete ID: 1ddq"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_11_wrong_mmcif_content_sha_rejected",
+      "expected": "REJECT(content digest mismatch)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved template content digest mismatch on 1eqa_A"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_12_swapped_mmcif_entry_id_rejected",
+      "expected": "REJECT(_entry.id mismatch)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template mmCIF _entry.id mismatch: file=1swa entry=9xyz"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F1_13_preread_filter_blocks_4v49_and_obsolete_before_cache_open",
+      "evidence": {
+        "blocked_4v49_err": "W14c: template 4v49 effective_date 2014-07-09 > cutoff 2012-04-14 (denied before read)",
+        "blocked_obsolete_err": "W14c: obsolete template ID denied before read: 1ddq",
+        "legal_1b9h_zero_toctou_ok": true
+      },
+      "expected": "PASS",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F1_14a_valid_historical_equivalence_proof_pass",
+      "evidence": "verified_historical_predecessor_proof",
+      "expected": "PASS",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_14b_tampered_historical_equivalence_proof_rejected",
+      "expected": "REJECT(current_mmcif_sha256 mismatch)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: equivalence proof current_mmcif_sha256 mismatch"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_15a_inproc_mmcif_disk_drift_rejected",
+      "expected": "REJECT(template mmCIF digest drift vs anchored snapshot)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template mmCIF digest drift vs anchored snapshot on 1dra_A: live=b398c0f7f6110c1054fc5bae3cdc407455ddcd6841dea403129e388788719e79 != snap=0d60b6ac487dd34b56edee4b6c99625896092201e287347621974c258c14071c"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F1_15b_fresh_resume_mmcif_date_change_rejected",
+      "expected": "REJECT(template mmCIF digest drift vs anchored snapshot)",
+      "group": "Fix1_TemplateVersion",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template mmCIF digest drift vs anchored snapshot on 1dra_A: live=b398c0f7f6110c1054fc5bae3cdc407455ddcd6841dea403129e388788719e79 != snap=0d60b6ac487dd34b56edee4b6c99625896092201e287347621974c258c14071c"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "C1_01_isolated389_baseline_7og4_6spb_4_pass",
+      "evidence": {
+        "cache_pkl_sha256": "9b358919963d86f7440ce470d5469b2e9d2730852234c8abd6bcc90790b215cb",
+        "feature_sha256": "b63bfc06be5b9248fc45c572d844156e8cbe8dad3ae816c18382ef1cd8890f95",
+        "mmcif_sha256": "375dea0c8bf97b8311005458658659e858aee1c012e97abd4f39a44675924fa8",
+        "selection_record_sha256": "d14098f89a586bc41c52672539eb5b4aaa1cea086c58681ca7f5f4d0c8b66b2f"
+      },
+      "expected": "PASS",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_02_isolated389_cache_pkl_0125A_drift_rejected",
+      "expected": "REJECT(cache_pkl_sha256 mismatch)",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template cache_pkl_sha256 mismatch on 6spb_4: live=1927e8016514a9458e149a667b7399b315023fb93dbc8ed461345e4e4b6634a3 != snap=9b358919963d86f7440ce470d5469b2e9d2730852234c8abd6bcc90790b215cb"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_03a_chain_case_mismatch_1b9h_a_rejected",
+      "expected": "REJECT(not in externally anchored snapshot (case-sensitive))",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template chain not in externally anchored snapshot (case-sensitive): 1b9h_a"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_03b_wrong_chain_id_6spb_A_rejected",
+      "expected": "REJECT(not in externally anchored snapshot (case-sensitive))",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template chain not in externally anchored snapshot (case-sensitive): 6spb_A"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_04a_same_day_mmcif_reissue_inproc_rejected",
+      "expected": "REJECT(template mmCIF digest drift vs anchored snapshot)",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template mmCIF digest drift vs anchored snapshot on 6spb_4: live=6a2681e0f4ccb39f76adbe970b13b2703cb19535d114f18d5d1445c6cbd61fd3 != snap=375dea0c8bf97b8311005458658659e858aee1c012e97abd4f39a44675924fa8"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_04b_same_day_mmcif_reissue_fresh_gate_rejected",
+      "expected": "REJECT(template mmCIF digest drift vs anchored snapshot)",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template mmCIF digest drift vs anchored snapshot on 6spb_4: live=6a2681e0f4ccb39f76adbe970b13b2703cb19535d114f18d5d1445c6cbd61fd3 != snap=375dea0c8bf97b8311005458658659e858aee1c012e97abd4f39a44675924fa8"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_05_forged_template_snapshot_rejected",
+      "expected": "REJECT(forged or unpinned template_snapshot)",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: forged or unpinned template_snapshot anchor"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_06_resume_switch_template_snapshot_rejected",
+      "expected": "REJECT(manifest)",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "RuntimeError: prepare_resume_ddp_ckpt: rank 0 ValueError: contract mismatch on resume!\n  disk={'config': {'arm': 'C_W1_6_NON_PRODUCTION_DEBUG_DRYRUN_ONLY', 'crop_size': 384, 'deterministic': True, 'diff_bs': 4, 'diff_chunk': 2, 'enable_rna_msa': True, 'enable_tbm': False, 'full_max_tokens': 384, 'init_seed': 20261230, 'lr_host': 1e-05, 'lr_new': 5e-05, 'lr_rnet2': 2.5e-05, 'lr_tbm': 5e-05, 'online_settings': {'ema_decay': '0x1.fd70a3d70a3d7p-1', 'rfm_corrupt_prob': '0x1.999999999999ap-3', 'rfm_drop_prob': '0x1.0000000000000p-2', 'rna_msa_drop_prob': '0x1.0000000000000p-1', 'rnet2_drop_prob': '0x1.0000000000000p-2', 'rnet2_max_rms_ratio': '0x1.0000000000000p-2', 'tbm_drop_prob': '0x1.0000000000000p-1', 'warmup_steps': '0x1.9000000000000p+5', 'weight_decay': '0x1.a36e2eb1c432dp-14'}, 'prebuild_tbm_bridge': True, 'rnp_interface_safe_crop': True, 'seed': 20261231, 'total_steps': 3, 'use_bf16_trunk': False, 'use_rfm': True, 'use_rnet2': True, 'w_bond': 0.1, 'w_clash': 5.0, 'w_onehop_hex': '0x1.0000000000000p-1', 'w_real_hex': '0x1.0000000000000p+0', 'w_rfam_hex': '0x1.6666666666666p-1', 'w_rg': 0.1, 'w_tfg_hex': '0x1.999999999999ap-1'}, 'format': 'rnapro_v3.ddp.1', 'frozen_sha256': '8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e', 'manifest': {'NON_PRODUCTION_DEBUG': True, 'authority_sha256': 'c06f2824d1b88e97be8df3246e2a633ef00caa14a6a67852a9ea4395109a1f1f', 'expected_confidence_head_sha256': 'ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd', 'expected_teacher_signature_sha256': '3668a6aa8889783df2debc85cc244595c4b09534911bcd2ebb2c9254f1a97544', 'folds_sha256': 'e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438', 'init_from_stage1_ema_sha256': 'b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7', 'parent_contract_sha256': 'b666b4a61d692fb6793e39932e76cfd4ec75af400b0873da64c1213829a7f9d1', 'parent_step': 2, 'parent_sums_sha256': '996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a', 'positive_template_dates_sha256': '8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142', 'positive_template_filter': True, 'rfm_oof_bindings_sha256': '687a35247cdc03ee08d000ba1c4d9c418c91ce8fb0d65db491bad55159daabb7', 'rfm_stage2_full_bindings_sha256': 'b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf', 'rna_msa_index_sha256': 'ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb', 'rnet2_dirs_sha256': '3d4cb0d53956342acce1ab71d6ecc8016aecbfd0d1df2a9c018dd5cd847e2ac9', 'source_sha256': '8900364d86bc2e12d6241328fff3716bcfe29efaa201bc045d91e0a15ebf61eb', 'stage': 'stage2_joint_distill_ddp_s2fix369_2', 'steps_sha256': '162b5eb04ab8bcac680712443ba73a07bc3d8bf2a7f449e320e84a7cbd5adf33', 'tape_sha256': '5eddf7643a15058f3b50c09111cd26c242235436257ce50096614cbe02a6be47', 'tbm_build_id': 'DORMANT'}, 'world_size': 2}\n  cur ={'format': 'rnapro_v3.ddp.1', 'world_size': 1, 'frozen_sha256': '8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e', 'manifest': {'NON_PRODUCTION_DEBUG': True, 'authority_sha256': 'c06f2824d1b88e97be8df3246e2a633ef00caa14a6a67852a9ea4395109a1f1f', 'expected_confidence_head_sha256': 'ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd', 'expected_teacher_signature_sha256': '3668a6aa8889783df2debc85cc244595c4b09534911bcd2ebb2c9254f1a97544', 'folds_sha256': 'e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438', 'init_from_stage1_ema_sha256': 'b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7', 'parent_contract_sha256': 'b666b4a61d692fb6793e39932e76cfd4ec75af400b0873da64c1213829a7f9d1', 'parent_step': 2, 'parent_sums_sha256': '996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a', 'positive_template_dates_sha256': '8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142', 'positive_template_filter': True, 'rfm_oof_bindings_sha256': '687a35247cdc03ee08d000ba1c4d9c418c91ce8fb0d65db491bad55159daabb7', 'rfm_stage2_full_bindings_sha256': 'b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf', 'rna_msa_index_sha256': 'ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb', 'rnet2_dirs_sha256': '3d4cb0d53956342acce1ab71d6ecc8016aecbfd0d1df2a9c018dd5cd847e2ac9', 'source_sha256': '8900364d86bc2e12d6241328fff3716bcfe29efaa201bc045d91e0a15ebf61eb', 'stage': 'stage2_joint_distill_ddp_s2fix369_2', 'steps_sha256': '162b5eb04ab8bcac680712443ba73a07bc3d8bf2a7f449e320e84a7cbd5adf33', 'tape_sha256': '5eddf7643a15058f3b50c09111cd26c242235436257ce50096614cbe02a6be47', 'tbm_build_id': 'DORMANT', 'template_snapshot_sha256': '1111111111111111111111111111111111111111111111111111111111111111'}, 'config': {'arm': 'C_W1_6_NON_PRODUCTION_DEBUG_DRYRUN_ONLY', 'crop_size': 384, 'deterministic': True, 'diff_bs': 4, 'diff_chunk': 2, 'enable_rna_msa': True, 'enable_tbm': False, 'full_max_tokens': 384, 'init_seed': 20261230, 'lr_host': 1e-05, 'lr_new': 5e-05, 'lr_rnet2': 2.5e-05, 'lr_tbm': 5e-05, 'online_settings': {'ema_decay': '0x1.fd70a3d70a3d7p-1', 'rfm_corrupt_prob': '0x1.999999999999ap-3', 'rfm_drop_prob': '0x1.0000000000000p-2', 'rna_msa_drop_prob': '0x1.0000000000000p-1', 'rnet2_drop_prob': '0x1.0000000000000p-2', 'rnet2_max_rms_ratio': '0x1.0000000000000p-2', 'tbm_drop_prob': '0x1.0000000000000p-1', 'warmup_steps': '0x1.9000000000000p+5', 'weight_decay': '0x1.a36e2eb1c432dp-14'}, 'prebuild_tbm_bridge': True, 'rnp_interface_safe_crop': True, 'seed': 20261231, 'total_steps': 3, 'use_bf16_trunk': False, 'use_rfm': True, 'use_rnet2': True, 'w_bond': 0.1, 'w_clash': 5.0, 'w_onehop_hex': '0x1.0000000000000p-1', 'w_real_hex': '0x1.0000000000000p+0', 'w_rfam_hex': '0x1.6666666666666p-1', 'w_rg': 0.1, 'w_tfg_hex': '0x1.999999999999ap-1'}}"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "C1_07_all_81_anchored_cache_pkls_zero_toctou_pass",
+      "evidence": {
+        "n_verified_zero_toctou": 81,
+        "snapshot_sha256": "dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf"
+      },
+      "expected": "PASS",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "C1_08a_uncached_non_anchored_hit_6z1p_AE_skips_cleanly",
+      "evidence": {
+        "domain": "6z1p_AE",
+        "skipped_without_reading_cache": true
+      },
+      "expected": "PASS",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C1_08b_rogue_unlisted_pkl_on_disk_rejected",
+      "expected": "REJECT(not in externally anchored snapshot (case-sensitive))",
+      "group": "W17c_Fix1_CachePKLSnapshot",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: template chain not in externally anchored snapshot (case-sensitive): 6z1p_AE"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F2_01_live_pinned_w17a_ban_attestation_pass",
+      "evidence": {
+        "attestation_sha256": "bf72d873a31d635a6f39d81d9f4bd4d52cd45ca992fc360be739842265412a48",
+        "ban_count": 1399,
+        "contains_any_banned_pdb_id_plaintext": false,
+        "intersection_count": 0,
+        "valid_id_count": 219912,
+        "zero_intersection": true
+      },
+      "expected": "PASS",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_02a_missing_attestation_public_dates_rejected",
+      "expected": "REJECT(missing ban_attestation_json)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: missing ban_attestation_json"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_02b_missing_attestation_student_preflight_rejected",
+      "expected": "REJECT(ban_attestation_json required)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation_json required"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_02c_missing_attestation_worker_cfg_rejected",
+      "expected": "REJECT(missing ban_attestation_json)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: missing ban_attestation_json in worker cfg"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_03_changed_public_dates_sha_rejected",
+      "expected": "REJECT(public_dates_sha256 mismatch)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation public_dates_sha256 mismatch"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_04a_changed_ban_norm_sha_rejected",
+      "expected": "REJECT(expected_ban_normalized_sha256 mismatch)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation expected_ban_normalized_sha256 mismatch"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_04b_changed_ban_count_rejected",
+      "expected": "REJECT(ban_count mismatch)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation ban_count mismatch"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_05_nonempty_intersection_rejected",
+      "expected": "REJECT(non-empty intersection)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation non-empty intersection"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_06a_uppercase_hex_tamper_rejected",
+      "expected": "REJECT(invalid lowercase hex64)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: invalid lowercase hex64: attestation.expected_ban_normalized_sha256"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_06b_uppercase_key_in_dates_rejected",
+      "expected": "REJECT(noncanonical key)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: noncanonical key in release_date_cache: '1AAA'"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_06c_whitespace_date_tamper_rejected",
+      "expected": "REJECT(whitespace-tampered date)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: whitespace-tampered date in release_date_cache for 1aaa"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_07a_forged_self_reported_attestation_public_dates_rejected",
+      "expected": "REJECT(forged or unpinned)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: forged or unpinned ban cross-attestation anchor"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_07b_forged_self_reported_attestation_student_cli_rejected",
+      "expected": "REJECT(unapproved ban_attestation_json)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved ban_attestation_json path"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_08a_plaintext_flag_true_rejected",
+      "expected": "REJECT(plaintext disclosure flag)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: ban_attestation plaintext disclosure flag"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_08b_forbidden_ban_key_injected_rejected",
+      "expected": "REJECT(forbidden raw ban field)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: forbidden raw ban field in attestation: banned_pdb_ids"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_09_old_cw16_ckpt_resume_contract_mismatch_rejected",
+      "expected": "REJECT(manifest)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "RuntimeError: prepare_resume_ddp_ckpt: rank 0 ValueError: contract mismatch on resume!\n  disk={'config': {'arm': 'C_W1_6_NON_PRODUCTION_DEBUG_DRYRUN_ONLY', 'crop_size': 384, 'deterministic': True, 'diff_bs': 4, 'diff_chunk': 2, 'enable_rna_msa': True, 'enable_tbm': False, 'full_max_tokens': 384, 'init_seed': 20261230, 'lr_host': 1e-05, 'lr_new': 5e-05, 'lr_rnet2': 2.5e-05, 'lr_tbm': 5e-05, 'online_settings': {'ema_decay': '0x1.fd70a3d70a3d7p-1', 'rfm_corrupt_prob': '0x1.999999999999ap-3', 'rfm_drop_prob': '0x1.0000000000000p-2', 'rna_msa_drop_prob': '0x1.0000000000000p-1', 'rnet2_drop_prob': '0x1.0000000000000p-2', 'rnet2_max_rms_ratio': '0x1.0000000000000p-2', 'tbm_drop_prob': '0x1.0000000000000p-1', 'warmup_steps': '0x1.9000000000000p+5', 'weight_decay': '0x1.a36e2eb1c432dp-14'}, 'prebuild_tbm_bridge': True, 'rnp_interface_safe_crop': True, 'seed': 20261231, 'total_steps': 3, 'use_bf16_trunk': False, 'use_rfm': True, 'use_rnet2': True, 'w_bond': 0.1, 'w_clash': 5.0, 'w_onehop_hex': '0x1.0000000000000p-1', 'w_real_hex': '0x1.0000000000000p+0', 'w_rfam_hex': '0x1.6666666666666p-1', 'w_rg': 0.1, 'w_tfg_hex': '0x1.999999999999ap-1'}, 'format': 'rnapro_v3.ddp.1', 'frozen_sha256': '8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e', 'manifest': {'NON_PRODUCTION_DEBUG': True, 'authority_sha256': 'c06f2824d1b88e97be8df3246e2a633ef00caa14a6a67852a9ea4395109a1f1f', 'expected_confidence_head_sha256': 'ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd', 'expected_teacher_signature_sha256': '3668a6aa8889783df2debc85cc244595c4b09534911bcd2ebb2c9254f1a97544', 'folds_sha256': 'e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438', 'init_from_stage1_ema_sha256': 'b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7', 'parent_contract_sha256': 'b666b4a61d692fb6793e39932e76cfd4ec75af400b0873da64c1213829a7f9d1', 'parent_step': 2, 'parent_sums_sha256': '996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a', 'positive_template_dates_sha256': '8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142', 'positive_template_filter': True, 'rfm_oof_bindings_sha256': '687a35247cdc03ee08d000ba1c4d9c418c91ce8fb0d65db491bad55159daabb7', 'rfm_stage2_full_bindings_sha256': 'b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf', 'rna_msa_index_sha256': 'ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb', 'rnet2_dirs_sha256': '3d4cb0d53956342acce1ab71d6ecc8016aecbfd0d1df2a9c018dd5cd847e2ac9', 'source_sha256': '8900364d86bc2e12d6241328fff3716bcfe29efaa201bc045d91e0a15ebf61eb', 'stage': 'stage2_joint_distill_ddp_s2fix369_2', 'steps_sha256': '162b5eb04ab8bcac680712443ba73a07bc3d8bf2a7f449e320e84a7cbd5adf33', 'tape_sha256': '5eddf7643a15058f3b50c09111cd26c242235436257ce50096614cbe02a6be47', 'tbm_build_id': 'DORMANT'}, 'world_size': 2}\n  cur ={'format': 'rnapro_v3.ddp.1', 'world_size': 1, 'frozen_sha256': '8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e', 'manifest': {'NON_PRODUCTION_DEBUG': True, 'authority_sha256': 'c06f2824d1b88e97be8df3246e2a633ef00caa14a6a67852a9ea4395109a1f1f', 'ban_attestation_sha256': 'bf72d873a31d635a6f39d81d9f4bd4d52cd45ca992fc360be739842265412a48', 'expected_ban_normalized_sha256': '9577d07cda483f26f76b9f2d69be5225332f72d15114cd5a4498f21d888d3ebb', 'expected_confidence_head_sha256': 'ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd', 'expected_rnet2_max_rms_ratio_hex': '0x1.0000000000000p-2', 'expected_teacher_signature_sha256': '3668a6aa8889783df2debc85cc244595c4b09534911bcd2ebb2c9254f1a97544', 'folds_sha256': 'e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438', 'init_from_stage1_ema_sha256': 'b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7', 'obsolete_map_sha256': '2bc08348d0efba438c109bb27be6fa25b611d371c60b8a8da3de387a4a0698ad', 'parent_contract_sha256': 'b666b4a61d692fb6793e39932e76cfd4ec75af400b0873da64c1213829a7f9d1', 'parent_step': 2, 'parent_sums_sha256': '996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a', 'positive_template_dates_sha256': '8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142', 'positive_template_filter': True, 'rfm_oof_bindings_sha256': '687a35247cdc03ee08d000ba1c4d9c418c91ce8fb0d65db491bad55159daabb7', 'rfm_stage2_full_bindings_sha256': 'b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf', 'rna_msa_index_sha256': 'ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb', 'rnet2_dirs_sha256': '3d4cb0d53956342acce1ab71d6ecc8016aecbfd0d1df2a9c018dd5cd847e2ac9', 'source_sha256': '8900364d86bc2e12d6241328fff3716bcfe29efaa201bc045d91e0a15ebf61eb', 'stage': 'stage2_joint_distill_ddp_s2fix369_2', 'steps_sha256': '162b5eb04ab8bcac680712443ba73a07bc3d8bf2a7f449e320e84a7cbd5adf33', 'tape_sha256': '5eddf7643a15058f3b50c09111cd26c242235436257ce50096614cbe02a6be47', 'tbm_build_id': 'DORMANT', 'template_date_policy': 'public_dates_mmcif_first_rev_and_anchored_cache_pkl_Q-60d_no_self', 'template_parser_version': 'protenix_template_v1|template_utils=ba75f5242614e2572445ddbed8060c2f9370f6d218757b9570013ddf5ee6f3b8|template_parser=80c02ce0e444f4b5427d0b8b749896e158b6dcbef75fc036f231840268ef3a77|gemmi=0.6.7', 'template_snapshot_n_entries': 81, 'template_snapshot_sha256': 'dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf', 'valid_id_set_sha256': '1efe6bbb21bdd36496b51aabd5e898a4918140e0adb80d2dc49b029c96dfaf7e'}, 'config': {'arm': 'C_W1_6_NON_PRODUCTION_DEBUG_DRYRUN_ONLY', 'crop_size': 384, 'deterministic': True, 'diff_bs': 4, 'diff_chunk': 2, 'enable_rna_msa': True, 'enable_tbm': False, 'full_max_tokens': 384, 'init_seed': 20261230, 'lr_host': 1e-05, 'lr_new': 5e-05, 'lr_rnet2': 2.5e-05, 'lr_tbm': 5e-05, 'online_settings': {'ema_decay': '0x1.fd70a3d70a3d7p-1', 'rfm_corrupt_prob': '0x1.999999999999ap-3', 'rfm_drop_prob': '0x1.0000000000000p-2', 'rna_msa_drop_prob': '0x1.0000000000000p-1', 'rnet2_drop_prob': '0x1.0000000000000p-2', 'rnet2_max_rms_ratio': '0x1.0000000000000p-2', 'tbm_drop_prob': '0x1.0000000000000p-1', 'warmup_steps': '0x1.9000000000000p+5', 'weight_decay': '0x1.a36e2eb1c432dp-14'}, 'prebuild_tbm_bridge': True, 'rnp_interface_safe_crop': True, 'seed': 20261231, 'total_steps': 3, 'use_bf16_trunk': False, 'use_rfm': True, 'use_rnet2': True, 'w_bond': 0.1, 'w_clash': 5.0, 'w_onehop_hex': '0x1.0000000000000p-1', 'w_real_hex': '0x1.0000000000000p+0', 'w_rfam_hex': '0x1.6666666666666p-1', 'w_rg': 0.1, 'w_tfg_hex': '0x1.999999999999ap-1'}}"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_10a_raw_ban_list_still_denied_before_read",
+      "expected": "REJECT(out-of-scope input denied before read)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "PermissionError: out-of-scope input denied before read"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F2_10b_debug_to_prod_promotion_still_blocked",
+      "expected": "REJECT(no production)",
+      "group": "Fix2_BanAttestation",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: no production, no step0, no TBM"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F3_01_02_regex_blocks_15_1_and_live_reads_w16_10k_under_audit_hook",
+      "evidence": {
+        "blocked_5_variants": true,
+        "live_read_w16_10k_full_sha": "86cf499b5e86acf5b955364ea9a6abb5d743ddd34840ffded0f7edaf0fabb7b1",
+        "live_read_w16_10k_pure_sha": "095084a384acafa1fab7b45688d3a3a7e7c440504b531278aa97d8ef4b8a0898",
+        "live_read_w16_3k_pure_sha": "82567d8d1ea41f05b4a133693564a664cf342e0158d6c2c1ae392641e38d1d49"
+      },
+      "expected": "PASS",
+      "group": "Fix3_RegexAndW15W16",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F3_03_04_live_w15_and_w16_10k_integration_under_consume381_hook",
+      "evidence": {
+        "all_under_active_consume381_audit_hook": true,
+        "w15": {
+          "w15_full_655": {
+            "depth_hex": "0x1.199d436a33113p-1",
+            "nonq": 207,
+            "rows": 209
+          },
+          "w15_pure_rfam_647": {
+            "depth_hex": "0x1.199d436a33113p-1",
+            "nonq": 207,
+            "rows": 209
+          }
+        },
+        "w16_rfm_10744_bindings": 10744,
+        "w16_rnet2_5dirs_chains": 15231,
+        "w16_rnet2_manifest_sha256": "2a478768e96efe9afa4796153188f97ed57e670fcdf1fe820fb623a9932fb507"
+      },
+      "expected": "PASS",
+      "group": "Fix3_RegexAndW15W16",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F4_01_smoke2_025_with_auth_025_pass",
+      "evidence": {
+        "ratio": 0.25,
+        "step": 2,
+        "verify_student_auth_sha": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef"
+      },
+      "expected": "PASS",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_02_smoke2_025_with_auth_075_rejected",
+      "expected": "REJECT(parent rnet2_max_rms_ratio mismatch)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: parent rnet2_max_rms_ratio mismatch: parent=0.25 != authorized=0.75"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "F4_03a_synthetic_075_parent_with_auth_075_pass",
+      "evidence": {
+        "check_injection_050_under_075": true,
+        "parent_ratio": 0.75,
+        "step": 2500
+      },
+      "expected": "PASS",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_03b_check_injection_080_over_075_rejected",
+      "expected": "REJECT(RNet2 injection ratio)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection ratio exceeds cap: reported=0.8, recomputed=0.8, cap=0.75"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_03c_check_injection_030_over_025_rejected",
+      "expected": "REJECT(RNet2 injection ratio)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection ratio exceeds cap: reported=0.3, recomputed=0.3, cap=0.25"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_04_synthetic_075_parent_with_auth_025_rejected",
+      "expected": "REJECT(parent rnet2_max_rms_ratio mismatch)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: parent rnet2_max_rms_ratio mismatch: parent=0.75 != authorized=0.25"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_none_no_self_fill_rejected",
+      "expected": "REJECT(required positive finite)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio required positive finite number"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_zero_rejected",
+      "expected": "REJECT(must be finite > 0)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio must be finite > 0"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_negative_rejected",
+      "expected": "REJECT(must be finite > 0)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio must be finite > 0"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_nan_rejected",
+      "expected": "REJECT(must be finite > 0)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio must be finite > 0"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_inf_rejected",
+      "expected": "REJECT(must be finite > 0)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio must be finite > 0"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_validate_archive_bool_true_rejected",
+      "expected": "REJECT(required positive finite)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio required positive finite number"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_missing_from_authority_rejected",
+      "expected": "REJECT(expected_rnet2_max_rms_ratio missing)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: expected_rnet2_max_rms_ratio missing from external authority"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_student_cli_missing_ratio_rejected",
+      "expected": "REJECT(required positive finite)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: rnet2_max_rms_ratio required positive finite number"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_student_cli_wrong_ratio_075_rejected",
+      "expected": "REJECT(rnet2_max_rms_ratio mismatch)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: rnet2_max_rms_ratio mismatch vs external authority"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_05_check_injection_none_ratio_rejected",
+      "expected": "REJECT(required positive finite)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: check_injection.max_ratio required positive finite number"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "F4_06_eval_direct_api_wrong_ratio_075_rejected",
+      "expected": "REJECT(evaluation rnet2_max_rms_ratio)",
+      "group": "Fix4_RNet2Ratio",
+      "passed": true,
+      "primary_reason": "ValueError: evaluation rnet2_max_rms_ratio"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_01_next389_forged_ratio_host05_res04_rep01_cap075_rejected",
+      "expected": "REJECT(ratio mismatch)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection ratio mismatch: reported=0.1 != recomputed=0.8"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "C3_02_recomputed_consistent_in_cap_pass",
+      "evidence": {
+        "ok": true
+      },
+      "expected": "PASS",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_03_recomputed_consistent_over_cap_rejected",
+      "expected": "REJECT(exceeds cap)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection ratio exceeds cap: reported=0.8, recomputed=0.8, cap=0.75"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_04a_negative_host_rms_rejected",
+      "expected": "REJECT(non-negative finite)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection host_rms must be non-negative finite"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_04b_negative_residual_rms_rejected",
+      "expected": "REJECT(non-negative finite)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection residual_rms must be non-negative finite"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_05a_nan_residual_rms_rejected",
+      "expected": "REJECT(non-negative finite)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection residual_rms must be non-negative finite"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_05b_bool_host_rms_rejected",
+      "expected": "REJECT(must be numeric)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection host_rms must be numeric"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "C3_06a_zero_host_zero_res_pass",
+      "evidence": {
+        "ok": true
+      },
+      "expected": "PASS",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "C3_06b_zero_host_nonzero_res_fake_zero_rejected",
+      "expected": "REJECT(ratio mismatch)",
+      "group": "W17c_Enh3_CheckInjection",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: RNet2 injection ratio mismatch: reported=0.0 != recomputed=1000000.0"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "D1_01_cli_default_384_384_reaches_ddp_boundary",
+      "evidence": {
+        "reached_world_size_boundary": true,
+        "stop": "Expected 2-GPU DDP (world_size=2), got 1"
+      },
+      "expected": "PASS",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "D1_02_cli_explicit_384_384_reaches_ddp_boundary",
+      "evidence": {
+        "reached_world_size_boundary": true,
+        "stop": "Expected 2-GPU DDP (world_size=2), got 1"
+      },
+      "expected": "PASS",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "D1_03_cli_explicit_512_512_reaches_ddp_boundary",
+      "evidence": {
+        "reached_world_size_boundary": true,
+        "stop": "Expected 2-GPU DDP (world_size=2), got 1"
+      },
+      "expected": "PASS",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_04_cli_mixed_384_512_rejected",
+      "expected": "REJECT(mismatched student debug size)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: mismatched student debug size (384, 512); must be matched pair in [(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_05_cli_mixed_512_384_rejected",
+      "expected": "REJECT(mismatched student debug size)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: mismatched student debug size (512, 384); must be matched pair in [(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_06_cli_unapproved_256_256_rejected",
+      "expected": "REJECT(unapproved student debug size)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved student debug size (256, 256); allowed=[(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_07_cli_unapproved_640_640_rejected",
+      "expected": "REJECT(unapproved student debug size)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved student debug size (640, 640); allowed=[(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_08_authority_missing_allowed_sizes_rejected",
+      "expected": "REJECT(allowed_student_debug_sizes missing)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: allowed_student_debug_sizes missing from external authority"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_09a_authority_tampered_extra_size_rejected",
+      "expected": "REJECT(unapproved allowed_student_debug_sizes)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: unapproved allowed_student_debug_sizes in external authority: [(384, 384), (512, 512), (640, 640)] != [(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_09b_authority_tampered_mixed_pair_rejected",
+      "expected": "REJECT(must be matched pairs)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: allowed_student_debug_sizes entries must be matched pairs (crop_size == full_max_tokens)"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_10_worker_cfg_mixed_384_512_rejected",
+      "expected": "REJECT(mismatched student debug size)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "ValueError: W14c: mismatched student debug size (384, 512); must be matched pair in [(384, 384), (512, 512)]"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "D1_11a_resume_384_ckpt_with_384_pass",
+      "evidence": {
+        "step": 2
+      },
+      "expected": "PASS",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_11b_resume_384_ckpt_with_512_rejected",
+      "expected": "REJECT(contract mismatch on resume)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "RuntimeError: prepare_resume_ddp_ckpt: rank 0 ValueError: contract mismatch on resume!\n  disk={'config': {'crop_size': 384, 'diff_bs': 4, 'diff_chunk': 2, 'full_max_tokens': 384, 'seed': 20261231, 'total_steps': 3}, 'format': 'rnapro_v3.ddp.1', 'frozen_sha256': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'manifest': {'allowed_student_debug_sizes': [[384, 384], [512, 512]], 'authority_sha256': 'e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef', 'student_debug_crop_size': 384, 'student_debug_full_max_tokens': 384, 'template_snapshot_sha256': 'dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf'}, 'world_size': 1}\n  cur ={'format': 'rnapro_v3.ddp.1', 'world_size': 1, 'frozen_sha256': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'manifest': {'allowed_student_debug_sizes': [[384, 384], [512, 512]], 'authority_sha256': 'e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef', 'student_debug_crop_size': 512, 'student_debug_full_max_tokens': 512, 'template_snapshot_sha256': 'dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf'}, 'config': {'crop_size': 512, 'diff_bs': 4, 'diff_chunk': 2, 'full_max_tokens': 512, 'seed': 20261231, 'total_steps': 3}}"
+    },
+    {
+      "actual": "PASS",
+      "case_id": "D1_12a_resume_512_ckpt_with_512_pass",
+      "evidence": {
+        "step": 2
+      },
+      "expected": "PASS",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "OK"
+    },
+    {
+      "actual": "REJECT",
+      "case_id": "D1_12b_resume_512_ckpt_with_384_rejected",
+      "expected": "REJECT(contract mismatch on resume)",
+      "group": "W17d_Next391_PairedStudentSizes",
+      "passed": true,
+      "primary_reason": "RuntimeError: prepare_resume_ddp_ckpt: rank 0 ValueError: contract mismatch on resume!\n  disk={'config': {'crop_size': 512, 'diff_bs': 4, 'diff_chunk': 2, 'full_max_tokens': 512, 'seed': 20261231, 'total_steps': 3}, 'format': 'rnapro_v3.ddp.1', 'frozen_sha256': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'manifest': {'allowed_student_debug_sizes': [[384, 384], [512, 512]], 'authority_sha256': 'e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef', 'student_debug_crop_size': 512, 'student_debug_full_max_tokens': 512, 'template_snapshot_sha256': 'dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf'}, 'world_size': 1}\n  cur ={'format': 'rnapro_v3.ddp.1', 'world_size': 1, 'frozen_sha256': 'ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff', 'manifest': {'allowed_student_debug_sizes': [[384, 384], [512, 512]], 'authority_sha256': 'e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef', 'student_debug_crop_size': 384, 'student_debug_full_max_tokens': 384, 'template_snapshot_sha256': 'dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf'}, 'config': {'crop_size': 384, 'diff_bs': 4, 'diff_chunk': 2, 'full_max_tokens': 384, 'seed': 20261231, 'total_steps': 3}}"
+    }
+  ],
+  "generated_utc": "2026-12-31T03:19:28Z",
+  "n_passed": 89,
+  "n_total": 89,
+  "production_authorized": false,
+  "python_optimize": 1,
+  "schema_version": "w17d_fixes_dual_mode_audit_v1",
+  "template_snapshot_sha256": "dd5e836bb208113876bc932aae8fdb3769f7d00020f352485ff98d5a414b49cf"
+}

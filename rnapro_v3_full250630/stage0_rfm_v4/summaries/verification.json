@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "utc": "2026-12-30T13:54:50.370145+00:00",
+    "root": {
+      "name": "DELIVERABLES.sha256",
+      "entries": 98,
+      "sha256": "e3272a99fc3e0cdcb1473d38fc290f0281cdb1f4b77bfd7a84649a0a2a0ff261"
+    },
+    "ledgers": 38,
+    "nested_entries": 20969,
+    "status": "PASS"
+  },
+  "ledgers": [
+    {
+      "name": "_smoke5_rfm_v4_fold1/SHA256SUMS",
+      "entries": 10,
+      "sha256": "f98580421426fbad4ad429cf7125222ff87386ec922bc5ba0bf9b63909e379f0"
+    },
+    {
+      "name": "host_dimer592/SHA256SUMS",
+      "entries": 600,
+      "sha256": "510720b3993c8cdc9fd8bc28ab2e774a137d1118dac6989d907f1469538a57bc"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/SHA256SUMS",
+      "entries": 44,
+      "sha256": "7f56612d04552fb107db39d0e031621eb2b36ac29a39369df4c7e9a23981b940"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/bridge/SHA256SUMS",
+      "entries": 9,
+      "sha256": "3621aa6fd916d5354ecb6c38f8a56844cd412e4c6a51aadcd9d61e8d81dcdbee"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/cm/SHA256SUMS",
+      "entries": 138,
+      "sha256": "abcaf30db98fa4cc6b63f068b9aea116f17606791590feb9eefae554489ca566"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/frozen_rule_control/SHA256SUMS",
+      "entries": 2527,
+      "sha256": "bc478092aa2187a85e67ef43691b641513ed127c5038ac0ed3da3023c340dd36"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/roots/SHA256SUMS",
+      "entries": 12,
+      "sha256": "4508d42c51818372a94d7154e4dab10f996eab598768171e99615e6ed16ebcf6"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/tier_expanded/SHA256SUMS",
+      "entries": 2675,
+      "sha256": "6cdf0be766a5c1073a098625326c745cd012f789b60d87bd0dea88292856343a"
+    },
+    {
+      "name": "perchain_rna_tbm_v2/tier_strict/SHA256SUMS",
+      "entries": 2484,
+      "sha256": "12663ed4e4754c5619634c6b131bdbb315b3e1044599844d05e9129b830280b5"
+    },
+    {
+      "name": "qa_diag_eval/SHA256SUMS",
+      "entries": 7,
+      "sha256": "793aaa7b2d2d75838a41d0fb71eabdd1c9dcf4ba59aa37b0bbedaeab9b24b1dd"
+    },
+    {
+      "name": "qa_export_lineage/SHA256SUMS",
+      "entries": 5,
+      "sha256": "38fa43b58f32669cb58b2625ed60a76f2355c9ec04b3f45fe639ad63c0d52046"
+    },
+    {
+      "name": "qa_export_runtime/SHA256SUMS",
+      "entries": 11,
+      "sha256": "d42912ab98047a96aa9d7edc5f71e7e864e8f54c4100e983e9b9f959d53b47c5"
+    },
+    {
+      "name": "qa_full_lineage/SHA256SUMS",
+      "entries": 5,
+      "sha256": "2ba237f9a673194944a8c7f412b467e3e6bf80752f281d9dc011e7090eeefb6e"
+    },
+    {
+      "name": "qa_live_ckpt/SHA256SUMS",
+      "entries": 5,
+      "sha256": "cba384ec4235c21347686dda6ea8e7d6468b13ba0ac4b8e308c22bf4ac580e99"
+    },
+    {
+      "name": "qa_mixed/SHA256SUMS",
+      "entries": 5,
+      "sha256": "a22584fd8313ee60d50296b991fd772e2b9c27b10c39d3870bb8aace0a6c172e"
+    },
+    {
+      "name": "qa_rfm_resume/SHA256SUMS",
+      "entries": 15,
+      "sha256": "02350495d6ae78c51208570a75157dead37e14327924fa43236361a8099aa5ee"
+    },
+    {
+      "name": "qa_rfm_windows/SHA256SUMS",
+      "entries": 3,
+      "sha256": "372d8893d134e825002e5ab36b5bf67428204e802a07a6cfeaaa99786ed13fba"
+    },
+    {
+      "name": "qa_stage1_stress357/SHA256SUMS",
+      "entries": 35,
+      "sha256": "87e05e78fa6d88956faf16a7c1e69248d77cc302bbc5b71f71f3d55ba8770fa8"
+    },
+    {
+      "name": "qa_stage1_stress363/SHA256SUMS",
+      "entries": 44,
+      "sha256": "c9594e002f90d3e967bd896d4134e658c05352e6d01d791062a8415562959f8e"
+    },
+    {
+      "name": "qa_stage1_stress363/gate/SHA256SUMS",
+      "entries": 6,
+      "sha256": "8736869dddf946d9610f9d28f640bba3fefe2c994b377d095af6e613134a1295"
+    },
+    {
+      "name": "qa_stage1_stress363/provider/result_check/SHA256SUMS",
+      "entries": 3,
+      "sha256": "d9584c7a18198e0386cc61a774314687fe8c26d4ebe6bfce07c2526468fe7825"
+    },
+    {
+      "name": "qa_stage2_precheck_audit/SHA256SUMS",
+      "entries": 52,
+      "sha256": "930e32dccbaf5df4cc294c6c1b9b18156789467135a2f4206b25c97148027079"
+    },
+    {
+      "name": "qa_stage2_precheck_audit/receipt_w13/SHA256SUMS",
+      "entries": 3,
+      "sha256": "b14907afa734096609a64d1ff044d9910d21e67ba4e174f0d46393d9913bc424"
+    },
+    {
+      "name": "qa_stage2_precheck_audit/review_w13/SHA256SUMS",
+      "entries": 33,
+      "sha256": "febd601b6577603ca8e36b423e453c1b152ed12a9a67fd85570d5b89115911a4"
+    },
+    {
+      "name": "qa_zero_recheck/SHA256SUMS",
+      "entries": 2,
+      "sha256": "5ead6d0006df87f2dea292857ea8675bea3dfa44b6cd5949acd5029a37bfdbd6"
+    },
+    {
+      "name": "rfm_v4_full_export/SHA256SUMS",
+      "entries": 6130,
+      "sha256": "308933d8491e3fc4d3bcee193d50c6dcafe23ebd71946d28cc5c4ba7b7f204e0"
+    },
+    {
+      "name": "rfm_v4_full_export/consumer_check/SHA256SUMS",
+      "entries": 5,
+      "sha256": "58573a9d50ac9f51bdcc3f7ba7efc054f4122010bda42ddc2a6959e4f100fa08"
+    },
+    {
+      "name": "rfm_v4_oof_export/fold1/SHA256SUMS",
+      "entries": 1912,
+      "sha256": "8772530574fd5dbcd7cfac6163d7e756d5feabcc0dcb6636b54164c5b3331575"
+    },
+    {
+      "name": "rfm_v4_oof_export/fold2/SHA256SUMS",
+      "entries": 1913,
+      "sha256": "3aa552ab2f52c769ce7c7fb7abb6717a11447f2d262aa958564ee76be24d2742"
+    },
+    {
+      "name": "rfm_v4_runs/fold1/SHA256SUMS",
+      "entries": 9,
+      "sha256": "fb413370638c5acde436fb7b2def00000c36a08d0f904858733bb8e1ca91cd3c"
+    },
+    {
+      "name": "rfm_v4_runs/fold2/SHA256SUMS",
+      "entries": 9,
+      "sha256": "bdd4f120d9b1462cde97ab110526b94e9292a1752d20ee34ccb6eba6f415a674"
+    },
+    {
+      "name": "rnapolis_v4/shard_nodeC_odd/SHA256SUMS",
+      "entries": 6,
+      "sha256": "d96fde774288177baa114473b4c356a7606f9ea7d6ebc71ecb94cbfb1b80a82f"
+    },
+    {
+      "name": "rnet2_s_only_unit_check/SHA256SUMS",
+      "entries": 8,
+      "sha256": "1199469d93f5b82cbb36036c2550282456a50d56df7b7865cb5a9bfe45bd9d28"
+    },
+    {
+      "name": "rnet2_v4_delta/SHA256SUMS",
+      "entries": 720,
+      "sha256": "7c1df194bbf6cfb2f985224456e0fd09f5945334e24627e1bba8e2eb4f548b89"
+    },
+    {
+      "name": "rnet2_v4_union743/SHA256SUMS",
+      "entries": 750,
+      "sha256": "29ddc779457386d4c53b56fb9aff7c8f1a32cfbd91c2de27460d784394eeaf45"
+    },
+    {
+      "name": "short_rescue/COMPARISON_SHA256SUMS",
+      "entries": 2,
+      "sha256": "b6759295a8bae65c55532c1e5512978cb8dc2f1fd88cc9d034c98106d114e5b6"
+    },
+    {
+      "name": "short_rescue/SHA256SUMS",
+      "entries": 766,
+      "sha256": "9ca88c9456ef4ef493286ca49f73d5e2157d7fba04eab53476c56d396f990491"
+    },
+    {
+      "name": "team/codex/rfm_fold_qa/SHA256SUMS",
+      "entries": 6,
+      "sha256": "c412c190af81c976fa05c82941c7edf6743b3f2af51380b2739d45a1c9c29c16"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "allowed_write_root": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/tests/regression_runs",
+  "argv": [
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/generate_stage2_tfg_teacher_v3.py",
+    "--out_dir",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/tests/regression_runs/NON_PRODUCTION_DEBUG_cache_normal/tmp/NON_PRODUCTION_DEBUG_w14c_ver_3_trlj3y/NON_PRODUCTION_DEBUG_R9_381_cli_tfg_missing_authority"
+  ],
+  "existing_dir_mkdir_probes": [
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_protenix_v2_rna_20261224/stage1a_runs",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_protenix_v2_rna_20261224/stage1b_pretrunk_runs",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_protenix_v2_rna_20261224/stage1c_omniv2_runs"
+  ],
+  "forbidden_read_attempts": [],
+  "n_writes_within_allowed_root": 0,
+  "non_debug_writes": [],
+  "pid": 3786362,
+  "ppid": 3783221,
+  "python_optimize_O": false,
+  "spawned_subprocess_count": 0,
+  "spawned_subprocesses": [],
+  "unique_write_dirs": [],
+  "write_escape_attempts": []
+}

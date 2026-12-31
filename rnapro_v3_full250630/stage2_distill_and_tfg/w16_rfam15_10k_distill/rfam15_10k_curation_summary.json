@@ -1,0 +1,157 @@
+{
+  "elapsed_s": 31.2,
+  "exclusions": {
+    "catalog_n_entries": 8473,
+    "catalog_n_unique_rna_seqs": 5162,
+    "catalog_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_346/preview/catalog.jsonl",
+    "catalog_sha256": "5c1521dd1688aa3f9f1e6ee3412c469674f5737a3016021fdb5ab174f06f0d94",
+    "keep8515_union_hashes": 12144,
+    "tier1_index_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/tier1_hints_index.jsonl",
+    "tier1_index_sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5",
+    "tier1_unique_chain_hashes": 711,
+    "v4_index_n_keys": 11503,
+    "v4_index_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/rfm_v4_features_delta/feature_index_v4_nomsa.json"
+  },
+  "max_rfam_ac_seen": "RF04310",
+  "new_7k_keep8515_overlap": 0,
+  "new_7k_tier1_overlap": 0,
+  "outputs": {
+    "pool_jsonl": {
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_distill_10000.jsonl",
+      "sha256": "16073431f10befd5a4d9305770e5a8fdee910684b998cc0005a587139eb87fd4"
+    },
+    "ss_cons_jsonl": {
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_ss_cons.jsonl",
+      "sha256": "d089217d6f618c4b73749ed3b0116a02fcfe9c742700180c4ad2c1514ba3e01f"
+    }
+  },
+  "provenance_sha256": {
+    "README": "fd435d38b3e0a7307d60c1d25292ac627c54552f09c0cc7b7f6bec3aaa4540c4",
+    "Rfam.clanin": "7673c105ca4fea52eee19c01ba7ba9b5e76eed490ec126df09a039b2ae8f5d11",
+    "Rfam.cm": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8",
+    "Rfam.seed.gz": "b06ac74d772609e863c5e1906eb491d699e9d325c5f22f4fc78126a808ad0bed",
+    "w4_rfam15_distill_3000.jsonl": "71b428907924a70d0a9a4884750ce78510f762ba1b30778f0c71f1378ab00cc8"
+  },
+  "rfam15_1_touched": false,
+  "rfam_release_verified": "15.0",
+  "scan_stats": {
+    "eligible_families_total": 4101,
+    "ineligible_families": 77,
+    "skipped_keep8515_dup": 1823,
+    "skipped_tier1_dup": 171,
+    "total_rfam15_families": 4178
+  },
+  "selected_pool": {
+    "family_size_histogram": {
+      "1": 1982,
+      "2": 666,
+      "3": 290,
+      "4": 187,
+      "5": 788,
+      "6": 188
+    },
+    "length_bins": {
+      "101..250": 3878,
+      "1025..1500": 25,
+      "251..512": 579,
+      "30..100": 5450,
+      "513..1024": 68
+    },
+    "length_max": 1500,
+    "length_median": 95,
+    "length_min": 30,
+    "length_p25": 77,
+    "length_p75": 138,
+    "length_p90": 210,
+    "max_members_per_family_actual": 6,
+    "max_members_per_family_cap": 20,
+    "n_full_le1024": 9975,
+    "n_new7k_window_1025_1500": 20,
+    "n_new_incremental": 7000,
+    "n_pure_acgu_zero_N": 9995,
+    "n_targets": 10000,
+    "n_unique_clans_covered": 146,
+    "n_unique_families": 4101,
+    "n_unique_rna_types_covered": 23,
+    "n_unique_seq_sha256": 10000,
+    "n_w4_prefix_reused": 3000,
+    "n_window_1025_1500": 25,
+    "n_with_ss_cons_pairs": 9030,
+    "seed_a3m_nonq_mean": 33.96,
+    "seed_a3m_nonq_median": 12,
+    "selection_layers": {
+      "layer1_w4_3k_exact": 3000,
+      "layer2_remaining_rfam15_families": 1101,
+      "layer3_within_family_le80_diverse": 5899
+    },
+    "top15_rna_types": [
+      [
+        "Gene; miRNA;",
+        2795
+      ],
+      [
+        "Gene; sRNA;",
+        2022
+      ],
+      [
+        "Gene; snRNA; snoRNA; CD-box;",
+        1167
+      ],
+      [
+        "Cis-reg;",
+        1027
+      ],
+      [
+        "Gene; snRNA; snoRNA; HACA-box;",
+        718
+      ],
+      [
+        "Gene; lncRNA;",
+        685
+      ],
+      [
+        "Cis-reg; riboswitch;",
+        255
+      ],
+      [
+        "Gene;",
+        255
+      ],
+      [
+        "Cis-reg; leader;",
+        240
+      ],
+      [
+        "Gene; antisense;",
+        144
+      ],
+      [
+        "Gene; ribozyme;",
+        143
+      ],
+      [
+        "Gene; snRNA; snoRNA; scaRNA;",
+        91
+      ],
+      [
+        "Gene; CRISPR;",
+        77
+      ],
+      [
+        "Cis-reg; IRES;",
+        72
+      ],
+      [
+        "Cis-reg; thermoregulator;",
+        58
+      ]
+    ],
+    "within_family_max_seq_id_actual": 0.8,
+    "within_family_max_seq_id_cap": 0.8,
+    "within_family_median_seq_id": 0.7234
+  },
+  "ticket": "W16_4090_RFAM15_10K_DISTILL_POOL_AND_LEGAL_MSA",
+  "w4_legacy_tier1_overlap_disclosed": [
+    "RF00001"
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "ban_attestation_sha256": "bf72d873a31d635a6f39d81d9f4bd4d52cd45ca992fc360be739842265412a48",
+  "generated_utc": "2026-12-30T22:23:39Z",
+  "late_under_mmcif_first_revision_count": 0,
+  "mmcif_coverage_count": 66,
+  "mmcif_missing_ids": [],
+  "mmcif_sources": {
+    "1b9h": {
+      "deposition_date": "1999-02-11",
+      "first_revision_date": "1999-08-13",
+      "mmcif_sha256": "7c784babeb3e5de2f6976c3862034b90fd03ffa5eb08b9686ec4be8bf7d89733"
+    },
+    "1bkb": {
+      "deposition_date": "1998-07-05",
+      "first_revision_date": "1998-11-04",
+      "mmcif_sha256": "061e771fd1c0ca6ee48bbe8b496a696680e8064855032c9a65fd902e273b5266"
+    },
+    "1bqn": {
+      "deposition_date": "1998-08-17",
+      "first_revision_date": "1999-01-06",
+      "mmcif_sha256": "2a1fc411a80647eb11d0d4b69945f404fa10d44757631817f882634d267ae4ee"
+    },
+    "1dd5": {
+      "deposition_date": "1999-11-08",
+      "first_revision_date": "1999-12-22",
+      "mmcif_sha256": "b05fa982824b712150cbc98a43172260c7d63e547517dadf8d90813a9d85991f"
+    },
+    "1dmg": {
+      "deposition_date": "1999-12-14",
+      "first_revision_date": "2000-12-18",
+      "mmcif_sha256": "f63497545dc455bcb71c79da0fb461698f0ef9b2de0ea649c4e8a2c3483a30b2"
+    },
+    "1e3l": {
+      "deposition_date": "2000-06-19",
+      "first_revision_date": "2000-09-12",
+      "mmcif_sha256": "fe735c25827c2fe571c33946623cdf6c74c26841b1112aa9d204d57d4b1316f1"
+    },
+    "1gax": {
+      "deposition_date": "2000-06-23",
+      "first_revision_date": "2000-12-06",
+      "mmcif_sha256": "6336c404b88c8c906b6b6c404396ef1bde31451ecd4dc8487913662b249df464"
+    },
+    "1h3n": {
+      "deposition_date": "2002-09-11",
+      "first_revision_date": "2002-09-27",
+      "mmcif_sha256": "1a8da7fbf3aed998bb3f51d398f684ed2c98fb5cf41654626daab1b31035d3ad"
+    },
+    "1hni": {
+      "deposition_date": "1995-02-28",
+      "first_revision_date": "1995-06-03",
+      "mmcif_sha256": "b880d7c9aaee219ef01029c5892dbfcb5fbd512ec0fe0942011c30724fe0e972"
+    },
+    "1hqm": {
+      "deposition_date": "2000-12-18",
+      "first_revision_date": "2001-02-07",
+      "mmcif_sha256": "2104e92423fd1e769c6150e8b8cd1764d16652468b6dfc4f4a9347ac02ad6dfa"
+    },
+    "1l9u": {
+      "deposition_date": "2002-03-26",
+      "first_revision_date": "2002-05-22",
+      "mmcif_sha256": "2f35b1df645835d5f4a7a4daab61c558ff86536591a5d1435a6458981feed700"
+    },
+    "1m6c": {
+      "deposition_date": "1998-08-12",
+      "first_revision_date": "1998-08-19",
+      "mmcif_sha256": "8cf95c801919fb8f92ab3eb809b9bef8947c873bfce5b98c7cafc95f20affede"
+    },
+    "1nkw": {
+      "deposition_date": "2003-01-05",
+      "first_revision_date": "2003-02-11",
+      "mmcif_sha256": "3c35342f70afc2d3ebe6bbc28643633fb15678ba615b7f0f9837df6a445f1697"
+    },
+    "1ueb": {
+      "deposition_date": "2003-05-09",
+      "first_revision_date": "2004-05-25",
+      "mmcif_sha256": "87eeb9ab3a2b3f032964c113ffebd2c2b2f372ee4e3dbe24a26b527bbcbc79c1"
+    },
+    "1x4m": {
+      "deposition_date": "2005-05-14",
+      "first_revision_date": "2005-11-14",
+      "mmcif_sha256": "fd26df0ccaf878b480149057b2626e7d6c8dc72e158dd6f7a64ee724ceb423d1"
+    },
+    "1yby": {
+      "deposition_date": "2004-12-21",
+      "first_revision_date": "2005-02-01",
+      "mmcif_sha256": "f623b1df02a0ab65791a732c3476f1a48e1fe32f8244379ffe2498c5a367a78d"
+    },
+    "2ctk": {
+      "deposition_date": "2005-05-24",
+      "first_revision_date": "2005-11-24",
+      "mmcif_sha256": "43607aea3b1594889ad7258c328949f826149dc45336ea4a2914b31df03640e3"
+    },
+    "2eif": {
+      "deposition_date": "1998-10-12",
+      "first_revision_date": "1999-10-12",
+      "mmcif_sha256": "0c3507f03b7ed6fa37bd0b2e1ec73ed70c49fce44a4eb1a3201d01df1199aa22"
+    },
+    "2ftc": {
+      "deposition_date": "2006-01-24",
+      "first_revision_date": "2006-04-11",
+      "mmcif_sha256": "2485de5cd106e9f8f0540ebdfe53c1cb5580d47617709d9134070751041ee0aa"
+    },
+    "2hh2": {
+      "deposition_date": "2006-06-27",
+      "first_revision_date": "2007-05-08",
+      "mmcif_sha256": "30875c684a0ca8baa0b9772db2804efb637dde691b9ca2ae01f882d32ed97900"
+    },
+    "2jvz": {
+      "deposition_date": "2007-09-28",
+      "first_revision_date": "2009-02-17",
+      "mmcif_sha256": "81d9d7de8ca3cea56649051866181b23f42bf9d0c3395a0039bc4389e0b34048"
+    },
+    "2x1l": {
+      "deposition_date": "2009-12-31",
+      "first_revision_date": "2010-07-28",
+      "mmcif_sha256": "d37f75ef2242a26203d72433f213325ccc5400a986c31933a56c3dd56224aeea"
+    },
+    "3j3v": {
+      "deposition_date": "2013-04-28",
+      "first_revision_date": "2013-06-12",
+      "mmcif_sha256": "ccc42ba6d621f89044ce4d0e8ee853c791a9a4a58466e9adb593899ec4fbac2b"
+    },
+    "3j9w": {
+      "deposition_date": "2015-03-16",
+      "first_revision_date": "2015-04-29",
+      "mmcif_sha256": "0166f1421e6ad04cba59d4b575507d8f72d65d895b217a4efceb63193d99d5e8"
+    },
+    "3lu0": {
+      "deposition_date": "2010-02-16",
+      "first_revision_date": "2010-09-29",
+      "mmcif_sha256": "465d666adfb276a02fd81f3f4f98fd3678b6d29e0eef8a5a4338164865825df8"
+    },
+    "3o0a": {
+      "deposition_date": "2010-07-19",
+      "first_revision_date": "2010-11-17",
+      "mmcif_sha256": "cad24ec683b63757ee2580e4178193ef502df7a531f7bb52e61f198e5681ab82"
+    },
+    "4as1": {
+      "deposition_date": "2012-04-27",
+      "first_revision_date": "2012-06-13",
+      "mmcif_sha256": "d64674da093ebe085b04bc5280982e32d373ae6d6d3c6caf9912f9286d423602"
+    },
+    "4ce4": {
+      "deposition_date": "2013-11-08",
+      "first_revision_date": "2013-12-18",
+      "mmcif_sha256": "2449571d19ec4350e57c72bd6b94f9ea1732f25bb640cd089d4c62d44d5e7020"
+    },
+    "4v19": {
+      "deposition_date": "2014-09-25",
+      "first_revision_date": "2014-10-08",
+      "mmcif_sha256": "c3ed045a813cf551bf9a5399044282bab48bc72f17647cafd454e99fa6804659"
+    },
+    "4v49": {
+      "deposition_date": "2003-06-13",
+      "first_revision_date": "2014-07-09",
+      "mmcif_sha256": "94039b6d00615c0cb4f5faaf42fdacbc2875fa552151c89437cfa058cce84df2"
+    },
+    "4v4i": {
+      "deposition_date": "2007-02-15",
+      "first_revision_date": "2014-07-09",
+      "mmcif_sha256": "c1528588a295db5835004a1dca838167171a25442deb2c3afc07940ea1d2edb1"
+    },
+    "4v61": {
+      "deposition_date": "2007-11-09",
+      "first_revision_date": "2014-07-09",
+      "mmcif_sha256": "1e84d0a8722efbce47baf314e3df1bdff75ac303d9ff1eabf74f155345466c9f"
+    },
+    "4v87": {
+      "deposition_date": "2011-09-20",
+      "first_revision_date": "2014-07-09",
+      "mmcif_sha256": "e618d3f5d5f8df7991c3a83b23c8c01d1d5a2adda0406926a191a3a116d50a82"
+    },
+    "5dm6": {
+      "deposition_date": "2015-09-08",
+      "first_revision_date": "2015-11-11",
+      "mmcif_sha256": "a366b3cb810f8312806d453b57c343e8ebae63ff4b8d5c75eb6006895216389c"
+    },
+    "5it7": {
+      "deposition_date": "2016-03-16",
+      "first_revision_date": "2016-05-18",
+      "mmcif_sha256": "ae44988f8fe035635ef9ceb0dba80c133f60bc245bcae9774bab8e57c0d366da"
+    },
+    "5li0": {
+      "deposition_date": "2016-07-13",
+      "first_revision_date": "2016-12-28",
+      "mmcif_sha256": "40f51e89a8e206ef7325029861541d5ae3871a7855196d4b951992becdcee262"
+    },
+    "5myj": {
+      "deposition_date": "2017-01-26",
+      "first_revision_date": "2017-10-11",
+      "mmcif_sha256": "d84a2de2b0d00b867d7de8c61499a4b7256e78e5cc724fd51025a8e8159f5387"
+    },
+    "5njt": {
+      "deposition_date": "2017-03-29",
+      "first_revision_date": "2017-06-14",
+      "mmcif_sha256": "0e73ae7aa8da33eed69f07d8542ff9c3b8075f9dfa794937ddc6142901d927b1"
+    },
+    "5o60": {
+      "deposition_date": "2017-06-02",
+      "first_revision_date": "2017-07-12",
+      "mmcif_sha256": "f6b7c48decdb920217053f3c3b9da736b7e43beda8ddb1d7fcda82c4cf284b29"
+    },
+    "5ot7": {
+      "deposition_date": "2017-08-21",
+      "first_revision_date": "2018-02-14",
+      "mmcif_sha256": "5b147590c041ea3cd43112b2014aab126b1c5923fc2c885f9c75195176c8f21c"
+    },
+    "5tcu": {
+      "deposition_date": "2016-09-15",
+      "first_revision_date": "2017-05-24",
+      "mmcif_sha256": "42e22fc859bb807a06397d9dc79b5412b126cf8c889e000df1e9e6de03bf9864"
+    },
+    "5tw1": {
+      "deposition_date": "2016-11-10",
+      "first_revision_date": "2017-01-18",
+      "mmcif_sha256": "391433e2126aaafe5cf89b63d325c58d904ea9818dd1d3ea3e08732088365674"
+    },
+    "5uaj": {
+      "deposition_date": "2016-12-19",
+      "first_revision_date": "2017-01-11",
+      "mmcif_sha256": "95abeda14d541f83383318f081f421b7f49178259cd053457c751175def0b8eb"
+    },
+    "5uh5": {
+      "deposition_date": "2017-01-10",
+      "first_revision_date": "2017-04-12",
+      "mmcif_sha256": "b4ef014d66d3dc74c18a608b18e4facc883a9c9f9e87c373e69247cd438f341c"
+    },
+    "5v7q": {
+      "deposition_date": "2017-03-20",
+      "first_revision_date": "2017-09-20",
+      "mmcif_sha256": "6e25223ad7dce2101a74a81e72ce232c92152746ecc5fde8ca8de356b4cfc10a"
+    },
+    "5v93": {
+      "deposition_date": "2017-03-22",
+      "first_revision_date": "2017-09-20",
+      "mmcif_sha256": "b4de6758907a5e6e4f193f3feeb7fe6ea44c16427420ecf0e7ec3f42e3d35120"
+    },
+    "5vi5": {
+      "deposition_date": "2017-04-14",
+      "first_revision_date": "2017-07-26",
+      "mmcif_sha256": "3709cf2f7b49c5c28849dc1d2d3851f73b8c4f2ea832a854d719d277e65ad380"
+    },
+    "5wdt": {
+      "deposition_date": "2017-07-06",
+      "first_revision_date": "2018-04-25",
+      "mmcif_sha256": "78db62c5855ab94e00095864069685f5d15ab35f4ce674f70e0f5af9a96aa8d6"
+    },
+    "5wwx": {
+      "deposition_date": "2017-01-05",
+      "first_revision_date": "2017-08-23",
+      "mmcif_sha256": "1394fa4b50ac55ff33e87f332911288e14bf0c1db8e045b208d88a7f50e523bb"
+    },
+    "6c4i": {
+      "deposition_date": "2018-01-12",
+      "first_revision_date": "2018-02-21",
+      "mmcif_sha256": "c954b5db4c28a3122853c31f9c2e2a7fd18fc6eb652357b21d2a2e58dbc9e8f6"
+    },
+    "6ddd": {
+      "deposition_date": "2018-05-10",
+      "first_revision_date": "2019-03-20",
+      "mmcif_sha256": "4a5732e8aa0757973ba3a03fb28233e1a453d794406e772eec48751e56791a64"
+    },
+    "6dzi": {
+      "deposition_date": "2018-07-05",
+      "first_revision_date": "2018-09-26",
+      "mmcif_sha256": "38bf9c4234b202ac01370eb8f691aaa5288b9d67e1ae6d8f2c186001a7e6cc59"
+    },
+    "6eri": {
+      "deposition_date": "2017-10-18",
+      "first_revision_date": "2018-04-18",
+      "mmcif_sha256": "f820204d99c29c89909400d0a17732a3a86bc37d14103fb7f6f4e606274e55e3"
+    },
+    "6fxc": {
+      "deposition_date": "2018-03-08",
+      "first_revision_date": "2018-03-21",
+      "mmcif_sha256": "2e4fda5cd7596b5889c8eeaa629dc982e82bc0618063b59461e16756bc1171bc"
+    },
+    "6j9e": {
+      "deposition_date": "2019-01-22",
+      "first_revision_date": "2019-07-17",
+      "mmcif_sha256": "c6a8f924fa50d6f6165d312bcd0d149558e7b9355c891b39715dc79d438c86a7"
+    },
+    "6nu2": {
+      "deposition_date": "2019-01-30",
+      "first_revision_date": "2019-04-17",
+      "mmcif_sha256": "eff87472e0776c278ee0a617e4117a5ffc22aea63030ea659e767c8d3ec2dd34"
+    },
+    "6spb": {
+      "deposition_date": "2019-09-01",
+      "first_revision_date": "2019-10-16",
+      "mmcif_sha256": "375dea0c8bf97b8311005458658659e858aee1c012e97abd4f39a44675924fa8"
+    },
+    "6v39": {
+      "deposition_date": "2019-11-25",
+      "first_revision_date": "2020-02-05",
+      "mmcif_sha256": "0fc381c692bb7d1a2f7fcbb6f051e034c4e560269180e7bc756392cc13c8763b"
+    },
+    "6xyw": {
+      "deposition_date": "2020-01-31",
+      "first_revision_date": "2020-04-15",
+      "mmcif_sha256": "7c125c38b5a1b6d909924ed5fe8ea231906ab440de071968613c5ed72a7d117f"
+    },
+    "6ys3": {
+      "deposition_date": "2020-04-20",
+      "first_revision_date": "2020-09-30",
+      "mmcif_sha256": "bfae12ecd663bc549fb4a6c0ac34ea6c645b7317331f383c3b11c5565cf38f90"
+    },
+    "6ztm": {
+      "deposition_date": "2020-07-20",
+      "first_revision_date": "2020-09-16",
+      "mmcif_sha256": "c61c85703be2617594a872ab72de84a009e2d30a33d992160932e9e2eb3cee6b"
+    },
+    "7jil": {
+      "deposition_date": "2020-07-23",
+      "first_revision_date": "2020-12-02",
+      "mmcif_sha256": "7ab309cd2fc8f04b8e1585da93323b0ff9793d8d7e52d89553d8e3a12c4d4f77"
+    },
+    "7nhn": {
+      "deposition_date": "2021-02-10",
+      "first_revision_date": "2021-05-05",
+      "mmcif_sha256": "30821b2d6aeded2be81b78fab56bdf104ada57d32337342834e07acb716c205c"
+    },
+    "7og4": {
+      "deposition_date": "2021-05-06",
+      "first_revision_date": "2021-06-23",
+      "mmcif_sha256": "e4cbb5da90009447515f0338d02ac850dd6d8c218c62c1455336fa3adc0fa69b"
+    },
+    "9dfd": {
+      "deposition_date": "2024-08-29",
+      "first_revision_date": "2024-11-20",
+      "mmcif_sha256": "5138680c7bb9292887267ae65655b71504361d646ac97e334cec77a14e9e8a1b"
+    },
+    "9ghd": {
+      "deposition_date": "2024-08-15",
+      "first_revision_date": "2025-03-26",
+      "mmcif_sha256": "b2f230abbde142ada0170b361aa5d611c374f078fd9843f92a5d8a2f224859b1"
+    }
+  },
+  "n_templates_cache_earlier_than_mmcif_first_revision": 7,
+  "query_date_discrepancies": [
+    {
+      "effective_cutoff_used": "2021-03-06",
+      "mmcif_first_revision_date": "2021-06-23",
+      "pkl_date": "2021-05-05",
+      "public_cache_date": "2021-05-05",
+      "query_pdb": "7og4",
+      "schedule_date": "2021-06-23",
+      "slot_idx": 4
+    }
+  ],
+  "schema_version": "w17a_cw16_template_mmcif_date_audit_v1",
+  "templated_slots": [
+    {
+      "checked_chains": 3,
+      "date_limit": "2021-03-06",
+      "effective_query_date": "2021-05-05",
+      "n_selected": 12,
+      "pkl_date": "2021-05-05",
+      "public_cache_date": "2021-05-05",
+      "query_pdb": "7og4",
+      "schedule_date": "2021-06-23",
+      "slot_idx": 4
+    },
+    {
+      "checked_chains": 2,
+      "date_limit": "2020-07-18",
+      "effective_query_date": "2020-09-16",
+      "n_selected": 8,
+      "pkl_date": "2020-09-16",
+      "public_cache_date": "2020-09-16",
+      "query_pdb": "6ztm",
+      "schedule_date": "2020-09-16",
+      "slot_idx": 8
+    },
+    {
+      "checked_chains": 3,
+      "date_limit": "2025-01-25",
+      "effective_query_date": "2025-03-26",
+      "n_selected": 8,
+      "pkl_date": "2025-03-26",
+      "public_cache_date": null,
+      "query_pdb": "9ghd",
+      "schedule_date": "2025-03-26",
+      "slot_idx": 10
+    },
+    {
+      "checked_chains": 1,
+      "date_limit": "2012-04-14",
+      "effective_query_date": "2012-06-13",
+      "n_selected": 4,
+      "pkl_date": "2012-06-13",
+      "public_cache_date": "2012-06-13",
+      "query_pdb": "4as1",
+      "schedule_date": "2012-06-13",
+      "slot_idx": 13
+    },
+    {
+      "checked_chains": 2,
+      "date_limit": "2024-09-21",
+      "effective_query_date": "2024-11-20",
+      "n_selected": 5,
+      "pkl_date": "2024-11-20",
+      "public_cache_date": null,
+      "query_pdb": "9dfd",
+      "schedule_date": "2024-11-20",
+      "slot_idx": 15
+    },
+    {
+      "checked_chains": 5,
+      "date_limit": "2020-08-01",
+      "effective_query_date": "2020-09-30",
+      "n_selected": 20,
+      "pkl_date": "2020-09-30",
+      "public_cache_date": "2020-09-30",
+      "query_pdb": "6ys3",
+      "schedule_date": "2020-09-30",
+      "slot_idx": 19
+    },
+    {
+      "checked_chains": 1,
+      "date_limit": "2017-06-24",
+      "effective_query_date": "2017-08-23",
+      "n_selected": 4,
+      "pkl_date": "2017-08-23",
+      "public_cache_date": "2017-08-23",
+      "query_pdb": "5wwx",
+      "schedule_date": "2017-08-23",
+      "slot_idx": 21
+    },
+    {
+      "checked_chains": 1,
+      "date_limit": "2004-12-03",
+      "effective_query_date": "2005-02-01",
+      "n_selected": 4,
+      "pkl_date": "2005-02-01",
+      "public_cache_date": "2005-02-01",
+      "query_pdb": "1yby",
+      "schedule_date": "2005-02-01",
+      "slot_idx": 24
+    },
+    {
+      "checked_chains": 1,
+      "date_limit": "1999-10-23",
+      "effective_query_date": "1999-12-22",
+      "n_selected": 4,
+      "pkl_date": "1999-12-22",
+      "public_cache_date": "1999-12-22",
+      "query_pdb": "1dd5",
+      "schedule_date": "1999-12-22",
+      "slot_idx": 25
+    }
+  ],
+  "templates_cache_earlier_than_mmcif_first_revision": {
+    "1hqm": {
+      "cache_release_date": "2000-01-28",
+      "mmcif_first_revision_date": "2001-02-07"
+    },
+    "1nkw": {
+      "cache_release_date": "2002-06-07",
+      "mmcif_first_revision_date": "2003-02-11"
+    },
+    "4v49": {
+      "cache_release_date": "2003-07-15",
+      "mmcif_first_revision_date": "2014-07-09"
+    },
+    "4v4i": {
+      "cache_release_date": "2007-05-15",
+      "mmcif_first_revision_date": "2014-07-09"
+    },
+    "4v61": {
+      "cache_release_date": "2008-05-27",
+      "mmcif_first_revision_date": "2014-07-09"
+    },
+    "4v87": {
+      "cache_release_date": "2012-03-21",
+      "mmcif_first_revision_date": "2014-07-09"
+    },
+    "6fxc": {
+      "cache_release_date": "2017-10-04",
+      "mmcif_first_revision_date": "2018-03-21"
+    }
+  },
+  "unmodified_cw16_4as1_4v49_repro": {
+    "normal": {
+      "ban_path_blocked_in_cw16": true,
+      "cache_date_4v49": "2003-07-15",
+      "date_limit": "2012-04-14",
+      "explicit_late_date_reason": "ValueError: W14c: unapproved template",
+      "explicit_late_date_rejected": true,
+      "mmcif_first_rev_4v49": "2014-07-09",
+      "original_and_synthetic_cache_receipt_identical": true,
+      "python_optimize": 0,
+      "query_pdb": "4as1",
+      "slot_idx": 13
+    },
+    "optO": {
+      "ban_path_blocked_in_cw16": true,
+      "cache_date_4v49": "2003-07-15",
+      "date_limit": "2012-04-14",
+      "explicit_late_date_reason": "ValueError: W14c: unapproved template",
+      "explicit_late_date_rejected": true,
+      "mmcif_first_rev_4v49": "2014-07-09",
+      "original_and_synthetic_cache_receipt_identical": true,
+      "python_optimize": 1,
+      "query_pdb": "4as1",
+      "slot_idx": 13
+    }
+  }
+}

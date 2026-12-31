@@ -1,0 +1,151 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "batch_sealed": true,
+  "conservation_ok": true,
+  "contract_version": "S2-FIX-369.1",
+  "manifest_jsonl": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_tfg_teacher/NON_PRODUCTION_DEBUG_tfg_teacher_manifest_shard0.jsonl",
+  "manifest_sha256": "8622e77033a0b267e377c16c7678a81113855fef4f8b052b06ffc9457a8f4859",
+  "msa_off_approval": null,
+  "n_conformer_rows": 4,
+  "n_planned_targets": 4,
+  "num_shards": 1,
+  "outcome_counts": {
+    "ACCEPT": 1,
+    "REJECT": 3
+  },
+  "package_edition": "W14c_S2FIX391_W17D",
+  "pins": {
+    "code_sha256": "df0dea203c80553ef851a598a4b5375fb0e07539a3235bc70c4e7bf7a5e55ecd",
+    "confidence_head_sha256": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+    "contract_sha256": "30e12f1cdc6074cf219ecaeaf390731bd3567c9d2f9a77453f2e722233158d74",
+    "frozen_sha256": "b73db21807db4d2ceb81c379465f4fbb859c0a6649806c97204e375023a8cc71",
+    "host_sha256": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+    "msa_manifest_sha256": "af305ab8a27c41e3021192e8672adcf2fdf065c0b32ca5ed57bd9c39bfbefb6a",
+    "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+    "query_manifest_sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5",
+    "rfm_v4_full_bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+    "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+    "sampler_policy_sha256": "f5375b68a9069f92ca86a0cf546c3f3b4a0ba4caaf231457921de86fd794902a",
+    "selector_policy": "guide_only_per_mode_then_draw_id_asc",
+    "tbm_policy": "OFF",
+    "template_sha256": "PROTEIN_TEMPLATE_OFF_PURE_RNA"
+  },
+  "same_seq_shape_dms_audit_n_pairs": 26,
+  "schema_version": "tfg_teacher_summary_s2fix369_2",
+  "seed_prefix": "W14_S2FIX369_TFG",
+  "shard_id": 0,
+  "target_records": [
+    {
+      "NON_PRODUCTION_DEBUG": true,
+      "contract_version": "S2-FIX-369.1",
+      "elapsed_s_display": 27.04,
+      "expected_mode_tags": [
+        "guided_top1"
+      ],
+      "hint_id": "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms",
+      "modality": "chemical_probing_1d_dms",
+      "n_modes_emitted": 1,
+      "outcome": "REJECT",
+      "package_edition": "W14c_S2FIX391_W17D",
+      "peak_vram_gib_display": 1.788,
+      "rejection_reasons": [
+        "mode_guided_top1_failed_native_abs_geom"
+      ]
+    },
+    {
+      "NON_PRODUCTION_DEBUG": true,
+      "contract_version": "S2-FIX-369.1",
+      "elapsed_s_display": 19.61,
+      "expected_mode_tags": [
+        "guided_top1"
+      ],
+      "hint_id": "T1_RMDB_CLASSIC_002_ADD71_STD_0001_dms",
+      "modality": "chemical_probing_1d_dms",
+      "n_modes_emitted": 1,
+      "outcome": "ACCEPT",
+      "package_edition": "W14c_S2FIX391_W17D",
+      "peak_vram_gib_display": 1.873,
+      "rejection_reasons": []
+    },
+    {
+      "NON_PRODUCTION_DEBUG": true,
+      "contract_version": "S2-FIX-369.1",
+      "elapsed_s_display": 18.98,
+      "expected_mode_tags": [
+        "guided_top1"
+      ],
+      "hint_id": "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms",
+      "modality": "chemical_probing_1d_dms",
+      "n_modes_emitted": 1,
+      "outcome": "REJECT",
+      "package_edition": "W14c_S2FIX391_W17D",
+      "peak_vram_gib_display": 1.912,
+      "rejection_reasons": [
+        "mode_guided_top1_failed_native_abs_geom"
+      ]
+    },
+    {
+      "NON_PRODUCTION_DEBUG": true,
+      "contract_version": "S2-FIX-369.1",
+      "elapsed_s_display": 18.5,
+      "expected_mode_tags": [
+        "guided_top1"
+      ],
+      "hint_id": "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms",
+      "modality": "chemical_probing_1d_dms",
+      "n_modes_emitted": 1,
+      "outcome": "REJECT",
+      "package_edition": "W14c_S2FIX391_W17D",
+      "peak_vram_gib_display": 1.917,
+      "rejection_reasons": [
+        "mode_guided_top1_failed_native_abs_geom"
+      ]
+    }
+  ],
+  "teacher_signature": {
+    "arm": "tfg_unrepaired_msa_on_debug",
+    "files": {
+      "crosswalk369": {
+        "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_368/tfg_id_crosswalk369.jsonl",
+        "sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb"
+      },
+      "rfm_bindings": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w12_rfm_v4_full_stage2_3711/rfm_v4_full_stage2_bindings.json",
+        "sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf"
+      },
+      "tfg_msa_manifest": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/tier1_legal_msa_manifest.json",
+        "sha256": "af305ab8a27c41e3021192e8672adcf2fdf065c0b32ca5ed57bd9c39bfbefb6a"
+      },
+      "tier1_index": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/tier1_hints_index.jsonl",
+        "sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5"
+      }
+    },
+    "head": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+    "pins": {
+      "code_sha256": "df0dea203c80553ef851a598a4b5375fb0e07539a3235bc70c4e7bf7a5e55ecd",
+      "confidence_head_sha256": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+      "contract_sha256": "30e12f1cdc6074cf219ecaeaf390731bd3567c9d2f9a77453f2e722233158d74",
+      "frozen_sha256": "b73db21807db4d2ceb81c379465f4fbb859c0a6649806c97204e375023a8cc71",
+      "host_sha256": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+      "msa_manifest_sha256": "af305ab8a27c41e3021192e8672adcf2fdf065c0b32ca5ed57bd9c39bfbefb6a",
+      "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+      "query_manifest_sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5",
+      "rfm_v4_full_bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+      "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+      "sampler_policy_sha256": "f5375b68a9069f92ca86a0cf546c3f3b4a0ba4caaf231457921de86fd794902a",
+      "selector_policy": "guide_only_per_mode_then_draw_id_asc",
+      "tbm_policy": "OFF",
+      "template_sha256": "PROTEIN_TEMPLATE_OFF_PURE_RNA"
+    },
+    "rfm_role": "eval_full_w12_crosswalk369",
+    "route_id": "tier1_tfg_teacher_v3",
+    "scalar_map": "tfg_unrounded_f64_guide_only",
+    "selector": "guide_only_per_mode_then_draw_id_asc",
+    "state_key": "ema",
+    "step": 2,
+    "template_mode": "OFF"
+  }
+}

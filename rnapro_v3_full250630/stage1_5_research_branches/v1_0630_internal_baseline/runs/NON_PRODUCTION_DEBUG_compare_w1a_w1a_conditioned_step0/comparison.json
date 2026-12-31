@@ -1,0 +1,68 @@
+{
+  "arms": [
+    "native",
+    "conditioned_step0"
+  ],
+  "evidence_sums": [
+    "f39aaddf606dd11d8901cafcf96ec1f0690295033bee842b4c37b2bffda9e85e",
+    "5024e8e4206040df77e03c24ef169e98179403d070901bc98c0be60ce01bdc53"
+  ],
+  "paired": true,
+  "rows": [
+    {
+      "forward_s": [
+        15.352856628596783,
+        16.36845227330923
+      ],
+      "max_all_draw_abs_delta_A": 0.0,
+      "pdb_id": "6u79",
+      "top1_c1_lddt_delta": 0.0,
+      "top1_idx": [
+        2,
+        2
+      ],
+      "top1_o3p_outside_145_178": [
+        0,
+        0
+      ],
+      "top1_rna_plddt_delta": 0.0
+    },
+    {
+      "forward_s": [
+        15.699047535657883,
+        15.976665709167719
+      ],
+      "max_all_draw_abs_delta_A": 0.0,
+      "pdb_id": "7kub",
+      "top1_c1_lddt_delta": 0.0,
+      "top1_idx": [
+        3,
+        3
+      ],
+      "top1_o3p_outside_145_178": [
+        0,
+        0
+      ],
+      "top1_rna_plddt_delta": 0.0
+    },
+    {
+      "forward_s": [
+        16.175811357796192,
+        16.510951355099678
+      ],
+      "max_all_draw_abs_delta_A": 0.0,
+      "pdb_id": "6las",
+      "top1_c1_lddt_delta": 0.0,
+      "top1_idx": [
+        3,
+        3
+      ],
+      "top1_o3p_outside_145_178": [
+        0,
+        0
+      ],
+      "top1_rna_plddt_delta": 0.0
+    }
+  ],
+  "scope": "NON_PRODUCTION_DEBUG_INTERNAL_TRAINING_SENTINELS"
+}

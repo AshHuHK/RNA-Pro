@@ -1,0 +1,422 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "RNAfold_sha256": "bdde2a386f0ace8ef96cc7700041e93f1b65d2368b9ed1f1cdbee185dfd1c0d7",
+  "W15_SHA256SUMS_sha256": "7b86a3faecf926aec130d0bba8ca373bc846b0470b41b2e6862f80c0dbec911a",
+  "W15_manifest": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/tier1_legal_msa_manifest.json",
+  "W15_manifest_sha256": "af305ab8a27c41e3021192e8672adcf2fdf065c0b32ca5ed57bd9c39bfbefb6a",
+  "gpu_measured": false,
+  "production_authorized": false,
+  "scope": "actual worker.verify_and_build_distilled_a3m_features vs teacher input featurizer, no model or coordinates as targets",
+  "targets": {
+    "T1_RMDB_CLASSIC_002_ADD71_STD_0001_dms": {
+      "RNet2": {
+        "chain_receipts": [
+          {
+            "fp16_tensor_sha256": "af6f00e4e812c2303deb202a8b3599316f01ad0aad2fe9ad315e8185afe29d84",
+            "fp32_s_sha256": null,
+            "length": 71,
+            "npz_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/rnet2_s_only_backfill/chains/8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d.npz",
+            "npz_sha256": "1b340992491c955e39d829fe5d64da767ed908a0236dfbc5dda4afd2245b4eef",
+            "seq_sha256": "8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d"
+          }
+        ],
+        "dropped_by_slot_p": false,
+        "has_rnet2": true,
+        "n_masked_dup": 0,
+        "n_masked_overlen": 0,
+        "n_masked_unknown_base": 0,
+        "n_masked_unverified_pos": 0,
+        "n_rna_tokens": 71,
+        "n_valid_tokens": 71,
+        "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+        "rnet2_z_allocated": false
+      },
+      "W12": {
+        "bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+        "crosswalk_sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb",
+        "layout_len": 71,
+        "model_sha256": "8963fbd58a1bf85b599251c6547a579aab176f20323a4cd601d227329bfeb1b7",
+        "n_valid_pairs": 4970,
+        "npz_file_sha256": "f9c01689f7b94f5ee48b804df014a0765b7e60087b36264321c6b5adb1d8d088",
+        "prior_source": "rfmv4_nomsa_full_full",
+        "rfm_key": "tier1_t1_rmdb_classic_002_add71_std_0001_dms",
+        "rfm_route": "full",
+        "rfm_used": true,
+        "rfm_view": "full"
+      },
+      "bio": {
+        "sequences": {
+          "1": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUGGGAGUUUCUACCAAGAGCCUUAAACUCUUGAUUAUGAAGUC"
+        }
+      },
+      "guide_edge_count": 22,
+      "hint_id": "T1_RMDB_CLASSIC_002_ADD71_STD_0001_dms",
+      "payload_sha256": "c3c9a767ee83dcaa51b5d7f043e4cd0ae77aa48005ec9fd3bb0f0d3baf0c530e",
+      "release_or_pub_date": "2024-07-28",
+      "slot_fields": {
+        "msa_off_approval_sha256": null,
+        "msa_off_approved": false,
+        "msa_source": "distilled_signed_a3m",
+        "pdb_id": "tfg_t1_rmdb_classic_002_add71_std_0001_dms_guided_top1",
+        "rna_msa_chains": [
+          {
+            "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d.a3m",
+            "a3m_sha256": "113ea96e3f5313dd6ed96394ba8f347ed8f77770c30817ef5b055dfefb268008",
+            "chain_idx": 0,
+            "is_query_only": false,
+            "n_raw_a3m_seqs": 208,
+            "query_seq_sha256": "8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d",
+            "seq_sha256": "8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d"
+          }
+        ],
+        "source_hint_id": "T1_RMDB_CLASSIC_002_ADD71_STD_0001_dms",
+        "source_kind": "tier1_tfg"
+      },
+      "source_chain_nonquery": [
+        207
+      ],
+      "teacher_msa": {
+        "depth_feat_hex": "0x1.199d436a33113p-1",
+        "depth_feat_raw": 0.550027949060253,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "9f7c72be779662947cacfb0fc4bed3a151f038b89c40ba8f25cf8cff39072d67",
+        "msa_shape": [
+          209,
+          71
+        ],
+        "rna_nonq_depth": 207,
+        "rna_unpair_num_alignments": 208
+      },
+      "worker_msa": {
+        "depth_feat_hex": "0x1.199d436a33113p-1",
+        "depth_feat_raw": 0.550027949060253,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "9f7c72be779662947cacfb0fc4bed3a151f038b89c40ba8f25cf8cff39072d67",
+        "msa_shape": [
+          209,
+          71
+        ],
+        "rna_nonq_depth": 207,
+        "rna_unpair_num_alignments": 208
+      },
+      "worker_receipts": [
+        {
+          "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d.a3m",
+          "a3m_sha256": "113ea96e3f5313dd6ed96394ba8f347ed8f77770c30817ef5b055dfefb268008",
+          "chain_idx": 0,
+          "is_query_only": false,
+          "n_raw_a3m_seqs": 208,
+          "query_seq_sha256": "8d8d9dbb96705075ab9c9803817cffe8554d6727f9089a473f38851c00bbcc2d"
+        }
+      ]
+    },
+    "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms": {
+      "RNet2": {
+        "chain_receipts": [
+          {
+            "fp16_tensor_sha256": "fbad80e3f81e5e8eb2bf00a7b21264547d6ea3e47c087c678bdc94891d496cb3",
+            "fp32_s_sha256": null,
+            "length": 77,
+            "npz_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/rnet2_s_only_backfill/chains/cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801.npz",
+            "npz_sha256": "b3807f24e68dc80c85873992e36fb6b562b41dd512af01542b6f450b26a7c56a",
+            "seq_sha256": "cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801"
+          }
+        ],
+        "dropped_by_slot_p": false,
+        "has_rnet2": true,
+        "n_masked_dup": 0,
+        "n_masked_overlen": 0,
+        "n_masked_unknown_base": 0,
+        "n_masked_unverified_pos": 0,
+        "n_rna_tokens": 77,
+        "n_valid_tokens": 77,
+        "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+        "rnet2_z_allocated": false
+      },
+      "W12": {
+        "bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+        "crosswalk_sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb",
+        "layout_len": 77,
+        "model_sha256": "8963fbd58a1bf85b599251c6547a579aab176f20323a4cd601d227329bfeb1b7",
+        "n_valid_pairs": 5852,
+        "npz_file_sha256": "6fb903de26929b60d586542c62c90471e6a2db73bffb5e8a99851414aa3c539a",
+        "prior_source": "rfmv4_nomsa_full_full",
+        "rfm_key": "tier1_t1_rmdb_classic_032_neil1_dms_0002_dms",
+        "rfm_route": "full",
+        "rfm_used": true,
+        "rfm_view": "full"
+      },
+      "bio": {
+        "sequences": {
+          "1": "AGCCUGCCCUCUGAUCUCUGCCUGUUCCUCUGUCCCACAGGGGGCAAAGGAACGGGUCAGAGAGCGGGGAGGAGGAC"
+        }
+      },
+      "guide_edge_count": 31,
+      "hint_id": "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms",
+      "payload_sha256": "91c32f94166c2c3223ad76942afa3e6a53eba3bb85ee1b12238e931ce8ed8a8f",
+      "release_or_pub_date": "2024-08-02",
+      "slot_fields": {
+        "msa_off_approval_sha256": null,
+        "msa_off_approved": false,
+        "msa_source": "distilled_signed_a3m",
+        "pdb_id": "tfg_t1_rmdb_classic_032_neil1_dms_0002_dms_guided_top1",
+        "rna_msa_chains": [
+          {
+            "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801.a3m",
+            "a3m_sha256": "cf457e4a83c4ed873b00623b3a3f18fde1664392e659c8efe27ae6bf0217b40b",
+            "chain_idx": 0,
+            "is_query_only": false,
+            "n_raw_a3m_seqs": 3,
+            "query_seq_sha256": "cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801",
+            "seq_sha256": "cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801"
+          }
+        ],
+        "source_hint_id": "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms",
+        "source_kind": "tier1_tfg"
+      },
+      "source_chain_nonquery": [
+        2
+      ],
+      "teacher_msa": {
+        "depth_feat_hex": "0x1.cfb63a4424e8ap-4",
+        "depth_feat_raw": 0.1132108951590515,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "65529829294240dd0ed209bb127d06458062bd6e6c843da18e922f4f16036cdd",
+        "msa_shape": [
+          4,
+          77
+        ],
+        "rna_nonq_depth": 2,
+        "rna_unpair_num_alignments": 3
+      },
+      "worker_msa": {
+        "depth_feat_hex": "0x1.cfb63a4424e8ap-4",
+        "depth_feat_raw": 0.1132108951590515,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "65529829294240dd0ed209bb127d06458062bd6e6c843da18e922f4f16036cdd",
+        "msa_shape": [
+          4,
+          77
+        ],
+        "rna_nonq_depth": 2,
+        "rna_unpair_num_alignments": 3
+      },
+      "worker_receipts": [
+        {
+          "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801.a3m",
+          "a3m_sha256": "cf457e4a83c4ed873b00623b3a3f18fde1664392e659c8efe27ae6bf0217b40b",
+          "chain_idx": 0,
+          "is_query_only": false,
+          "n_raw_a3m_seqs": 3,
+          "query_seq_sha256": "cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801"
+        }
+      ]
+    },
+    "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms": {
+      "RNet2": {
+        "chain_receipts": [
+          {
+            "fp16_tensor_sha256": "b3d00d2b008118f000f3999c715d8bdc876a1208605a1da28b64e2d5419d4311",
+            "fp32_s_sha256": null,
+            "length": 57,
+            "npz_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/nodeA/rnet2_cache_w0_46/chains/5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678.npz",
+            "npz_sha256": "8811eae63c621b6c95a5a0fd5e3e513e565ee96d652862ccbf4b600038b01642",
+            "seq_sha256": "5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678"
+          }
+        ],
+        "dropped_by_slot_p": false,
+        "has_rnet2": true,
+        "n_masked_dup": 0,
+        "n_masked_overlen": 0,
+        "n_masked_unknown_base": 0,
+        "n_masked_unverified_pos": 0,
+        "n_rna_tokens": 57,
+        "n_valid_tokens": 57,
+        "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+        "rnet2_z_allocated": false
+      },
+      "W12": {
+        "bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+        "crosswalk_sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb",
+        "layout_len": 57,
+        "model_sha256": "8963fbd58a1bf85b599251c6547a579aab176f20323a4cd601d227329bfeb1b7",
+        "n_valid_pairs": 3192,
+        "npz_file_sha256": "ac885cec6ce47fba324bc7deeb2314dcac648dd241ac0c24d5cc73e48cd9023a",
+        "prior_source": "rfmv4_nomsa_full_full",
+        "rfm_key": "tier1_t1_rmdb_classic_033_rnapz11_std_0002_dms",
+        "rfm_route": "full",
+        "rfm_used": true,
+        "rfm_view": "full"
+      },
+      "bio": {
+        "sequences": {
+          "1": "GGGAUCUGUCACCCCAUUGAUCGCCUUCGGGCUGAUCUGGCUGGCUAGGCGGGUCCC"
+        }
+      },
+      "guide_edge_count": 22,
+      "hint_id": "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms",
+      "payload_sha256": "00c32e71afbcbcf7a6f90c273d7bcbd0542a84d81a50b64399b9de2f93fb55f2",
+      "release_or_pub_date": "2023-11-09",
+      "slot_fields": {
+        "msa_off_approval_sha256": null,
+        "msa_off_approved": false,
+        "msa_source": "distilled_signed_a3m",
+        "pdb_id": "tfg_t1_rmdb_classic_033_rnapz11_std_0002_dms_guided_top1",
+        "rna_msa_chains": [
+          {
+            "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678.a3m",
+            "a3m_sha256": "44231e91a0f88a67846dd7eae02cb063188783872c361ed9c0cf9fd78ea2a4a1",
+            "chain_idx": 0,
+            "is_query_only": false,
+            "n_raw_a3m_seqs": 507,
+            "query_seq_sha256": "5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678",
+            "seq_sha256": "5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678"
+          }
+        ],
+        "source_hint_id": "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms",
+        "source_kind": "tier1_tfg"
+      },
+      "source_chain_nonquery": [
+        506
+      ],
+      "teacher_msa": {
+        "depth_feat_hex": "0x1.489f7d902d2fap-1",
+        "depth_feat_raw": 0.6418418158051218,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "9ef206966c18bc42d0bece0c090d6bbfb5d84beb8aa4f3ba6e41960dba22a570",
+        "msa_shape": [
+          508,
+          57
+        ],
+        "rna_nonq_depth": 506,
+        "rna_unpair_num_alignments": 507
+      },
+      "worker_msa": {
+        "depth_feat_hex": "0x1.489f7d902d2fap-1",
+        "depth_feat_raw": 0.6418418158051218,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "9ef206966c18bc42d0bece0c090d6bbfb5d84beb8aa4f3ba6e41960dba22a570",
+        "msa_shape": [
+          508,
+          57
+        ],
+        "rna_nonq_depth": 506,
+        "rna_unpair_num_alignments": 507
+      },
+      "worker_receipts": [
+        {
+          "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678.a3m",
+          "a3m_sha256": "44231e91a0f88a67846dd7eae02cb063188783872c361ed9c0cf9fd78ea2a4a1",
+          "chain_idx": 0,
+          "is_query_only": false,
+          "n_raw_a3m_seqs": 507,
+          "query_seq_sha256": "5600b1992dd4e3d5ec7910eaf627166c40d6d29b4a8fcc9265a5fce73e03f678"
+        }
+      ]
+    },
+    "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms": {
+      "RNet2": {
+        "chain_receipts": [
+          {
+            "fp16_tensor_sha256": "6fb010103da0fd6e425323e03f2c65a027c886949f087acb583c23453ddce55b",
+            "fp32_s_sha256": null,
+            "length": 76,
+            "npz_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/nodeA/rnet2_cache_w0_46/chains/28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b.npz",
+            "npz_sha256": "6d4feb4dd0cc430ee4e539a410ec5d5b59420627273fae272911e215c852d6f4",
+            "seq_sha256": "28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b"
+          }
+        ],
+        "dropped_by_slot_p": false,
+        "has_rnet2": true,
+        "n_masked_dup": 0,
+        "n_masked_overlen": 0,
+        "n_masked_unknown_base": 0,
+        "n_masked_unverified_pos": 0,
+        "n_rna_tokens": 76,
+        "n_valid_tokens": 76,
+        "rnet2_manifest_sha256": "812257c2ffeceb43d8d5e89b50ecd13112e071762d0693591c13e42025196aac",
+        "rnet2_z_allocated": false
+      },
+      "W12": {
+        "bindings_sha256": "b8ccd1e40c4ffa7e71ae110082ba6480aeeaebad95cea996004395a43906a5bf",
+        "crosswalk_sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb",
+        "layout_len": 76,
+        "model_sha256": "8963fbd58a1bf85b599251c6547a579aab176f20323a4cd601d227329bfeb1b7",
+        "n_valid_pairs": 5700,
+        "npz_file_sha256": "a11a50f0bd34d31291ca7bf15adbc679246c2c923e516a9fd7bf9fce87b02298",
+        "prior_source": "rfmv4_nomsa_full_full",
+        "rfm_key": "tier1_t1_rmdb_classic_039_trnaph_dms_0001_dms",
+        "rfm_route": "full",
+        "rfm_used": true,
+        "rfm_view": "full"
+      },
+      "bio": {
+        "sequences": {
+          "1": "GCGGAUUUAGCUCAGUUGGGAGAGCGCCAGACUGAAGAUCUGGAGGUCCUGUGUUCGAUCCACAGAAUUCGCACCA"
+        }
+      },
+      "guide_edge_count": 21,
+      "hint_id": "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms",
+      "payload_sha256": "a76f67b270717862c4f16bc5b157830ebd870df07b7533edc5937965a8e6830b",
+      "release_or_pub_date": "2024-07-30",
+      "slot_fields": {
+        "msa_off_approval_sha256": null,
+        "msa_off_approved": false,
+        "msa_source": "distilled_signed_a3m",
+        "pdb_id": "tfg_t1_rmdb_classic_039_trnaph_dms_0001_dms_guided_top1",
+        "rna_msa_chains": [
+          {
+            "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b.a3m",
+            "a3m_sha256": "e9614a85261d07be9d0b4b7bed05acd48c3f3646b3df821bff61ff725fbc5779",
+            "chain_idx": 0,
+            "is_query_only": false,
+            "n_raw_a3m_seqs": 2116,
+            "query_seq_sha256": "28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b",
+            "seq_sha256": "28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b"
+          }
+        ],
+        "source_hint_id": "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms",
+        "source_kind": "tier1_tfg"
+      },
+      "source_chain_nonquery": [
+        2115
+      ],
+      "teacher_msa": {
+        "depth_feat_hex": "0x1.9401ae0d94ab0p-1",
+        "depth_feat_raw": 0.7890753165796323,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "0375e6071168fd35a66f13817f5afefff2f4910c88c33c0402b33a825098271a",
+        "msa_shape": [
+          2117,
+          76
+        ],
+        "rna_nonq_depth": 2115,
+        "rna_unpair_num_alignments": 2116
+      },
+      "worker_msa": {
+        "depth_feat_hex": "0x1.9401ae0d94ab0p-1",
+        "depth_feat_raw": 0.7890753165796323,
+        "msa_dtype": "torch.int64",
+        "msa_feature_sha256": "0375e6071168fd35a66f13817f5afefff2f4910c88c33c0402b33a825098271a",
+        "msa_shape": [
+          2117,
+          76
+        ],
+        "rna_nonq_depth": 2115,
+        "rna_unpair_num_alignments": 2116
+      },
+      "worker_receipts": [
+        {
+          "a3m_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m/28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b.a3m",
+          "a3m_sha256": "e9614a85261d07be9d0b4b7bed05acd48c3f3646b3df821bff61ff725fbc5779",
+          "chain_idx": 0,
+          "is_query_only": false,
+          "n_raw_a3m_seqs": 2116,
+          "query_seq_sha256": "28890de0dd2033379fabebc7165a219d6092ad9bbadc77f4c7528be78963ca0b"
+        }
+      ]
+    }
+  },
+  "tier1_index_sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5",
+  "worker_function_sha256": "f71754923e6cd336f42196a760537b27161d1a55c5510f0f8617aee08f2c7309"
+}

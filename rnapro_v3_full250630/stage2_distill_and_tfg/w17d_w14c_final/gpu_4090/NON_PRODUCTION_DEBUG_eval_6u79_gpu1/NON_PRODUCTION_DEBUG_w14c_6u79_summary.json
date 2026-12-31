@@ -1,0 +1,312 @@
+{
+  "eval_engine_version": "flagship_v3_j2_eval_W14c_S2FIX383_W17B",
+  "deterministic_algorithms": true,
+  "seed": 20261230,
+  "package_edition": "W14c_S2FIX391_W17D",
+  "NON_PRODUCTION_DEBUG": true,
+  "tag": "NON_PRODUCTION_DEBUG_w14c_6u79",
+  "protein_templates": "OFF_PURE_RNA",
+  "expected_teacher_signatures_sha256": {
+    "rfam": "ac1b62771caf37b435943759f75ee0bf8679245ad622d347c0f7aecb16992c95",
+    "tfg": "da3ad1df56bcaf56d727de4b0f13384ffaebb6188bb768cd9bf8292bbf4025ff"
+  },
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "full6107_sha256": "05a91abd4affdeb9031e277ae67e759d38c75f6366ee6b75a8c63667dc3a60d8",
+  "s_only_sha256": "913568309241cff2061313d662c2d3d1188f1892c458ae1d41b23cd584af144e",
+  "enable_rna_msa": true,
+  "rna_msa_index_json": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage0_shards/rna_msa_sequence357.json",
+  "rna_msa_index_sha256": "ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb",
+  "model_meta": {
+    "ckpt_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage1_2gpu_official_20261230/smoke3_2gpu/smoke_ckpt_step_0002/ema_eval.pt",
+    "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+    "step": 2,
+    "parent_contract": {
+      "format": "rnapro_v3.ddp.1",
+      "world_size": 2,
+      "frozen_sha256": "8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e",
+      "manifest": {
+        "ban_future_sha256": "9577d07cda483f26f76b9f2d69be5225332f72d15114cd5a4498f21d888d3ebb",
+        "folds_sha256": "e33c61c9257737101d9b2b36729636451246e61fff1ab36479620d33e9902438",
+        "rfm_v4_bindings_sha256": "687a35247cdc03ee08d000ba1c4d9c418c91ce8fb0d65db491bad55159daabb7",
+        "rna_msa_index_sha256": "ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb",
+        "rnet2_delta_sha256": "482028363d5cb002ae036edf38144f5467215923d352b389b41a528cdcfc1cc6",
+        "rnet2_old_sha256": "8b8c7497e0c305fdd3e1cf6599e93884fd676d703ddfcdba4cb361640086c312",
+        "steps_sha256": "8ce9256b65adde5844790403a416b65a54c532341e6acb2de9ae2ec833ab80ba",
+        "tape_sha256": "ee85a78e39bfe9a7556dc30302d010f415bce6ae7f5ea9067fea6d0933b57cda",
+        "tbm_build_id": "DORMANT"
+      },
+      "config": {
+        "arm": "RNAPRO_V3_STAGE1_3500_2GPU_OFFICIAL",
+        "crop_size": 512,
+        "deterministic": true,
+        "diff_bs": 8,
+        "diff_chunk": 2,
+        "ema_decay": 0.995,
+        "enable_rna_msa": true,
+        "enable_tbm": false,
+        "full_max_tokens": 512,
+        "lr_host": 2e-05,
+        "lr_new": 0.0001,
+        "lr_rnet2": 5e-05,
+        "lr_tbm": 0.0001,
+        "prebuild_tbm_bridge": true,
+        "rfm_corrupt_prob": 0.2,
+        "rfm_drop_prob": 0.25,
+        "rna_msa_drop_prob": 0.5,
+        "rnet2_drop_prob": 0.25,
+        "rnet2_max_rms_ratio": 0.25,
+        "rnp_interface_safe_crop": true,
+        "seed": 20261230,
+        "tbm_drop_prob": 0.5,
+        "total_steps": 3500,
+        "use_rfm": true,
+        "use_rnet2": true,
+        "w_bond": 0.1,
+        "w_clash": 5.0,
+        "w_rg": 0.1,
+        "warmup_steps": 100,
+        "weight_decay": 0.0001
+      }
+    },
+    "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+    "parent_sums_sha256": "996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a",
+    "production_authorized": false,
+    "host_sha256": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+    "frozen_sha256": "b73db21807db4d2ceb81c379465f4fbb859c0a6649806c97204e375023a8cc71",
+    "confidence_head_sha256": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+    "use_rfm": true,
+    "use_rnet2": true,
+    "rnet2_max_rms_ratio": 0.25,
+    "rnet2_max_rms_ratio_hex": "0x1.0000000000000p-2",
+    "prebuild_tbm": true,
+    "rnet2_z_params": 0,
+    "allow_tf32_matmul": false,
+    "allow_tf32_cudnn": false
+  },
+  "n_targets": 1,
+  "n_req_rna_msa": 1,
+  "n_rna_msa_nonq_positive": 1,
+  "n_sample": 5,
+  "n_cycle": 10,
+  "n_step": 200,
+  "trunk_only": false,
+  "enable_tbm": false,
+  "records": [
+    {
+      "pdb_id": "6u79",
+      "domain": "RNA",
+      "release_date": "2020-08-26",
+      "n_tokens": 37,
+      "n_atoms": 787,
+      "trunk_only": false,
+      "req_rna_msa": true,
+      "rna_nonq_depth": 1,
+      "msa_raw": {
+        "rna_unpair_num_alignments": 2
+      },
+      "depth_feat_raw": 0.07142812218430447,
+      "depth_feat_hex": "0x1.2491d08cbd8fep-4",
+      "msa_rows": 3,
+      "msa_feature_sha256": "d76bc74cc69451cff5959dfe9625f3d56f1391a214146583aca95b5c7a8db336",
+      "draws": [
+        {
+          "draw_id": "0",
+          "noise_slice_sha256": "8208d443ba292c5398ca8a957be7e4b7974a17b0915b936a25e5be2d24d63696"
+        },
+        {
+          "draw_id": "1",
+          "noise_slice_sha256": "8e3a22067815f6335a5d93eeffb1116b999e1f4deddd1505b3aeba2444b4be71"
+        },
+        {
+          "draw_id": "2",
+          "noise_slice_sha256": "48716cf3b46f29e1e063194f52f46a9a07624cdf3a659c2537e120974862645a"
+        },
+        {
+          "draw_id": "3",
+          "noise_slice_sha256": "a77050d7b79a4cf2c31abfe0590f93823c1c91cd5cd5152b128f51e06c68d50a"
+        },
+        {
+          "draw_id": "4",
+          "noise_slice_sha256": "71fe1247d164c9281378ec36b32913de30601d7dd95da9e63b1b152de20a4576"
+        }
+      ],
+      "pred_npz": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_eval_6u79_gpu1/predictions/NON_PRODUCTION_DEBUG_w14c_6u79/NON_PRODUCTION_DEBUG_6u79.npz",
+      "pred_npz_sha256": "dcb0435a225892e541d7fa25e88eabbf1162953960ca5edd9547417e39c58919",
+      "top1_idx": 0,
+      "native_scalars": {
+        "ranking_scores": [
+          0.114928,
+          0.114831,
+          0.114835,
+          0.114891,
+          0.114909
+        ],
+        "ptm": [
+          0.574642,
+          0.574154,
+          0.574176,
+          0.574455,
+          0.574547
+        ],
+        "iptm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gpde": [
+          0.877805,
+          0.878088,
+          0.877304,
+          0.876147,
+          0.876227
+        ],
+        "plddt_mean_0_100": [
+          82.570145,
+          82.455475,
+          82.580498,
+          82.489532,
+          82.480988
+        ],
+        "pred_iface_mean_pae": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pred_iface_p25_pae": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rna_prot_mean_pae": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rna_mean_plddt": [
+          82.570152,
+          82.455482,
+          82.580505,
+          82.489525,
+          82.480988
+        ],
+        "pred_iface_pae_present": false
+      },
+      "rnet2_stats": {
+        "has_rnet2": true,
+        "n_rna_tokens": 37,
+        "n_valid_tokens": 37,
+        "dropped_by_slot_p": false,
+        "n_masked_dup": 0,
+        "n_masked_overlen": 0,
+        "n_masked_unknown_base": 0,
+        "n_masked_unverified_pos": 0,
+        "rnet2_manifest_sha256": "913568309241cff2061313d662c2d3d1188f1892c458ae1d41b23cd584af144e"
+      },
+      "tbm_stats": {
+        "tbm_attempted": false,
+        "tbm_has": false,
+        "n_kept": 0,
+        "n_dropped": 0
+      },
+      "trunk_diag": {
+        "has_2d": true,
+        "rnet2_s_applied": true,
+        "rnet2_z_allocated": false,
+        "tbm_applied": false,
+        "rnet2_cycle_audit": [
+          {
+            "cycle": 0,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5474926829338074,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00023859593896050343
+          },
+          {
+            "cycle": 1,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5428629517555237,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024063077124007807
+          },
+          {
+            "cycle": 2,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429763197898865,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024058052993756004
+          },
+          {
+            "cycle": 3,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429452657699585,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024059429005859244
+          },
+          {
+            "cycle": 4,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429643392562866,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024058583835823152
+          },
+          {
+            "cycle": 5,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429598093032837,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024058784558330098
+          },
+          {
+            "cycle": 6,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.542963981628418,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.0002405859968221509
+          },
+          {
+            "cycle": 7,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429473519325256,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.0002405933656249434
+          },
+          {
+            "cycle": 8,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429583191871643,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024058850586202617
+          },
+          {
+            "cycle": 9,
+            "layer": "L308",
+            "active": 37,
+            "host_rms": 0.5429640412330627,
+            "residual_rms": 0.00013062953075859696,
+            "ratio": 0.00024058597041148316
+          }
+        ]
+      },
+      "prior_source": "rfmv4_nomsa_full_full",
+      "peak_vram_gib": 1.668,
+      "elapsed_s": 11.0
+    }
+  ]
+}

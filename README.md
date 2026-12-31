@@ -1,6 +1,8 @@
 # RNA-Pro: RNA & RNP All-Atom Structure Prediction with Zero-MSA 2D Priors, Calibrated Pairwise Ranking, and Training-Free Guided Diffusion
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
+[![V3 Full-Cutoff Stage 1](https://img.shields.io/badge/V3_Stage--1_2xH800-Step_580%2F3500_(ckpt__0500_PASS)-brightgreen.svg)](docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md)
+[![Stage 2 Audit](https://img.shields.io/badge/Stage--2_W17d-Codex__2_%C2%A7393_Zero--Blocker_PASS-blue.svg)](rnapro_v3_full250630/docs/codex2_verdicts/VERDICT393.md)
 [![Wave-2 Status](https://img.shields.io/badge/Wave--2_6xH800-Step_757--864%2F1050_(3x_Zero_Warnings)-blue.svg)](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)
 [![Evaluator](https://img.shields.io/badge/Wave--2_Evaluator-wave2__eval__v3_(Dual--Codex_GO)-brightgreen.svg)](rnapro_v3/wave2_eval_v3/VERIFICATION_REPORT_V3.md)
 
@@ -9,6 +11,17 @@
 > - All formal evaluations enforce pure deterministic FP32 (`TF32=False`, Math SDPA, `LAYERNORM_TYPE=torch`), `C10/S5/200` (`f0`) / `C10/S10/200` (`f2` blind `infer`), and cryptographic `SHA256SUMS` verification.
 > - **`f1_locked_confirm`, `D_2025H2_Untouched70`, `E=2026`, `Sealed71`, `Lockbox`, `MC-BlindTest`, and `Rfam 15.1` remain strictly sealed/excluded.**
 > - *(Model checkpoints `.pt`, raw coordinate `.npz`, and sealed evaluation data are intentionally excluded via `.gitignore`.)*
+
+---
+
+## Live Update (`2026-12-31 05:25 UTC`) — `RNA-Pro V3 (<= 2025-06-30)` Full-Cutoff Training, Reports & Zero-Blocker Code Backup
+
+See the complete live status report & cryptographic manifest: **[`docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md`](docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md)** · Full audited backup tree: **[`rnapro_v3_full250630/`](rnapro_v3_full250630/)** (`511` files, `SHA256SUMS = f5cab846...`, `0` secrets, `0/1,399` banned PDBs, `100%` `py_compile` & `bash -n` PASS).
+
+- **Stage 0 Complete (`RFMcoFold-v4` + `Per-Chain RNA TBM v2` + `RNet2 s-only`)**: Full `<= 2025-06-30` pool (`8,515` assemblies / `6,107` RNA chains), 5 calibrated `RFM-v4` teachers (`fold0..3` OOF + `full 24k`), and `Per-Chain RNA TBM v2 (pool_k=20)`.
+- **Stage 1 Official `2× H800` DDP Live (`Step 580 / 3,500`, `RNAPRO_V3_STAGE1_3500_2GPU_OFFICIAL`)**: Cleanly continued from verified `ckpt_step_0250` (`d7bfb246...`) under approved `RNet2 s-only` guardrail amendment (`warn=0.40`, `hard_stop=0.75`); **`150/150` overlap steps (`251..400`) & `3,498` slot receipts bit-exact** (Codex #2 `§387/§391/§393`); **`ckpt_step_0500` verified PASS (`b521916f...`)**; latest `step 580` (`loss=1.9521`, `clash=9e-6`, `gn_rn=0.0049`, `post400_max_ratio=0.2787`, `0` warnings `>= 0.40`). Per-step metrics CSV (`Steps 1..580`) and launch scripts included in [`rnapro_v3_full250630/stage1_flagship_ddp/`](rnapro_v3_full250630/stage1_flagship_ddp/).
+- **Stage 1.5 Research Branches Sealed (`Node C Wave-1`)**: `1.5A crop=640`, `1.5B A35 pool_k=20`, `1.5C ConfidenceHead` 250-step dry-run + CPU bank, `V1-0630` internal baseline, and `W14b` audit archived under [`rnapro_v3_full250630/stage1_5_research_branches/`](rnapro_v3_full250630/stage1_5_research_branches/).
+- **Stage 2 Legal MSA & Zero-Blocker Code Closure (`W15/W16/W17a–d`, Codex #2 `§393` PASS)**: `W15` Tier-1 legal RNA MSA (`3.80% -> 92.12%`, `655/711`, `ArchiveII 100%`), `W16` `10,000`-entry `Rfam 15.0` distillation + deep legal MSA + `10,744` `RFM-v4 Full` bindings, `W17a` zero-leak ban cross-attestation + AF3 v3.0 `2024-11-05` `rnacentral_active.fasta` GCS byte-exact provenance (`6c33f15c...`), and `W17d` (`W14c_S2FIX391_W17D`, `1,937` tests `0` fail, `0` remaining code blockers; Stage 2 production on HOLD pending approved dual-H800 `512/512` 3-step dry-run per `NEXT393.md`).
 
 ---
 
@@ -41,6 +54,7 @@ See the full live Chinese & technical report: **[`docs/RNAPRO_V3_PROGRESS_AND_FL
 
 | Directory | Contents |
 | :--- | :--- |
+| `rnapro_v3_full250630/` | **LIVE (2026-12-31 Full-Cutoff Backup, `511` files, `SHA256SUMS = f5cab846...`)**: Complete `RNA-Pro V3 (<=2025-06-30)` Stage 0 (`RFMcoFold-v4` 5 teachers, `Per-Chain TBM v2`), Stage 1 official `2× H800` DDP trainer (`v385`, `migration_r250_cap075`, live `Steps 1..580` metrics, launch scripts), Stage 1.5 Wave-1 research branches (`1.5A/B/C`), Stage 2 zero-blocker codebase (`W17d`, `W15/W16` legal MSA & `10k Rfam 15.0`, `W17a` zero-leak provenance), Master Plans, and Codex #2 `§367..§393` verdicts. See [`docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md`](docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md). |
 | `rnapro_v3/core/` | Unified 3-arm DDP trainer (`train_rnapro_v3_ddp.py`), König `84×100` schedule builder, zero-MSA `RFM-v3` provider, clean multi-chain exporter, atomic cross-node resume (`ddp_resume_state.py`), fast MSA & bounded prefetch workers. |
 | `rnapro_v3/rnet2/` | `RibonanzaNet2 (w0..46)` residual branch (`rnet2_branch.py`) and deterministic per-chain cache extractors. |
 | `rnapro_v3/wave2_eval_v3/` | Dual-Codex-approved (`GO_EVAL_WAVE2_V3`) safe FP32 evaluator (`eval_f0_v3_safe.py`), `long_target_safe_eval_v3.py`, `guard315_v3.py`, hardened `suite/`, and full `test_wave2_eval_v3.py`. |

@@ -1,0 +1,1420 @@
+{
+  "curation_summary": {
+    "elapsed_s": 31.2,
+    "exclusions": {
+      "catalog_n_entries": 8473,
+      "catalog_n_unique_rna_seqs": 5162,
+      "catalog_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_346/preview/catalog.jsonl",
+      "catalog_sha256": "5c1521dd1688aa3f9f1e6ee3412c469674f5737a3016021fdb5ab174f06f0d94",
+      "keep8515_union_hashes": 12144,
+      "tier1_index_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/tier1_hints_index.jsonl",
+      "tier1_index_sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5",
+      "tier1_unique_chain_hashes": 711,
+      "v4_index_n_keys": 11503,
+      "v4_index_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/rfm_v4_features_delta/feature_index_v4_nomsa.json"
+    },
+    "max_rfam_ac_seen": "RF04310",
+    "new_7k_keep8515_overlap": 0,
+    "new_7k_tier1_overlap": 0,
+    "outputs": {
+      "pool_jsonl": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_distill_10000.jsonl",
+        "sha256": "16073431f10befd5a4d9305770e5a8fdee910684b998cc0005a587139eb87fd4"
+      },
+      "ss_cons_jsonl": {
+        "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_ss_cons.jsonl",
+        "sha256": "d089217d6f618c4b73749ed3b0116a02fcfe9c742700180c4ad2c1514ba3e01f"
+      }
+    },
+    "provenance_sha256": {
+      "README": "fd435d38b3e0a7307d60c1d25292ac627c54552f09c0cc7b7f6bec3aaa4540c4",
+      "Rfam.clanin": "7673c105ca4fea52eee19c01ba7ba9b5e76eed490ec126df09a039b2ae8f5d11",
+      "Rfam.cm": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8",
+      "Rfam.seed.gz": "b06ac74d772609e863c5e1906eb491d699e9d325c5f22f4fc78126a808ad0bed",
+      "w4_rfam15_distill_3000.jsonl": "71b428907924a70d0a9a4884750ce78510f762ba1b30778f0c71f1378ab00cc8"
+    },
+    "rfam15_1_touched": false,
+    "rfam_release_verified": "15.0",
+    "scan_stats": {
+      "eligible_families_total": 4101,
+      "ineligible_families": 77,
+      "skipped_keep8515_dup": 1823,
+      "skipped_tier1_dup": 171,
+      "total_rfam15_families": 4178
+    },
+    "selected_pool": {
+      "family_size_histogram": {
+        "1": 1982,
+        "2": 666,
+        "3": 290,
+        "4": 187,
+        "5": 788,
+        "6": 188
+      },
+      "length_bins": {
+        "101..250": 3878,
+        "1025..1500": 25,
+        "251..512": 579,
+        "30..100": 5450,
+        "513..1024": 68
+      },
+      "length_max": 1500,
+      "length_median": 95,
+      "length_min": 30,
+      "length_p25": 77,
+      "length_p75": 138,
+      "length_p90": 210,
+      "max_members_per_family_actual": 6,
+      "max_members_per_family_cap": 20,
+      "n_full_le1024": 9975,
+      "n_new7k_window_1025_1500": 20,
+      "n_new_incremental": 7000,
+      "n_pure_acgu_zero_N": 9995,
+      "n_targets": 10000,
+      "n_unique_clans_covered": 146,
+      "n_unique_families": 4101,
+      "n_unique_rna_types_covered": 23,
+      "n_unique_seq_sha256": 10000,
+      "n_w4_prefix_reused": 3000,
+      "n_window_1025_1500": 25,
+      "n_with_ss_cons_pairs": 9030,
+      "seed_a3m_nonq_mean": 33.96,
+      "seed_a3m_nonq_median": 12,
+      "selection_layers": {
+        "layer1_w4_3k_exact": 3000,
+        "layer2_remaining_rfam15_families": 1101,
+        "layer3_within_family_le80_diverse": 5899
+      },
+      "top15_rna_types": [
+        [
+          "Gene; miRNA;",
+          2795
+        ],
+        [
+          "Gene; sRNA;",
+          2022
+        ],
+        [
+          "Gene; snRNA; snoRNA; CD-box;",
+          1167
+        ],
+        [
+          "Cis-reg;",
+          1027
+        ],
+        [
+          "Gene; snRNA; snoRNA; HACA-box;",
+          718
+        ],
+        [
+          "Gene; lncRNA;",
+          685
+        ],
+        [
+          "Cis-reg; riboswitch;",
+          255
+        ],
+        [
+          "Gene;",
+          255
+        ],
+        [
+          "Cis-reg; leader;",
+          240
+        ],
+        [
+          "Gene; antisense;",
+          144
+        ],
+        [
+          "Gene; ribozyme;",
+          143
+        ],
+        [
+          "Gene; snRNA; snoRNA; scaRNA;",
+          91
+        ],
+        [
+          "Gene; CRISPR;",
+          77
+        ],
+        [
+          "Cis-reg; IRES;",
+          72
+        ],
+        [
+          "Cis-reg; thermoregulator;",
+          58
+        ]
+      ],
+      "within_family_max_seq_id_actual": 0.8,
+      "within_family_max_seq_id_cap": 0.8,
+      "within_family_median_seq_id": 0.7234
+    },
+    "ticket": "W16_4090_RFAM15_10K_DISTILL_POOL_AND_LEGAL_MSA",
+    "w4_legacy_tier1_overlap_disclosed": [
+      "RF00001"
+    ]
+  },
+  "cutoff_date": "2025-06-30",
+  "deliverables": {
+    "a3m_dir": {
+      "n_files": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/a3m"
+    },
+    "rfam15_10k_curation_summary_json": {
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_curation_summary.json",
+      "sha256": "e90834f9747123d2b7e8a686757d4adbf9af5ff8f67c03e2e5834c01fd6ccf83"
+    },
+    "rfam15_10k_enriched_index_jsonl": {
+      "n_targets": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_enriched_index.jsonl",
+      "sha256": "ae20dd15a6b73dd448bc28ab6d54e0b9bae51cfbd7b040575826254e983e61c6"
+    },
+    "rfam15_10k_legal_msa_manifest_json": {
+      "n_targets": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_legal_msa_manifest.json",
+      "sha256": "86cf499b5e86acf5b955364ea9a6abb5d743ddd34840ffded0f7edaf0fabb7b1"
+    },
+    "rfam15_10k_ss_cons_jsonl": {
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_10k_ss_cons.jsonl",
+      "sha256": "d089217d6f618c4b73749ed3b0116a02fcfe9c742700180c4ad2c1514ba3e01f"
+    },
+    "rfam15_3k_enriched_msa_manifest_json": {
+      "n_targets": 3000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_3k_enriched_msa_manifest.json",
+      "sha256": "ed3239cb380ed44eb85fc9623e3e2e43fdd313e635cca9cbdb283b3d56d6a633"
+    },
+    "rfam15_distill_10000_jsonl": {
+      "n_targets": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfam15_distill_10000.jsonl",
+      "sha256": "16073431f10befd5a4d9305770e5a8fdee910684b998cc0005a587139eb87fd4"
+    },
+    "rfm_v4_full_rfam15_10k_bindings_json": {
+      "n_bindings": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfm_v4_full_rfam15_10k_bindings.json",
+      "sha256": "1600a550d130b54775b53ebcd45e90c4c2c909c09f4706c96ad7177800e7ae6e"
+    },
+    "rfm_v4_full_stage2_all_10744_bindings_json": {
+      "n_bindings": 10744,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfm_v4_full_stage2_all_10744_bindings.json",
+      "sha256": "27e32c3e497e07c32d724923440de84844dd321446e25187ffe7ac96cfd8531e"
+    },
+    "rfm_v4_nomsa_feature_index_json": {
+      "n_new_chains": 7000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rfm_v4_nomsa/feature_index_rfam15_new7k_nomsa.json",
+      "sha256": "af6defe9e1fae5d726faaba867cca8c2ece1311712f5fdce5c5d3ac7aac8bf31"
+    },
+    "rnet2_s_only_manifest_json": {
+      "n_new_chains": 7000,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w16_rfam15_10k_distill_and_legal_msa/rnet2_s_only/manifest.json",
+      "sha256": "7981b005ba20391971a515af08967193958dc81a0caec637f847db7cb3dd2d00"
+    }
+  },
+  "elapsed_step4_s": 52.57,
+  "forbidden_or_unproven_sources_excluded": [
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/rna/rfam/",
+      "reason": "Release 15.1 (4,227 families; post-2025-06-30).",
+      "status": "FORBIDDEN_RFAM_15_1"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/full_alignments/",
+      "reason": "Contains RF04357..RF04360 (> RF04310) from Feb-Apr 2026.",
+      "status": "FORBIDDEN_RFAM_15_1_CONTAMINATED"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/rfam_full.fa",
+      "reason": "Built 2026-04-20 from contaminated full_alignments.",
+      "status": "FORBIDDEN_RFAM_15_1_CONTAMINATED"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/rna/RNAcentral/rnacentral.fasta",
+      "reason": "mtime 2025-09-15 (35.4 GB).",
+      "status": "FORBIDDEN_POST_20250630"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rebuilt_modified/protenix_prepared/rna_msa",
+      "reason": "Kaggle Part 2 overlays.",
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/protenix_v2_msa_template_bundle_20261224/rna_msa",
+      "reason": "Unproven cutoff merged bundle.",
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/Protenix_nft/foldbench/cache/rna_msa",
+      "reason": "FoldBench 2026-09 cache.",
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "Sealed splits (D_2025H2 / E=2026 / Sealed71 / Lockbox / MC-BlindTest / SHARC / Tb-seq)",
+      "reason": "100% sealed, never opened.",
+      "status": "FORBIDDEN_SEALED_EVAL"
+    }
+  ],
+  "generated_utc": "2026-12-30T22:01:57Z",
+  "legal_pre_20250630_sources_used": [
+    {
+      "id": "rfam15_seed",
+      "n_targets_covered": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/Rfam.seed.gz",
+      "readme_sha256": "fd435d38b3e0a7307d60c1d25292ac627c54552f09c0cc7b7f6bec3aaa4540c4",
+      "release_date": "2024-09-17 (Rfam 15.0, verified 4,178 families, max accession RF04310)",
+      "sha256": "b06ac74d772609e863c5e1906eb491d699e9d325c5f22f4fc78126a808ad0bed",
+      "stat": {
+        "bytes": 5083331,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2024-09-17T11:44:48Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "targets_hit_nonq_ge1": 9919
+    },
+    {
+      "elapsed_s": 7013.2,
+      "id": "rfam_14_9_nhmmer",
+      "n_searched": 10000,
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rfam_14_9_clust_seq_id_90_cov_80_rep_seq.fasta",
+      "release_date": "2022-11 (Rfam 14.9; official AlphaFold 3 / Protenix-v1 clustered DB, 871,599 seqs)",
+      "sha256": "55ef718071244ad7433678ba249aaeb67707b499f0189a38edadca8d64972318",
+      "stat": {
+        "bytes": 228433680,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-01-16T09:36:06Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "targets_hit_nonq_ge1": 9319,
+      "tool": "Protenix_v3 Nhmmer (HMMER 3.4, -E 1e-3 --rna --F3 <0.02 if L<50 else 1e-5>, max_sequences=10000)"
+    },
+    {
+      "budget_s": 6300.0,
+      "budget_stopped": true,
+      "elapsed_s": 7520.0,
+      "id": "rnacentral_active_nhmmer",
+      "max_targets_cap": 2500,
+      "n_searched": 156,
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+      "priority_budget_policy": "Shallow targets (max(seed, rfam_14_9) < 32), ranked: all-10k zero-homolog (nonq==0) -> W4-3k (<16, shallowest & structured first) -> L>=120/structured (<16) -> remaining (<16) -> W4-3k (16..31) -> remaining (16..31)",
+      "release_date": "2022-09 (RNAcentral v21.0 active; official AlphaFold 3 / Protenix-v1 linclust DB)",
+      "stat": {
+        "bytes": 13860314914,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-01-16T09:41:59Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "straggler_aborted_after_budget": 1,
+      "targets_hit_nonq_ge1": 94,
+      "tool": "Protenix_v3 Nhmmer (HMMER 3.4, -E 1e-3 --rna --F3 <0.02 if L<50 else 1e-5>, max_sequences=10000)",
+      "total_shallow_lt16_after_rfam149": 4381,
+      "total_shallow_lt32_after_rfam149": 6512
+    }
+  ],
+  "msa_depth_summary": {
+    "by_layer_baseline_seed": {
+      "layer1_w4_3k_exact": {
+        "coverage_pct_ge1": 99.33,
+        "max": 1023,
+        "mean": 24.68,
+        "median": 7,
+        "min": 0,
+        "nonq_eq_0": 20,
+        "nonq_ge_1": 2980,
+        "nonq_ge_1000": 5,
+        "nonq_ge_16": 922,
+        "nonq_ge_256": 42,
+        "nonq_ge_32": 440,
+        "nonq_ge_64": 233,
+        "nonq_ge_8": 1424,
+        "p10": 2,
+        "p25": 3,
+        "p75": 19,
+        "p90": 50,
+        "pct_ge_16": 30.73,
+        "pct_ge_32": 14.67,
+        "pct_ge_64": 7.77,
+        "total": 3000
+      },
+      "layer2_remaining_rfam15_families": {
+        "coverage_pct_ge1": 94.46,
+        "max": 11,
+        "mean": 1.25,
+        "median": 1,
+        "min": 0,
+        "nonq_eq_0": 61,
+        "nonq_ge_1": 1040,
+        "nonq_ge_1000": 0,
+        "nonq_ge_16": 0,
+        "nonq_ge_256": 0,
+        "nonq_ge_32": 0,
+        "nonq_ge_64": 0,
+        "nonq_ge_8": 1,
+        "p10": 1,
+        "p25": 1,
+        "p75": 1,
+        "p90": 2,
+        "pct_ge_16": 0.0,
+        "pct_ge_32": 0.0,
+        "pct_ge_64": 0.0,
+        "total": 1101
+      },
+      "layer3_within_family_le80_diverse": {
+        "coverage_pct_ge1": 100.0,
+        "max": 1023,
+        "mean": 44.79,
+        "median": 18,
+        "min": 1,
+        "nonq_eq_0": 0,
+        "nonq_ge_1": 5899,
+        "nonq_ge_1000": 19,
+        "nonq_ge_16": 3311,
+        "nonq_ge_256": 167,
+        "nonq_ge_32": 1770,
+        "nonq_ge_64": 943,
+        "nonq_ge_8": 4487,
+        "p10": 4,
+        "p25": 8,
+        "p75": 40,
+        "p90": 99,
+        "pct_ge_16": 56.13,
+        "pct_ge_32": 30.01,
+        "pct_ge_64": 15.99,
+        "total": 5899
+      }
+    },
+    "by_layer_enriched": {
+      "layer1_w4_3k_exact": {
+        "coverage_pct_ge1": 99.8,
+        "max": 10132,
+        "mean": 91.35,
+        "median": 18,
+        "min": 0,
+        "nonq_eq_0": 6,
+        "nonq_ge_1": 2994,
+        "nonq_ge_1000": 42,
+        "nonq_ge_16": 1629,
+        "nonq_ge_256": 127,
+        "nonq_ge_32": 1113,
+        "nonq_ge_64": 565,
+        "nonq_ge_8": 2183,
+        "p10": 4,
+        "p25": 7,
+        "p75": 48,
+        "p90": 113,
+        "pct_ge_16": 54.3,
+        "pct_ge_32": 37.1,
+        "pct_ge_64": 18.83,
+        "total": 3000
+      },
+      "layer2_remaining_rfam15_families": {
+        "coverage_pct_ge1": 99.0,
+        "max": 1717,
+        "mean": 14.2,
+        "median": 3,
+        "min": 0,
+        "nonq_eq_0": 11,
+        "nonq_ge_1": 1090,
+        "nonq_ge_1000": 2,
+        "nonq_ge_16": 61,
+        "nonq_ge_256": 12,
+        "nonq_ge_32": 40,
+        "nonq_ge_64": 30,
+        "nonq_ge_8": 149,
+        "p10": 1,
+        "p25": 2,
+        "p75": 5,
+        "p90": 9,
+        "pct_ge_16": 5.54,
+        "pct_ge_32": 3.63,
+        "pct_ge_64": 2.72,
+        "total": 1101
+      },
+      "layer3_within_family_le80_diverse": {
+        "coverage_pct_ge1": 100.0,
+        "max": 10696,
+        "mean": 154.81,
+        "median": 39,
+        "min": 1,
+        "nonq_eq_0": 0,
+        "nonq_ge_1": 5899,
+        "nonq_ge_1000": 126,
+        "nonq_ge_16": 4610,
+        "nonq_ge_256": 410,
+        "nonq_ge_32": 3492,
+        "nonq_ge_64": 1872,
+        "nonq_ge_8": 5343,
+        "p10": 8,
+        "p25": 18,
+        "p75": 79,
+        "p90": 192,
+        "pct_ge_16": 78.15,
+        "pct_ge_32": 59.2,
+        "pct_ge_64": 31.73,
+        "total": 5899
+      }
+    },
+    "source_combo_counts": {
+      "query_only_singleton_seed": 17,
+      "rfam15_seed": 650,
+      "rfam15_seed+rfam_14_9_nhmmer": 9191,
+      "rfam15_seed+rfam_14_9_nhmmer+rnacentral_active_nhmmer": 73,
+      "rfam15_seed+rnacentral_active_nhmmer": 5,
+      "rfam_14_9_nhmmer": 48,
+      "rfam_14_9_nhmmer+rnacentral_active_nhmmer": 7,
+      "rnacentral_active_nhmmer": 9
+    },
+    "source_hit_counts": {
+      "query_only_singleton_seed": 17,
+      "rfam15_seed": 9919,
+      "rfam_14_9_nhmmer": 9319,
+      "rnacentral_active_nhmmer": 94
+    },
+    "w16_10k_baseline_seed_only": {
+      "coverage_pct_ge1": 99.19,
+      "max": 1023,
+      "mean": 33.96,
+      "median": 12,
+      "min": 0,
+      "nonq_eq_0": 81,
+      "nonq_ge_1": 9919,
+      "nonq_ge_1000": 24,
+      "nonq_ge_16": 4233,
+      "nonq_ge_256": 209,
+      "nonq_ge_32": 2210,
+      "nonq_ge_64": 1176,
+      "nonq_ge_8": 5912,
+      "p10": 1,
+      "p25": 3,
+      "p75": 27,
+      "p90": 73,
+      "pct_ge_16": 42.33,
+      "pct_ge_32": 22.1,
+      "pct_ge_64": 11.76,
+      "total": 10000
+    },
+    "w16_10k_enriched": {
+      "coverage_pct_ge1": 99.83,
+      "max": 10696,
+      "mean": 120.29,
+      "median": 28,
+      "min": 0,
+      "nonq_eq_0": 17,
+      "nonq_ge_1": 9983,
+      "nonq_ge_1000": 170,
+      "nonq_ge_16": 6300,
+      "nonq_ge_256": 549,
+      "nonq_ge_32": 4645,
+      "nonq_ge_64": 2467,
+      "nonq_ge_8": 7675,
+      "p10": 3,
+      "p25": 8,
+      "p75": 62,
+      "p90": 148,
+      "pct_ge_16": 63.0,
+      "pct_ge_32": 46.45,
+      "pct_ge_64": 24.67,
+      "total": 10000
+    },
+    "w16_3k_enriched": {
+      "coverage_pct_ge1": 99.8,
+      "max": 10132,
+      "mean": 91.35,
+      "median": 18,
+      "min": 0,
+      "nonq_eq_0": 6,
+      "nonq_ge_1": 2994,
+      "nonq_ge_1000": 42,
+      "nonq_ge_16": 1629,
+      "nonq_ge_256": 127,
+      "nonq_ge_32": 1113,
+      "nonq_ge_64": 565,
+      "nonq_ge_8": 2183,
+      "p10": 4,
+      "p25": 7,
+      "p75": 48,
+      "p90": 113,
+      "pct_ge_16": 54.3,
+      "pct_ge_32": 37.1,
+      "pct_ge_64": 18.83,
+      "total": 3000
+    },
+    "w4_3k_baseline_seed_only": {
+      "coverage_pct_ge1": 99.33,
+      "max": 1023,
+      "mean": 24.68,
+      "median": 7,
+      "min": 0,
+      "nonq_eq_0": 20,
+      "nonq_ge_1": 2980,
+      "nonq_ge_1000": 5,
+      "nonq_ge_16": 922,
+      "nonq_ge_256": 42,
+      "nonq_ge_32": 440,
+      "nonq_ge_64": 233,
+      "nonq_ge_8": 1424,
+      "p10": 2,
+      "p25": 3,
+      "p75": 19,
+      "p90": 50,
+      "pct_ge_16": 30.73,
+      "pct_ge_32": 14.67,
+      "pct_ge_64": 7.77,
+      "total": 3000
+    }
+  },
+  "node": "agy_4090",
+  "precompute_new7k_audits": {
+    "rfm_v4_full_24k": {
+      "ckpt_step": 24000,
+      "model_sha256": "8963fbd58a1bf85b599251c6547a579aab176f20323a4cd601d227329bfeb1b7",
+      "n_rfam10k_bindings": 10000,
+      "n_stage2_all_bindings": 10744,
+      "n_window_new7k": 20,
+      "n_window_total": 25,
+      "provider_readback_status": "PASS",
+      "temp_T": 1.0,
+      "zero_msa_guard": "0/0/0/0"
+    },
+    "rfm_v4_nomsa": {
+      "msa_policy": "PHYSICALLY_DISABLED_ZERO_MSA_KEYS",
+      "n_new_chains": 7000,
+      "parity3_max_emb_diff": 0.001953125,
+      "parity3_max_react_diff": 0.0,
+      "parity3_passed": true,
+      "schema": "RFM_V4_NOMSA_CHAIN_CACHE"
+    },
+    "rnet2_s_only": {
+      "cache_version": "RNET2_S_ONLY_W0_46_NODEC_V4",
+      "n_full": 6980,
+      "n_new_chains": 7000,
+      "n_window": 20,
+      "parity5_gpu01_bitwise": true,
+      "parity5_max_abs_vs_h800": 0.001953125,
+      "parity5_passed": true,
+      "ranks": [
+        {
+          "device": "NVIDIA GeForce RTX 4090",
+          "elapsed_s": 895.35,
+          "gpu": 0,
+          "peak_bytes": 6464994304
+        },
+        {
+          "device": "NVIDIA GeForce RTX 4090",
+          "elapsed_s": 895.48,
+          "gpu": 1,
+          "peak_bytes": 6464994304
+        }
+      ]
+    }
+  },
+  "schema_version": "w16_rfam15_10k_distill_and_legal_msa_provenance_v1",
+  "ticket": "W16_4090_RFAM15_10K_DISTILL_POOL_AND_LEGAL_MSA",
+  "w14b_live_compatibility_checks": {
+    "raw_msa_featurize_spot_checks": [
+      {
+        "baseline_seed_nonq": 705,
+        "enriched_nonq": 10696,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 129,
+        "msa_shape": [
+          10697,
+          129
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf00001_m03"
+      },
+      {
+        "baseline_seed_nonq": 705,
+        "enriched_nonq": 10689,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 124,
+        "msa_shape": [
+          10690,
+          124
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf00001_m04"
+      },
+      {
+        "baseline_seed_nonq": 705,
+        "enriched_nonq": 10640,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 135,
+        "msa_shape": [
+          10641,
+          135
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf00001_m02"
+      },
+      {
+        "baseline_seed_nonq": 140,
+        "enriched_nonq": 10132,
+        "has_N": false,
+        "layer": "layer1_w4_3k_exact",
+        "length": 107,
+        "msa_shape": [
+          10133,
+          107
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf00026"
+      },
+      {
+        "baseline_seed_nonq": 74,
+        "enriched_nonq": 10061,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 301,
+        "msa_shape": [
+          10062,
+          301
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf00017_m03"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "enriched_nonq": 18,
+        "has_N": false,
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "msa_shape": [
+          19,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01315"
+      },
+      {
+        "baseline_seed_nonq": 19,
+        "enriched_nonq": 19,
+        "has_N": false,
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "msa_shape": [
+          20,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01316"
+      },
+      {
+        "baseline_seed_nonq": 5,
+        "enriched_nonq": 5,
+        "has_N": false,
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "msa_shape": [
+          6,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01319"
+      },
+      {
+        "baseline_seed_nonq": 4,
+        "enriched_nonq": 4,
+        "has_N": false,
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "msa_shape": [
+          5,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01325"
+      },
+      {
+        "baseline_seed_nonq": 1,
+        "enriched_nonq": 1,
+        "has_N": false,
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 38,
+        "msa_shape": [
+          2,
+          38
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf02468"
+      },
+      {
+        "baseline_seed_nonq": 1,
+        "enriched_nonq": 2,
+        "has_N": false,
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 44,
+        "msa_shape": [
+          3,
+          44
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf02624"
+      },
+      {
+        "baseline_seed_nonq": 1,
+        "enriched_nonq": 1,
+        "has_N": false,
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 47,
+        "msa_shape": [
+          2,
+          47
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf03904"
+      },
+      {
+        "baseline_seed_nonq": 3,
+        "enriched_nonq": 4,
+        "has_N": false,
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 48,
+        "msa_shape": [
+          5,
+          48
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf03838"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "enriched_nonq": 18,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "msa_shape": [
+          19,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01315_m02"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "enriched_nonq": 18,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "msa_shape": [
+          19,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01315_m03"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "enriched_nonq": 18,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "msa_shape": [
+          19,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01315_m04"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "enriched_nonq": 18,
+        "has_N": false,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "msa_shape": [
+          19,
+          30
+        ],
+        "sources_used": [
+          "rfam15_seed"
+        ],
+        "target_id": "rfam15_rf01315_m05"
+      },
+      {
+        "baseline_seed_nonq": 1,
+        "enriched_nonq": 3,
+        "has_N": true,
+        "layer": "layer1_w4_3k_exact",
+        "length": 134,
+        "msa_shape": [
+          4,
+          134
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "target_id": "rfam15_rf02334"
+      },
+      {
+        "baseline_seed_nonq": 6,
+        "enriched_nonq": 26,
+        "has_N": true,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 82,
+        "msa_shape": [
+          27,
+          82
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf01285_m04"
+      },
+      {
+        "baseline_seed_nonq": 28,
+        "enriched_nonq": 61,
+        "has_N": true,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 113,
+        "msa_shape": [
+          62,
+          113
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf01418_m05"
+      },
+      {
+        "baseline_seed_nonq": 5,
+        "enriched_nonq": 99,
+        "has_N": true,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 148,
+        "msa_shape": [
+          100,
+          148
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf01431_m02"
+      },
+      {
+        "baseline_seed_nonq": 1,
+        "enriched_nonq": 5,
+        "has_N": true,
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 199,
+        "msa_shape": [
+          6,
+          199
+        ],
+        "sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "target_id": "rfam15_rf04203_m02"
+      }
+    ],
+    "rfm_v4_spot_checks": [
+      {
+        "chain_lengths": [
+          1196
+        ],
+        "pdb_id": "rfam15_rf01050",
+        "valid_frac": 0.9578,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1332
+        ],
+        "pdb_id": "rfam15_rf02542",
+        "valid_frac": 0.89231,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1460
+        ],
+        "pdb_id": "rfam15_rf01960",
+        "valid_frac": 0.82096,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1472
+        ],
+        "pdb_id": "rfam15_rf01959",
+        "valid_frac": 0.81407,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1486
+        ],
+        "pdb_id": "rfam15_rf00177",
+        "valid_frac": 0.80601,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1165
+        ],
+        "pdb_id": "rfam15_rf01050_m04",
+        "valid_frac": 0.96985,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1215
+        ],
+        "pdb_id": "rfam15_rf01050_m03",
+        "valid_frac": 0.94975,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1216
+        ],
+        "pdb_id": "rfam15_rf01050_m02",
+        "valid_frac": 0.94932,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1416
+        ],
+        "pdb_id": "rfam15_rf02542_m06",
+        "valid_frac": 0.84602,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1417
+        ],
+        "pdb_id": "rfam15_rf02542_m05",
+        "valid_frac": 0.84545,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1437
+        ],
+        "pdb_id": "rfam15_rf02542_m04",
+        "valid_frac": 0.8341,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1450
+        ],
+        "pdb_id": "rfam15_rf01960_m03",
+        "valid_frac": 0.82668,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1472
+        ],
+        "pdb_id": "rfam15_rf02542_m03",
+        "valid_frac": 0.81407,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1481
+        ],
+        "pdb_id": "rfam15_rf02542_m02",
+        "valid_frac": 0.80889,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1492
+        ],
+        "pdb_id": "rfam15_rf00177_m05",
+        "valid_frac": 0.80255,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1492
+        ],
+        "pdb_id": "rfam15_rf00177_m06",
+        "valid_frac": 0.80255,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1495
+        ],
+        "pdb_id": "rfam15_rf01960_m02",
+        "valid_frac": 0.80082,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1496
+        ],
+        "pdb_id": "rfam15_rf01959_m05",
+        "valid_frac": 0.80024,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1496
+        ],
+        "pdb_id": "rfam15_rf01959_m06",
+        "valid_frac": 0.80024,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1497
+        ],
+        "pdb_id": "rfam15_rf00177_m04",
+        "valid_frac": 0.79966,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1497
+        ],
+        "pdb_id": "rfam15_rf01959_m04",
+        "valid_frac": 0.79966,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1499
+        ],
+        "pdb_id": "rfam15_rf00177_m02",
+        "valid_frac": 0.79851,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1499
+        ],
+        "pdb_id": "rfam15_rf00177_m03",
+        "valid_frac": 0.79851,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1500
+        ],
+        "pdb_id": "rfam15_rf01959_m02",
+        "valid_frac": 0.79793,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          1500
+        ],
+        "pdb_id": "rfam15_rf01959_m03",
+        "valid_frac": 0.79793,
+        "window_mode": "window_1024_512_right"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01315",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01316",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01319",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01325",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          38
+        ],
+        "pdb_id": "rfam15_rf02468",
+        "valid_frac": 0.97368,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          44
+        ],
+        "pdb_id": "rfam15_rf02624",
+        "valid_frac": 0.97727,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          47
+        ],
+        "pdb_id": "rfam15_rf03904",
+        "valid_frac": 0.97872,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          48
+        ],
+        "pdb_id": "rfam15_rf03838",
+        "valid_frac": 0.97917,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01315_m02",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01315_m03",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01315_m04",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          30
+        ],
+        "pdb_id": "rfam15_rf01315_m05",
+        "valid_frac": 0.96667,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          102
+        ],
+        "pdb_id": "rfam15_rf00167",
+        "valid_frac": 0.9902,
+        "window_mode": "full"
+      },
+      {
+        "chain_lengths": [
+          27,
+          24
+        ],
+        "pdb_id": "tier1_t1_xsi_kta_pmc4755865",
+        "valid_frac": 0.98039,
+        "window_mode": "full"
+      }
+    ],
+    "rfm_v4_strict_router_10744_passed": true,
+    "rnet2_combined_manifest_sha256": "e98652a38ec5cc5056905de1877100d5be18059704f10a0841139e8448bdc680",
+    "rnet2_spot_checks": [
+      {
+        "fp16_tensor_sha256": "2f2ff5e70d8f159af07a3a904ac88338a594c517fb731594d2e52966b42308dd",
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "npz_sha256": "4ebff7ce9112f241fc17721f59aed7efff5f6997f58a699268d924da4be5d3a7",
+        "target_id": "rfam15_rf01315"
+      },
+      {
+        "fp16_tensor_sha256": "8bf211aa0e34776eb858525906efc8f05cbd4e329c74f0096d6e4b1275103865",
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "npz_sha256": "09cfc2518bf9e1b263783c994b4fabe081624d73c89b3d405a68240892cd0870",
+        "target_id": "rfam15_rf01316"
+      },
+      {
+        "fp16_tensor_sha256": "df8a718e1a1493e36c4a86fba4595e569d09612e927ebede7de3d991c9e53384",
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "npz_sha256": "d5575b9ed0f0d33915e06ff056aceaab2e26671282e9ac43a70df87b2abb845f",
+        "target_id": "rfam15_rf01319"
+      },
+      {
+        "fp16_tensor_sha256": "85ad0774c967c6dc81c715efc941bc718cbd74cacb43e058f01a7677c9d26c8b",
+        "layer": "layer1_w4_3k_exact",
+        "length": 30,
+        "npz_sha256": "5c90b362348915db56d54cdc16ecc927328aedfeb1663331529f1153e56d4167",
+        "target_id": "rfam15_rf01325"
+      },
+      {
+        "fp16_tensor_sha256": "3b65d3d78be92c1a8c008e11c910c4a1bada625053a188244f07aeaea3f70e6a",
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 38,
+        "npz_sha256": "999c5bc9b927a93a7b96c20f9a391757feb504a5e8c4064945d28b6d250dd892",
+        "target_id": "rfam15_rf02468"
+      },
+      {
+        "fp16_tensor_sha256": "9d48778e1d0873a9c029b366cd355b91c5b742aa90d91ee401cfa4aecc9dee1f",
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 44,
+        "npz_sha256": "15a144118a28d8edd5453266b38173177623efefd943db1c4e63623099fae68a",
+        "target_id": "rfam15_rf02624"
+      },
+      {
+        "fp16_tensor_sha256": "d2e3a5ccf17ac1721fcf28ef0f9bf1b5a8ba50e350bedcb10ca9e9541a7b3520",
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 47,
+        "npz_sha256": "e774d6b37d05f9c548cb3bf07adc31df0979d13aa071e4d1177cdcdb6baa78ac",
+        "target_id": "rfam15_rf03904"
+      },
+      {
+        "fp16_tensor_sha256": "feec9ac93f0d4daae013bff1e212ebf0a5113a0746d09d42048e90d328f14afb",
+        "layer": "layer2_remaining_rfam15_families",
+        "length": 48,
+        "npz_sha256": "9f010797c7f7b5c30fafae5339423c5d8ef2dded5659c58da8b25ffc5794461c",
+        "target_id": "rfam15_rf03838"
+      },
+      {
+        "fp16_tensor_sha256": "f290f6435546aeeabd0b010e34b5b3ea79107ced953ed2b7368e1cb075a7f9ad",
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "npz_sha256": "8455ee207941a9224e1ba2cafa146e81d7449a6c6dda142e3c98122ed2b1fe2a",
+        "target_id": "rfam15_rf01315_m02"
+      },
+      {
+        "fp16_tensor_sha256": "5ada142ddb8062912203dfb8fc5ff1f194f5e0bfcab2802149d4a10ce9921f20",
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "npz_sha256": "ad6a732f5e5782d7bcd30d39771c88fd99d9d3a0da4e27c3d97d11c9194b069f",
+        "target_id": "rfam15_rf01315_m03"
+      },
+      {
+        "fp16_tensor_sha256": "47e2fd735a46fe7042d63eaf4616fdfae507b595bfcc28437b5b72728ad8021e",
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "npz_sha256": "8d2d335ef004db2445a6c0b577792edad72ed4508b762a4f42b8731bfc4e72f4",
+        "target_id": "rfam15_rf01315_m04"
+      },
+      {
+        "fp16_tensor_sha256": "a5527d126717663e57e0082b050427031880e774b56443efa913cb63fb6b41dc",
+        "layer": "layer3_within_family_le80_diverse",
+        "length": 30,
+        "npz_sha256": "5e9d6a4bbe49e1eee94ac30e450b25d4422bf2a0034377625d46f381f2e16cfc",
+        "target_id": "rfam15_rf01315_m05"
+      },
+      {
+        "fp16_tensor_sha256": "d0a5f3a1c86bdf9ca7af583495e6e091022260bc77ba9bf04e6a6f40f9874c82",
+        "layer": "layer1_w4_3k_exact",
+        "length": 1196,
+        "npz_sha256": "1a8765d6e18f40d265a627e0058a1c825076e994d21fd72e7e82e33aa9166cd5",
+        "target_id": "rfam15_rf01050"
+      },
+      {
+        "fp16_tensor_sha256": "086d4c4299934689f2fcf5b933acf55b80b8be534e15861ad89eead132ddbd8b",
+        "layer": "layer1_w4_3k_exact",
+        "length": 1332,
+        "npz_sha256": "33745e18f84a9d2c2a1a504d62cbb83db7b2985d217d3bcc5716a77399cf2fa4",
+        "target_id": "rfam15_rf02542"
+      },
+      {
+        "fp16_tensor_sha256": "72597e23ca757ec68c882596f25f6358743844825ebdca3bde3668c171c64aac",
+        "layer": "layer1_w4_3k_exact",
+        "length": 1460,
+        "npz_sha256": "ea3f023e7de9ff063dbbd14bf08bb52c912491641b05866ba80876a1313894d5",
+        "target_id": "rfam15_rf01960"
+      },
+      {
+        "fp16_tensor_sha256": "4693e2baf3307590a31502b84f9ea18086ce2f44486df32f0192b6f09e113d81",
+        "layer": "layer1_w4_3k_exact",
+        "length": 1472,
+        "npz_sha256": "5266f1fc67511a8d730f8ba7725d957b74300809d4c39c25f3e372f53cc923c7",
+        "target_id": "rfam15_rf01959"
+      }
+    ],
+    "rnet2_strict_provider_5dirs_passed": true,
+    "rnet2_total_bound_unique_chains": 15231,
+    "w14b_rfam_distilled_featurizer_checks": [
+      {
+        "baseline_seed_nonq": 943,
+        "depth_feat_hex": "0x1.9708e68b516f9p-1",
+        "enriched_nonq": 2240,
+        "n_chain_receipts": 1,
+        "raw_counters": {
+          "rna_unpair_num_alignments": 2241,
+          "rna_unpaired_num_alignments": 2241
+        },
+        "target_id": "rfam15_rf00005"
+      },
+      {
+        "baseline_seed_nonq": 18,
+        "depth_feat_hex": "0x1.36b41f33d2bd9p-2",
+        "enriched_nonq": 18,
+        "n_chain_receipts": 1,
+        "raw_counters": {
+          "rna_unpair_num_alignments": 19,
+          "rna_unpaired_num_alignments": 19
+        },
+        "target_id": "rfam15_rf01315"
+      }
+    ],
+    "w4_3k_prefix_1to1_match": true
+  }
+}

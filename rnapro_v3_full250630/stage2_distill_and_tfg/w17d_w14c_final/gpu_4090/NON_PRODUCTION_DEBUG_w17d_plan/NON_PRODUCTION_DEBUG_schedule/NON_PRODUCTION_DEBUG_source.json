@@ -1,0 +1,116 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "contract_version": "S2-FIX-369.1",
+  "global_cutoff_date": "2025-06-30",
+  "package_edition": "W14c_S2FIX391_W17D",
+  "real_pdb_provenance": {
+    "freeze_dir": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_362/freeze02_3500",
+    "freeze_edition": "freeze02_3500",
+    "freeze_order_sha256": "8e9b008ab03310150e556d0b779421e7bda8744423754fbf75d8bbdcb4a89f25",
+    "freeze_schedule_sha256": "ee85a78e39bfe9a7556dc30302d010f415bce6ae7f5ea9067fea6d0933b57cda",
+    "freeze_sha256sums_sha256": "35949c1ddd79f50765cae8778728018abca08556e36b046a0d29a5a209603283",
+    "freeze_sorted_sha256": "62e8d7537b6a3c7b5149495aefbf5b30bfd5325d68410cfe4407842cc2071da5",
+    "freeze_source_sha256": "515e150b6fedb3e1e00a31c6ae362c205347d07be29b1f2558bf85e0dbcba985",
+    "n_real_main_unique": 8516,
+    "n_real_onehop_unique": 1873,
+    "verified_pkl_bytes": true
+  },
+  "rfam15_provenance": {
+    "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+    "feature_receipts": {
+      "rfam15_rf00167": {
+        "msa_feature_sha256": "eb003d267903b0538200a5af6bd50d9004099f6200271aaf52f14b9cea20c17b",
+        "msa_rows": 134,
+        "msa_tape_sha256": "60f90928fb1212a2835159275bd5de42af6a13cfc481532aabcfa71e6d2fec80",
+        "rfm": "fa26bc28d325f04f397fea32ce8d1f4adf904d3fa2d7a7faf0f208b20b98eeaf",
+        "rna_unpair_num_alignments": 133,
+        "rnet2": "a66ec8920ad763ae95a173bdee369bc4413d6ef1d3c9a9766dbad1dbe7821d23"
+      }
+    },
+    "manifest_sha256s": {
+      "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_rfam_teacher/NON_PRODUCTION_DEBUG_rfam_teacher_manifest_shard0.jsonl": "aebc34db178c2459809899f168579839e5166990ae98d1d22d6523f49a1d42cb"
+    },
+    "planned_targets": [
+      "RF00167"
+    ],
+    "qc_counts": {
+      "admitted": 1,
+      "total_read": 1
+    },
+    "saw_debug": true,
+    "summary_sha256s": {
+      "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_rfam_teacher/NON_PRODUCTION_DEBUG_rfam_teacher_summary_shard0.json": "516ec356819e6ab7bc86699aeb19db6dc875522bc6a25b29f8fe56e5c9d17106"
+    },
+    "teacher_signature_sha256": "ac1b62771caf37b435943759f75ee0bf8679245ad622d347c0f7aecb16992c95"
+  },
+  "seed": 20261231,
+  "stage": "STAGE2_DEBUG_SMOKE",
+  "tier1_tfg_provenance": {
+    "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+    "crosswalk369_sha256": "91196abcc86cc6908f56d35260bdc47e1ea63564c2391ad82e23d049ef2ee4cb",
+    "feature_receipts": {
+      "tfg_t1_rmdb_classic_002_add71_std_0001_dms_guided_top1": {
+        "msa_feature_sha256": "9f7c72be779662947cacfb0fc4bed3a151f038b89c40ba8f25cf8cff39072d67",
+        "msa_rows": 209,
+        "msa_tape_sha256": "909bf2102040ccdf6b17ca228413db0416b445cf38754883e3c0cd6c35bf0484",
+        "rfm": "c6a333b35766bbaf482c69fff0f913a48a25af719ea81f373d459d6c16e36e02",
+        "rna_unpair_num_alignments": 208,
+        "rnet2": "86b509fce0d43124da05bfc601a594f9edc346ba03e30c058062b839afe134ec"
+      },
+      "tfg_t1_rmdb_classic_032_neil1_dms_0002_dms_guided_top1": {
+        "msa_feature_sha256": "65529829294240dd0ed209bb127d06458062bd6e6c843da18e922f4f16036cdd",
+        "msa_rows": 4,
+        "msa_tape_sha256": "28c06baa7d7fcc9548228d7fb29e2d99be60a902d8e396ecb2a1fc8dbc0a4ac7",
+        "rfm": "edb9430278b9f36019b144fa3a2d756088aa2edf631ac4f53eb3374707273e5e",
+        "rna_unpair_num_alignments": 3,
+        "rnet2": "78d47ba5bd9726bf9ded6bb279e18ab644ce80c5574ca25271b5ceac0c991ab0"
+      },
+      "tfg_t1_rmdb_classic_033_rnapz11_std_0002_dms_guided_top1": {
+        "msa_feature_sha256": "9ef206966c18bc42d0bece0c090d6bbfb5d84beb8aa4f3ba6e41960dba22a570",
+        "msa_rows": 508,
+        "msa_tape_sha256": "397410d1ee37c1fea6459dfc9ee371c10cf30e9b3cb275dc393359f69c9817ee",
+        "rfm": "630f7a8ed3e56fd532d1ee2598f2064ded065be8a5a0785d93db956ff5edd4b4",
+        "rna_unpair_num_alignments": 507,
+        "rnet2": "1f5b5359b04d402b7b8ac02ef449382999fa792043992f6d4d6e3ea0b8c8fd0a"
+      },
+      "tfg_t1_rmdb_classic_039_trnaph_dms_0001_dms_guided_top1": {
+        "msa_feature_sha256": "0375e6071168fd35a66f13817f5afefff2f4910c88c33c0402b33a825098271a",
+        "msa_rows": 2117,
+        "msa_tape_sha256": "9915cff7f7fe953e76762147b1d02169bacf3c523b543481373a234d0ac46438",
+        "rfm": "73da87a34318c2fb7b3d5980a165f25c19c94e5f0508b12b659bcd53ae28976c",
+        "rna_unpair_num_alignments": 2116,
+        "rnet2": "7c7ec39d7cce54aed25adbf2398d4b51c7d9dd1157df0a99528365abf0be7ad4"
+      }
+    },
+    "manifest_sha256s": {
+      "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_tfg_teacher/NON_PRODUCTION_DEBUG_tfg_teacher_manifest_shard0.jsonl": "8622e77033a0b267e377c16c7678a81113855fef4f8b052b06ffc9457a8f4859"
+    },
+    "n_multiconf": 0,
+    "n_singleconf": 1,
+    "planned_targets": [
+      "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms",
+      "T1_RMDB_CLASSIC_002_ADD71_STD_0001_dms",
+      "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms",
+      "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms"
+    ],
+    "qc_counts": {
+      "admitted_conformers": 1,
+      "admitted_targets": 1,
+      "ineligible_targets": 0,
+      "planned_targets": 4,
+      "rejected_groups": 3,
+      "total_read": 4
+    },
+    "rejected_group_ids": [
+      "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms",
+      "T1_RMDB_CLASSIC_033_RNAPZ11_STD_0002_dms",
+      "T1_RMDB_CLASSIC_039_TRNAPH_DMS_0001_dms"
+    ],
+    "saw_debug": true,
+    "summary_sha256s": {
+      "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_tfg_teacher/NON_PRODUCTION_DEBUG_tfg_teacher_summary_shard0.json": "8b11d39a0246ae36bad5682622295d03bcfcd3e42b5a8fb88c1c64d7ea8d0e19"
+    },
+    "teacher_signature_sha256": "da3ad1df56bcaf56d727de4b0f13384ffaebb6188bb768cd9bf8292bbf4025ff"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "ticket": "W4_4090_PAE_RERANKER_AND_STAGE2_DISTILL_PREP",
+  "rfam_release_verified": "15.0",
+  "rfam15_1_touched": false,
+  "provenance_sha256": {
+    "Rfam.seed.gz": "b06ac74d772609e863c5e1906eb491d699e9d325c5f22f4fc78126a808ad0bed",
+    "README": "fd435d38b3e0a7307d60c1d25292ac627c54552f09c0cc7b7f6bec3aaa4540c4",
+    "Rfam.cm": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8",
+    "Rfam.clanin": "7673c105ca4fea52eee19c01ba7ba9b5e76eed490ec126df09a039b2ae8f5d11"
+  },
+  "keep8515_exclusion": {
+    "catalog_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_346/preview/catalog.jsonl",
+    "catalog_sha256": "5c1521dd1688aa3f9f1e6ee3412c469674f5737a3016021fdb5ab174f06f0d94",
+    "catalog_n_entries": 8473,
+    "catalog_n_unique_rna_seqs": 5162,
+    "v4_index_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/rfm_v4_features_delta/feature_index_v4_nomsa.json",
+    "v4_index_n_keys": 11503,
+    "total_excluded_unique_rna_hashes": 12144
+  },
+  "scan_stats": {
+    "total_rfam15_families": 4178,
+    "skipped_keep8515_dup_member": 1823,
+    "excluded_other_or_dup": 40,
+    "excluded_all_lt30": 33,
+    "excluded_all_gt1500": 4,
+    "eligible_families_pre_dedup": 4101,
+    "cross_family_exact_seq_dup": 1,
+    "eligible_unique_families": 4100
+  },
+  "selected_pool": {
+    "n_targets": 3000,
+    "n_unique_families": 3000,
+    "n_unique_seq_sha256": 3000,
+    "n_unique_clans_covered": 146,
+    "n_unique_rna_types_covered": 23,
+    "n_full_le1024": 2995,
+    "n_window_1025_1500": 5,
+    "n_gt1500": 0,
+    "n_lt30": 0,
+    "n_pure_acgu_zero_N": 2999,
+    "n_with_ss_cons_pairs": 2656,
+    "length_min": 30,
+    "length_median": 93,
+    "length_p90": 211,
+    "length_max": 1486,
+    "a3m_depth_median": 8,
+    "a3m_depth_mean": 24.58,
+    "length_bins": {
+      "30..100": 1677,
+      "101..250": 1100,
+      "251..512": 191,
+      "513..1024": 27,
+      "1025..1500": 5
+    },
+    "selection_tiers": {
+      "tier2_clan_or_type_cover": 129,
+      "tier3_stratified_diverse": 2648,
+      "tier1_long_gt250": 223
+    },
+    "top15_rna_types": [
+      [
+        "Gene; sRNA;",
+        644
+      ],
+      [
+        "Gene; miRNA;",
+        599
+      ],
+      [
+        "Gene; snRNA; snoRNA; CD-box;",
+        469
+      ],
+      [
+        "Cis-reg;",
+        303
+      ],
+      [
+        "Gene; snRNA; snoRNA; HACA-box;",
+        268
+      ],
+      [
+        "Gene; lncRNA;",
+        218
+      ],
+      [
+        "Gene;",
+        71
+      ],
+      [
+        "Gene; antisense;",
+        60
+      ],
+      [
+        "Cis-reg; leader;",
+        56
+      ],
+      [
+        "Cis-reg; riboswitch;",
+        52
+      ],
+      [
+        "Gene; CRISPR;",
+        49
+      ],
+      [
+        "Cis-reg; thermoregulator;",
+        35
+      ],
+      [
+        "Gene; ribozyme;",
+        35
+      ],
+      [
+        "Cis-reg; IRES;",
+        32
+      ],
+      [
+        "Gene; snRNA; snoRNA; scaRNA;",
+        29
+      ]
+    ]
+  },
+  "outputs": {
+    "pool_jsonl": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w4_pae_and_stage2_prep/rfam15_distill_3000.jsonl",
+    "ss_cons_jsonl": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w4_pae_and_stage2_prep/rfam15_ss_cons.jsonl",
+    "a3m_dir": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w4_pae_and_stage2_prep/rfam15_a3m"
+  },
+  "elapsed_s": 7.95
+}

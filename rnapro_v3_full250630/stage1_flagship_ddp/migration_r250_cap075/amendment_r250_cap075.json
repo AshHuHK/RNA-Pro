@@ -1,0 +1,35 @@
+{
+  "allowed_targets": [
+    253,
+    2500
+  ],
+  "approved_by": "USER_EXPLICIT_APPROVAL",
+  "approved_utc": "2026-12-31T00:46:57Z",
+  "arm": "RNAPRO_V3_STAGE1_3500_2GPU_OFFICIAL",
+  "codex2_verdict_ref": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/group_sync_20261218/work_codex2/phase0_384/VERDICT385.md",
+  "codex2_verdict_sha256": "d638c40add519d36bcec76e88ed68affadcad47cad0459ae22d4c66b10e00f0d",
+  "downstream_note": "W14c / Stage 1.5 currently pin 0.25; must align to 0.75 and re-verify before Stage 1.5/Stage 2 parent ingestion.",
+  "migrated_field": "rnet2_max_rms_ratio",
+  "new_hard_stop": 0.75,
+  "old_value": 0.25,
+  "original_abort_error": "rank0:FloatingPointError:residual RMS ratio 0.25546817652550774, L308 cycle 0",
+  "original_abort_step": 401,
+  "original_run_dir": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage1_2gpu_official_20261230/train_stage1_3500",
+  "parent_ckpt_dir": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage1_2gpu_official_20261230/train_stage1_3500/ckpt_step_0250",
+  "parent_step": 250,
+  "parent_sums_sha256": "d7bfb24661738ef03b5fc62681aeed8ee7f7722805880dcff43a4d0d61a27b51",
+  "pinned_sources_sha256": {
+    "argv_iso_251_253_cap075.json": "f16d544d40e75d10eddc51d1b1fe034ee4ac52deb39a90162b7840cc827734a9",
+    "argv_seg1_251_2500_cap075.json": "5afe0e31f1f02f3c811d2fee074345cdfd47b53491c4038308aa56ac89df71b0",
+    "ddp_resume_state.py": "d9546811da7fb63cd0cc6d182f269a36930560370eaf75ae5fcb5612451361af",
+    "rnet2_s_only_branch.py": "1eac9563f53da8cf44f5f57a634994a7b16f83ec13eba7b0f511aa0c62b5f655",
+    "train_rnapro_v3_full250630_ddp.py": "ce4e9a28ab306634e3ff5a52a0dc33ff14597231d9b42d99f016ae0ae6dec66a",
+    "train_rnapro_v3_full250630_ddp_v385.py": "6bc31a59b8ddb4af25bedcae234044d985b8046d00d9e90b74034250673b6597"
+  },
+  "schema_version": "stage1_rnet2_cap_amendment_v385",
+  "slot_receipts_prefix_bytes": 783589,
+  "slot_receipts_prefix_lines": 2186,
+  "slot_receipts_prefix_sha256": "3691ee3fabdb77aa76f55070d102d10e3f7604722d7e216200f17e17dbee3f56",
+  "user_directive": "批准方案 0.75 开始",
+  "warn_threshold": 0.4
+}

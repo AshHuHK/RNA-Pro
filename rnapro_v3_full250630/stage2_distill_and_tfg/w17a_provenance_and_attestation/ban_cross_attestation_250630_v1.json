@@ -1,0 +1,33 @@
+{
+  "attestor_node": "agy_4090",
+  "ban_count": 1399,
+  "ban_normalization_rule": "strip().lower() unique sorted joined by '\\n' with trailing '\\n', UTF-8 SHA-256",
+  "contains_any_banned_pdb_id_plaintext": false,
+  "cutoff_date": "2025-06-30",
+  "cw16_actual_selection_audit": {
+    "all_69_selected_pass_mmcif_first_revision_cutoff": true,
+    "attempt_ban_hits": 0,
+    "attempts_total": 77,
+    "checked_chains": 19,
+    "cw16_sha256sums_sha256": "5de69b2b66ddd82aabb2c57610c08382fa0c82aa6ab3a586aa2a6519fe58fe13",
+    "query_ban_hits": 0,
+    "selected_ban_hits": 0,
+    "selected_templates_distinct": 57,
+    "selected_templates_total": 69,
+    "selected_trace_sha256": "c0e4e00b9588a9bd536a8415642af9c9eaeb749b4c2cde3b432798941555938c",
+    "self_hits": 0,
+    "slots_audited": 26,
+    "templated_queries_distinct": 9
+  },
+  "expected_ban_normalized_sha256": "9577d07cda483f26f76b9f2d69be5225332f72d15114cd5a4498f21d888d3ebb",
+  "generated_utc": "2026-12-30T22:23:39Z",
+  "intersection_count": 0,
+  "parse_rule": "p2_assembly_dataset._parse_strict_iso_date on dict['release_date'] or str, keep rd <= cutoff_date, strip().lower()",
+  "public_dates_path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/common/release_date_cache.json",
+  "public_dates_sha256": "8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142",
+  "schema_version": "ban_cross_attestation_250630_v1",
+  "valid_id_count": 219912,
+  "valid_id_date_pairs_sha256": "634232f2755b0270b333ecf120982146ad314f7dfb69f3b4f27c589b75f978fb",
+  "valid_id_set_sha256": "1efe6bbb21bdd36496b51aabd5e898a4918140e0adb80d2dc49b029c96dfaf7e",
+  "zero_intersection": true
+}

@@ -1,0 +1,4 @@
+cd "$(dirname "${BASH_SOURCE[0]}")"
+. ../ops/env.sh
+export PYTHONPATH="$PT:$A:$P" PYTHONUNBUFFERED=1 NUMPY_MADVISE_HUGEPAGE=0
+export CUDA_VISIBLE_DEVICES=0,1

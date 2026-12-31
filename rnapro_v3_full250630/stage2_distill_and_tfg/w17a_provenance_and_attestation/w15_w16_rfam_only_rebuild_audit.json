@@ -1,0 +1,2665 @@
+{
+  "rnacentral_provenance": {
+    "generated_utc": "2026-12-30T22:23:14Z",
+    "honest_residual_caveat": "Google DeepMind's official AlphaFold 3 GitHub Issue #351 published only the compressed archive rnacentral_active_seq_id_90_cov_80_linclust.fasta.zst MD5 (f4db49a680895985810d7e827299217f / base64 9NtJoxqMJXYhDV+icylhFw==) and CRC32C (iZSwlA==), NOT an official Google-published uncompressed .fasta SHA-256. While the 3-way byte-identical SHA-256 (6c33f15c...), the Nov 12, 2024 AF3 local snapshot mtime (7.5 months before 2025-06-30), the independent RomeroLab-Duke/af3-mmseqs-db HF LFS digest, and the URS0002617711 accession ceiling provide strong converging pre-cutoff corroboration, NO official Google-signed uncompressed .fasta SHA-256 exists externally. Accordingly, W17a BOTH reports exact side-by-side metrics AND delivers genuinely rebuilt, zero-RNAcentral pure-Rfam manifests for both W15 (647/711) and W16 (10k & 3k) for zero-controversy drop-in switching!",
+    "independent_hf_lfs_manifest_evidence": {
+      "entry": {
+        "path": "rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+        "sha256": "6c33f15c48d2ac8d7d42a8699ff2e7bd6a4816f8a074157522d3c5b591f927eb",
+        "size": 13860314914
+      },
+      "local_manifest_path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/training_corpora/scripts/hf_manifests/RomeroLab-Duke__af3-mmseqs-db.json",
+      "local_manifest_sha256": "625ded7fef1a48c317084ed3c06c1fe64ca326e66a4e6c302ed7aaaf40faac51",
+      "matches_target_sha256": true,
+      "repo": "RomeroLab-Duke/af3-mmseqs-db",
+      "revision": "ad431f396b9ebed243302a19653f88eb9cce3237"
+    },
+    "internal_fasta_content_forensics": {
+      "companion_rfam_14_9_af3_snapshot_mtime_utc": "2024-11-12T03:06:53Z",
+      "companion_rfam_14_9_sha256_identical_between_af3_and_protenix": true,
+      "max_urs_accession": "URS0002617711",
+      "max_urs_decimal": 39941905,
+      "min_urs_accession": "URS0000000001",
+      "n_sequences": 15630712,
+      "non_urs_headers": 0
+    },
+    "local_byte_identical_copies_verified": [
+      {
+        "bytes": 13860314914,
+        "mtime_utc": "2026-01-16T09:41:59Z",
+        "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+        "role": "protenix_v1_dataset_search_database (used in W15/W16)",
+        "sha256": "6c33f15c48d2ac8d7d42a8699ff2e7bd6a4816f8a074157522d3c5b591f927eb"
+      },
+      {
+        "bytes": 13860314914,
+        "mtime_utc": "2024-11-12T01:56:30Z",
+        "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/AF3/genetic_databases/rnacentral/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+        "role": "AF3_genetic_databases_pre_cutoff_snapshot (Nov 12, 2024 — 1 day after AF3 open-source release, 7.5 months pre-2025-06-30)",
+        "sha256": "6c33f15c48d2ac8d7d42a8699ff2e7bd6a4816f8a074157522d3c5b591f927eb"
+      },
+      {
+        "bytes": 13860314914,
+        "mtime_utc": "2026-09-20T21:35:05Z",
+        "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/training_corpora/af3-mmseqs-db/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+        "role": "RomeroLab-Duke/af3-mmseqs-db HuggingFace mirror copy",
+        "sha256": "6c33f15c48d2ac8d7d42a8699ff2e7bd6a4816f8a074157522d3c5b591f927eb"
+      }
+    ],
+    "schema_version": "w17a_rnacentral_provenance_audit_v1",
+    "target_file_bytes": 13860314914,
+    "target_file_sha256": "6c33f15c48d2ac8d7d42a8699ff2e7bd6a4816f8a074157522d3c5b591f927eb"
+  },
+  "schema_version": "w17a_task1_complete_audit_v1",
+  "tool_versions": {
+    "infernal_cmscan": "# INFERNAL 1.1.4 (Dec 2020)",
+    "nhmmer": "# HMMER 3.4 (Aug 2023); http://hmmer.org/"
+  },
+  "w15_pure_rfam_rebuild": {
+    "affected_36_chains_audit": [
+      {
+        "length": 108,
+        "rebuilt_a3m_sha256": "bea4e369a1b77d3aba2c9900a2f282c8bfefd1fbbad793474fd1587d87c30e63",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS10_1M7_0001"
+        ],
+        "seq_sha256": "01cae6ae857ce33e3b4f0a432cce34aa0f30da6f94179f4a724829ddafa3e49c",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 90,
+        "rebuilt_a3m_sha256": "36de2974db5717c726e903880f3c1a36aea9d1a363b553cef03668f2901e0070",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_300_srp_Cyan.cald._AF022186"
+        ],
+        "seq_sha256": "04600b336f2c2370d7d380c74f8e994dcfce06ad6e0c48cecca3c8c22edc4af3",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 1
+      },
+      {
+        "length": 118,
+        "rebuilt_a3m_sha256": "94717071616dea28576644a8b05ea84831fe0933f3709de734d16860eb7797fa",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS04_1M7_0001"
+        ],
+        "seq_sha256": "051604247f20213e54b171269eecf99eb3260a2e832dc454c0cad886c7514e44",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 74,
+        "rebuilt_a3m_sha256": "361536221b47de34fe63a66077ed16322dbf479915af4a13d0c3ac3f3137be1d",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_506_tRNA_tdbR00000312-Haloferax_volcanii-2246-Pro-GGG"
+        ],
+        "seq_sha256": "0a702ac86918bba2bb149c2639c93bfe4860d09e1daf7982d58466195ea6a5c7",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 8
+      },
+      {
+        "length": 139,
+        "rebuilt_a3m_sha256": "59ec8f06e5dfd39eac9745e2d33ab5b457b098bfcdcb4333575f66cf7eff31ed",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_NPFUS2_1M7_0001"
+        ],
+        "seq_sha256": "0f7396f31da6b8f60085448df73d9c07ec741d44356dc8ef4ca20ab97f9d0b30",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 120,
+        "rebuilt_a3m_sha256": "f63f9c3aac84d22a1ae8843cbcbe2241e954b991a03bd5166730e1d509be5f47",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS03_1M7_0001"
+        ],
+        "seq_sha256": "0fb1466faef09fefc3b498d51ab443a5b184681126169bae877a1a7a61ae8a88",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 107,
+        "rebuilt_a3m_sha256": "2ae8ae64b79923d2aac9fb33f6316bfea994fb500fc82fb266094c8e0902a3da",
+        "rebuilt_pure_rfam_nonq": 5,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_AGSARNA_1M7_0002"
+        ],
+        "seq_sha256": "1f1a8cc661c5e917d530225587bc7f6bdbb966e5dad6be2be70b52a06f822049",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 6
+      },
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "f2ec0a66f14554ce067cb92cef04774c2b05eb45076c7af2e4efd54ff63a79fd",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_531_tRNA_tdbR00000365-Aedes_albopictus-7160-Arg-UCG"
+        ],
+        "seq_sha256": "31a143f26117355b7b6a666bced64588beb70aafeb69a236f523b5c656155786",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 56
+      },
+      {
+        "length": 112,
+        "rebuilt_a3m_sha256": "83dea2b18990f85b46b8316ec45013059f4727debfc61f763231c26d461a7cfa",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_NPFUS4_1M7_0001"
+        ],
+        "seq_sha256": "3c131eff20d36082c694e08b0f2cb3a50b7ea96bcca7128083ee2b863006c7ac",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 3
+      },
+      {
+        "length": 68,
+        "rebuilt_a3m_sha256": "676e60f2cada210e27bc6f1cbc94933dba594b5cf1cee560acb2bba0d0cffe9b",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_450_tRNA_tdbR00000126-Halocynthia_roretzi-7729-Gly-NCU"
+        ],
+        "seq_sha256": "42f54051b7d0d30806ce1acf08a9372521dcc7f7b00933f70963a90ea3a49062",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 1
+      },
+      {
+        "length": 112,
+        "rebuilt_a3m_sha256": "aa0625bb20bfce0f914524ab9534d0d212d2e09bbef7f44d686cd20938132dbb",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS02_1M7_0001"
+        ],
+        "seq_sha256": "4b2e74626ff7f108fb37cbeb2c8a069ebb64c0b5194c35db484fc01e690fde5c",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 66,
+        "rebuilt_a3m_sha256": "a6e65ffcf3942c1a9e407aaa2143ac0db7b47254e8702cd682eb2750e4fa738a",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_394_srp_Toxo.gond._CO743022"
+        ],
+        "seq_sha256": "4b645d8c1ad85cb664dbdcfd09d6dd9f2de6206193b088fe37558687b2c21abb",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 120,
+        "rebuilt_a3m_sha256": "d37992064ca37c6c68d8210671da2e9d9dd55eb086a50b3967c2430bdc846d43",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS3L1B_1M7_0001"
+        ],
+        "seq_sha256": "4bb809caf37f3328564b4d92a7c388f7e6a1b2523542aa3225894640d24b425b",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 118,
+        "rebuilt_a3m_sha256": "2db4b7bb185cc438ae4d03e3664ceae830abb7d45d54ce90c1e30d74c4d2a82f",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS4LA_1M7_0001"
+        ],
+        "seq_sha256": "547e1f9c36bd9df6998787da6fc143ded874339162f20494681a35ded2242f25",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 86,
+        "rebuilt_a3m_sha256": "bbb8d93e34b476b1f5c0c30dec0b97959730d80089044eb4ae970043ba78da64",
+        "rebuilt_pure_rfam_nonq": 4,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_540_tRNA_tdbR00000395-Saccharomyces_cerevisiae-4932-Ser-GCU"
+        ],
+        "seq_sha256": "60f2901f193d6e1464ba06b0885d1360965cb5513ab09f509a4003dda919a585",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 12
+      },
+      {
+        "length": 202,
+        "rebuilt_a3m_sha256": "642c44e538485512dcae8d417a4a9a0b3c25193a352c518d5dd0368ae487d7bb",
+        "rebuilt_pure_rfam_nonq": 8,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_CLASSIC_086_TRP4P6_SHP_0001_shape"
+        ],
+        "seq_sha256": "6218d54d2632e430961009ff9a9543675796af2b7107ae58d04ede6534605ad8",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 32
+      },
+      {
+        "length": 120,
+        "rebuilt_a3m_sha256": "af16a8ba7bbdb33b695040c01ff1611a601e3748db69b7f94632000701cabb6d",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS3L2A_1M7_0001"
+        ],
+        "seq_sha256": "6615aca34ebfcb9999145cd5bd8e0d2a0047832b1f279d71cf2e13f46174f5b3",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "3da4e40928aa191411b24ef579f83c1775ee836bdf20cefff7350d940caf51c8",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_473_tRNA_tdbR00000189-Rattus_norvegicus-10116-Lys-NUU"
+        ],
+        "seq_sha256": "6ce2b7d4093e8966fc27b8536eeb0b8252bb0ea76717be95f508d8a75040b1d7",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 42
+      },
+      {
+        "length": 76,
+        "rebuilt_a3m_sha256": "8695d97fb71ccba23d63e0b0fd479d1f946a8d8956b1b94c5065056c0acffc39",
+        "rebuilt_pure_rfam_nonq": 9,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_505_tRNA_tdbR00000311-Haloferax_volcanii-2246-Pro-MGG"
+        ],
+        "seq_sha256": "85ac5bb871fffb4ecf6a3d81065ca4b8a2a939e2207bea3233b4d48e99a614a8",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 30
+      },
+      {
+        "length": 118,
+        "rebuilt_a3m_sha256": "d8d7ef5bd4811deae3d76b898c1bc6c1778a3b55c52eb3635d3c39e77f7dbfcc",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS4LB_1M7_0001"
+        ],
+        "seq_sha256": "895fcb9c66984aebf3b19d1bb8f1bf861f886ea86380585dde0f240a0b7df359",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 188,
+        "rebuilt_a3m_sha256": "ea9cd5591f0e08acfefde87d064845b4e7b662cb1e7701abc9f334b6404a5818",
+        "rebuilt_pure_rfam_nonq": 12,
+        "rebuilt_sources_used": [
+          "rfam_15_0_cmalign_seed"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_CLASSIC_034_RNAPZ5_STD_0000_dms",
+          "T1_RMDB_CLASSIC_067_RNAPZ5_STD_0000_shape"
+        ],
+        "seq_sha256": "94f04db207b8d6a178635063ab84d2aa0f87aac6720029ec14df4c0cc1a72ce7",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 15
+      },
+      {
+        "length": 112,
+        "rebuilt_a3m_sha256": "d2c5a6a254ab6ad81e8470abac6a505952ad31605e6d9b6f3882fcbe02736bc6",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_NPFUS3_1M7_0001"
+        ],
+        "seq_sha256": "96d49aa7d8e72449c3d50a92ec1d38f1ab56ef5f0db99f751ec9fcddb185b3b5",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "a3268fe73e581a63b6aaf5266fbc83435bdadd4aabecb0ea70ae39dcecaae90d",
+        "rebuilt_pure_rfam_nonq": 22,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_RNAOUT3_1M7_0001"
+        ],
+        "seq_sha256": "a55db83cb5c0d5bc99c352945518550fc5df863a594ead0713ec90451634e7f2",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 26
+      },
+      {
+        "length": 71,
+        "rebuilt_a3m_sha256": "4f79eec3a9df0a00e96e20c5380584266d1075f8dcf5d4586bf558e9cbdd12d4",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_532_tRNA_tdbR00000368-Mesocricetus_auratus-10036-Arg-UCG"
+        ],
+        "seq_sha256": "b99babd61dfc8707522c2e1f6f1e2a771792157613d347898556a071c8e76e8c",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 11
+      },
+      {
+        "length": 71,
+        "rebuilt_a3m_sha256": "b02a60901be3ab511e8cdd3257c1c8f971a93595bb96d7213a6c8e2912a536e5",
+        "rebuilt_pure_rfam_nonq": 7,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_PMU720_1M7_0001"
+        ],
+        "seq_sha256": "bc33a62e5326430b1f738952aba0ff9d5658186348e4b9b85ead4c76674e6c8d",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 10
+      },
+      {
+        "length": 106,
+        "rebuilt_a3m_sha256": "c1032a571be3d6a5a101e1874abc7ae00a9074ec49cfa0cc17f161ee1850967a",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS01_1M7_0001"
+        ],
+        "seq_sha256": "bcbb1140a2085993d7ac87ff6cd40432744c548f139a814a2400dc748365d272",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 1
+      },
+      {
+        "length": 120,
+        "rebuilt_a3m_sha256": "8c2dfdf87f0f7c2ae9742157988b15bd8bf4b872a67ccba87485cba17d8e9cee",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS3L2B_1M7_0001"
+        ],
+        "seq_sha256": "c297c7548f8f5b09929f7e6ce12ec820e03cd645fd8710ede2d7c0e389b84e34",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 102,
+        "rebuilt_a3m_sha256": "3d7500eecfde56315a32f439a736dd9d1c2d58ea375d03998d70f04a3f70a9d5",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_608_tmRNA_Jako.libe._TRW-143017_1-102"
+        ],
+        "seq_sha256": "c852a4b1d51399ba9deb0b82c8031f5fe4beac5e544c3280c47bbd74bd98291e",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 1
+      },
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "bd66a816015c345f9ac863c4a327d4e0bd4260ae19c59e737f089a0d69b29544",
+        "rebuilt_pure_rfam_nonq": 23,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_RNAOUT4_1M7_0001"
+        ],
+        "seq_sha256": "cb013d3ace26621d09e6394e8f954c2d34920dc20515b84d4d234dfd73b8f194",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ],
+        "w15_with_rnacentral_nonq": 27
+      },
+      {
+        "length": 77,
+        "rebuilt_a3m_sha256": "c9fad4605768623cd37d8bc21bd12a8eaf342cdad2788262560c23e47e1d2055",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_CLASSIC_032_NEIL1_DMS_0002_dms"
+        ],
+        "seq_sha256": "cd569c6c6805d001658713e8f166bfee27cb05009cce93e53c6c488730f53801",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 58,
+        "rebuilt_a3m_sha256": "7c8fa011672ce6b91962804c0b2af1f6568b47b5ebc980e376c151653f78923c",
+        "rebuilt_pure_rfam_nonq": 6,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_331_srp_Leis.aeth._AY722730"
+        ],
+        "seq_sha256": "e2e5627296a350197e05349f6bc7ef9e1bdfe0acc9a73cda50f06b0ff2a830d8",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 11
+      },
+      {
+        "length": 65,
+        "rebuilt_a3m_sha256": "c1cd9897e6d9f0877cab22a4166edee13ec74e4f7e6aa42496e7130dcc54dc8d",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_451_tRNA_tdbR00000127-Halocynthia_roretzi-7729-Gly-UCU"
+        ],
+        "seq_sha256": "e6212cf07c9a5d60e429af46ff41d270d8612c2ac471bd38550c6961d2d31871",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 139,
+        "rebuilt_a3m_sha256": "3db40e29bf20df843dc6cc174c4e70ad2ab08abbdebcd27028f02dbae8a80385",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_NPFUS1_1M7_0001"
+        ],
+        "seq_sha256": "e9bd7e2b32d8b1eb9c36ff03f2a852cf93e1758fd054c618e66c640a36b63b75",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 120,
+        "rebuilt_a3m_sha256": "e48e582bcd609ecb4e36d05092a3e1916a427f3bd74bf31b9e74ee0d36a6158a",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_RMDB_RDAT_FUS3L1A_1M7_0001"
+        ],
+        "seq_sha256": "f094ec1f686572aa93c364a6b144345ee65f0ccf8f0efeb8f4ff958f7177027f",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 2
+      },
+      {
+        "length": 75,
+        "rebuilt_a3m_sha256": "08c2c0e05e5ee68c883d1be12420e1ed2091b993d49e3cb3667f6afd3f66b15f",
+        "rebuilt_pure_rfam_nonq": 6,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_509_tRNA_tdbR00000321-Saccharomyces_cerevisiae-4932-Pro-UGG"
+        ],
+        "seq_sha256": "f5f6418f95c8cc99a6147c9d310b1382dad0cd660d280c0d994c85a93175d63a",
+        "solely_dependent_on_rnacentral": false,
+        "w15_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 17
+      },
+      {
+        "length": 95,
+        "rebuilt_a3m_sha256": "6d28bd6186fcd726dd7069f2bf45aec8628488c998886f3682ffb0b91f32dc42",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "sample_hint_ids": [
+          "T1_ARCHII609_376_srp_Schi.pomb._AU010514"
+        ],
+        "seq_sha256": "fa8b2c42681c94e976fe9a2ce2e04c60d31daf12372271bc451534f795c00b84",
+        "solely_dependent_on_rnacentral": true,
+        "w15_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w15_with_rnacentral_nonq": 3
+      }
+    ],
+    "all_736_hints_per_chain_reverified": true,
+    "elapsed_s": 22.1,
+    "genuinely_rebuilt_pure_rfam_stats": {
+      "coverage_pct_ge1": 91.0,
+      "max": 16383,
+      "mean": 2037.34,
+      "median": 1164,
+      "nonq_eq_0": 64,
+      "nonq_ge_1": 647,
+      "nonq_ge_1000": 397,
+      "nonq_ge_16": 620,
+      "nonq_ge_256": 525,
+      "nonq_ge_32": 611,
+      "nonq_ge_64": 605,
+      "p75": 2123,
+      "p90": 4810,
+      "total": 711
+    },
+    "hints_all_chains_nonq_ge1_pure_rfam": 656,
+    "manifest_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17a_w14c_audit_and_w15_w16_provenance/task1_provenance_and_rfam_only/w15_rfam_only_647/w15_tier1_rfam_only_647_manifest.json",
+    "manifest_sha256": "8a10cdf2bfb29028e3483583ceceb2b62eab8cf4115eef0b0dcdfae2d7715623",
+    "n_rnacentral_affected_rebuilt": 36,
+    "n_solely_rnacentral_chains": 8,
+    "n_total_unique_chains": 711,
+    "n_untouched_verified_zero_rnacentral": 675,
+    "signed_run_manifest_36_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17a_w14c_audit_and_w15_w16_provenance/task1_provenance_and_rfam_only/w15_rfam_only_647/signed_run_manifest_36.json",
+    "signed_run_manifest_36_sha256": "942adec49e2b88ae4731e296ad06d2ee7e145da06fd034c995886c87dc3bb57e",
+    "w14b_verify_tfg_msa_contract_passed": true,
+    "with_rnacentral_stats": {
+      "coverage_pct_ge1": 92.12,
+      "max": 16383,
+      "mean": 2037.65,
+      "median": 1164,
+      "nonq_eq_0": 56,
+      "nonq_ge_1": 655,
+      "nonq_ge_1000": 397,
+      "nonq_ge_16": 625,
+      "nonq_ge_256": 525,
+      "nonq_ge_32": 614,
+      "nonq_ge_64": 605,
+      "p75": 2123,
+      "p90": 4810,
+      "total": 711
+    }
+  },
+  "w16_pure_rfam_rebuild": {
+    "affected_94_targets_audit": [
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "0ee138006d31a6649e9710efbc46305b08f60d7c2e7793d78f0d62571d1bdbf3",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF00776",
+        "seq_sha256": "ae37976e25dd23ef12991d83b4031d00d5c3a4f5e1fdd77b294a67bc67dc28cd",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf00776",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 78,
+        "rebuilt_a3m_sha256": "81d109673c3a3a96aac1396cb1c21ee372a82dc5df5640d603b86537ea7f383e",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed"
+        ],
+        "rfam_ac": "RF01035",
+        "seq_sha256": "cfac2bb1efe7007c70f5c1d92d2bc6f301b8581925ca76ece6b534049d0b9f3f",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01035",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 66,
+        "rebuilt_a3m_sha256": "21cf45df0a0901d1ce4ed4ffd695c90aad7fb408e401950606701abf823ae412",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01137",
+        "seq_sha256": "7e3cd04b9fea41f1b27bba71bca5994480159a0d043532afcaa87d0a6f627584",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01137",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 65,
+        "rebuilt_a3m_sha256": "99952def8ad603ef01bd76f8ceff6357c4f62a74379a273e3e1197c7452ac964",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01146",
+        "seq_sha256": "0c7a52bd000737bd5cb4dcf7994f229d94b9ff0684d73b003b064cf8f1373906",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01146",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 58,
+        "rebuilt_a3m_sha256": "3d5b1017d261b0294d90fd8bef94e93c3e7d95d3063252bb95d0e4120ec3864d",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01306",
+        "seq_sha256": "26326d82c7ff73cf4eb4176d79c645cfe76a66852e26b4457f1a474a4443d616",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01306",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 76,
+        "rebuilt_a3m_sha256": "9d8f58c137fb41b0cb171662bd72d04ba55aa00a13cad65a3e0e4176a02074aa",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01404",
+        "seq_sha256": "7c67719bfbda9bc365a3a40ee30e20f60fb666a41c063fe77357c9944cb2fd6b",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01404",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 222,
+        "rebuilt_a3m_sha256": "20d5fc89b9230a081f9392d38802616697e2419ff3f7e55756418355f3116f2d",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01446",
+        "seq_sha256": "544d1b018b7b56dc0de554ee7d03e2be4cb4d5acc333bb981bf21b57cc461187",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01446",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 212,
+        "rebuilt_a3m_sha256": "f709daa2bd9596434375390b0f4c6b16f96bc61019b9a78fec755628b426c245",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01447",
+        "seq_sha256": "5d9d4f48d3a1e4354c382522714f31fa253c494922616dee79034bb82fd4cbb0",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01447",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 211,
+        "rebuilt_a3m_sha256": "c449b5d9f6f7855b4a3885a24a3823afe3e729274ab404b28a9bdc1fe1354a03",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01450",
+        "seq_sha256": "a41c768542787b1f64f2da71c4fd0bb2685cdf55261c4c73a1fec9802312ef2a",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01450",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 147,
+        "rebuilt_a3m_sha256": "7aa07007f00239670caf6edd6040ae96cefb27df60ae0d28e396114fa6b70684",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01451",
+        "seq_sha256": "647c33b010ac698c184eba54a732340e321210800d6b6ff5730b7a5aacc3e56b",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01451",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 429,
+        "rebuilt_a3m_sha256": "a1e8987037167d48f013659b0c7de107c7cf89f2ef2a4db3e55dc090cd98feb0",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01460",
+        "seq_sha256": "fb33bd268ff9d931e35e98f695a370ed1d76c6f8e114788ee0916915fd575cf7",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01460",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 533,
+        "rebuilt_a3m_sha256": "5b3f3aa04b680a50f427b6e7215450a647aa1147483e3f3b041a34616ff865a9",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01469",
+        "seq_sha256": "d5c0c7e1b852819fd0364d43bcec0df52c130122636aa55e2ac753a01c1267f8",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01469",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 65,
+        "rebuilt_a3m_sha256": "aa43ef406f37d7b18d70dcb8444199afe715ab28e7f530ad610cc767b7a9415a",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01516",
+        "seq_sha256": "9d889efb7031c5ef844fdb046aba1718c6aa7a5da3b384cd5d9780bd4b3bae10",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01516",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 66,
+        "rebuilt_a3m_sha256": "a08417b785c309aec43520b28a715a9762283cfb4ec1d85b9748d860e2136032",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01534",
+        "seq_sha256": "9bd47fe1a0d662b7b814a5229fa11dc8cbb9be79ab2a14ede6419f5d18116c4a",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01534",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 75,
+        "rebuilt_a3m_sha256": "7d46879b4ace75c84b75ff75d95afbfc9dbdaac1699555cb2849dc7fd78e79ff",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01562",
+        "seq_sha256": "421e11e5459161fc8e654284d7c30899e87927e258c8919548189214c6157438",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01562",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 65,
+        "rebuilt_a3m_sha256": "31f2c422a3bfddeff415ea5555fa6b79e48d2493b836b45e05d5498c2c347253",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01564",
+        "seq_sha256": "23110c513a3ba3754ef567fbec8030f050680b26b7b530bca5f9813ec48c4547",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01564",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 70,
+        "rebuilt_a3m_sha256": "d046dcb031c626706a2ca0b2f51b695e62c98498372e6abf749a48b09adc6cc6",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01567",
+        "seq_sha256": "88a1fdef0283bf64a14bcb21e0aa018a0f62c7edcec49c6e62f1686c0928b733",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01567",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 283,
+        "rebuilt_a3m_sha256": "784b0207e816c003b691f6afe05d39c254348d8baba4726b4263098acd1ba8eb",
+        "rebuilt_pure_rfam_nonq": 4,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01570",
+        "seq_sha256": "daea3c38feb1c2edcb8f291c5af7ee7e50ddeef50c26dd0d8a16c83121b08a53",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01570",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 160,
+        "rebuilt_a3m_sha256": "b672afc1a6b74ae97d9a756b447ddbac89f5736c95fbfcb7530750d846a020d6",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01584",
+        "seq_sha256": "4bbe0aa2cd3be580b314c4bad7d50cbe89c031899689cd947ec1f1ec48e49001",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01584",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 203,
+        "rebuilt_a3m_sha256": "b8ebf1d1bbd42023d4c8b77a07d50a7fa5672b73f2051720b2f610dcc9527f18",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01589",
+        "seq_sha256": "499727135e1ddc4304e7148e393442bf636c135abee0f9224ea859631c70c4c3",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01589",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 80,
+        "rebuilt_a3m_sha256": "cb0c276891e782f914a33376e1287ccfeb495a6b1f29cf0b7bb7f29cb1d00a00",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01624",
+        "seq_sha256": "77c5a36c58a4e203e8790f93688ba6df157fc3081a2c17f6043ae4ce73aac9fd",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01624",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 138,
+        "rebuilt_a3m_sha256": "72987cbd98c0a7a540e30de4b46005b9274dc0fa2d93a096704e28d5edc6ecdd",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01672",
+        "seq_sha256": "e67b19a0b642f45a1ce3345f78057f390effb52efcf339b2e2bdc5747473ce65",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01672",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 440,
+        "rebuilt_a3m_sha256": "d16a1d8edfde2f08e53160d81e452063ba627e4dec992b437e470c5920750d01",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01818",
+        "seq_sha256": "b98312d77b928a1b5d6e73c0ea17e9dc5066293b9e56cec793c6a704d54f5f57",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01818",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 287,
+        "rebuilt_a3m_sha256": "08140245121a2fa6e0a47230474d97d94f921a8d3ae8c654e4ce4abe87fcc5e6",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01822",
+        "seq_sha256": "fd0c603e60caa81408d1947cfd3c45d1bc7d795d21748bcb5281ddbdaf291799",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01822",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 9,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 142,
+        "rebuilt_a3m_sha256": "da3381407ad92befb8ca15b2f257c6db8f142751dcf3537d20de7a9f7aca1458",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF01828",
+        "seq_sha256": "518aadf131aed6e0b843850c455097a2b2a62b694bada80f1dcf245ad4c4e06f",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf01828",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 53,
+        "rebuilt_a3m_sha256": "7cc0337af30e990bc0947e37e95377685c604bbc0f186ee6e099b295fdb7edd4",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01829",
+        "seq_sha256": "5fa0d7f9f6dae43ed6348df7173d5b983c43dd0a8262a1272b8f686f2412ac4f",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01829",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 67,
+        "rebuilt_a3m_sha256": "bcc81ec8a08a6dbc141753828d704e76813ca9e8458a268a90f5ed6d853b861b",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01863",
+        "seq_sha256": "521773034b77b5d93c781ee51382f160b041fc79f5773cb08d0b036f93994afa",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01863",
+        "w16_sources_used": [
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 52,
+        "rebuilt_a3m_sha256": "14030a45e3bf230358884227f1bd696189eaea2fa06879182664a124fff5c55c",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF01890",
+        "seq_sha256": "5764ffaf665dbec78894fe89ce25f97dbc55e8e6380b7fe0d5fd756dba07ff33",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf01890",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 333,
+        "rebuilt_a3m_sha256": "5b2e85cb2adb90fedc4dc358715f0bc7f96899bd9ce966a0baa91712f9126e40",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02080",
+        "seq_sha256": "d8f65ddb158fd05ba6e09a31654b82e326c738db96d10a53f1a52355758ea3ba",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02080",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 49,
+        "rebuilt_a3m_sha256": "e5a348e3c5ee601db578f0587cf38d83d53e779c23a3ae2ca4bda3f642e245b1",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02224",
+        "seq_sha256": "5e5769464d2fa0a5d52ca359b31e871d8a94281ff5d36495b986b2a461dd8291",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02224",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 58,
+        "rebuilt_a3m_sha256": "5b2972b0aacfc1dead2e06c7f068648bc9d0b9c94a0580d54b320b995d201c97",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02294",
+        "seq_sha256": "a8d217b4ffb66e315a33e4e577e935307d11253cdf3208335a1a1f1b36813ed5",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02294",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 70,
+        "rebuilt_a3m_sha256": "82b3fda6179cca5fe54217f7a898f10d0d09f196e088135eb54939e4fab5f8f9",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02295",
+        "seq_sha256": "8d4d88661c6977f9bc66c64ec6b46b79451c9ab9128916ddae7f44d622182f77",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02295",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 65,
+        "rebuilt_a3m_sha256": "4af6c21420274efbf1943493cc3dcaa8d50f6bc4c37672ec9febac4172ec9acf",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02297",
+        "seq_sha256": "cad32827608d4565292badd90ead06ecfd313820dc27625b3bfab42946d4bce6",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02297",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 64,
+        "rebuilt_a3m_sha256": "970d4ee5c68b4242729d61ad8edf2eee39d17e493447263f91792e2590e0eb98",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02308",
+        "seq_sha256": "418da9bb321f5d6ca709786fb90202cc3d5751e06414b764a9b42d9b9488a6a7",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02308",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 113,
+        "rebuilt_a3m_sha256": "5ec280c0cbd2d1282e93e8a173f9420ef97047ab558f43cd0e990f8db3c491c9",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02309",
+        "seq_sha256": "a5368159788fc2471fa6d818adc1ac8b15e48ce82842050f93a138fa2382348d",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02309",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 152,
+        "rebuilt_a3m_sha256": "b7605c0330abf5786d7c8f0c0105a20c72721b0e23109fb653b3787e93a6becd",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02311",
+        "seq_sha256": "f3e8f38126ad11130164096c2d5b3b4a462d85f0969259fcc70bd87096957afe",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02311",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 141,
+        "rebuilt_a3m_sha256": "98042f8b492b7f16278dc2bddc04d8f080202d837f634ccde8f962052d870dc6",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02318",
+        "seq_sha256": "60139a5db6356bb798fe565b236e787e8630d15d492d23c291f828f47fe22cdd",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02318",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 117,
+        "rebuilt_a3m_sha256": "67b47688aa4db52817dd9ed74d02658c6265102e9dfe626c35d95a063e1eedc0",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02322",
+        "seq_sha256": "02ad471f61d9ccf1cf613dabefb4388de24bcc83871796bab0412309d6890793",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02322",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 127,
+        "rebuilt_a3m_sha256": "8d4d1e605ea5cd64f2b4f8fa6f5ca86a9c2c11b2269a134ca581ecd530f60bed",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02331",
+        "seq_sha256": "2dcb86022c3cee1b4a9ec6273196cf08666a2d30e5da2dcde9921d140e01dc51",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02331",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 134,
+        "rebuilt_a3m_sha256": "499ad63e7910b11664c8da7c23c98d060990b2b474b62035b578a34e453983c3",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02334",
+        "seq_sha256": "cc1e0c9800cccf96b40a406fbd6a87b8632bfebcc9a0218d3124a807397136ec",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02334",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 104,
+        "rebuilt_a3m_sha256": "8d044ff0a895c7398db235f1930bd7c4035feb3a1a65e4fed5470d31631832e3",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02335",
+        "seq_sha256": "6f3535377ee15649cdffcacd55b6c5d3f455fa76ccdbe70edb8b91dc49eadb72",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02335",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 85,
+        "rebuilt_a3m_sha256": "d782ed023f31ab7be4b78cc6e6f13dc30281b8b083db14b7103bbecc2701b000",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02336",
+        "seq_sha256": "c1625cca8a4204eb58640ac82d24a6443ff6e98aaf72c6cc26cc1a2a5ae4e925",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02336",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 70,
+        "rebuilt_a3m_sha256": "09ab148a5048d04ec1727a32f9d07431d374a85542c17ddbe5c4726614510b6f",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02337",
+        "seq_sha256": "8c9e7933d0c9df8b78d43f7e0e9f7d18e7753fcd8d37a58679373729659826d8",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02337",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 397,
+        "rebuilt_a3m_sha256": "35bddc753252848591ec8330c3afad279c8acfdb8997875fef61746bc8efa149",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02417",
+        "seq_sha256": "313199963333d6f309c3213a618391d2fde2b38fc5afbc8f96168582f08fc689",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02417",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 189,
+        "rebuilt_a3m_sha256": "dbb7b06a71f9cbc10df951255383b260612a93aad9b54246cdb309da9403f0c7",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02472",
+        "seq_sha256": "9212d46b80af99012551d43629f82442b815b65d599a0f9b9c9d2370a16c59d3",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02472",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 61,
+        "rebuilt_a3m_sha256": "3d18aa6667064acaebe9bddd982941aabd2ee460fc0957012d5940afa087c173",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02473",
+        "seq_sha256": "62036578544a43a21933f321ccc9ff0179f96c8ce671474cc5e66ae8f14e195e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02473",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 89,
+        "rebuilt_a3m_sha256": "5e4d570475703af8492cc906066aec46c4dfd9610d4c631340cae57ff51c5a0d",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02474",
+        "seq_sha256": "afcc64055853ee8cc20da5edb8e2b4e34cd5a1ab2bdfede6a09d169ecd1a6c0e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02474",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 68,
+        "rebuilt_a3m_sha256": "4c9f61dd6b758406fb5dd4370a7919b824e84dbb2b30bc6867c6cfad47beaddd",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02478",
+        "seq_sha256": "19d0b0cb598374bb14ce930956933cfdfa392f316273739ae6ee8f8e37259454",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02478",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 112,
+        "rebuilt_a3m_sha256": "932a919a2a4036c24cf74289d0c3c7b06a188a10b330534ff37a5665860df56f",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02490",
+        "seq_sha256": "73c661a799a8cd1d5dceeedecbfe4eb0f03a7a060553ff3db2db905946c9b750",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02490",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 136,
+        "rebuilt_a3m_sha256": "88af17d6e17e5a517a348ac3f5864133a1b60399104c83eab4e804012aab35f1",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02492",
+        "seq_sha256": "0bfede8bb480c52d4d81a600dfea5d9bc2c5778af91a6891934f60bc33ec427f",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02492",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 102,
+        "rebuilt_a3m_sha256": "bb40f71eeca1e3d755699bafecc3052c92f35a937005c1d55cfcaf2c8f364bcf",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02494",
+        "seq_sha256": "3cb49c7ed0281ac11f363685043264db2fd143ec9983eb0f05ec92313673e3b3",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02494",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 107,
+        "rebuilt_a3m_sha256": "4b01445583b8b25106d7280d4496092a082ca690e9585c3807185bdffc9d788e",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02508",
+        "seq_sha256": "a277f5e77c5287e9e5d70c9d8b7d3c0fddcd450fa814be3ccc318d868f908949",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02508",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 96,
+        "rebuilt_a3m_sha256": "425e74eebbbe15441a940563f31bc67b9e005bf4f747508483ed7c82ac81cd64",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02554",
+        "seq_sha256": "46c51d78a8d5248d9d66fbcc422c8081e2e4cc9732176717ac8c2fe8fdd2af0e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02554",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 243,
+        "rebuilt_a3m_sha256": "bd22ed355ef337c9baa15f5526fa424bc7805c670a14a109395ccd8211e592c9",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed"
+        ],
+        "rfam_ac": "RF02558",
+        "seq_sha256": "d829310056c77e80483ed7d033ca31c1d981c46e125fdcb81c532c3f9e2be39d",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02558",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 196,
+        "rebuilt_a3m_sha256": "51cdfd0dca7698cbdaccd8d2cde6a0ba91ef501a5ead4c177e298826b2ecb34f",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed"
+        ],
+        "rfam_ac": "RF02559",
+        "seq_sha256": "6644cdab39487421a9caf28777d96dd80f9b7c54dff3753645efbe946900d5e8",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02559",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 213,
+        "rebuilt_a3m_sha256": "d86bf2ea8403c3a7d536e15b7116f8efbbe5f94cd47dddc2c9e117d6068e35c2",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02560",
+        "seq_sha256": "144de9928c52fb32e9024479f9e74f11e8a9105bcd1e9e3fef94206f1b45e0d8",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02560",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 351,
+        "rebuilt_a3m_sha256": "bdae50b1ad5b81da859d8f0af70110255267e25f1b6bb4f9ee71ec5f102f9fee",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02571",
+        "seq_sha256": "3d51d78e8c7f783a01b041e17340f2170ac462ded81937943525b73ae7cfaf40",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02571",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 398,
+        "rebuilt_a3m_sha256": "2c1330e6b4284e98d4be54e77e6cccf6f321151781830e3604f72a61dd53067d",
+        "rebuilt_pure_rfam_nonq": 4,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02575",
+        "seq_sha256": "8f4b5d417397cfe814e59d92112929a91dcc9b1747a632e3c1147efff6d2844e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02575",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 7,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 243,
+        "rebuilt_a3m_sha256": "8247fef7cee30614681426e44e947f41d0e1d48df9bd4c0819f2bc1a46a30edd",
+        "rebuilt_pure_rfam_nonq": 4,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02590",
+        "seq_sha256": "f11262a25d2ccb7400c258f58308e1b681e79bc0ae1dc28f21489ebc075b012a",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02590",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 435,
+        "rebuilt_a3m_sha256": "e2586f9493839e3b92e7e5a18a25d00c5f5234e73fc164487c112313a2e8f91e",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02599",
+        "seq_sha256": "5e42aa9fdd407c125e5f986bd5398f2888f6564148e0177d741cd9a083b243a7",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02599",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 25,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 228,
+        "rebuilt_a3m_sha256": "06d06e441ed82b0530d4c26bc212880d92f284b5eb8ba1dc132a2adee74f3fcd",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02602",
+        "seq_sha256": "a2923308178c1d7c68aa3fb49dc4166fb876292eecc908d658b3e24c2b987db7",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02602",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 318,
+        "rebuilt_a3m_sha256": "14a252e378278cf8bb4b01f66f460c5a539619a6955e68ec80b7f2d3c4f8e7af",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02610",
+        "seq_sha256": "66f754331302d032e9962bac3789b26c3d5c0563e30cb8af031cca1f77ab33a5",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02610",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 654,
+        "rebuilt_a3m_sha256": "f7989a998983cb14a62d61ca009f3b30cad4f8f04563e8909e5cad60bd379b76",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02627",
+        "seq_sha256": "576d3617d4c9d074e7730a111f2e47d38938e221773299edf2ff01ae85a83336",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02627",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 370,
+        "rebuilt_a3m_sha256": "e571a587207d62a116371726844a3d0258362b17a2c7919ec90e400b6a9886ef",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02635",
+        "seq_sha256": "85f8c0c86ee16de8eaa5ae3725033127cfef22e627d18af4a9712e7b89a4653e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02635",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 213,
+        "rebuilt_a3m_sha256": "9aa0a91321acde73f42a9be289563eef5d661fc7e2154d07af5ff6a85bf1ee82",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02650",
+        "seq_sha256": "3fbf46408538cc5541d399e43dae9ffbba6717a3992a2fd54ae650e88290d27a",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02650",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 579,
+        "rebuilt_a3m_sha256": "92ae3452bb667e1bceb4c1ef1df6b9c5babb51b6e6293d12d8e8c85bfd15b1d9",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02658",
+        "seq_sha256": "f96217b853ba4d6d1d52d60ee3d3cef28f914382dcf38fac3fa4409c81c39728",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02658",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 404,
+        "rebuilt_a3m_sha256": "8611b6932f4aba0c1725e74dd6a3e5b4b7ddf0c782887e40aa306840f7d7e52e",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02664",
+        "seq_sha256": "385c278537addadd5f08d39eb4c00e0b618ce702465a7527438ab9b98d67fd41",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02664",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 339,
+        "rebuilt_a3m_sha256": "5ec88b808b32808ea23db5ef128365ce91c0175a29aeb324f91c2d83b0d2ed27",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02671",
+        "seq_sha256": "24e2cbcf1922719bfd567180cfee2ab10ab5eee634f44d582df636400677f72c",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02671",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 131,
+        "rebuilt_a3m_sha256": "4a3d24bb529b45b968dace56ed6dbbc16bdb585e03a2f290423c28db873abbdb",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02698",
+        "seq_sha256": "016d882d50ab15b08685c8b695f7bb390897e7b57e825527ca60cf69af261c99",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02698",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 104,
+        "rebuilt_a3m_sha256": "5f9986222aa7ee17f107b8a749fe900ca83337b329eb20ff3f9e41a6aec19930",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02719",
+        "seq_sha256": "49ccc3ae3ba28654141fd8bc40d10e725db45a853c8c8e368c866067a01a8c59",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02719",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 480,
+        "rebuilt_a3m_sha256": "170c5f533c3c8738923cbb781381a7e4cb14ebc958c0d371c50615a61f55a5e9",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed"
+        ],
+        "rfam_ac": "RF02739",
+        "seq_sha256": "196d4e158e6b99015b964a798915531fea9dd7df017efd1e5de15138eb541d90",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02739",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 336,
+        "rebuilt_a3m_sha256": "f5f2593649b25d40add2619dc0bd205736851b94b36fa90841678306b44d2a24",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02741",
+        "seq_sha256": "d5b9428694821f3e6caa472341931f4b1f772220d44feae8c65631e47b5f1a73",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02741",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 426,
+        "rebuilt_a3m_sha256": "c1e7b24d8770d098c6fdec5a16f2bc64f0f945a214f21273df38ed7443cd6ad6",
+        "rebuilt_pure_rfam_nonq": 4,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02742",
+        "seq_sha256": "b24547d57096df1367bbe5f736dc218bcc416c60991c9b99c3fa8946ebb9bc01",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02742",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 251,
+        "rebuilt_a3m_sha256": "bf0a6b7afc9a722dac297b16c46bd94c996c11e5809be052f1cd0c86441ec4a5",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02749",
+        "seq_sha256": "ab2f59730e86e6a1765c88064d46c8611a134e7ccff3cb0c4e6407694dca619a",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02749",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 7,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 206,
+        "rebuilt_a3m_sha256": "872cf6b9a9638b42040c9dcefa46bdb60b784dee638ba75176a3a23bf9a045d1",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02760",
+        "seq_sha256": "9a94cfc1c32c34ecd773dc811dd02c92bbc6b3b0930317597bc251103f338f19",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02760",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 227,
+        "rebuilt_a3m_sha256": "4fe79795b9fa0798005b2be75d3211d1272ca49327966d1e20a1380419afde8e",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02762",
+        "seq_sha256": "e0182e113cd14df36f4b8803a5f360b3fa4d55b54a03f972f3ba110cbf005450",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02762",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 329,
+        "rebuilt_a3m_sha256": "2e10cdeb8dfcb4f839dbe7b103761021b4d5f5cc578315118e3c1615f5358234",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02763",
+        "seq_sha256": "5dfc2e284caf45859ea17af4fafca4e45aeacb5530fe4edce27371881a3beaa5",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02763",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 282,
+        "rebuilt_a3m_sha256": "6b72eb23399924c97f2cfe526fc0b2be30436c2e170a9774eaa0bdf2cc820126",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02769",
+        "seq_sha256": "352f2f9e65c21656cec72e26f9933ae3ca7cbf1df84d033b32e40d02c569240e",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02769",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 304,
+        "rebuilt_a3m_sha256": "95a8ebbfb381ad55b157c792e038a4e5b16e038c704edb8759b4d468f3f5a3ee",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02777",
+        "seq_sha256": "bf55af0920982097da6262515f4472a5317f8860bd06c59307c1364c56bc7603",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02777",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 4,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 73,
+        "rebuilt_a3m_sha256": "2e098113d6bd1e9ed62a928e79a5f2ffeb33e6f61f3523961369de4d2427db23",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02811",
+        "seq_sha256": "011445b6bb421fece6b07fcd28a7e64e95a67ceed852a0c8e475c6e07fc4a191",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02811",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 310,
+        "rebuilt_a3m_sha256": "3cf51f0dd0f049045ea427b96efd593e56b6d13503382204a8718f2beb733f37",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02852",
+        "seq_sha256": "53b92eee4206eaf66bbed133ff06b89fe86e479ea047f4bf30c0065bc1a7b9c4",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02852",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 57,
+        "rebuilt_a3m_sha256": "28b90978073840ef6b5fd525749ed99fbabe5710c4dbecebcc82c072c521eeaf",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF02907",
+        "seq_sha256": "7edfa798ff394cde3f60c18d4bb3851ba3d043023716ec2cc361fe2a00699e33",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf02907",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 76,
+        "rebuilt_a3m_sha256": "5e842705d0a736ebfb5b421c4809e622bab0b630f1adcb9ef57b1fe0927826ee",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03253",
+        "seq_sha256": "8a0637c302327aabec6f0be5e2d68dfe33a6d0e6f0795d72c3372ee4db428084",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03253",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 66,
+        "rebuilt_a3m_sha256": "abba70679dca25fd8f10ec299597ad862e58e37d388af7cb533dad0257c107d3",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03429",
+        "seq_sha256": "dfaf24c4ef9becf799d623128761632bf7cbdeca175e3bc0c9b21155d5f0eb6d",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03429",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 108,
+        "rebuilt_a3m_sha256": "d180153076b0048b70da9b58b058a152eb914ae90440f59b875ffa1a8cdfd1b6",
+        "rebuilt_pure_rfam_nonq": 1,
+        "rebuilt_sources_used": [
+          "rfam15_seed"
+        ],
+        "rfam_ac": "RF03458",
+        "seq_sha256": "ff7ae331152827c00e7fdc4b3e0a816ac97031aa7656d0ca85338316c72a4b76",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf03458",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 6,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 59,
+        "rebuilt_a3m_sha256": "0489f7886465dd0080f6ce27fa9e6ec1083cd894cdc03c38c4c10fe4c5d8c389",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03520",
+        "seq_sha256": "58bfdb5f7239d2f1e6f610fa680ed61dd66a77369dfedaa2e8b09e054a7baa91",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03520",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 78,
+        "rebuilt_a3m_sha256": "646fcbc6a5bfc75b0f020183b161e68fe3d92507bc3391490cc14a251842f841",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03591",
+        "seq_sha256": "7a97ff082e91b301aa69cd06b7b28b5cc7344602e7564c5527eaba927ede2339",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03591",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 58,
+        "rebuilt_a3m_sha256": "add30f7bc994994827668c8fda6d5e04a634ad7b844a3297ab008537de22cd34",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03611",
+        "seq_sha256": "d9433e58c83db67f35dc81f730e18875ff710e0ead5b0b0bb90439aa6cfa8688",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03611",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 1,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 73,
+        "rebuilt_a3m_sha256": "de5e2872f85e829eb581e0e317816f32dc92de535221ab5f25190d08f06b300c",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03907",
+        "seq_sha256": "8e88dde81917644a9722f2a6d71057335fbe235b7a8a4ee6cfdb77f37513ff4b",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03907",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 83,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 72,
+        "rebuilt_a3m_sha256": "6b5d60540ba955b08f2f377669a9c1bcffe9fe6c9191f3383be7fee1d914cd4e",
+        "rebuilt_pure_rfam_nonq": 0,
+        "rebuilt_sources_used": [
+          "query_only_no_legal_homolog"
+        ],
+        "rfam_ac": "RF03961",
+        "seq_sha256": "b4b35e033a5a64ceadca2098bd6dce53c0f38675af3e5741fc3b6ef835c86feb",
+        "solely_dependent_on_rnacentral": true,
+        "target_id": "rfam15_rf03961",
+        "w16_sources_used": [
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 3,
+        "w4_prefix_member": false
+      },
+      {
+        "length": 265,
+        "rebuilt_a3m_sha256": "b2e2898693cb1f31947562fee1968e41840394110a26b141586289bc9d05eb63",
+        "rebuilt_pure_rfam_nonq": 2,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF04104",
+        "seq_sha256": "21a65752112e1cd1c2ec0bab218118910c677de185d97673c5f2d294bf85fc90",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf04104",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 2,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 256,
+        "rebuilt_a3m_sha256": "6cf6502385430ba85c8adbaf41ee1105c0cc65c8d3911ad3d8f35d26ba652aff",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF04133",
+        "seq_sha256": "89e52a986245fcd3060fc00cc8ef72447ff5afa005f23401d29adabc75b4e065",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf04133",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 50,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 258,
+        "rebuilt_a3m_sha256": "b880425994b81950603004bfc0e10a7197aaca80d554ed862dd95899c6c98efd",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF04153",
+        "seq_sha256": "3187f5a8646bcae2b204b9c1e0f0d40f08027dc0b2add4f04ff72fc89f55ea49",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf04153",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      },
+      {
+        "length": 464,
+        "rebuilt_a3m_sha256": "409b9829a99ab1c0d0d94b69528fea386421d02436ad330b29cc9f9b75ca5b82",
+        "rebuilt_pure_rfam_nonq": 3,
+        "rebuilt_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer"
+        ],
+        "rfam_ac": "RF04196",
+        "seq_sha256": "a5645c18b847279d51ffefa925f4d5d6458b735cbd712c18cb4b10286d4514b9",
+        "solely_dependent_on_rnacentral": false,
+        "target_id": "rfam15_rf04196",
+        "w16_sources_used": [
+          "rfam15_seed",
+          "rfam_14_9_nhmmer",
+          "rnacentral_active_nhmmer"
+        ],
+        "w16_with_rnacentral_nonq": 5,
+        "w4_prefix_member": true
+      }
+    ],
+    "elapsed_s": 62.71,
+    "manifest_10k_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17a_w14c_audit_and_w15_w16_provenance/task1_provenance_and_rfam_only/w16_rfam_only_10k/w16_rfam15_10k_rfam_only_manifest.json",
+    "manifest_10k_sha256": "095084a384acafa1fab7b45688d3a3a7e7c440504b531278aa97d8ef4b8a0898",
+    "manifest_3k_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17a_w14c_audit_and_w15_w16_provenance/task1_provenance_and_rfam_only/w16_rfam_only_10k/w16_rfam15_3k_rfam_only_manifest.json",
+    "manifest_3k_sha256": "82567d8d1ea41f05b4a133693564a664cf342e0158d6c2c1ae392641e38d1d49",
+    "n_rnacentral_affected_rebuilt": 94,
+    "n_rnacentral_searched_in_w16": 156,
+    "n_solely_rnacentral_targets": 9,
+    "n_total_targets": 10000,
+    "n_untouched_verified_zero_rnacentral": 9906,
+    "signed_run_manifest_94_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17a_w14c_audit_and_w15_w16_provenance/task1_provenance_and_rfam_only/w16_rfam_only_10k/signed_run_manifest_94.json",
+    "signed_run_manifest_94_sha256": "9fd79c5a90bc452022ffb7e98207b140b11e234e3294f3433a7f7881b3b1b89b",
+    "w16_10k_genuinely_rebuilt_pure_rfam_stats": {
+      "coverage_pct_ge1": 99.74,
+      "max": 10696,
+      "mean": 120.27,
+      "median": 28,
+      "nonq_eq_0": 26,
+      "nonq_ge_1": 9974,
+      "nonq_ge_1000": 170,
+      "nonq_ge_16": 6297,
+      "nonq_ge_256": 549,
+      "nonq_ge_32": 4643,
+      "nonq_ge_64": 2466,
+      "p75": 62,
+      "p90": 148,
+      "total": 10000
+    },
+    "w16_10k_with_rnacentral_stats": {
+      "coverage_pct_ge1": 99.83,
+      "max": 10696,
+      "mean": 120.29,
+      "median": 28,
+      "nonq_eq_0": 17,
+      "nonq_ge_1": 9983,
+      "nonq_ge_1000": 170,
+      "nonq_ge_16": 6300,
+      "nonq_ge_256": 549,
+      "nonq_ge_32": 4645,
+      "nonq_ge_64": 2467,
+      "p75": 62,
+      "p90": 148,
+      "total": 10000
+    },
+    "w16_3k_genuinely_rebuilt_pure_rfam_stats": {
+      "coverage_pct_ge1": 99.8,
+      "max": 10132,
+      "mean": 91.31,
+      "median": 18,
+      "nonq_eq_0": 6,
+      "nonq_ge_1": 2994,
+      "nonq_ge_1000": 42,
+      "nonq_ge_16": 1627,
+      "nonq_ge_256": 127,
+      "nonq_ge_32": 1112,
+      "nonq_ge_64": 565,
+      "p75": 48,
+      "p90": 113,
+      "total": 3000
+    },
+    "w16_3k_with_rnacentral_stats": {
+      "coverage_pct_ge1": 99.8,
+      "max": 10132,
+      "mean": 91.35,
+      "median": 18,
+      "nonq_eq_0": 6,
+      "nonq_ge_1": 2994,
+      "nonq_ge_1000": 42,
+      "nonq_ge_16": 1629,
+      "nonq_ge_256": 127,
+      "nonq_ge_32": 1113,
+      "nonq_ge_64": 565,
+      "p75": 48,
+      "p90": 113,
+      "total": 3000
+    }
+  }
+}

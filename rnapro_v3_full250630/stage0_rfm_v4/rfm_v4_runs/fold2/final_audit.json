@@ -1,0 +1,68 @@
+{
+  "fold": 2,
+  "status": "PASS",
+  "utc": "2026-12-30T10:56:03.776187+00:00",
+  "checkpoints": [
+    {
+      "step": 3500,
+      "file": "step3500.pt",
+      "bytes": 504035485,
+      "sha256": "fef870aefe22850bd2c67b2a2d9d4ab99b4d6bc524d97a5258d234bf0e5b657e",
+      "keys": 597
+    },
+    {
+      "step": 7000,
+      "file": "step7000.pt",
+      "bytes": 504112605,
+      "sha256": "7d98d4a2945c5b643310808c8fdc5ab8a998b5fcd30e82687ae7711502f46731",
+      "keys": 597
+    },
+    {
+      "step": 10500,
+      "file": "step10500.pt",
+      "bytes": 504144664,
+      "sha256": "6b48f336f5ebba1117978fc4d3e7241edc2dc593721c18a62a4242389f46b467",
+      "keys": 597
+    },
+    {
+      "step": 14000,
+      "file": "step14000.pt",
+      "bytes": 504156376,
+      "sha256": "8ab6f4ab5564003c3204c361a807608035b22cd2408ded13954723d286e5cc92",
+      "keys": 597
+    }
+  ],
+  "updates": 14000,
+  "slots": 28000,
+  "sources": {
+    "DRACO": 5612,
+    "PDB": 16793,
+    "chainbreak": 1105,
+    "RNAStrAlign": 1106,
+    "SPOT_TR0": 2511,
+    "STRAND": 873
+  },
+  "nomsa": {
+    "msa_files_opened": 0,
+    "msa_arrays_loaded": 0,
+    "msa_nonzero_mask_count": 0,
+    "msa_nonzero_value_count": 0,
+    "clean_files_opened": 35760,
+    "unique_clean_files_opened": 6938,
+    "keys_loaded": {
+      "emb": 35760,
+      "ens_pair": 35760,
+      "ens_res": 35760,
+      "reactivity": 35760
+    }
+  },
+  "loss_min": 7.977240784384776e-06,
+  "loss_max": 12.067339897155762,
+  "last100_slot_mean": 0.6766123878091457,
+  "grad_max": 40.62229,
+  "grad_median": 2.1007499999999997,
+  "mean_step_s": 0.6295962142857143,
+  "peak_gib": 37.598,
+  "longest_sample": 1024,
+  "checked_inputs": "5f315a773b56fe960c8388c66729c9178d0ec8299b4e5339508599336ddbb219"
+}

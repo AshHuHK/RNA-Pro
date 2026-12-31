@@ -1,0 +1,16 @@
+{
+  "date_mismatch": 28,
+  "first24_cache_audits_equal": 24,
+  "first24_selected": 85,
+  "guard": "5f68e02edf4561927e60c64df98acadad781c9beeb836ae0ec399768ce9bd4ae",
+  "late": 0,
+  "mismatch_selected": 153,
+  "protein_slots": 2610,
+  "query_dates": "06b2d9e6269c10ecef7b95124682b7615b21affe18a1d005ddd9b12a01f520d5",
+  "replay": "bb72c7210f63804ad2960c676836389b2e8f53b3e2303bc57e5503cd585e5f9e",
+  "scope": "Actual selection replay with signed crop and isolated template seed. No model.",
+  "selected": 17055,
+  "self_hits": 0,
+  "slots": 4000,
+  "status": "PASS"
+}

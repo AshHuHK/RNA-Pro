@@ -1,0 +1,482 @@
+{
+  "coverage_summary": {
+    "baseline_msa357_exact": {
+      "matched_chains": 28,
+      "nonq_ge1": 27,
+      "total_chains": 711
+    },
+    "modality_breakdown": {
+      "chemical_probing_1d_dms": {
+        "all_chains_nonq_ge1": 10,
+        "all_chains_nonq_ge16": 8,
+        "all_chains_nonq_ge64": 8,
+        "total_hints": 40
+      },
+      "chemical_probing_1d_dual_2a3_dms": {
+        "all_chains_nonq_ge1": 390,
+        "all_chains_nonq_ge16": 383,
+        "all_chains_nonq_ge64": 373,
+        "total_hints": 390
+      },
+      "chemical_probing_1d_rdat": {
+        "all_chains_nonq_ge1": 30,
+        "all_chains_nonq_ge16": 13,
+        "all_chains_nonq_ge64": 10,
+        "total_hints": 37
+      },
+      "chemical_probing_1d_shape": {
+        "all_chains_nonq_ge1": 13,
+        "all_chains_nonq_ge16": 12,
+        "all_chains_nonq_ge64": 10,
+        "total_hints": 47
+      },
+      "chemical_probing_1d_single_archii": {
+        "all_chains_nonq_ge1": 219,
+        "all_chains_nonq_ge16": 215,
+        "all_chains_nonq_ge64": 210,
+        "total_hints": 219
+      },
+      "chemical_probing_multiconf_diff2d": {
+        "all_chains_nonq_ge1": 1,
+        "all_chains_nonq_ge16": 1,
+        "all_chains_nonq_ge64": 1,
+        "total_hints": 1
+      },
+      "multiconf_bimodal_pr_ensemble_w2": {
+        "all_chains_nonq_ge1": 1,
+        "all_chains_nonq_ge16": 1,
+        "all_chains_nonq_ge64": 1,
+        "total_hints": 2
+      }
+    },
+    "source_combo_counts": {
+      "msa357_exact+rfam_14_9_nhmmer+rfam_15_0_cmalign_seed": 27,
+      "query_only_ineligible_non_acgu": 1,
+      "query_only_no_legal_homolog": 55,
+      "rfam_14_9_nhmmer": 19,
+      "rfam_14_9_nhmmer+rfam_15_0_cmalign_seed": 562,
+      "rfam_14_9_nhmmer+rnacentral_active_nhmmer": 22,
+      "rfam_14_9_nhmmer+rnacentral_active_nhmmer+rfam_15_0_cmalign_seed": 5,
+      "rfam_15_0_cmalign_seed": 11,
+      "rnacentral_active_nhmmer": 8,
+      "rnacentral_active_nhmmer+rfam_15_0_cmalign_seed": 1
+    },
+    "source_hit_counts": {
+      "msa357_exact": 27,
+      "rfam_14_9_nhmmer": 635,
+      "rfam_15_0_cmalign_seed": 606,
+      "rnacentral_active_nhmmer": 36
+    },
+    "w15_all_711_unique_chains": {
+      "coverage_pct_ge1": 92.12,
+      "max": 16383,
+      "mean": 2037.65,
+      "median": 1164,
+      "median_nonzero": 1293,
+      "min": 0,
+      "nonq_eq_0": 56,
+      "nonq_ge_1": 655,
+      "nonq_ge_1000": 397,
+      "nonq_ge_16": 625,
+      "nonq_ge_256": 525,
+      "nonq_ge_32": 614,
+      "nonq_ge_64": 605,
+      "nonq_ge_8": 631,
+      "p10": 2,
+      "p25": 249,
+      "p75": 2123,
+      "p90": 4810,
+      "total": 711
+    },
+    "w15_eligible_canonical_673_chains": {
+      "coverage_pct_ge1": 92.87,
+      "max": 16383,
+      "mean": 2143.68,
+      "median": 1222,
+      "median_nonzero": 1381,
+      "min": 0,
+      "nonq_eq_0": 48,
+      "nonq_ge_1": 625,
+      "nonq_ge_1000": 396,
+      "nonq_ge_16": 612,
+      "nonq_ge_256": 522,
+      "nonq_ge_32": 604,
+      "nonq_ge_64": 595,
+      "nonq_ge_8": 617,
+      "p10": 25,
+      "p25": 311,
+      "p75": 2168,
+      "p90": 6324,
+      "total": 673
+    },
+    "w15_eligible_hints_all_chains_nonq_ge1": "633/697",
+    "w15_hints_736_all_chains_nonq_ge1": 664
+  },
+  "cutoff_date": "2025-06-30",
+  "deliverables": {
+    "a3m_dir": {
+      "n_files": 711,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/a3m"
+    },
+    "tier1_chain_catalog_jsonl": {
+      "n_unique_chains": 711,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/tier1_chain_catalog.jsonl",
+      "sha256": "4ea761ce38a6401eca556cf33336ce516a1cb2f08bbf5702c6d32a52538f7f76"
+    },
+    "tier1_legal_msa_manifest_json": {
+      "n_hints": 736,
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w15_tier1_legal_rna_msa/tier1_legal_msa_manifest.json",
+      "sha256": "af305ab8a27c41e3021192e8672adcf2fdf065c0b32ca5ed57bd9c39bfbefb6a"
+    }
+  },
+  "elapsed_s": 16.78,
+  "forbidden_or_unproven_sources_excluded": [
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/rna/rfam/",
+      "reason": "README explicitly declares Release 15.1 (4,227 families; post-2025-06-30). NEVER READ FOR ALIGNMENTS.",
+      "stat": {
+        "bytes": 17470,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-06-13T07:16:26Z"
+      },
+      "status": "FORBIDDEN_RFAM_15_1"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/full_alignments/",
+      "reason": "Forensic check revealed accessions RF04357..RF04360 (> RF04310 max of Rfam 15.0) downloaded via Rfam/CURRENT in Feb-Apr 2026; rfam_full.fa (2026-04-20) similarly excluded.",
+      "stat": {
+        "bytes": 253952,
+        "exists": true,
+        "is_dir": true,
+        "mtime_utc": "2026-02-04T06:30:51Z"
+      },
+      "status": "FORBIDDEN_RFAM_15_1_CONTAMINATED"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/rfam_full.fa",
+      "reason": "Built 2026-04-20 from full_alignments/fasta_files containing Rfam 15.1 accessions > RF04310. Strictly excluded.",
+      "stat": {
+        "bytes": 2456427218,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-04-20T09:56:22Z"
+      },
+      "status": "FORBIDDEN_RFAM_15_1_CONTAMINATED"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/rna/RNAcentral/rnacentral.fasta",
+      "reason": "mtime 2025-09-15 (35.4 GB), strictly after 2025-06-30 cutoff. Strictly excluded.",
+      "stat": {
+        "bytes": 35385084388,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2025-09-15T09:21:34Z"
+      },
+      "status": "FORBIDDEN_POST_20250630"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rebuilt_modified/protenix_prepared/rna_msa",
+      "reason": "References Kaggle stanford-rna-3d-folding part2 overlays (post-cutoff unproven). Strictly excluded.",
+      "stat": {
+        "bytes": 4096,
+        "exists": true,
+        "is_dir": true,
+        "mtime_utc": "2026-08-14T02:16:07Z"
+      },
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/protenix_v2_msa_template_bundle_20261224/rna_msa",
+      "reason": "Merged Kaggle Part 2 + external snapshots without per-sequence <=2025-06-30 DB proof. Strictly excluded.",
+      "stat": {
+        "bytes": 4096,
+        "exists": true,
+        "is_dir": true,
+        "mtime_utc": "2026-12-24T17:58:52Z"
+      },
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/Protenix_nft/foldbench/cache/rna_msa",
+      "reason": "FoldBench 2026-09 cache without <=2025-06-30 DB proof; 47 files. Strictly excluded.",
+      "stat": {
+        "bytes": 4096,
+        "exists": true,
+        "is_dir": true,
+        "mtime_utc": "2026-09-07T03:53:04Z"
+      },
+      "status": "EXCLUDED_UNPROVEN_CUTOFF"
+    },
+    {
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/rna_msa/rna_sequence_to_pdb_chains.json (8 extra beyond msa357)",
+      "reason": "Contains PDBs with unknown/unverified release_date in release_date_cache (e.g. 9bdn/9bdp); only Codex #2 §357-approved rna_msa_sequence357.json used.",
+      "stat": {
+        "bytes": 2473879,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-02-06T04:14:13Z"
+      },
+      "status": "EXCLUDED_UNPROVEN_EXTRA_PDBS"
+    }
+  ],
+  "generated_utc": "2026-12-30T17:31:42Z",
+  "legal_pre_20250630_sources_used": [
+    {
+      "chains_hit_nonq_ge1": 27,
+      "id": "msa357_exact",
+      "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/phase0_full250630/stage0_shards/rna_msa_sequence357.json",
+      "release_date": "<=2025-06-30 (Codex #2 §357 frozen keep8515 Protenix-v1 RNA MSA)",
+      "sha256": "ad03e18c34ccdc269fecf4c00fbb2633ce83de650786bc83283e6350a35a9dfb",
+      "stat": {
+        "bytes": 1816953,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-12-30T11:22:35Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED"
+    },
+    {
+      "chains_hit_nonq_ge1": 635,
+      "id": "rfam_14_9_nhmmer",
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rfam_14_9_clust_seq_id_90_cov_80_rep_seq.fasta",
+      "release_date": "2022-11 (Rfam 14.9; official AlphaFold 3 / Protenix-v1 clustered DB, 871,599 seqs)",
+      "sha256": "55ef718071244ad7433678ba249aaeb67707b499f0189a38edadca8d64972318",
+      "stat": {
+        "bytes": 228433680,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-01-16T09:36:06Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "tool": "Protenix_v3 Nhmmer (HMMER 3.4, -E 1e-3 --rna --F3 <0.02 if L<50 else 1e-5>, max_sequences=10000)"
+    },
+    {
+      "chains_hit_nonq_ge1": 36,
+      "id": "rnacentral_active_nhmmer",
+      "n_searched": 92,
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/rnacentral_active_seq_id_90_cov_80_linclust.fasta",
+      "release_date": "2022-09 (RNAcentral v21.0 active; official AlphaFold 3 / Protenix-v1 linclust DB)",
+      "stat": {
+        "bytes": 13860314914,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-01-16T09:41:59Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "tool": "Protenix_v3 Nhmmer (HMMER 3.4, -E 1e-3 --rna --F3 <0.02 if L<50 else 1e-5>, max_sequences=10000)"
+    },
+    {
+      "chains_hit_nonq_ge1": 0,
+      "id": "nt_rna_2023_02_23_nhmmer",
+      "n_searched": 0,
+      "path": "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/search_database/nt_rna_2023_02_23_clust_seq_id_90_cov_80_rep_seq.fasta",
+      "release_date": "2023-02-23 (NCBI nt_rna snapshot; official AlphaFold 3 / Protenix-v1 clustered DB)",
+      "stat": {
+        "bytes": 80977012680,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2026-01-16T09:40:42Z"
+      },
+      "status": "LEGAL_PRE_20250630_AVAILABLE_NOT_RUN",
+      "tool": "Protenix_v3 Nhmmer (HMMER 3.4, -E 1e-3 --rna --F3 <0.02 if L<50 else 1e-5>, max_sequences=10000)"
+    },
+    {
+      "chains_hit_nonq_ge1": 606,
+      "id": "rfam_15_0_cmalign_seed",
+      "release_date": "2024-09-17 (Rfam 15.0, verified 4,178 families, max accession RF04310; identical to W4 anchor)",
+      "rfam_clanin_sha256": "7673c105ca4fea52eee19c01ba7ba9b5e76eed490ec126df09a039b2ae8f5d11",
+      "rfam_cm_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/RFMcoFold_deployment_20261202/assets/rfam15/Rfam.cm",
+      "rfam_cm_sha256": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8",
+      "rfam_readme_sha256": "fd435d38b3e0a7307d60c1d25292ac627c54552f09c0cc7b7f6bec3aaa4540c4",
+      "rfam_seed_gz_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rfam/Rfam.seed.gz",
+      "rfam_seed_gz_sha256": "b06ac74d772609e863c5e1906eb491d699e9d325c5f22f4fc78126a808ad0bed",
+      "stat_seed_gz": {
+        "bytes": 5083331,
+        "exists": true,
+        "is_dir": false,
+        "mtime_utc": "2024-09-17T11:44:48Z"
+      },
+      "status": "LEGAL_PRE_20250630_USED",
+      "tool": "Infernal 1.1.4 cmscan (--rfam --cut_ga --nohmmonly --fmt 2 --clanin) + cmalign --mapali Rfam.seed.gz (plus strand, cov>=max(20,0.4*L))"
+    }
+  ],
+  "node": "agy_4090",
+  "schema_version": "w15_tier1_legal_rna_msa_provenance_v1",
+  "ticket": "W15_4090_TIER1_LEGAL_RNA_MSA",
+  "upstream_tier1_index": {
+    "n_canonical_acgu_chains": 710,
+    "n_hints": 736,
+    "n_non_acgu_chains": 1,
+    "n_unique_chains": 711,
+    "path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w5_eval_v3_and_tfg_pack/tier1_tfg_hints_pack/tier1_hints_index.jsonl",
+    "sha256": "6379bea774e9473b3ff7a66dda33b90d8ddda932864c005a26e1f0551eb843d5"
+  },
+  "w14b_live_compatibility_checks": {
+    "all_736_hints_per_chain_sha_and_query_reverified": true,
+    "raw_msa_featurize_top10_spot_checks": [
+      {
+        "length": 120,
+        "msa_shape": [
+          16384,
+          120
+        ],
+        "n_raw_a3m_seqs": 16384,
+        "nonq_depth": 16383,
+        "sample_hint": "T1_ARCHII609_116_5s_Homo-sapiens-1",
+        "seq_sha256": "773f1c95d35a438e1698716cd890d73efcfa586a59a6298d3bf7b8d1fbb94877",
+        "sources_used": [
+          "msa357_exact",
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 122,
+        "msa_shape": [
+          10700,
+          122
+        ],
+        "n_raw_a3m_seqs": 10700,
+        "nonq_depth": 10699,
+        "sample_hint": "T1_ARCHII609_078_5s_Cryptosporidium-parvum-1",
+        "seq_sha256": "e6ad9d936fefc18b741ccb5dfba6e140649e6994cfc2ad12c4720e016db81128",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 118,
+        "msa_shape": [
+          10699,
+          118
+        ],
+        "n_raw_a3m_seqs": 10699,
+        "nonq_depth": 10698,
+        "sample_hint": "T1_ARCHII609_188_5s_Pythium-hydnosporum-1",
+        "seq_sha256": "c97df63904b01689beede00a80c25e066eb0c2b9a3c88a6f6a718993da4e16cb",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 118,
+        "msa_shape": [
+          10697,
+          118
+        ],
+        "n_raw_a3m_seqs": 10697,
+        "nonq_depth": 10696,
+        "sample_hint": "T1_ARCHII609_239_5s_Tremella-mesenterica-2",
+        "seq_sha256": "9f086da8151c77c2420fb8f224a6c88b8fab57cd963d73c5a0522b2b86b0a332",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 118,
+        "msa_shape": [
+          10696,
+          118
+        ],
+        "n_raw_a3m_seqs": 10696,
+        "nonq_depth": 10695,
+        "sample_hint": "T1_ARCHII609_069_5s_Coleochaete-scutata-1",
+        "seq_sha256": "c51e2cc16f5991f876d6c4ea0a1dc0c7a6d8423614a29e587e89bde61c4b8352",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 120,
+        "msa_shape": [
+          10695,
+          120
+        ],
+        "n_raw_a3m_seqs": 10695,
+        "nonq_depth": 10694,
+        "sample_hint": "T1_ARCHII609_079_5s_Cycas-revoluta-1",
+        "seq_sha256": "3a1c1e8a32ae63c3633ab49463ff340837e6910fcb0d037007dad850a821b4d1",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 121,
+        "msa_shape": [
+          10694,
+          121
+        ],
+        "n_raw_a3m_seqs": 10694,
+        "nonq_depth": 10693,
+        "sample_hint": "T1_ARCHII609_093_5s_Euplotes-aediculatus-1",
+        "seq_sha256": "26588bc335bd9afea4cefb2176afbfc8588542ad31b36a6e228cf6d038e71f40",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 120,
+        "msa_shape": [
+          10694,
+          120
+        ],
+        "n_raw_a3m_seqs": 10694,
+        "nonq_depth": 10693,
+        "sample_hint": "T1_ARCHII609_094_5s_Euplotes-vannus-1",
+        "seq_sha256": "9a313c3c391bdc2c8cd264f54bbcdf026eb444aec638ff0fc18f52b6ed8bf873",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 120,
+        "msa_shape": [
+          10694,
+          120
+        ],
+        "n_raw_a3m_seqs": 10694,
+        "nonq_depth": 10693,
+        "sample_hint": "T1_ARCHII609_011_5s_Arabidopsis-thaliana-1",
+        "seq_sha256": "b63708d4d5fa00105bd345bed00d8df30ee6ff96256afb961c0dc260d1b3f414",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      },
+      {
+        "length": 120,
+        "msa_shape": [
+          10693,
+          120
+        ],
+        "n_raw_a3m_seqs": 10693,
+        "nonq_depth": 10692,
+        "sample_hint": "T1_ARCHII609_107_5s_Gnetum-gnemon-1",
+        "seq_sha256": "e3d2d27dd62ec5348771fec5f932e5afc305138fd730a305084f5a3273e9c3af",
+        "sources_used": [
+          "rfam_14_9_nhmmer",
+          "rfam_15_0_cmalign_seed"
+        ]
+      }
+    ],
+    "verify_tfg_msa_contract_passed": true,
+    "xsi_kta_2chain_distilled_featurizer_check": {
+      "depth_feat_hex": "0x0.0p+0",
+      "hint_id": "T1_XSI_KTA_PMC4755865",
+      "n_chain_receipts": 2,
+      "nonq_depth": 0,
+      "raw_counters": {
+        "rna_unpair_num_alignments": 1,
+        "rna_unpaired_num_alignments": 1
+      }
+    }
+  }
+}

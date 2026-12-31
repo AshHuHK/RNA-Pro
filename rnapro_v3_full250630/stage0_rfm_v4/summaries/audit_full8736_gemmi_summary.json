@@ -1,0 +1,217 @@
+{
+  "cutoff": "2025-06-30",
+  "candidate_union": 8736,
+  "train_abc": 7938,
+  "hist8373": 8373,
+  "bridge798_outside_train_abc": 798,
+  "base_clean_7598": 7598,
+  "late340_item_level_audit": {
+    "total": 340,
+    "safe_zero_training_field_touch": 243,
+    "touches_training_fields_or_unverified": 97,
+    "safe_top_categories": [
+      [
+        "em_admin",
+        182
+      ],
+      [
+        "citation",
+        142
+      ],
+      [
+        "citation_author",
+        121
+      ],
+      [
+        "em_software",
+        97
+      ],
+      [
+        "pdbx_entry_details",
+        31
+      ],
+      [
+        "audit_author",
+        9
+      ],
+      [
+        "pdbx_database_related",
+        6
+      ],
+      [
+        "struct",
+        3
+      ],
+      [
+        "em_author_list",
+        2
+      ],
+      [
+        "pdbx_contact_author",
+        2
+      ],
+      [
+        "pdbx_SG_project",
+        2
+      ],
+      [
+        "pdbx_database_status",
+        2
+      ],
+      [
+        "pdbx_modification_feature",
+        1
+      ]
+    ],
+    "touched_top_categories": [
+      [
+        "em_admin",
+        81
+      ],
+      [
+        "atom_site",
+        79
+      ],
+      [
+        "chem_comp_atom",
+        71
+      ],
+      [
+        "chem_comp_bond",
+        71
+      ],
+      [
+        "chem_comp",
+        59
+      ],
+      [
+        "struct_conn",
+        41
+      ],
+      [
+        "pdbx_modification_feature",
+        39
+      ],
+      [
+        "entity",
+        38
+      ],
+      [
+        "pdbx_struct_conn_angle",
+        32
+      ],
+      [
+        "struct_ref",
+        26
+      ],
+      [
+        "pdbx_poly_seq_scheme",
+        22
+      ],
+      [
+        "pdbx_entry_details",
+        18
+      ],
+      [
+        "struct_ref_seq",
+        17
+      ],
+      [
+        "pdbx_struct_sheet_hbond",
+        16
+      ],
+      [
+        "pdbx_validate_torsion",
+        16
+      ]
+    ]
+  },
+  "bridge798_gemmi_audit": {
+    "total": 798,
+    "date_status": {
+      "first_and_last_le_cutoff": 798
+    },
+    "bio_status": {
+      "VALID_3D": 558,
+      "tiny_rna_lt4(n=2)": 77,
+      "tiny_rna_lt4(n=0)": 59,
+      "res_gt_9": 29,
+      "tiny_rna_lt4(n=3)": 61,
+      "tiny_rna_lt4(n=1)": 14
+    },
+    "valid_3d_first_and_last_le_cutoff": 558,
+    "valid_3d_domain_breakdown": {
+      "MIXED": 100,
+      "RNP": 185,
+      "RNA": 273
+    },
+    "valid_3d_late_metadata_only": 0,
+    "cache_vs_cif_first_date_diffs_count": 22,
+    "cache_vs_cif_first_date_diffs_sample": [
+      {
+        "pdb": "1dv4",
+        "cache": "1999-12-02",
+        "cif_first": "2000-02-02",
+        "cif_last": "2024-02-07"
+      },
+      {
+        "pdb": "1tra",
+        "cache": "1979-03-14",
+        "cif_first": "1986-07-14",
+        "cif_last": "2024-02-14"
+      },
+      {
+        "pdb": "2bu1",
+        "cache": "2000-09-21",
+        "cif_first": "2005-08-18",
+        "cif_last": "2024-05-01"
+      },
+      {
+        "pdb": "2c4q",
+        "cache": "2000-10-19",
+        "cif_first": "2005-11-07",
+        "cif_last": "2023-12-13"
+      },
+      {
+        "pdb": "2c4y",
+        "cache": "2000-12-28",
+        "cif_first": "2006-01-05",
+        "cif_last": "2023-12-13"
+      },
+      {
+        "pdb": "2c4z",
+        "cache": "2000-12-28",
+        "cif_first": "2006-01-05",
+        "cif_last": "2023-12-13"
+      },
+      {
+        "pdb": "2iz9",
+        "cache": "2000-03-19",
+        "cif_first": "2006-07-27",
+        "cif_last": "2024-05-01"
+      },
+      {
+        "pdb": "3rtj",
+        "cache": "1994-01-31",
+        "cif_first": "2011-08-31",
+        "cif_last": "2020-07-29"
+      },
+      {
+        "pdb": "3tra",
+        "cache": "1985-11-08",
+        "cif_first": "1987-11-06",
+        "cif_last": "2024-02-28"
+      },
+      {
+        "pdb": "3zd5",
+        "cache": "2006-07-18",
+        "cif_first": "2012-12-12",
+        "cif_last": "2024-05-08"
+      }
+    ]
+  },
+  "projected_clean_totals": {
+    "strict_zero_post_cutoff_rev": 8156,
+    "plus_item_verified_metadata_only_late": 8399
+  }
+}

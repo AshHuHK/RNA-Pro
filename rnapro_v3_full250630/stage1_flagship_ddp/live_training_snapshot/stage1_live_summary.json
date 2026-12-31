@@ -1,0 +1,26 @@
+{
+  "arm": "RNAPRO_V3_STAGE1_3500_2GPU_OFFICIAL",
+  "latest_clash": 9e-06,
+  "latest_ema_sha16": "c9408e9da2e04b57",
+  "latest_gn_rnet2_pre": 0.00489,
+  "latest_live_sha16": "08c7ebfd7e3b0b8a",
+  "latest_loss": 1.95208,
+  "max_rnet2_ratio_post400": 0.278682,
+  "max_rnet2_ratio_steps_1_250": 0.183998,
+  "max_rnet2_ratio_steps_251_400": 0.243358,
+  "rnet2_clipped_steps": 0,
+  "rnet2_guardrail_amendment": {
+    "approved_hard_stop": 0.75,
+    "approved_warn": 0.4,
+    "old_hard_stop": 0.25,
+    "overlap_251_400_bit_exact_steps": 150
+  },
+  "rnet2_warnings_ge_040": 0,
+  "seg1_target": 2500,
+  "snapshot_latest_step": 580,
+  "total_steps_target": 3500,
+  "verified_checkpoints": {
+    "ckpt_step_0250_sums_sha256": "d7bfb24661738ef03b5fc62681aeed8ee7f7722805880dcff43a4d0d61a27b51",
+    "ckpt_step_0500_sums_sha256": "b521916f5b90bd9ab7443e201437d89f4b3405994880f2579f370848b23b2afd"
+  }
+}

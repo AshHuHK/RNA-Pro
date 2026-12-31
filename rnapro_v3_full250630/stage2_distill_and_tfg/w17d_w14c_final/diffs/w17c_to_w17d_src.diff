@@ -1,0 +1,199 @@
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/consume381.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/consume381.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/consume381.py	2026-12-31 02:44:00.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/consume381.py	2026-12-31 03:14:54.000000000 +0000
+@@ -283,6 +283,12 @@
+     need(ts_path.is_absolute() and ts_path.resolve() == ts_path and ts_path == authz.PIN_TEMPLATE_SNAPSHOT_PATH,
+          'unapproved template_snapshot_json in worker cfg')
+     need(raw_ts_sha == authz.PIN_TEMPLATE_SNAPSHOT_SHA, 'unapproved expected_template_snapshot_sha256 in worker cfg')
++    # W17d (NEXT391): worker cfg MUST carry an authorized matched (crop_size, full_max_tokens) pair!
++    authz.verify_student_debug_size(
++        {'allowed_student_debug_sizes': authz.ALLOWED_STUDENT_DEBUG_SIZES},
++        cfg.get('crop_size'),
++        cfg.get('full_max_tokens'),
++    )
+ 
+ 
+ def compute_public_id_digests(public_ok_map):
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/run_w14b_full_closure_verification.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/run_w14b_full_closure_verification.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/run_w14b_full_closure_verification.py	2026-12-31 02:29:02.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/run_w14b_full_closure_verification.py	2026-12-31 03:14:54.000000000 +0000
+@@ -1497,6 +1497,8 @@
+                 template_snapshot_json=auth381.PIN_TEMPLATE_SNAPSHOT_PATH,
+                 expected_template_snapshot_sha256=auth381.PIN_TEMPLATE_SNAPSHOT_SHA,
+                 rnet2_max_rms_ratio=auth_ratio,
++                crop_size=384,
++                full_max_tokens=384,
+             )
+             base.update(ov)
+             return NS(**base)
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/stage2_s2fix369_core.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/stage2_s2fix369_core.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/stage2_s2fix369_core.py	2026-12-31 02:24:03.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/stage2_s2fix369_core.py	2026-12-31 03:14:54.000000000 +0000
+@@ -53,7 +53,7 @@
+ 
+ # Pinned immutable external contract & reference digests (`CONTRACT369`, `spec369`, `VERDICT377`)
+ CONTRACT_VERSION = "S2-FIX-369.1"
+-PACKAGE_EDITION = "W14c_S2FIX389_W17C"
++PACKAGE_EDITION = "W14c_S2FIX391_W17D"
+ MASTER_PLAN_PATH = PHASE0 / "RNAPRO_V3_STAGE1_15_CONF_MASTER_PLAN_FINAL.md"
+ MASTER_PLAN_SHA256 = "af3a92a6780a6e373664cc54887f41a0de0d595a2e71478a1f8dab8a0a16fd7c"
+ CONTRACT369_PATH = C2_P368 / "CONTRACT369.md"
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/train_rnapro_v3_stage2_distill_ddp_v1_3.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/train_rnapro_v3_stage2_distill_ddp_v1_3.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/train_rnapro_v3_stage2_distill_ddp_v1_3.py	2026-12-31 02:29:01.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/train_rnapro_v3_stage2_distill_ddp_v1_3.py	2026-12-31 03:14:54.000000000 +0000
+@@ -732,7 +732,10 @@
+     core.check(args.use_rfm==args.use_rnet2==args.prebuild_tbm_bridge==args.enable_rna_msa==args.deterministic==args.rnp_interface_safe_crop==1,"student switches")
+     core.check(not args.enable_tbm and not args.tbm_approval_json and not args.expected_tbm_approval_sha256 and
+                not args.allow_custom_rna_msa_index and not args.use_bf16_trunk,"student policy")
+-    core.check((args.seed,args.total_steps,args.crop_size,args.full_max_tokens,args.diff_bs,args.diff_chunk)==(20261231,3,384,384,4,2),"student schedule policy")
++    core.check((args.seed,args.total_steps,args.diff_bs,args.diff_chunk)==(20261231,3,4,2),"student schedule policy")
++    verified_crop_size, verified_full_max_tokens = auth381.verify_student_debug_size(
++        authority, args.crop_size, args.full_max_tokens
++    )
+     core.check(args.parity_smoke in (0,3) and (args.parity_smoke==3 or args.resume is not None),"isolated parity or restore only")
+     if args.resume is not None:
+         auth381.output_dir(args.resume)
+@@ -858,6 +861,9 @@
+             "template_snapshot_sha256":ban_set.template_snapshot_sha256,
+             "template_parser_version":ban_set.template_parser_version,
+             "template_snapshot_n_entries":ban_set.template_snapshot["n_entries"],
++            "student_debug_crop_size":verified_crop_size,
++            "student_debug_full_max_tokens":verified_full_max_tokens,
++            "allowed_student_debug_sizes":[list(p) for p in auth381.require_allowed_student_debug_sizes(authority)],
+             "expected_rnet2_max_rms_ratio_hex":expected_ratio.hex(),
+             "authority_sha256":authority["authority_sha256"],
+             "expected_teacher_signature_sha256":boundary.digest(authority["expected_teacher_signature"]),
+@@ -890,8 +896,8 @@
+             "w_clash": float(args.w_clash),
+             "w_bond": float(args.w_bond),
+             "w_rg": float(args.w_rg),
+-            "crop_size": int(args.crop_size),
+-            "full_max_tokens": int(args.full_max_tokens),
++            "crop_size": int(verified_crop_size),
++            "full_max_tokens": int(verified_full_max_tokens),
+             "diff_bs": int(args.diff_bs),
+             "diff_chunk": int(args.diff_chunk),
+             "lr_host": float(args.lr_host),
+@@ -1000,8 +1006,8 @@
+             "rfm_stage2_full_bindings": str(args.rfm_stage2_full_bindings),
+             "rna_msa_index_json": str(args.rna_msa_index_json),
+             "rnet2_search_dirs": rnet2_dirs,
+-            "crop_size": int(args.crop_size),
+-            "full_max_tokens": int(args.full_max_tokens),
++            "crop_size": int(verified_crop_size),
++            "full_max_tokens": int(verified_full_max_tokens),
+             "rnp_interface_safe_crop": bool(args.rnp_interface_safe_crop),
+             "rna_msa_drop_prob": float(args.rna_msa_drop_prob),
+             "rfm_drop_prob": float(args.rfm_drop_prob),
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/w14c_anchor.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/w14c_anchor.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/w14c_anchor.py	2026-12-31 02:44:42.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/w14c_anchor.py	2026-12-31 03:15:27.000000000 +0000
+@@ -1,2 +1,2 @@
+-"""Pinned SHA-256 of W17c authority JSON (zero AST asserts)."""
+-AUTHORITY_SHA256 = "11313247de9b5375fa6c75a3eb3ec5786e8a2acc08a31b59c1816f5ca4746c38"
++"""Pinned SHA-256 of W17d authority JSON (zero AST asserts)."""
++AUTHORITY_SHA256 = "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef"
+diff -ruN '--exclude=__pycache__' '--exclude=*.pyc' /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/w14c_authority.py /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/w14c_authority.py
+--- /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17c_w14c_cache_and_loop_closure/src/w14c_authority.py	2026-12-31 02:29:01.000000000 +0000
++++ /inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/w14c_authority.py	2026-12-31 03:14:54.000000000 +0000
+@@ -1,7 +1,8 @@
+-"""W14c-v2 (W17b) debug authority. One operator-pinned map, separate from all run artifacts.
++"""W14c-v4 (W17d) debug authority. One operator-pinned map, separate from all run artifacts.
+ No production credentials or Step-0 fallback. Legacy fixtures are read-only tests.
+-Closes NEXT383 #1 (template mmCIF first-revision date gating), NEXT383 #2 (zero-leak external
+-ban cross-attestation), W17a rfam15_10k regex fix, and external-authority rnet2_max_rms_ratio.
++Closes NEXT383 #1/#2, W17a rfam15_10k regex fix, external-authority rnet2_max_rms_ratio,
++NEXT389 #1/#2/Enh3 (anchored cache PKL snapshot, online audit loop, check_injection recomputation),
++and NEXT391 (externally authorized paired student debug sizes [[384, 384], [512, 512]]).
+ ZERO `assert` statements (`python -O` resilient).
+ """
+ from pathlib import Path
+@@ -9,7 +10,7 @@
+ import stage2_s2fix369_core as core
+ 
+ H = core.HUB
+-J = H / 'node4090/w17c_w14c_cache_and_loop_closure'
++J = H / 'node4090/w17d_w14c_512_student_entry_closure'
+ X = J / 'src'
+ V = H / 'node4090/w14b_stage2_s2fix369_2/gpu_smoke_out'
+ PAR = H / 'phase0_full250630/stage1_2gpu_official_20261230/smoke3_2gpu/smoke_ckpt_step_0002'
+@@ -49,6 +50,9 @@
+ )
+ PIN_TEMPLATE_SNAPSHOT_N_ENTRIES = 81
+ 
++# W17d (NEXT391): externally authorized paired student debug sizes ONLY (matched crop_size == full_max_tokens).
++ALLOWED_STUDENT_DEBUG_SIZES = [[384, 384], [512, 512]]
++
+ LEGACY = dict(
+     schedule='2df58c894970eb5c5bb905379612cf112cb15c1d384ce1895597048c5a842233',
+     steps='e742e3bc091c6d18c676ff97d30671b2864fd1b3e01282cfafa2d98c199a60aa',
+@@ -133,6 +137,45 @@
+     return ratio
+ 
+ 
++def parse_allowed_student_debug_sizes(raw, label='allowed_student_debug_sizes'):
++    require(isinstance(raw, list) and len(raw) > 0, label + ' must be non-empty list of [crop_size, full_max_tokens] pairs')
++    pairs = []
++    seen = set()
++    for item in raw:
++        require(isinstance(item, list) and len(item) == 2, label + ' entries must be 2-element lists')
++        c, f = item[0], item[1]
++        require(type(c) is int and type(f) is int and c > 0 and f > 0, label + ' entries must be positive ints')
++        require(c == f, label + ' entries must be matched pairs (crop_size == full_max_tokens)')
++        pair = (c, f)
++        require(pair not in seen, label + ' contains duplicate pair')
++        seen.add(pair)
++        pairs.append(pair)
++    return tuple(pairs)
++
++
++def require_allowed_student_debug_sizes(auth):
++    """Read explicitly pinned paired student debug sizes from external authority (NO default, exact match required)."""
++    require(isinstance(auth, dict) and 'allowed_student_debug_sizes' in auth,
++            'allowed_student_debug_sizes missing from external authority')
++    pairs = parse_allowed_student_debug_sizes(auth['allowed_student_debug_sizes'])
++    expected_pairs = tuple((a, b) for a, b in ALLOWED_STUDENT_DEBUG_SIZES)
++    require(pairs == expected_pairs,
++            f'unapproved allowed_student_debug_sizes in external authority: {list(pairs)} != {list(expected_pairs)}')
++    return pairs
++
++
++def verify_student_debug_size(auth, crop_size, full_max_tokens):
++    """Verify student (crop_size, full_max_tokens) is an explicitly authorized matched pair."""
++    allowed = require_allowed_student_debug_sizes(auth)
++    require(type(crop_size) is int and type(full_max_tokens) is int and crop_size > 0 and full_max_tokens > 0,
++            'student debug crop_size/full_max_tokens must be positive ints')
++    require(crop_size == full_max_tokens,
++            f'mismatched student debug size ({crop_size}, {full_max_tokens}); must be matched pair in {list(allowed)}')
++    require((crop_size, full_max_tokens) in allowed,
++            f'unapproved student debug size ({crop_size}, {full_max_tokens}); allowed={list(allowed)}')
++    return (crop_size, full_max_tokens)
++
++
+ def legacy():
+     # Reference expectations are taken from the unmodified, independently signed fixtures,
+     # never from the supplied candidate or from its transport manifest.
+@@ -152,6 +195,7 @@
+         legacy_schedule=dict(LEGACY), roster={'rfam': ['RF00167'], 'tfg': ['T1_XSI_KTA_PMC4755865']},
+         seed_prefix=dict(SEEDS), expected_rnet2_max_rms_ratio=0.25,
+         expected_rnet2_max_rms_ratio_hex=(0.25).hex(),
++        allowed_student_debug_sizes=[list(p) for p in ALLOWED_STUDENT_DEBUG_SIZES],
+         ban_attestation=dict(EXPECTED_BAN_ATTESTATION_BLOCK),
+         template_snapshot=dict(EXPECTED_TEMPLATE_SNAPSHOT_BLOCK),
+     )
+@@ -173,6 +217,7 @@
+     require(doc.get('template_snapshot') == EXPECTED_TEMPLATE_SNAPSHOT_BLOCK, 'template_snapshot authority binding')
+     verified(PIN_TEMPLATE_SNAPSHOT_PATH, PIN_TEMPLATE_SNAPSHOT_SHA)
+     require_rnet2_max_rms_ratio(doc)
++    require_allowed_student_debug_sizes(doc)
+     for name, pin in doc['code'].items():
+         require(Path(name).name == name, 'file name')
+         verified(X / name, pin)
+@@ -263,6 +308,7 @@
+     _verify_cli_ban_attestation(args, auth)
+     _verify_cli_template_snapshot(args, auth)
+     _verify_cli_rnet2_ratio(args, auth)
++    verify_student_debug_size(auth, getattr(args, 'crop_size', None), getattr(args, 'full_max_tokens', None))
+     return auth
+ 
+ 

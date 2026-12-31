@@ -1,0 +1,27 @@
+{
+  "allowed_write_root": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/tests/regression_runs",
+  "argv": [
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/src/build_stage2_mixed_schedule_v3.py",
+    "--rfam_manifests",
+    "x",
+    "--expected_rfam_manifest_shas",
+    "{}",
+    "--tfg_manifests",
+    "y",
+    "--expected_tfg_manifest_shas",
+    "{}",
+    "--out_dir",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/tests/regression_runs/NON_PRODUCTION_DEBUG_cache_optO/tmp/NON_PRODUCTION_DEBUG_w14c_ver_zk_2sz78/NON_PRODUCTION_DEBUG_R9_381_cli_sched_missing_authority"
+  ],
+  "existing_dir_mkdir_probes": [],
+  "forbidden_read_attempts": [],
+  "n_writes_within_allowed_root": 0,
+  "non_debug_writes": [],
+  "pid": 3787321,
+  "ppid": 3784451,
+  "python_optimize_O": true,
+  "spawned_subprocess_count": 0,
+  "spawned_subprocesses": [],
+  "unique_write_dirs": [],
+  "write_escape_attempts": []
+}

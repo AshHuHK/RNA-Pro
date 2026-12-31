@@ -1,0 +1,131 @@
+{
+  "cutoff": "2025-06-30",
+  "counts": {
+    "inner_train": 7146,
+    "f0": 99,
+    "f1": 87,
+    "f2": 81,
+    "clean7413": 7413,
+    "train_abc_250630": 7938,
+    "extra525_in_train_abc": 525,
+    "research185": 185,
+    "late340": 340,
+    "other525": 0,
+    "base_clean_7598": 7598,
+    "late340_metadata_only_safe": 169,
+    "late340_substantive_or_unknown": 171,
+    "clean_plus_metadata_only_late": 7767,
+    "all_hist_pdbs_in_closure": 8373,
+    "bridge435_outside_train_abc": 798
+  },
+  "domain_counts_7598": {
+    "RNP": 4802,
+    "RNA": 1688,
+    "MIXED": 1108
+  },
+  "domain_counts_with_meta_only_late": {
+    "RNP": 4894,
+    "RNA": 1708,
+    "MIXED": 1165
+  },
+  "late340_breakdown": {
+    "substantive_or_unknown": 171,
+    "metadata_only_safe": 169
+  },
+  "late340_post_cutoff_groups_top20": [
+    [
+      "Data collection",
+      269
+    ],
+    [
+      "Experimental summary",
+      194
+    ],
+    [
+      "Database references",
+      142
+    ],
+    [
+      "Structure summary",
+      103
+    ],
+    [
+      "Data processing",
+      102
+    ],
+    [
+      "Atomic model",
+      79
+    ],
+    [
+      "Derived calculations",
+      45
+    ],
+    [
+      "Non-polymer description",
+      32
+    ],
+    [
+      "Advisory",
+      21
+    ],
+    [
+      "Polymer sequence",
+      16
+    ],
+    [
+      "Other",
+      13
+    ],
+    [
+      "Refinement description",
+      12
+    ],
+    [
+      "Source and taxonomy",
+      10
+    ],
+    [
+      "Author supporting evidence",
+      3
+    ]
+  ],
+  "bridge435_breakdown": {
+    "valid_le_cutoff_no_late_rev": 435,
+    "post_cutoff_or_no_date": 363
+  },
+  "bridge435_valid_le_cutoff_count": 435,
+  "train_abc_row_keys": [
+    "bioassembly_pkl",
+    "block_g",
+    "built_new",
+    "cif_path",
+    "domain",
+    "has_rna_msa",
+    "length_bucket",
+    "method",
+    "n_atoms",
+    "n_prot_resolved",
+    "n_prot_tokens",
+    "n_rna_chains",
+    "n_rna_resolved",
+    "n_rna_tokens",
+    "n_tokens",
+    "pdb_id",
+    "release_date",
+    "resolution",
+    "rna_chains",
+    "rna_layout_len",
+    "status",
+    "window"
+  ],
+  "rfm_v3_existing_annotated_pdbs_in_7938": 1845,
+  "rfm_v4_pdbs_needing_rnapolis_annotation_in_7938": 6093,
+  "unique_rna_seq_shas_in_7938": 4874,
+  "rnet2_cached_shas_total": 3805,
+  "rnet2_covered_in_7938": 3805,
+  "rnet2_missing_in_7938": 1069,
+  "rt_rna_msa_seq_shas_total": 6144,
+  "rt_rna_msa_covered_in_7938": 4844,
+  "wl_msa_nodeB_keys": 8247
+}

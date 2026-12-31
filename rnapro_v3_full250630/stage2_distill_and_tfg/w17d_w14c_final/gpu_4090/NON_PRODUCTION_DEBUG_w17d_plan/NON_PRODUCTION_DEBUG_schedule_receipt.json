@@ -1,0 +1,19 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "built": true,
+  "production_authorized": false,
+  "run": {
+    "elapsed_s": 6.82,
+    "label": "schedule_cpu",
+    "log_path": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_w17d_plan/NON_PRODUCTION_DEBUG_schedule.log",
+    "log_sha256": "98d2813a833429954d25245c0f3749251a46429be312c1c3ab3f9f171eab09eb",
+    "rc": 0
+  },
+  "schedule_dir": "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/rnapro_v3_6xh800_20261229/node4090/w17d_w14c_512_student_entry_closure/gpu_4090/NON_PRODUCTION_DEBUG_w17d_plan/NON_PRODUCTION_DEBUG_schedule",
+  "shas": {
+    "schedule": "3cffb93e7c74fea103721193592d74458d03fe06f5431a7e5065bc3651c48826",
+    "source": "bec193ea43c799396ef5bdbb78a4a59a8eabe84b053f8ed7d80b0f834c475653",
+    "steps": "bc98b7c9c912d9085f48f6582dedf2db4d386dfc4ecb5fe7ede5da8e51465ff8"
+  }
+}

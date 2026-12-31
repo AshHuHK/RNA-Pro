@@ -1,0 +1,163 @@
+{
+  "ticket": "W4_4090_PAE_RERANKER_AND_STAGE2_DISTILL_PREP",
+  "cutoff_enforced": "2025-06-30",
+  "v3_tfg_core_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_v3_multimodal_tfg_20261225/shared_engine/v3_tfg_core.py",
+  "v3_tfg_core_sha256": "e8a69910bf6b583fff5bf17935bb4145dcd8bc2efc3665e7946b26cb13e9080f",
+  "forbidden_sources_verified_zero": [
+    "sharc",
+    "tb-seq",
+    "tb_seq",
+    "tbseq",
+    "r09",
+    "mc-blindtest",
+    "mc_blindtest",
+    "sealed71",
+    "lockbox",
+    "2025h2",
+    "d_2025h2",
+    "e=2026",
+    "rfam 15.1",
+    "rfam15.1",
+    "post_2025_06_30_redacted"
+  ],
+  "n_asset_sources": 16,
+  "counts_by_tier": {
+    "TIER1_PROVEN_ADMIT_WITH_GATES": 5,
+    "TIER2_CONDITIONAL_NEEDS_FILTERING": 7,
+    "BLOCKED_DATA_GAP": 2,
+    "TIER3_EMPIRICALLY_FALSIFIED_STANDALONE": 2
+  },
+  "counts_by_modality": {
+    "chemical_probing_multiconf": 3,
+    "multiconf_distance_distribution": 2,
+    "chemical_probing_1d": 4,
+    "nmr": 3,
+    "saxs_sans": 1,
+    "multiconf_pdb_pairs": 1,
+    "cryo_em_density": 1,
+    "mohca_seq": 1
+  },
+  "counts_by_readiness": {
+    "READY_DIRECT": 6,
+    "NEEDS_OPERATOR_CHECK": 6,
+    "BLOCKED_MISSING_HALFMAPS": 1,
+    "BLOCKED_MISSING_RAW_CSV": 1,
+    "READY_DIRECT_BUT_DO_NOT_DISTILL": 2
+  },
+  "x01_nmr_pre2506_rna_rnp_pdbs": [
+    {
+      "pdb_id": "4cio",
+      "release_date": "2014-09-03",
+      "domain": "RNP",
+      "verified_proton_NOEs": 10
+    },
+    {
+      "pdb_id": "5mpl",
+      "release_date": "2017-07-05",
+      "domain": "RNP",
+      "verified_proton_NOEs": 64
+    },
+    {
+      "pdb_id": "5u9b",
+      "release_date": "2017-08-02",
+      "domain": "RNP",
+      "verified_proton_NOEs": 45
+    }
+  ],
+  "x01_nmr_pre2506_rna_rnp_total": 3,
+  "mcext_verified_pre2506_groups": [
+    {
+      "source_file": "mcext.jsonl",
+      "group_id": "mc_2ee557eafd7e",
+      "length": 121,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "5h1s",
+        "5mlc",
+        "5mmi",
+        "5mmm",
+        "5x8p",
+        "5x8t"
+      ],
+      "max_release_date": "2017-06-14"
+    },
+    {
+      "source_file": "mcext.jsonl",
+      "group_id": "mc_6f3f424177a1",
+      "length": 74,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "3j9z",
+        "5t7v"
+      ],
+      "max_release_date": "2017-05-31"
+    },
+    {
+      "source_file": "mcext.jsonl",
+      "group_id": "mc_866655b53d37",
+      "length": 77,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "8up5",
+        "9d85"
+      ],
+      "max_release_date": "2024-12-18"
+    },
+    {
+      "source_file": "mcext.jsonl",
+      "group_id": "mc_b739d740075a",
+      "length": 34,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "8d29",
+        "8dk7"
+      ],
+      "max_release_date": "2022-11-30"
+    },
+    {
+      "source_file": "mcext.jsonl",
+      "group_id": "mc_d360898e78fa",
+      "length": 87,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "4zdo",
+        "4zdp"
+      ],
+      "max_release_date": "2016-04-20"
+    },
+    {
+      "source_file": "mcext_v2.jsonl",
+      "group_id": "mc2_866655b53d37",
+      "length": 77,
+      "n_clusters": 3,
+      "member_pdbs": [
+        "7kjt",
+        "7kju",
+        "8up5"
+      ],
+      "max_release_date": "2024-12-18"
+    },
+    {
+      "source_file": "mcext_v3.jsonl",
+      "group_id": "mc3_bfe39c42fb40",
+      "length": 32,
+      "n_clusters": 2,
+      "member_pdbs": [
+        "1jo7",
+        "1mfy",
+        "2lwk"
+      ],
+      "max_release_date": "2012-08-29"
+    }
+  ],
+  "mcext_excluded_unverified_or_post2506": [
+    "mcext.jsonl:mc_6ef5f8e4affe",
+    "mcext.jsonl:mc_8f304d38480c",
+    "mcext.jsonl:mc_9c87231d0576",
+    "mcext.jsonl:mc_afc2e3a15126",
+    "mcext_v2.jsonl:mc2_8f304d38480c",
+    "mcext_v2.jsonl:mc2_9c87231d0576",
+    "mcext_v2.jsonl:mc2_afc2e3a15126"
+  ],
+  "utc": "2026-12-30T08:59:33.396548+00:00"
+}

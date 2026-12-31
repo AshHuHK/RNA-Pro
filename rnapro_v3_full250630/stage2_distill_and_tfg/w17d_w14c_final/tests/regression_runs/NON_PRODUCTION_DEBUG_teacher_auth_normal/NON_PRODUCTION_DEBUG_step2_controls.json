@@ -1,0 +1,411 @@
+{
+  "NON_PRODUCTION_DEBUG": true,
+  "authority_sha256": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "child_tree_sha256": "ce9ca680f504d8f9ef38e86bb416a6559d416a248328816c3693383105a516e7",
+  "ledger": [
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": {
+        "admitted": 1,
+        "total_read": 1
+      },
+      "expected": "original QC",
+      "first_exception": "",
+      "id": "rfam_exact_relocation",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: missing batch_sealed",
+      "first_exception": "ValueError: W14c/summary: missing batch_sealed",
+      "id": "rfam_summary_unsealed",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: outcome_counts",
+      "first_exception": "ValueError: W14c/summary: outcome_counts",
+      "id": "rfam_summary_count_drift",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: pins",
+      "first_exception": "ValueError: W14c/summary: pins",
+      "id": "rfam_summary_wrong_code",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "row: authority_sha256",
+      "first_exception": "ValueError: W14c/row: authority_sha256",
+      "id": "rfam_mismatched_owner",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "row: seed_prefix",
+      "first_exception": "ValueError: W14c/row: seed_prefix",
+      "id": "rfam_manifest_unlisted",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: num_shards",
+      "first_exception": "ValueError: W14c/summary: num_shards",
+      "id": "rfam_summary_bad_shard",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "external expected_teacher_signature required",
+      "first_exception": "ValueError: W14c/external expected_teacher_signature required",
+      "id": "rfam_missing_teacher_signature",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "single authorised summary required",
+      "first_exception": "ValueError: W14c/single authorised summary required",
+      "id": "rfam_missing_summary",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "rfm_v4_prior",
+      "first_exception": "ValueError: W14c/rfm_v4_prior",
+      "id": "rfam_wrong_prior",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "rnet2_stats",
+      "first_exception": "ValueError: W14c/rnet2_stats",
+      "id": "rfam_wrong_s_receipt",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: rna_unpair_num_alignments",
+      "first_exception": "ValueError: W14c/MSA replay: rna_unpair_num_alignments",
+      "id": "rfam_wrong_raw_count",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: msa_tape_sha256",
+      "first_exception": "ValueError: W14c/MSA replay: msa_tape_sha256",
+      "id": "rfam_wrong_tape",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: msa_feature_sha256",
+      "first_exception": "ValueError: W14c/MSA replay: msa_feature_sha256",
+      "id": "rfam_wrong_features",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "teacher MSA routing override",
+      "first_exception": "ValueError: W14c/teacher MSA routing override",
+      "id": "rfam_force_MSA_off",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "Rfam summary: n_planned",
+      "first_exception": "ValueError: W14c/Rfam summary: n_planned",
+      "id": "rfam_wrong_planned",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "Rfam target roster",
+      "first_exception": "ValueError: W14c/Rfam target roster",
+      "id": "rfam_wrong_roster",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": {
+        "admitted_conformers": 1,
+        "admitted_targets": 1,
+        "ineligible_targets": 0,
+        "planned_targets": 4,
+        "rejected_groups": 3,
+        "total_read": 4
+      },
+      "expected": "original QC",
+      "first_exception": "",
+      "id": "tfg_exact_relocation",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: missing batch_sealed",
+      "first_exception": "ValueError: W14c/summary: missing batch_sealed",
+      "id": "tfg_summary_unsealed",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: outcome_counts",
+      "first_exception": "ValueError: W14c/summary: outcome_counts",
+      "id": "tfg_summary_count_drift",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: pins",
+      "first_exception": "ValueError: W14c/summary: pins",
+      "id": "tfg_summary_wrong_code",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "row: authority_sha256",
+      "first_exception": "ValueError: W14c/row: authority_sha256",
+      "id": "tfg_mismatched_owner",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "row: seed_prefix",
+      "first_exception": "ValueError: W14c/row: seed_prefix",
+      "id": "tfg_manifest_unlisted",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "summary: num_shards",
+      "first_exception": "ValueError: W14c/summary: num_shards",
+      "id": "tfg_summary_bad_shard",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "external expected_teacher_signature required",
+      "first_exception": "ValueError: W14c/external expected_teacher_signature required",
+      "id": "tfg_missing_teacher_signature",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "single authorised summary required",
+      "first_exception": "ValueError: W14c/single authorised summary required",
+      "id": "tfg_missing_summary",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "rfm_v4_prior",
+      "first_exception": "ValueError: W14c/rfm_v4_prior",
+      "id": "tfg_wrong_prior",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "rnet2_stats",
+      "first_exception": "ValueError: W14c/rnet2_stats",
+      "id": "tfg_wrong_s_receipt",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: rna_unpair_num_alignments",
+      "first_exception": "ValueError: W14c/MSA replay: rna_unpair_num_alignments",
+      "id": "tfg_wrong_raw_count",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: msa_tape_sha256",
+      "first_exception": "ValueError: W14c/MSA replay: msa_tape_sha256",
+      "id": "tfg_wrong_tape",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA replay: msa_feature_sha256",
+      "first_exception": "ValueError: W14c/MSA replay: msa_feature_sha256",
+      "id": "tfg_wrong_features",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "teacher MSA routing override",
+      "first_exception": "ValueError: W14c/teacher MSA routing override",
+      "id": "tfg_force_MSA_off",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "DMS guide evidence: guide_edges",
+      "first_exception": "ValueError: W14c/DMS guide evidence: guide_edges",
+      "id": "tfg_wrong_guide",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "TFG guide scores: all_scores_hex",
+      "first_exception": "ValueError: W14c/TFG guide scores: all_scores_hex",
+      "id": "tfg_wrong_score",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "TFG holdout isolation: same_seq_pair_evidence",
+      "first_exception": "ValueError: W14c/TFG holdout isolation: same_seq_pair_evidence",
+      "id": "tfg_partner_evidence",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "TFG A3M receipts",
+      "first_exception": "ValueError: W14c/TFG A3M receipts",
+      "id": "tfg_wrong_chain",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "MSA OFF approval: msa_off_approved",
+      "first_exception": "ValueError: W14c/MSA OFF approval: msa_off_approved",
+      "id": "tfg_wrong_MSA_arm",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "TFG planned modes: n_modes_emitted",
+      "first_exception": "ValueError: W14c/TFG planned modes: n_modes_emitted",
+      "id": "tfg_count_mode",
+      "ok": true,
+      "prod_file_emitted": false
+    },
+    {
+      "changed_paths": [],
+      "child_writes": [],
+      "counts": null,
+      "expected": "TFG target roster",
+      "first_exception": "ValueError: W14c/TFG target roster",
+      "id": "tfg_wrong_roster",
+      "ok": true,
+      "prod_file_emitted": false
+    }
+  ],
+  "optimized": false,
+  "parent_tree_verified": true,
+  "passed": 39,
+  "production_authorized": false
+}

@@ -1,0 +1,346 @@
+{
+  "authority": "e931494e02603669679096719fc6368207045e58500004285fdfabf3949d7eef",
+  "checks": [
+    {
+      "expected": "structured parent schema",
+      "name": "flat_381_0",
+      "prod_file_emitted": false,
+      "reason": "W14c: structured parent schema"
+    },
+    {
+      "expected": "structured parent schema",
+      "name": "flat_381_1",
+      "prod_file_emitted": false,
+      "reason": "W14c: structured parent schema"
+    },
+    {
+      "expected": "structured parent schema",
+      "name": "flat_381_2",
+      "prod_file_emitted": false,
+      "reason": "W14c: structured parent schema"
+    },
+    {
+      "expected": "structured parent schema",
+      "name": "flat_381_3",
+      "prod_file_emitted": false,
+      "reason": "W14c: structured parent schema"
+    },
+    {
+      "expected": "ema_only/version",
+      "name": "version_x",
+      "prod_file_emitted": false,
+      "reason": "W14c: ema_only/version"
+    },
+    {
+      "expected": "parent step",
+      "name": "step_True",
+      "prod_file_emitted": false,
+      "reason": "W14c: parent step"
+    },
+    {
+      "expected": "parent step",
+      "name": "step_3",
+      "prod_file_emitted": false,
+      "reason": "W14c: parent step"
+    },
+    {
+      "expected": "ema_only/version",
+      "name": "ema_only_1",
+      "prod_file_emitted": false,
+      "reason": "W14c: ema_only/version"
+    },
+    {
+      "expected": "frozen host",
+      "name": "frozen_sha256_0",
+      "prod_file_emitted": false,
+      "reason": "W14c: frozen host"
+    },
+    {
+      "expected": "parent key set",
+      "name": "ema_{}",
+      "prod_file_emitted": false,
+      "reason": "W14c: parent key set"
+    },
+    {
+      "expected": "approved stage1 config",
+      "name": "config.arm",
+      "prod_file_emitted": false,
+      "reason": "W14c: approved stage1 config"
+    },
+    {
+      "expected": "contract version",
+      "name": "world_size",
+      "prod_file_emitted": false,
+      "reason": "W14c: contract version or world"
+    },
+    {
+      "expected": "dormant bridge",
+      "name": "config.enable_tbm",
+      "prod_file_emitted": false,
+      "reason": "W14c: dormant bridge"
+    },
+    {
+      "expected": "dormant bridge",
+      "name": "manifest.tbm_build_id",
+      "prod_file_emitted": false,
+      "reason": "W14c: dormant bridge"
+    },
+    {
+      "expected": "approved stage1 config",
+      "name": "config.seed",
+      "prod_file_emitted": false,
+      "reason": "W14c: approved stage1 config"
+    },
+    {
+      "expected": "digest",
+      "name": "manifest.unbound",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract config/manifest digest"
+    },
+    {
+      "expected": "switch use_rfm",
+      "name": "config.use_rfm",
+      "prod_file_emitted": false,
+      "reason": "W14c: switch use_rfm"
+    },
+    {
+      "expected": "switch enable_rna_msa",
+      "name": "config.enable_rna_msa",
+      "prod_file_emitted": false,
+      "reason": "W14c: switch enable_rna_msa"
+    },
+    {
+      "expected": "switch prebuild_tbm_bridge",
+      "name": "config.prebuild_tbm_bridge",
+      "prod_file_emitted": false,
+      "reason": "W14c: switch prebuild_tbm_bridge"
+    },
+    {
+      "expected": "switch use_rnet2",
+      "name": "config.use_rnet2",
+      "prod_file_emitted": false,
+      "reason": "W14c: switch use_rnet2"
+    },
+    {
+      "expected": "nested contract",
+      "name": "missing_format",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract"
+    },
+    {
+      "expected": "nested contract",
+      "name": "missing_world_size",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract"
+    },
+    {
+      "expected": "nested contract",
+      "name": "missing_frozen_sha256",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract"
+    },
+    {
+      "expected": "nested contract",
+      "name": "missing_manifest",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract"
+    },
+    {
+      "expected": "nested contract",
+      "name": "missing_config",
+      "prod_file_emitted": false,
+      "reason": "W14c: nested contract"
+    },
+    {
+      "expected": "metadata/step",
+      "name": "metadata_step",
+      "prod_file_emitted": false,
+      "reason": "W14c: metadata/step"
+    },
+    {
+      "expected": "metadata ranks/cursor",
+      "name": "metadata_ranks",
+      "prod_file_emitted": false,
+      "reason": "W14c: metadata ranks/cursor"
+    },
+    {
+      "expected": "metadata binding",
+      "name": "metadata_contract",
+      "prod_file_emitted": false,
+      "reason": "W14c: metadata binding"
+    },
+    {
+      "expected": "positive finite",
+      "name": "w17b_fix4_missing_ratio",
+      "prod_file_emitted": false,
+      "reason": "W14c: expected_rnet2_max_rms_ratio required positive finite number"
+    },
+    {
+      "expected": "rnet2_max_rms_ratio mismatch",
+      "name": "w17b_fix4_wrong_ratio_075",
+      "prod_file_emitted": false,
+      "reason": "W14c: parent rnet2_max_rms_ratio mismatch: parent=0.25 != authorized=0.75"
+    },
+    {
+      "expected": "finite > 0",
+      "name": "w17b_fix4_nonpos_ratio",
+      "prod_file_emitted": false,
+      "reason": "W14c: expected_rnet2_max_rms_ratio must be finite > 0"
+    },
+    {
+      "expected": "external authority",
+      "name": "authority_json",
+      "prod_file_emitted": false,
+      "reason": "W14c: external authority required"
+    },
+    {
+      "expected": "external authority",
+      "name": "expected_authority_sha256",
+      "prod_file_emitted": false,
+      "reason": "W14c: external authority required"
+    },
+    {
+      "expected": "directory required",
+      "name": "expected_parent_dir",
+      "prod_file_emitted": false,
+      "reason": "W14c: parent directory required"
+    },
+    {
+      "expected": "unapproved parent",
+      "name": "init_from_stage1_ema",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved parent"
+    },
+    {
+      "expected": "no production",
+      "name": "unsafe_debug_only",
+      "prod_file_emitted": false,
+      "reason": "W14c: no production, no step0, no TBM"
+    },
+    {
+      "expected": "no step0",
+      "name": "allow_step0_debug",
+      "prod_file_emitted": false,
+      "reason": "W14c: no production, no step0, no TBM"
+    },
+    {
+      "expected": "no TBM",
+      "name": "enable_tbm",
+      "prod_file_emitted": false,
+      "reason": "W14c: no production, no step0, no TBM"
+    },
+    {
+      "expected": "unapproved step",
+      "name": "expected_parent_step",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved step or arm"
+    },
+    {
+      "expected": "unapproved step or arm",
+      "name": "expected_parent_arm",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved step or arm"
+    },
+    {
+      "expected": "confidence head not approved",
+      "name": "expected_confidence_head_sha256",
+      "prod_file_emitted": false,
+      "reason": "W14c: confidence head not approved"
+    },
+    {
+      "expected": "template_snapshot_json",
+      "name": "template_snapshot_json",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved template_snapshot_json path"
+    },
+    {
+      "expected": "template_snapshot_sha256",
+      "name": "expected_template_snapshot_sha256",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved expected_template_snapshot_sha256"
+    },
+    {
+      "expected": "mismatched student debug size",
+      "name": "crop_size",
+      "prod_file_emitted": false,
+      "reason": "W14c: mismatched student debug size (512, 384); must be matched pair in [(384, 384), (512, 512)]"
+    },
+    {
+      "expected": "mismatched student debug size",
+      "name": "full_max_tokens",
+      "prod_file_emitted": false,
+      "reason": "W14c: mismatched student debug size (384, 512); must be matched pair in [(384, 384), (512, 512)]"
+    },
+    {
+      "expected": "isolated debug destination",
+      "name": "out_dir",
+      "prod_file_emitted": false,
+      "reason": "W14c: isolated debug destination"
+    },
+    {
+      "expected": "unapproved student debug size",
+      "name": "w17d_unapproved_256_256",
+      "prod_file_emitted": false,
+      "reason": "W14c: unapproved student debug size (256, 256); allowed=[(384, 384), (512, 512)]"
+    },
+    {
+      "expected": "bridge changed",
+      "name": "bridge_tbm_bridge.linear_a_rna.weight",
+      "prod_file_emitted": false,
+      "reason": "W14c: bridge changed tbm_bridge.linear_a_rna.weight"
+    },
+    {
+      "expected": "bridge changed",
+      "name": "bridge_tbm_bridge.gate.weight",
+      "prod_file_emitted": false,
+      "reason": "W14c: bridge changed tbm_bridge.gate.weight"
+    },
+    {
+      "expected": "bridge changed",
+      "name": "bridge_tbm_bridge.gate.bias",
+      "prod_file_emitted": false,
+      "reason": "W14c: bridge changed tbm_bridge.gate.bias"
+    },
+    {
+      "expected": "bridge changed",
+      "name": "bridge_tbm_bridge.W0.weight",
+      "prod_file_emitted": false,
+      "reason": "W14c: bridge changed tbm_bridge.W0.weight"
+    },
+    {
+      "expected": "tensor base.host.msa_module.linear_no_bias_m.weight",
+      "name": "tensor_nan",
+      "prod_file_emitted": false,
+      "reason": "W14c: tensor base.host.msa_module.linear_no_bias_m.weight"
+    },
+    {
+      "expected": "tensor base.host.msa_module.linear_no_bias_m.weight",
+      "name": "tensor_shape",
+      "prod_file_emitted": false,
+      "reason": "W14c: tensor base.host.msa_module.linear_no_bias_m.weight"
+    },
+    {
+      "expected": "tensor base.host.msa_module.linear_no_bias_m.weight",
+      "name": "tensor_dtype",
+      "prod_file_emitted": false,
+      "reason": "W14c: tensor base.host.msa_module.linear_no_bias_m.weight"
+    },
+    {
+      "expected": "CONFIDENCE_HEAD_SHA_MISMATCH",
+      "name": "changed_head_after_resume",
+      "prod_file_emitted": false,
+      "reason": "CONFIDENCE_HEAD_SHA_MISMATCH (resume): actual=5dfcf24e942fee9fa5cce1e1e0159247d141f7513e01214e909fbc6e510f15f3 != expected=ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd"
+    }
+  ],
+  "frozen": "8e48623f3afc6580080ae05fff4f776acb45f8cf991887288d7d44389067c32e",
+  "head": "ba90f7a937d6a670ec860908e9c91e4022d19a0aeed6c7e00e941f36c23743dd",
+  "keys": 3831,
+  "manifest": "996a315616f6e260b9335b2586bd1893415c1ea4d89908626fa307a2cf68c59a",
+  "n_negative": 55,
+  "optimized": false,
+  "parent_ema_sha256": "b8cb28b11e939b7f955c05608a574bcd85231ddabea956848e0be61dc1741aa7",
+  "production": false,
+  "rnet2_max_rms_ratio": 0.25,
+  "step": 2,
+  "writer": "d9546811da7fb63cd0cc6d182f269a36930560370eaf75ae5fcb5612451361af"
+}
