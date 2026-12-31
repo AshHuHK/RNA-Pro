@@ -1,0 +1,11 @@
+{
+ "equal": true,
+ "steps": 200,
+ "file_hash": {
+  "input.json": "a64603910534a784963a4258a7fd2093e3652dce2294632c2a96eeda15da671b",
+  "tape.npz": "2a0b89aac4b18546991bc1837ca6db38fba169e3efc2e60cd38c15ccbd2abc10",
+  "native.npz": "1f932cf8fbf71422839949a65aef1286655f4b0ded550d8a226aef5210a76f42",
+  "zero.npz": "1f932cf8fbf71422839949a65aef1286655f4b0ded550d8a226aef5210a76f42"
+ },
+ "verified": 4092
+}

@@ -1,0 +1,63 @@
+cohort	label	term	A	B	C	D	n	net_safe_valid	net_safe_path	net_ext_safe_valid	net_ext_safe_path	net_hits	net_ext_hits	mean_delta_core	mean_delta_clashscore	net_all_clash_lt20	net_ccd_bond_outliers	net_retained	positive_paths	negative_paths	positive_rings	negative_rings
+new5	polished	CoordHog_vs_K2_no_force	K2_CoordHog	K2_NoForceV2			5	7	3	9	2	34	44	-3.220049738883972	0.27816411682892905	0	0	0	3	0	4	0
+new5	polished	CoordHog_vs_LI2_CoordHog	K2_CoordHog	LI2_CoordHog			5	7	3	9	2	25	35	-2.3498011589050294	-0.5605898009073265	0	0	0	3	0	4	0
+new5	polished	CoordHog_vs_RNA_Hog	K2_CoordHog	RNA_HogOnly			5	7	3	9	2	28	34	-2.1271060943603515	-1.6689847009735743	0	0	0	3	0	4	0
+new5	polished	CoordTwoStage_vs_CoordHog_K2	K2_CoordTwoStage	K2_CoordHog			5	1	0	3	1	1	5	-0.09138038158416747	-3.0598052851182196	0	0	0	0	0	1	0
+new5	polished	CoordTwoStage_vs_K2_no_force	K2_CoordTwoStage	K2_NoForceV2			5	8	3	12	3	35	49	-3.3114301204681396	-2.7816411682892905	0	0	0	3	0	5	0
+new5	polished	CoordTwoStage_vs_LI2_CoordHog	K2_CoordTwoStage	LI2_CoordHog			5	8	3	12	3	26	40	-2.4411815404891968	-3.620395086025546	0	0	0	3	0	5	0
+new5	polished	CoordTwoStage_vs_RNA_Hog	K2_CoordTwoStage	RNA_HogOnly			5	8	3	12	3	29	39	-2.218486475944519	-4.728789986091794	0	0	0	3	0	5	0
+new5	polished	Coord_K2	K2_ExplicitCoord	K2_NoForceV2			5	0	0	0	0	0	0	-0.4390129089355469	0.0	0	0	0	0	0	0	0
+new5	polished	Coord_given_Hog_K2	K2_CoordHog	K2_HogOnly			5	3	1	3	0	19	26	-1.7270177364349366	-5.563282336578581	0	0	0	1	0	2	0
+new5	polished	Coord_given_Hog_LI2	LI2_CoordHog	LI2_HogOnly			5	-4	-2	-6	-2	-8	-12	0.26074154376983644	3.342230969196617	0	0	0	0	2	0	2
+new5	polished	Coord_x_Hog_K2	K2_CoordHog	K2_HogOnly	K2_ExplicitCoord	K2_NoForceV2	5	3	1	3	0	19	26	-1.2880048274993896	-5.563282336578581	0	0	0	1	0	2	0
+new5	polished	Hog_K2	K2_HogOnly	K2_NoForceV2			5	4	2	6	2	15	18	-1.4930320024490356	5.84144645340751	0	0	0	2	0	2	0
+new5	polished	Hog_LI2	LI2_HogOnly	LI2_NoForceV2			5	4	2	6	2	16	22	-1.9615041255950927	-2.5034770514603615	0	0	0	2	0	2	0
+new5	polished	Hog_RNA	RNA_HogOnly	RNA_NoForceV2			5	0	0	0	0	8	17	-7.31693480014801	3.0598052851182196	0	0	-17	0	0	0	0
+new5	polished	Hog_given_Coord_K2	K2_CoordHog	K2_ExplicitCoord			5	7	3	9	2	34	44	-2.7810368299484254	0.27816411682892905	0	0	0	3	0	4	0
+new5	polished	K2_vs_LI2_no_force	K2_NoForceV2	LI2_NoForceV2			5	0	0	0	0	-1	1	-0.8305140018463135	0.0	0	0	0	0	0	0	0
+new5	polished	K2_vs_LI2_x_Coord_given_Hog	K2_CoordHog	K2_HogOnly	LI2_CoordHog	LI2_HogOnly	5	7	3	9	2	27	38	-1.987759280204773	-8.905513305775198	0	0	0	2	0	3	0
+new5	polished	K2_vs_LI2_x_Hog	K2_HogOnly	K2_NoForceV2	LI2_HogOnly	LI2_NoForceV2	5	0	0	0	0	-1	-4	0.46847212314605713	8.344923504867872	0	0	0	1	1	1	1
+new5	polished	K2_vs_RNA_no_force	K2_NoForceV2	RNA_NoForceV2			5	0	0	0	0	2	7	-6.22399115562439	1.1126564673157162	0	0	-17	0	0	0	0
+new5	polished	K2_vs_RNA_x_Hog	K2_HogOnly	K2_NoForceV2	RNA_HogOnly	RNA_NoForceV2	5	4	2	6	2	7	1	5.823902797698975	2.7816411682892905	0	0	17	2	0	2	0
+new5	polished	TwoStage_vs_Hog_RNA	RNA_TwoStage	RNA_HogOnly			5	1	0	1	0	1	0	-0.19896185398101807	1.1126564673157162	0	0	0	0	0	1	0
+new5	raw	CoordHog_vs_K2_no_force	K2_CoordHog	K2_NoForceV2			5	0	0	0	0	27	32	-3.1983588457107546	6.761720708953189	-28	0	0	0	0	0	0
+new5	raw	CoordHog_vs_LI2_CoordHog	K2_CoordHog	LI2_CoordHog			5	0	0	0	0	19	25	-2.293420648574829	-29.365780217633887	-116	0	0	0	0	0	0
+new5	raw	CoordHog_vs_RNA_Hog	K2_CoordHog	RNA_HogOnly			5	0	0	0	0	23	26	-2.11365487575531	-39.84430279012029	-23	0	0	0	0	0	0
+new5	raw	CoordTwoStage_vs_CoordHog_K2	K2_CoordTwoStage	K2_CoordHog			5	0	0	0	0	4	5	-0.10054683685302734	-4.218800456964806	-6	0	0	0	0	0	0
+new5	raw	CoordTwoStage_vs_K2_no_force	K2_CoordTwoStage	K2_NoForceV2			5	0	0	0	0	31	37	-3.298905682563782	2.542920251988383	-34	0	0	0	0	0	0
+new5	raw	CoordTwoStage_vs_LI2_CoordHog	K2_CoordTwoStage	LI2_CoordHog			5	0	0	0	0	23	30	-2.3939674854278565	-33.58458067459869	-122	0	0	0	0	0	0
+new5	raw	CoordTwoStage_vs_RNA_Hog	K2_CoordTwoStage	RNA_HogOnly			5	0	0	0	0	27	31	-2.2142017126083373	-44.06310324708509	-29	0	0	0	0	0	0
+new5	raw	Coord_K2	K2_ExplicitCoord	K2_NoForceV2			5	0	0	0	0	-3	-2	-0.44004101753234864	5.7071154251395	-32	0	0	0	0	0	0
+new5	raw	Coord_given_Hog_K2	K2_CoordHog	K2_HogOnly			5	0	0	0	0	13	18	-1.6700960636138915	-52.364003525480236	-115	0	0	0	0	0	0
+new5	raw	Coord_given_Hog_LI2	LI2_CoordHog	LI2_HogOnly			5	0	0	0	0	-7	-12	0.21856725215911865	19.094721765372476	84	0	0	0	0	0	0
+new5	raw	Coord_x_Hog_K2	K2_CoordHog	K2_HogOnly	K2_ExplicitCoord	K2_NoForceV2	5	0	0	0	0	16	20	-1.230055046081543	-58.071118950619734	-83	0	0	0	0	0	0
+new5	raw	Hog_K2	K2_HogOnly	K2_NoForceV2			5	0	0	0	0	14	14	-1.5282627820968628	59.12572423443343	87	0	0	0	0	0	0
+new5	raw	Hog_LI2	LI2_HogOnly	LI2_NoForceV2			5	0	0	0	0	17	22	-1.9586801052093505	22.84072769027487	8	0	0	0	0	0	0
+new5	raw	Hog_RNA	RNA_HogOnly	RNA_NoForceV2			5	0	0	0	0	8	12	-7.278473615646362	78.01271997287832	15	0	-17	0	0	0	0
+new5	raw	Hog_given_Coord_K2	K2_CoordHog	K2_ExplicitCoord			5	0	0	0	0	30	34	-2.7583178281784058	1.0546052838136888	4	0	0	0	0	0	0
+new5	raw	K2_vs_LI2_no_force	K2_NoForceV2	LI2_NoForceV2			5	0	0	0	0	2	3	-0.8351746559143066	5.807948529060273	4	0	0	0	0	0	0
+new5	raw	K2_vs_LI2_x_Coord_given_Hog	K2_CoordHog	K2_HogOnly	LI2_CoordHog	LI2_HogOnly	5	0	0	0	0	20	30	-1.8886633157730102	-71.45872529085271	-199	0	0	0	0	0	0
+new5	raw	K2_vs_LI2_x_Hog	K2_HogOnly	K2_NoForceV2	LI2_HogOnly	LI2_NoForceV2	5	0	0	0	0	-3	-8	0.4304173231124878	36.28499654415855	79	0	0	0	0	0	0
+new5	raw	K2_vs_RNA_no_force	K2_NoForceV2	RNA_NoForceV2			5	0	0	0	0	4	6	-6.193769645690918	31.406696473804843	20	0	-17	0	0	0	0
+new5	raw	K2_vs_RNA_x_Hog	K2_HogOnly	K2_NoForceV2	RNA_HogOnly	RNA_NoForceV2	5	0	0	0	0	6	2	5.7502108335495	-18.886995738444888	72	0	17	0	0	0	0
+new5	raw	TwoStage_vs_Hog_RNA	RNA_TwoStage	RNA_HogOnly			5	0	0	0	0	1	1	-0.18071107864379882	8.409154377143281	8	0	0	0	0	0	0
+original3	polished	CoordTwoStage_given_Restart	K2_CoordTwoStage_Restart	K2_NoForce_Restart			3	2	1	2	0	9	8	-0.9932935237884521	-2.3180343069077423	0	0	0	1	0	1	0
+original3	polished	CoordTwoStage_no_restart	K2_CoordTwoStage	K2_NoForceV2			3	2	1	3	1	10	12	-1.196871042251587	-2.3225541509602086	0	0	0	1	0	1	0
+original3	polished	Restart_CoordTwoStage	K2_CoordTwoStage_Restart	K2_CoordTwoStage			3	0	0	-1	-1	-1	-4	-0.08056783676147461	-0.46360686138154844	0	0	0	0	0	0	0
+original3	polished	Restart_no_force	K2_NoForce_Restart	K2_NoForceV2			3	0	0	0	0	0	0	-0.2841453552246094	-0.468126705434015	0	0	0	0	0	0	0
+original3	polished	Restart_x_CoordTwoStage	K2_CoordTwoStage_Restart	K2_NoForce_Restart	K2_CoordTwoStage	K2_NoForceV2	3	0	0	-1	-1	-1	-4	0.20357751846313477	0.0045198440524666	0	0	0	0	0	0	0
+original3	raw	CoordTwoStage_given_Restart	K2_CoordTwoStage_Restart	K2_NoForce_Restart			3	0	0	0	0	7	5	-1.0248589913050334	21.8762930892537	63	0	-1	0	0	0	0
+original3	raw	CoordTwoStage_no_restart	K2_CoordTwoStage	K2_NoForceV2			3	0	0	0	0	10	9	-1.248610536257426	35.413258259176295	41	0	0	0	0	0	0
+original3	raw	Restart_CoordTwoStage	K2_CoordTwoStage_Restart	K2_CoordTwoStage			3	0	0	0	0	-3	-2	-0.06289339065551758	-15.820921294602329	48	0	0	0	0	0	0
+original3	raw	Restart_no_force	K2_NoForce_Restart	K2_NoForceV2			3	0	0	0	0	0	2	-0.28664493560791016	-2.2839561246797353	26	0	1	0	0	0	0
+original3	raw	Restart_x_CoordTwoStage	K2_CoordTwoStage_Restart	K2_NoForce_Restart	K2_CoordTwoStage	K2_NoForceV2	3	0	0	0	0	-3	-4	0.22375154495239258	-13.53696516992259	22	0	-1	0	0	0	0
+other4	polished	CoordTwoStage_given_Restart	K2_CoordTwoStage_Restart	K2_NoForce_Restart			4	4	1	4	1	19	20	-2.9788304567337036	-3.5090757251836013	0	0	-4	1	0	2	0
+other4	polished	CoordTwoStage_no_restart	K2_CoordTwoStage	K2_NoForceV2			4	6	2	6	2	22	23	-2.3647825121879578	-0.032939188658248186	0	0	-3	2	0	2	0
+other4	polished	Restart_CoordTwoStage	K2_CoordTwoStage_Restart	K2_CoordTwoStage			4	-2	-1	-2	-1	-3	-3	-0.7276550531387329	-0.6628773668913726	0	0	0	0	1	0	1
+other4	polished	Restart_no_force	K2_NoForce_Restart	K2_NoForceV2			4	0	0	0	0	0	0	-0.11360710859298706	2.813259169633981	0	0	1	0	0	0	0
+other4	polished	Restart_x_CoordTwoStage	K2_CoordTwoStage_Restart	K2_NoForce_Restart	K2_CoordTwoStage	K2_NoForceV2	4	-2	-1	-2	-1	-3	-3	-0.6140479445457458	-3.4761365365253534	0	0	-1	0	1	0	1
+other4	raw	CoordTwoStage_given_Restart	K2_CoordTwoStage_Restart	K2_NoForce_Restart			4	0	0	0	0	13	13	-2.917235717177391	1.618385683256899	-19	0	-4	0	0	0	0
+other4	raw	CoordTwoStage_no_restart	K2_CoordTwoStage	K2_NoForceV2			4	0	0	0	0	17	18	-2.307388722896576	-14.302690855474697	-45	0	-3	0	0	0	0
+other4	raw	Restart_CoordTwoStage	K2_CoordTwoStage_Restart	K2_CoordTwoStage			4	0	0	0	0	-4	-5	-0.7502848953008652	12.175614186622273	23	0	0	0	0	0	0
+other4	raw	Restart_no_force	K2_NoForce_Restart	K2_NoForceV2			4	0	0	0	0	0	0	-0.14043790102005005	-3.7454623521093255	-3	0	1	0	0	0	0
+other4	raw	Restart_x_CoordTwoStage	K2_CoordTwoStage_Restart	K2_NoForce_Restart	K2_CoordTwoStage	K2_NoForceV2	4	0	0	0	0	-4	-5	-0.6098469942808151	15.921076538731597	26	0	-1	0	0	0	0

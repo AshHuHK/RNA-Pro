@@ -1,0 +1,13 @@
+id	family	clean18	oof	fold	count	truth_layers	ext_truth_layers	members_first	members_any	members_slots	layers_first	layers_any	layers_slots	cycles_first	cycles_any	cycles_slots	path_first	path_any	path_slots	joint_first	joint_any	joint_slots	ext_members_first	ext_members_any	ext_members_slots	ext_layers_first	ext_layers_any	ext_layers_slots	ext_cycles_first	ext_cycles_any	ext_cycles_slots	ext_path_first	ext_path_any	ext_path_slots
+7Q48	BCL2	1	1	fold2	3	2	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	1	[2]	0	0	[]	0	0	[]
+7Q6L	BCL2	1	1	fold1	3	2	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	0	[]	0	0	[]	0	0	[]
+7QA2	BCL2	1	1	fold2	4	2	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]
+7SXP	NRAS	1	1	fold1	4	3	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]
+8EYU_A	Beetroot	0	1	fold2	5	3	3	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]	0	1	[5]
+8F0N_A	Beetroot	0	1	fold1	5	2	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	1	[2]	0	1	[2]	0	1	[2]
+8FYH	TERRA_like	0	0		0	3	3	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	0	[]
+8K7W_A	Broccoli	0	1	fold1	5	2	2	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	0	0	[]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]
+8Q4O	TYK2	1	1	fold1	3	3	3	0	1	[2]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	0	[]	0	0	[]	0	0	[]
+8TNS	polyUG	1	1	fold2	3	3	3	0	1	[2]	0	0	[]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	0	[]	0	0	[]	0	0	[]
+8U5J_A	Mango	0	1	fold2	4	2	2	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]	1	1	[1]
+8U5R_A	Mango	1	1	fold3	5	3	3	0	1	[2]	0	1	[2]	0	0	[]	0	0	[]	0	0	[]	0	1	[2]	0	1	[2]	0	0	[]	0	0	[]

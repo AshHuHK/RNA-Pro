@@ -1,0 +1,14 @@
+{
+ "w1_pilot": {
+  "n": 267,
+  "sha": "c7c7a87a6b5cdcd9f2f6c22fa3ca1b23ec690a286f8d0b14a9bed7a158c07f29"
+ },
+ "w1_ion_multi": {
+  "n": 279,
+  "sha": "22663fae454dad15069f5257cbc14e464cfe67cd1636fec98841fc3b551f05e0"
+ },
+ "w1_pilot_decoys": {
+  "n": 189,
+  "sha": "89d939ce1c0db4b322463e1cd147dcd620c2a867a6078f6ff5e56aa96fe1391b"
+ }
+}

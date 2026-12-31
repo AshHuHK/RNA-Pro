@@ -1,0 +1,7 @@
+id	stage	n	family	n_paths	n_rings	max_control_paths	max_control_rings	pass_paths	pass_paths_rings	safe_path_full_RNA	safe_path_full_K2	safe_path_full_Q	safe_path_full_Jrev	safe_path_full_Jswap	safe_valid_full_RNA	safe_valid_full_K2	safe_valid_full_Q	safe_valid_full_Jrev	safe_valid_full_Jswap
+7Q48	raw	5	BCL2	0	0	0	0	False	False	0	0	0	0	0	0	0	0	0	0
+7Q48	polished	5	BCL2	3	8	0	0	True	True	0	0	3	0	0	0	0	8	0	0
+8U5R_A	raw	3	Mango	0	0	0	0	False	False	0	0	0	0	0	0	0	0	0	0
+8U5R_A	polished	3	Mango	2	6	1	3	True	True	0	0	2	0	1	0	0	6	1	3
+8Q4O	raw	3	TYK2	0	0	0	0	False	False	0	0	0	0	0	0	0	0	0	0
+8Q4O	polished	3	TYK2	0	0	0	0	False	False	0	0	0	0	0	0	0	0	0	0

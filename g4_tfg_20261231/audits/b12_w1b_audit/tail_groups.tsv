@@ -1,0 +1,5 @@
+group	n	clash_before	clash_after	adj_before	adj_after	long_after	bad_before	bad_after	full20_raw	full20_post	ion20_post	bad_links	n_rejected	safety_full	probe_mean_before	probe_mean_after	probe_worse	probe_better	max_probe_delta
+all	124	1748	0	217	0	0	0	0	1771	0	0	0	112	124	68.69743240447542	8.188722186528558	0	123	0.0
+RNA	62	1067	0	102	0	0	0	0	1067	0	0	0	70	62	84.22952946012437	10.307033472389142	0	61	0.0
+entity	32	393	0	39	0	0	0	0	402	0	0	0	33	32	43.82424933320501	5.943792753530833	0	32	-12.03613685152093
+oracle_ion	30	288	0	76	0	0	0	0	302	0	0	0	9	30	63.12916043215604	6.205470257614262	0	30	-16.70140507553196

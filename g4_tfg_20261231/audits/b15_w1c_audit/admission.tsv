@@ -1,0 +1,5 @@
+stage	arm	n	paths	rings	ext_paths	paths_pass	highest_control	min_delta	beats_all	nominal	iut_one	iut_two	fail_controls	iut_one_holm	significant
+raw	CoordHog	5	0	0	0	False	0.0	0.0	False	False	1.0	1.0	"[""K2_NoForceV2"",""RNA_HogOnly"",""LI2_CoordHog"",""K2_Jrev_CoordHog"",""K2_Jswap_CoordHog""]"	1.0	False
+raw	CoordTwoStage	5	0	0	0	False	0.0	0.0	False	False	1.0	1.0	"[""K2_NoForceV2"",""RNA_HogOnly"",""LI2_CoordHog"",""K2_Jrev_CoordTwoStage"",""K2_Jswap_CoordTwoStage""]"	1.0	False
+polished	CoordHog	5	3	7	2	True	0.0	7.0	True	True	0.0625	0.125	[]	0.0625	False
+polished	CoordTwoStage	5	3	8	3	True	0.0	8.0	True	True	0.03125	0.0625	[]	0.0625	False

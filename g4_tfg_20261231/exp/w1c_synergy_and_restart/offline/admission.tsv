@@ -1,0 +1,5 @@
+label	trial	n_matched	safe_path	safe_valid	K2_NoForceV2	RNA_HogOnly	LI2_CoordHog	paths_ge2	more_rings_than_controls	matched_decoys
+polished	K2_CoordHog	5	3	7	0	0	0	True	True	pending_independent_audit
+polished	K2_CoordTwoStage	5	3	8	0	0	0	True	True	pending_independent_audit
+raw	K2_CoordHog	5	0	0	0	0	0	False	False	pending_independent_audit
+raw	K2_CoordTwoStage	5	0	0	0	0	0	False	False	pending_independent_audit

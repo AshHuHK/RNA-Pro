@@ -1,0 +1,48 @@
+{
+ "id": "8U5R_A",
+ "seed": 20261234,
+ "arm": "CoordTwoStage",
+ "force_steps": 66,
+ "tail": 40,
+ "confidence_exact": true,
+ "raw": {
+  "shape": [
+   1,
+   794,
+   3
+  ],
+  "n_diff": 0,
+  "max_diff": 0.0,
+  "sha": "99d9ec81be21d5ba8563e9a0c9145125fb013fa7cfdc81f0fe1f85f3465f4128"
+ },
+ "polished": {
+  "shape": [
+   1,
+   794,
+   3
+  ],
+  "n_diff": 0,
+  "max_diff": 0.0,
+  "sha": "2419ae6930c66d5862ba346fd68e2c73c9351ac5a98e434987a1310f83cb4922"
+ },
+ "raw_ions": {
+  "shape": [
+   1,
+   2,
+   3
+  ],
+  "n_diff": 0,
+  "max_diff": 0.0,
+  "sha": "c2f51501caa14f0c0830899f75b92893f2e45c652bb98287cdc41ff46a9d7403"
+ },
+ "polished_ions": {
+  "shape": [
+   1,
+   2,
+   3
+  ],
+  "n_diff": 0,
+  "max_diff": 0.0,
+  "sha": "27bba5b6b0ab2a5ab64e2608e1bc665e4e19468a8fdfd39dfee8d6e62c9205db"
+ }
+}

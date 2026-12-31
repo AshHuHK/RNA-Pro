@@ -1,0 +1,9 @@
+id	stage	seed	entity	arm	eff_amp	all_pairs	annotated	excluded	missing
+7SXP	raw	20261231	K2	Jswap_CoordHog	0.12	1	0	[[0,12]]	[0,6,7,15,17]
+7SXP	raw	20261231	RNA	Jrev_HogOnly	0.12	1	0	[[15,21]]	[0,6,7,15,17]
+8F0N_A	raw	20261231	RNA	RepairOnlyV2	0.0	11	10	[[10,39]]	[10]
+8F0N_A	polished	20261231	RNA	RepairOnlyV2	0.0	11	10	[[10,39]]	[10]
+8F0N_A	raw	20261231	K2	NoForceV2	0.0	11	10	[[10,39]]	[10]
+8F0N_A	polished	20261231	K2	NoForceV2	0.0	11	10	[[10,39]]	[10]
+8F0N_A	raw	20261231	LI2	NoForceV2	0.0	11	10	[[10,39]]	[10]
+8F0N_A	polished	20261231	LI2	NoForceV2	0.0	11	10	[[10,39]]	[10]

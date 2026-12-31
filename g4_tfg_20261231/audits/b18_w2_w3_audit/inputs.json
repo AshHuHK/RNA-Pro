@@ -1,0 +1,34 @@
+{
+ "exp/w1b_g4_v2": {
+  "sha": "ab4378854555bb3b8983422c5f9b3d7e4ff76764492723de8c7e3a1af42dcbf7",
+  "n": 1121
+ },
+ "exp/w2_oof_and_multifam": {
+  "sha": "d6638027a0ccaaec5f15b94de4fa7de956689b2001bdd08602f21269a0f72d01",
+  "n": 749
+ },
+ "exp/w2_w3_controls": {
+  "sha": "0ede0b39b7d220f16ec28d38818f39aaa70076c57031843c87acb424f09b497e",
+  "n": 873
+ },
+ "audits/b03_panel_audit": {
+  "sha": "50f35215cbb7c6d248965e784be16cdda9f1306f75fd9f806e44b2b57f6176b4",
+  "n": 66
+ },
+ "audits/b06_p0_and_kernel_audit": {
+  "sha": "a15748ded755ae00bd9368501395f92d76468220cb2eb15fb02d7907ecd3b46e",
+  "n": 26
+ },
+ "audits/b09_w1_pilot_audit": {
+  "sha": "ab0a3c35145583329560515709439ab0bba4a77d1c39a8b64a573c946c17deec",
+  "n": 37
+ },
+ "audits/b12_w1b_audit": {
+  "sha": "89462ce64fc64638582da1f41fe76818f34d0114d840d7b068ef2e49410b94ee",
+  "n": 56
+ },
+ "audits/b15_w1c_audit": {
+  "sha": "689b83a7f6e3f3e1a90794672f245fd61df123848bf651004a9c9b2a3b3aaae8",
+  "n": 50
+ }
+}

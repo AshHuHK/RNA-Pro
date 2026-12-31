@@ -1,0 +1,459 @@
+{
+  "data_sources_match": {
+    "crystal_3672_pure_rna.jsonl": true,
+    "v4_multichain_fr3d.jsonl": true,
+    "train_ssadapter_lw.py": true,
+    "train_index.jsonl": true,
+    "dev_index.jsonl": true
+  },
+  "pools": {
+    "train": {
+      "n": 973,
+      "when": {
+        "Pre21": 801,
+        "Post2506": 55,
+        "Post21": 117
+      },
+      "max_index_date": "2026-10-28",
+      "matched_targets": {
+        "pdb": [],
+        "exact": [],
+        "proper_subseq": [],
+        "shared18": [
+          "8U5J_A"
+        ]
+      },
+      "hits": {
+        "7Q48": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7Q6L": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7QA2": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7SXP": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8EYU_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8F0N_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8FYH": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8K7W_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8Q4O": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8TNS": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8U5J_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": [
+            "c3672_6pq7"
+          ]
+        },
+        "8U5R_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        }
+      }
+    },
+    "dev": {
+      "n": 111,
+      "when": {
+        "Pre21": 91,
+        "Post2506": 7,
+        "Post21": 13
+      },
+      "max_index_date": "2026-09-23",
+      "matched_targets": {
+        "pdb": [],
+        "exact": [],
+        "proper_subseq": [],
+        "shared18": []
+      },
+      "hits": {
+        "7Q48": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7Q6L": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7QA2": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "7SXP": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8EYU_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8F0N_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8FYH": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8K7W_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8Q4O": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8TNS": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8U5J_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        },
+        "8U5R_A": {
+          "pdb": [],
+          "exact": [],
+          "proper_subseq": [],
+          "shared18": []
+        }
+      }
+    }
+  },
+  "models": {
+    "strict": {
+      "assigned_draws": {
+        "9HRD": 9,
+        "9HRF": 0,
+        "9HRG": 4,
+        "6PQ7": 4
+      },
+      "direct_9hr": [
+        {
+          "step": 475,
+          "state": "9hrd:1:1:A@1,B@2",
+          "source": "clean",
+          "loss": 4.0842
+        },
+        {
+          "step": 675,
+          "state": "9hrd:1:1:A@1,B@2",
+          "source": "clean",
+          "loss": 3.9462
+        }
+      ],
+      "args_seed": 20261222,
+      "step": 2000,
+      "init": "",
+      "sha": "82cf0b9561081e03034228588e2d6d4e9df47172a4e8f131ccc717f3a3962893",
+      "same_as_original": true,
+      "attempts": 2000,
+      "bad": 0,
+      "log_samples": 81,
+      "log_reproduced": 81,
+      "logged_by_date": {
+        "Pre21": 57,
+        "Post21": 11,
+        "Post2506": 13
+      },
+      "logged_post2506": [
+        {
+          "step": 475,
+          "state": "9hrd:1:1:A@1,B@2",
+          "date": "2026-01-14"
+        },
+        {
+          "step": 675,
+          "state": "9hrd:1:1:A@1,B@2",
+          "date": "2026-01-14"
+        },
+        {
+          "step": 750,
+          "state": "9hm4:1:1:B@1,C@1",
+          "date": "2025-12-17"
+        },
+        {
+          "step": 775,
+          "state": "9wxi:1:1:A@1,E@1",
+          "date": "2026-06-24"
+        },
+        {
+          "step": 950,
+          "state": "36lm:1:1:A@1,B@1",
+          "date": "2026-07-01"
+        },
+        {
+          "step": 975,
+          "state": "9l8f:1:1:A@1,A@2",
+          "date": "2026-07-01"
+        },
+        {
+          "step": 1425,
+          "state": "9x9n:1:1:A@1,A@2",
+          "date": "2026-10-28"
+        },
+        {
+          "step": 1475,
+          "state": "35tx:1:1:L@1,M@1",
+          "date": "2026-09-16"
+        },
+        {
+          "step": 1575,
+          "state": "11zj:1:1:A@1,B@1",
+          "date": "2026-08-19"
+        },
+        {
+          "step": 1750,
+          "state": "10jf:1:1:B@1,C@1",
+          "date": "2026-09-23"
+        },
+        {
+          "step": 1850,
+          "state": "9lq6:1:1:J@1,K@1",
+          "date": "2025-11-26"
+        },
+        {
+          "step": 1875,
+          "state": "9dhx:1:1:B@1,C@1",
+          "date": "2026-03-04"
+        },
+        {
+          "step": 1900,
+          "state": "9z7v:1:1:I@1,J@1",
+          "date": "2026-07-15"
+        }
+      ],
+      "attempted_by_date": {
+        "Pre21": 1364,
+        "Post21": 423,
+        "Post2506": 213
+      },
+      "success_post2506_lower_bound": 213,
+      "successful_after_20210930_lower_bound": 636
+    },
+    "local": {
+      "assigned_draws": {
+        "9HRD": 0,
+        "9HRF": 0,
+        "9HRG": 3,
+        "6PQ7": 1
+      },
+      "direct_9hr": [
+        {
+          "step": 50,
+          "state": "9hrg:1:1:A@1,B@1",
+          "source": "corrupt",
+          "loss": 4.198
+        }
+      ],
+      "args_seed": 20261221,
+      "step": 800,
+      "init": "",
+      "sha": "8d96dc3725852baf43cf9b40a6c9dd93c3941dd3e96a3145b855f79034fc9927",
+      "same_as_original": true,
+      "attempts": 818,
+      "bad": 18,
+      "log_samples": 33,
+      "log_reproduced": 33,
+      "logged_by_date": {
+        "Post2506": 8,
+        "Pre21": 19,
+        "Post21": 6
+      },
+      "logged_post2506": [
+        {
+          "step": 1,
+          "state": "36ll:1:1:A@1,A@2",
+          "date": "2026-07-01"
+        },
+        {
+          "step": 50,
+          "state": "9hrg:1:1:A@1,B@1",
+          "date": "2026-01-14"
+        },
+        {
+          "step": 150,
+          "state": "9l8f:1:1:A@1,A@2",
+          "date": "2026-07-01"
+        },
+        {
+          "step": 325,
+          "state": "35tx:1:1:L@1,M@1",
+          "date": "2026-09-16"
+        },
+        {
+          "step": 425,
+          "state": "9sao:1:1:A@1,B@1",
+          "date": "2025-10-01"
+        },
+        {
+          "step": 600,
+          "state": "9g4p:1:1:A@1,B@1",
+          "date": "2025-07-30"
+        },
+        {
+          "step": 750,
+          "state": "9q5w:1:1:B@1,C@1",
+          "date": "2026-09-16"
+        },
+        {
+          "step": 775,
+          "state": "9m8q:1:1:B@1,C@1",
+          "date": "2025-09-17"
+        }
+      ],
+      "attempted_by_date": {
+        "Post2506": 117,
+        "Pre21": 519,
+        "Post21": 182
+      },
+      "success_post2506_lower_bound": 99,
+      "successful_after_20210930_lower_bound": 281
+    },
+    "local_2k": {
+      "assigned_draws": {
+        "9HRD": 1,
+        "9HRF": 0,
+        "9HRG": 2,
+        "6PQ7": 2
+      },
+      "direct_9hr": [],
+      "args_seed": 20261223,
+      "step": 1200,
+      "init": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/ckpt_step800.pt",
+      "sha": "5f51f30cb373e964c06c9c1398c36615b9da4914890d26ced31697fbbe2de372",
+      "same_as_original": true,
+      "attempts": 1230,
+      "bad": 30,
+      "log_samples": 49,
+      "log_reproduced": 49,
+      "logged_by_date": {
+        "Post2506": 3,
+        "Pre21": 38,
+        "Post21": 8
+      },
+      "logged_post2506": [
+        {
+          "step": 1,
+          "state": "9h9i:1:1:A@1,C@1",
+          "date": "2025-08-06"
+        },
+        {
+          "step": 750,
+          "state": "10jf:1:1:B@1,C@1",
+          "date": "2026-09-23"
+        },
+        {
+          "step": 1075,
+          "state": "9lq6:1:1:J@1,K@1",
+          "date": "2025-11-26"
+        }
+      ],
+      "attempted_by_date": {
+        "Post2506": 111,
+        "Pre21": 869,
+        "Post21": 250
+      },
+      "success_post2506_lower_bound": 81,
+      "successful_after_20210930_lower_bound": 331
+    }
+  },
+  "sha256": {
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/runlist_Post21.tsv": "36400c0fcac6474b47fd504bd98ff90ac20c9b9b3b8fb8e57b89470960aa1343",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/corpus/crystal_3672_pure_rna.jsonl": "61a4c18baa5c7d12158a0bf20b8b7ad40b20e619b2b043d925fd234f18d049d0",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/corpus/v4_multichain_fr3d.jsonl": "9cf4d4a60f0300cad0f5f2d3639a4449061082258215c672af36683194ec47be",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/corpus/crystal_3672_pure_rna.jsonl": "61a4c18baa5c7d12158a0bf20b8b7ad40b20e619b2b043d925fd234f18d049d0",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/corpus/v4_multichain_fr3d.jsonl": "9cf4d4a60f0300cad0f5f2d3639a4449061082258215c672af36683194ec47be",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/train_ssadapter_lw.py": "28fbed7ad9e78aab409909aa49c7a6394320c58f41753a3ba78bff3e2a7479d6",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/train_ssadapter_lw.py": "28fbed7ad9e78aab409909aa49c7a6394320c58f41753a3ba78bff3e2a7479d6",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/RFMcoFold_ProtenixSS_20261207/adapter/data/train_index.jsonl": "50fa3b30483865fb70332e94a325601791236d5eb7d91e07c70e6f5f5267f779",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/RFMcoFold_ProtenixSS_20261207/adapter/data/train_index.jsonl": "50fa3b30483865fb70332e94a325601791236d5eb7d91e07c70e6f5f5267f779",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/RFMcoFold_ProtenixSS_20261207/adapter/data/dev_index.jsonl": "6087cf86f4eed847a98802c48e881452c0dbe29851c08d30e18128ab3a9c2719",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/RFMcoFold_ProtenixSS_20261207/adapter/data/dev_index.jsonl": "6087cf86f4eed847a98802c48e881452c0dbe29851c08d30e18128ab3a9c2719",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_strict/meta.json": "4c8bbc6c1f7f7388260b2c1c11a41850de5edb0d53db77a7f5603dc28e3a1b89",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_strict/ckpt_final.pt": "82cf0b9561081e03034228588e2d6d4e9df47172a4e8f131ccc717f3a3962893",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_strict/ckpt_final.pt": "82cf0b9561081e03034228588e2d6d4e9df47172a4e8f131ccc717f3a3962893",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_strict/mixture_counts.json": "c166081ef7d193e69a57e333d4bc2ea439d88f42be45e70cfb18e5ec3d5a3e72",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_strict/train_log.jsonl": "0ccb5c53c5cba7a3e2cece0a2d2f43ace79538783d29dcbd3ce34cec98d34fc6",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/meta.json": "2286435ce1bbc89bb3c1831cec997890ac7eed6e5a3e170c73e705220bc2e9b6",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/ckpt_step800.pt": "8d96dc3725852baf43cf9b40a6c9dd93c3941dd3e96a3145b855f79034fc9927",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/ckpt_step800.pt": "8d96dc3725852baf43cf9b40a6c9dd93c3941dd3e96a3145b855f79034fc9927",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/mixture_counts.json": "72718359b12ebee78008f302690b3ca5cbe02ca7c13c813d212bf863a95ca16b",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local/train_log.jsonl": "13499d132bd0be04dab16776178b1b3d35d678c8d05fc52be1080a83398947ef",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local_2k/meta.json": "8e52a324bdd99aa9840f1639744dfccff67b6433622c8adbff23b9dd736648d9",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local_2k/ckpt_final.pt": "5f51f30cb373e964c06c9c1398c36615b9da4914890d26ced31697fbbe2de372",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local_2k/ckpt_final.pt": "5f51f30cb373e964c06c9c1398c36615b9da4914890d26ced31697fbbe2de372",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local_2k/mixture_counts.json": "367e8ef49c3cb6081a0d81120391336871248baf77667da13e07cddbac6bed19",
+    "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/ssadapter_lw_local_2k/train_log.jsonl": "b83af0aae103499d5379f041653f8eb6b54c88daabf6a7e748ab8fb3ecbb851d"
+  }
+}

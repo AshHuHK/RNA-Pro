@@ -1,0 +1,60 @@
+{
+  "model": "protenix_base_default_v0.5.0",
+  "sha256": "9ea20b0aba42f2256711da1d0cd081510a4b291e64375bff6b70ced70b87a5f1",
+  "torch": "2.7.1+cu126",
+  "gpu": "NVIDIA H800",
+  "skipped": 1553,
+  "init_s": 30.231634713709354,
+  "load_to_cuda_s": 18.164371006190777,
+  "params": 368088191,
+  "verified_before": 4092,
+  "batch": 1,
+  "cycles": 10,
+  "steps": 200,
+  "features_s": 17.71371465548873,
+  "trunk_s": 15.892820712178946,
+  "atoms": 481,
+  "seed": 20261231,
+  "name": "7Q48",
+  "seq_sha": "0dcf8385308811717fa3533a973064dbd3854b8a8fea4b9de93aa03eb6a95915",
+  "length": 22,
+  "tape_sha": "2a0b89aac4b18546991bc1837ca6db38fba169e3efc2e60cd38c15ccbd2abc10",
+  "native_s": 43.472820430994034,
+  "vjps": 200,
+  "tail_slots": 43,
+  "max_force_grad_dx": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "zero_s": 170.08809412643313,
+  "max_diff": 0.0,
+  "max_step_input_diff": 0.0,
+  "exact_steps": 200,
+  "exact_final": true,
+  "verified_after": 4092,
+  "peak_MiB": 1607.11376953125,
+  "native_geometry": [
+    {
+      "clash_lt15": 8,
+      "clash_lt20": 20,
+      "links": 21,
+      "o3p_gt2": 0,
+      "o3p_out_152_170": 1,
+      "link_min": 1.4864403009414673,
+      "link_max": 1.6681827306747437
+    }
+  ],
+  "zero_geometry": [
+    {
+      "clash_lt15": 8,
+      "clash_lt20": 20,
+      "links": 21,
+      "o3p_gt2": 0,
+      "o3p_out_152_170": 1,
+      "link_min": 1.4864403009414673,
+      "link_max": 1.6681827306747437
+    }
+  ],
+  "status": "PASS"
+}

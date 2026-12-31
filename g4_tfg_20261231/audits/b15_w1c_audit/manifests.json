@@ -1,0 +1,18 @@
+{
+ "w1c_synergy_and_restart": {
+  "n": 996,
+  "sha": "1591d676e2ade66ff4046f32b60270add5b43b63bb79e9e171fe644db4c2cf69"
+ },
+ "w1c_decoys": {
+  "n": 768,
+  "sha": "9ed090fa05969d960386acce2c6414881a9f85cb56846efed377abae8b102634"
+ },
+ "w1b_g4_v2": {
+  "n": 1121,
+  "sha": "ab4378854555bb3b8983422c5f9b3d7e4ff76764492723de8c7e3a1af42dcbf7"
+ },
+ "b12_w1b_audit": {
+  "n": 56,
+  "sha": "89462ce64fc64638582da1f41fe76818f34d0114d840d7b068ef2e49410b94ee"
+ }
+}

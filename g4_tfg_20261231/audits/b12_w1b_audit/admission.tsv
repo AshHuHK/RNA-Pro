@@ -1,0 +1,9 @@
+arm	budget	stage	n	pass_native	pass_control_rings	pass_control_strict	ids	eligible_native	same_dose_arm1	same_guide_J
+Arm2_HogOnly	0.12	raw	4	0	0	0	[]	False	True	True
+Arm2_HogOnly	0.16	raw	4	0	0	0	[]	False	False	True
+Arm2_TwoStage	0.12	raw	4	0	0	0	[]	False	True	False
+Arm2_TwoStage	0.16	raw	4	0	0	0	[]	False	False	False
+Arm2_HogOnly	0.12	polished	4	1	1	1	"[""7SXP""]"	False	True	True
+Arm2_HogOnly	0.16	polished	4	0	0	0	[]	False	False	True
+Arm2_TwoStage	0.12	polished	4	1	1	1	"[""7SXP""]"	False	True	False
+Arm2_TwoStage	0.16	polished	4	0	0	0	[]	False	False	False

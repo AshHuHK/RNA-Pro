@@ -1,0 +1,9 @@
+id	stage	arm	baseline_paths	baseline_safe	ceiling	more_safe	delta_paths	new_ccd	bad_links	net	beats_both_J	no_J_increase	J_matched	pass_matched
+7SXP	raw	ExplicitCoord	1	3	False	0	0	0	0	False	False	True	False	False
+7SXP	raw	CoordHog	1	3	False	-3	-1	0	0	False	False	True	True	False
+7SXP	polished	ExplicitCoord	1	7	False	1	1	0	0	True	False	False	False	False
+7SXP	polished	CoordHog	1	7	False	2	2	0	0	True	False	False	True	False
+7Q48	raw	ExplicitCoord	0	0	False	0	0	0	0	False	False	True	False	False
+7Q48	raw	CoordHog	0	0	False	0	0	0	0	False	False	True	True	False
+7Q48	polished	ExplicitCoord	0	0	False	0	0	0	0	False	False	True	False	False
+7Q48	polished	CoordHog	0	0	False	2	1	0	0	True	True	True	True	True

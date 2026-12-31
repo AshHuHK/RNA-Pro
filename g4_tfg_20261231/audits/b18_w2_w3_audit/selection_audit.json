@@ -1,0 +1,476 @@
+{
+ "n_picked": 17,
+ "picks": {
+  "7Q48": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 2,
+   "R2_Conf3D_WithF": 0
+  },
+  "7Q6L": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 1,
+   "R2_Conf3D_WithF": 1
+  },
+  "7QA2": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 1,
+   "R2_Conf3D_WithF": 0
+  },
+  "7SXP": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 2,
+   "R2_Conf3D_WithF": 2
+  },
+  "8EYU_A": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 2,
+   "R2_Conf3D_WithF": 2
+  },
+  "8F0N_A": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 2,
+   "R2_Conf3D_WithF": 2
+  },
+  "8FYH": {
+   "R0_Slot1": 0,
+   "R1_Conf3D": 0,
+   "R2_Conf3D_WithF": 0
+  },
+  "8K7W_A": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 4,
+   "R2_Conf3D_WithF": 4
+  },
+  "8Q4O": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 1,
+   "R2_Conf3D_WithF": 1
+  },
+  "8TNS": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 1,
+   "R2_Conf3D_WithF": 0
+  },
+  "8U5J_A": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 1,
+   "R2_Conf3D_WithF": 1
+  },
+  "8U5R_A": {
+   "R0_Slot1": 1,
+   "R1_Conf3D": 3,
+   "R2_Conf3D_WithF": 0
+  }
+ },
+ "candidates": [
+  {
+   "id": "7Q48",
+   "slot": 0,
+   "safe": true,
+   "score": 0.24212266504764557,
+   "manifest": "52ef4da056d480c7e91619cb0a8c09a0e6c73f5f1ee041f4f400431acd4d0019"
+  },
+  {
+   "id": "7Q48",
+   "slot": 1,
+   "safe": true,
+   "score": 0.159007728099823,
+   "manifest": "97501cfa97306f0fb54cc3ee6363e42e21c88f74ed6de98d415d2d6b9721d714"
+  },
+  {
+   "id": "7Q48",
+   "slot": 2,
+   "safe": true,
+   "score": 0.23861820995807648,
+   "manifest": "8498aedff17c782442157d25e6d32ede4c1bee1bc537eb45dbaf9aac2ce513d8"
+  },
+  {
+   "id": "7Q48",
+   "slot": 3,
+   "safe": true,
+   "score": 0.2122345119714737,
+   "manifest": "381bf64d01b50ffcd16e303b0de5ca53e794ed1030dab59ae4f43d94b970c1e8"
+  },
+  {
+   "id": "7Q6L",
+   "slot": 0,
+   "safe": true,
+   "score": 0.23479722440242767,
+   "manifest": "1c89d493aad4d83743440f8c22298099d837dcbbeadaee6ba0ee1f8f6211aea0"
+  },
+  {
+   "id": "7Q6L",
+   "slot": 1,
+   "safe": true,
+   "score": 0.2402510792016983,
+   "manifest": "fda5ddf5857741f447c0b0289418905285ad5c53f81b0f5abec91642e48039a1"
+  },
+  {
+   "id": "7Q6L",
+   "slot": 2,
+   "safe": true,
+   "score": 0.22657720744609833,
+   "manifest": "39221de6654ea9e49e09f16fda78d422c21a7967ad9cd6e986268fac1b703585"
+  },
+  {
+   "id": "7Q6L",
+   "slot": 3,
+   "safe": true,
+   "score": 0.21239730715751648,
+   "manifest": "cca02a01e864c68f32a887c4a3b776e744295ba24157c99ff843c770c6485e3b"
+  },
+  {
+   "id": "7QA2",
+   "slot": 0,
+   "safe": true,
+   "score": 0.34193965792655945,
+   "manifest": "5123977bbe496f741f2fed9d2cbe20e10108409c52dfe66d9c15a3ec4f6553dd"
+  },
+  {
+   "id": "7QA2",
+   "slot": 1,
+   "safe": true,
+   "score": 0.3123345375061035,
+   "manifest": "399affa289dc56bf981e6719d31502cd60dc760053cc33733d4bd268ad7b89fd"
+  },
+  {
+   "id": "7QA2",
+   "slot": 2,
+   "safe": true,
+   "score": 0.23317351937294006,
+   "manifest": "959b55a48bec112b115635a1b34c6640c6f044ecadde6165714f81843b449094"
+  },
+  {
+   "id": "7QA2",
+   "slot": 3,
+   "safe": true,
+   "score": 0.2809672951698303,
+   "manifest": "bbd093d04f52e163068e394a3674f57405ce4ffcca0ed78c3f9734515d3ccb65"
+  },
+  {
+   "id": "7QA2",
+   "slot": 4,
+   "safe": true,
+   "score": 0.30060577392578125,
+   "manifest": "92a52ae0e0a7eccefa5950ee696542b84274884a220e0c48c50606dc24e45b2a"
+  },
+  {
+   "id": "7SXP",
+   "slot": 0,
+   "safe": true,
+   "score": 0.34023216366767883,
+   "manifest": "d1c2b538d2b8716cdb1ccdc117877c6c3648e5b2f83288c2eab2471fafe04fef"
+  },
+  {
+   "id": "7SXP",
+   "slot": 1,
+   "safe": true,
+   "score": 0.36740031838417053,
+   "manifest": "6bf13c3b699283652039f37a71ac8cc32b23d2da8011b91a908239980e9f24c3"
+  },
+  {
+   "id": "7SXP",
+   "slot": 2,
+   "safe": true,
+   "score": 0.3769975006580353,
+   "manifest": "fd4fc7058f12ee8907c485eb385670a5ccc3c49ab473360ad48224a138f687aa"
+  },
+  {
+   "id": "7SXP",
+   "slot": 3,
+   "safe": true,
+   "score": 0.35619834065437317,
+   "manifest": "b1332765328c376a3a315e7e5903f971c4bdebf8209a03d56764d27bf14750be"
+  },
+  {
+   "id": "7SXP",
+   "slot": 4,
+   "safe": true,
+   "score": 0.3454454839229584,
+   "manifest": "f69a26204863b1b5d4935df54576a00a13129b87a82f9c32ca760f8811dde345"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 0,
+   "safe": true,
+   "score": 0.6600555181503296,
+   "manifest": "420ba57abbc228f3f0f240b9f5e16191bf6766f0590c4687f649f81e6bdb3169"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 1,
+   "safe": true,
+   "score": 0.6395659446716309,
+   "manifest": "728999b4c565f30c87ca114d43ae100cbb4123803b9f935b3dbc0ffde3eab096"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 2,
+   "safe": true,
+   "score": 0.6757256984710693,
+   "manifest": "5bc6f7aa9254245c309a641848ac0662ec7f7fb2168b94e30536ac822f43299a"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 3,
+   "safe": true,
+   "score": 0.6562256813049316,
+   "manifest": "fcb1041645533cbe7c7e6a2b1dc70a7bad6581915a841165b72a7c59883f9169"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 4,
+   "safe": true,
+   "score": 0.6737797260284424,
+   "manifest": "261008df0205936d17532edea75598abd494e5e46d342c0dc3b568ccbc78e4e4"
+  },
+  {
+   "id": "8EYU_A",
+   "slot": 5,
+   "safe": true,
+   "score": 0.6543126702308655,
+   "manifest": "349dd42d2f08a3bef959cae1a37a818219ddebc6a6031dc85aca2262feb835ef"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 0,
+   "safe": true,
+   "score": 0.6542648673057556,
+   "manifest": "17ca2c7535650bef68d02f607152e2a480805f13bfe90db588303fa56e6d6b34"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 1,
+   "safe": true,
+   "score": 0.6570966243743896,
+   "manifest": "845ddef0e754aa93a18482ed2e1a3368af831fe7bf8e9f23ed1d0e3f2f26cd08"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 2,
+   "safe": true,
+   "score": 0.6614378690719604,
+   "manifest": "b2e771fc0507688a2c2136817e8d967d02804183f159b2b2e72e0cccb28b8166"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 3,
+   "safe": true,
+   "score": 0.5965934991836548,
+   "manifest": "a36449c60b138a3fff7819bbe994c7ff0cb69218e89a90e75426994a6524b18c"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 4,
+   "safe": true,
+   "score": 0.6296526789665222,
+   "manifest": "ebad1fa931ba17c173b518ce5ced8de3b9a45f650a0723528826ccb1110bca43"
+  },
+  {
+   "id": "8F0N_A",
+   "slot": 5,
+   "safe": true,
+   "score": 0.6610042452812195,
+   "manifest": "5a7eda7d08f850acd5f72b601dc07b159b0e23b239dd14ec8be0984c9e12f04e"
+  },
+  {
+   "id": "8FYH",
+   "slot": 0,
+   "safe": true,
+   "score": 0.5286288857460022,
+   "manifest": "48d13a256e609bd2cc17bfb7f0c8cdf9dc2ab097dbafef0197e7f27bcf03e413"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 0,
+   "safe": true,
+   "score": 0.29899564385414124,
+   "manifest": "f45b2effa8cd30cd278b14e52e8effcb3c968ff210d00556c3f61bcfd1b9d259"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 1,
+   "safe": true,
+   "score": 0.2739754021167755,
+   "manifest": "65016254ad6cdb325d29a9949bcd0d102487242724a6644745cde55079a38909"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 2,
+   "safe": true,
+   "score": 0.24238327145576477,
+   "manifest": "63abb3824dc12e75f12a2f11f9cceadca3aaa72c0cccd4d82ab1bbdd26260f93"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 3,
+   "safe": true,
+   "score": 0.22378024458885193,
+   "manifest": "9eb6d563e63410a95f4d7b279cbecc7a8e3d1a01f32151ee8571bfbf6dee9226"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 4,
+   "safe": true,
+   "score": 0.30258408188819885,
+   "manifest": "d5cbbc0bca81b1c8afeee11684a28fc5e2cf19310ca5754f12eba5ae31e8de7a"
+  },
+  {
+   "id": "8K7W_A",
+   "slot": 5,
+   "safe": true,
+   "score": 0.19168908894062042,
+   "manifest": "54ba997826da39b0762cbafc119de4d22db73a38d58d6286b8b502bebd27e0de"
+  },
+  {
+   "id": "8Q4O",
+   "slot": 0,
+   "safe": true,
+   "score": 0.19907718896865845,
+   "manifest": "76e0af9d156f0820cabe3d5fb48da61d90c6643860b6249595bd927d26c6f5a8"
+  },
+  {
+   "id": "8Q4O",
+   "slot": 1,
+   "safe": true,
+   "score": 0.22067567706108093,
+   "manifest": "a22b29b8de08a42d6c4cd412b2f7115d432a732da4db604f01c1e31daf7b2c96"
+  },
+  {
+   "id": "8Q4O",
+   "slot": 2,
+   "safe": true,
+   "score": 0.2150498479604721,
+   "manifest": "1ee4dfac09cc8aaf75bd55e48f07f8d08ccb227f6e2e842dfd7771c3aa388094"
+  },
+  {
+   "id": "8Q4O",
+   "slot": 3,
+   "safe": true,
+   "score": 0.19677841663360596,
+   "manifest": "e82ebb28dc7fa82bce5bf03e2271fba723d0ea840ec84fa787f18901f91e1caa"
+  },
+  {
+   "id": "8TNS",
+   "slot": 0,
+   "safe": true,
+   "score": 0.14564524590969086,
+   "manifest": "6ca24616159bee87a0fb71c56cfd02c89a4f8ab59836c3fd74db2177da3927b0"
+  },
+  {
+   "id": "8TNS",
+   "slot": 1,
+   "safe": true,
+   "score": 0.14006781578063965,
+   "manifest": "3c6ee9f2351c47e1fc30e9cd6e7bf9378b1ab31ab02839dbcf646c2cc1f75776"
+  },
+  {
+   "id": "8TNS",
+   "slot": 2,
+   "safe": true,
+   "score": 0.1338631510734558,
+   "manifest": "1f78bd1f177fd850cd77e198ae1acabfd8952f109cb032e4bbff6e9ceb686f19"
+  },
+  {
+   "id": "8TNS",
+   "slot": 3,
+   "safe": true,
+   "score": 0.12154799699783325,
+   "manifest": "563a278dc5537887ab7cb55b56077e207f03835ade6bcb5177dc6f843e455fc5"
+  },
+  {
+   "id": "8U5J_A",
+   "slot": 0,
+   "safe": true,
+   "score": 0.6609361171722412,
+   "manifest": "6f5fc3fda8a2a20e329ccda10b62954976fdf6dce4e06511d9d90e55c993fc32"
+  },
+  {
+   "id": "8U5J_A",
+   "slot": 1,
+   "safe": true,
+   "score": 0.6752119660377502,
+   "manifest": "7f874596af93d383dac9ec64afd3c10e0d0debe7057233cdc5b1b595018cbb5d"
+  },
+  {
+   "id": "8U5J_A",
+   "slot": 2,
+   "safe": true,
+   "score": 0.6546684503555298,
+   "manifest": "770edc7fb8a7577c3681a533e559f00f714e5615a058223c2782de4d3c556d8c"
+  },
+  {
+   "id": "8U5J_A",
+   "slot": 3,
+   "safe": true,
+   "score": 0.6398797035217285,
+   "manifest": "652084c6a688b37cd22a3d2fe699ae79c5a57bb92aa8a65dac1bfa8ee764b691"
+  },
+  {
+   "id": "8U5J_A",
+   "slot": 4,
+   "safe": true,
+   "score": 0.6644210815429688,
+   "manifest": "559244233ff3f5eb37acfac544b0131a37be79e278dcf2b416de2497f04880b1"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 0,
+   "safe": true,
+   "score": 0.6227099895477295,
+   "manifest": "ffcecbd1ab3a74491a9f123dfbeba513afa6cd2a269e1fe5d90e11fb14d8d080"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 1,
+   "safe": true,
+   "score": 0.5878180265426636,
+   "manifest": "5a405548c739697c78536661f82b6e39ae16658a2c11b8debcdec22edde5f8f0"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 2,
+   "safe": true,
+   "score": 0.5927578210830688,
+   "manifest": "51152cefe747c81276a29fd16c5857b2edb47f09d3e035216db4ad5c2b1ce5d1"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 3,
+   "safe": true,
+   "score": 0.6049214005470276,
+   "manifest": "28f67ede40d87fefbeb0d02e3b6a1ef1ca5d59fcc3026c311c1e933dc88019fb"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 4,
+   "safe": true,
+   "score": 0.5876346826553345,
+   "manifest": "a871db4ab58edcd3efa7d56fd1d0cca3f19a7fed5d68396d146f0c99011d1f04"
+  },
+  {
+   "id": "8U5R_A",
+   "slot": 5,
+   "safe": true,
+   "score": 0.545900285243988,
+   "manifest": "f75d0fa468a38557d33296a6f85720c923c1e1f036b13ad5ef3064821718e22a"
+  }
+ ],
+ "external_data": [
+  "audits/b03_panel_audit/runlist_Post21.tsv",
+  "audits/b06_p0_and_kernel_audit/ccd.json",
+  "audits/b15_w1c_audit/oof_candidates.json",
+  "exp/w1b_g4_v2/results/7Q48/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/7Q6L/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/7QA2/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/7SXP/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8EYU_A/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8F0N_A/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8K7W_A/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8Q4O/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8TNS/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8U5J_A/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/results/8U5R_A/20261231/K2_tape.npz",
+  "exp/w1b_g4_v2/src/ccd_targets.json"
+ ]
+}

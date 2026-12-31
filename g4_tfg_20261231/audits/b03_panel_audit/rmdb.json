@@ -1,0 +1,43 @@
+{
+ "summary": {
+  "DMS": {
+   "annotations_with_sequence": 26517,
+   "contains": {
+    "7Q48": [],
+    "7Q6L": [],
+    "7QA2": [],
+    "7SXP": [],
+    "8EYU_A": [],
+    "8F0N_A": [],
+    "8FYH": [],
+    "8K7W_A": [],
+    "8Q4O": [],
+    "8TNS": [],
+    "8U5J_A": [],
+    "8U5R_A": []
+   }
+  },
+  "2A3": {
+   "annotations_with_sequence": 26517,
+   "contains": {
+    "7Q48": [],
+    "7Q6L": [],
+    "7QA2": [],
+    "7SXP": [],
+    "8EYU_A": [],
+    "8F0N_A": [],
+    "8FYH": [],
+    "8K7W_A": [],
+    "8Q4O": [],
+    "8TNS": [],
+    "8U5J_A": [],
+    "8U5R_A": []
+   }
+  }
+ },
+ "sha256": {
+  "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/reference/index.json": "7fc666317e554c8d890fde2fddcbc4fe48aa82f3c2398a1c39ab4ecfd453e802",
+  "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/RFMcoFold_P0B_shape_20261210/raw_shape/archii/ARCHII_DMS_0000.rdat": "e938c8c8cb22372914b6cb08147c035c54f1d1fcda9eb9608088e238e4ff18de",
+  "/inspire/ssd/project/sais-bio/public/protein_team/xiangwenkai/zh/xiangwenkai_zh/xiangwenkai_zh/RFMcoFold_P0B_shape_20261210/raw_shape/archii/ARCHII_2A3_0000.rdat": "f7cfcf45782444c0bda0e12f80fa96f3cc4fd4c3714cd8dc22027873f71c91c6"
+ }
+}

@@ -1,0 +1,4 @@
+group	n	families	offers	members_first	members_any	layers_first	layers_any	cycles_first	cycles_any	path_first	path_any	joint_first	joint_any	ext_members_first	ext_members_any	ext_layers_first	ext_layers_any	ext_cycles_first	ext_cycles_any	ext_path_first	ext_path_any
+oof11	11	7	44	2	6	2	4	2	3	2	3	1	2	2	9	2	6	2	4	2	4
+clean18	7	5	25	0	3	0	1	0	0	0	0	0	0	0	5	0	2	0	0	0	0
+Post21_coverage	12	8	44	2	6	2	4	2	3	2	3	1	2	2	9	2	6	2	4	2	4

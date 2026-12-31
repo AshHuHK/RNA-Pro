@@ -1,0 +1,36 @@
+{
+ "id": "7Q48",
+ "seed": 20261231,
+ "arm": "Arm2_HogOnly",
+ "eff_amp": 0.12,
+ "tape": "2a0b89aac4b18546991bc1837ca6db38fba169e3efc2e60cd38c15ccbd2abc10",
+ "force_steps": 66,
+ "tail_steps": 40,
+ "meta_without_time": true,
+ "confidence_exact": true,
+ "max_force_grad_dx": [
+  11.570172309875488,
+  2.39454984664917,
+  21.45965003967285
+ ],
+ "raw": {
+  "sha256": "922e817ca99427d5f4c75a1ed6fc1616a376595955f8f45fe4e99edbb8afcf9f",
+  "shape": [
+   1,
+   481,
+   3
+  ],
+  "diff_count": 0,
+  "max_abs_diff": 0.0
+ },
+ "polished": {
+  "sha256": "1f72b3e0df96dd3c92e01fdde3a7d4d6da19f253af1c9e7b89588fd9bc2b0902",
+  "shape": [
+   1,
+   481,
+   3
+  ],
+  "diff_count": 0,
+  "max_abs_diff": 0.0
+ }
+}

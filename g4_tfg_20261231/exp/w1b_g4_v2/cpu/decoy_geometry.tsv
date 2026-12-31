@@ -1,0 +1,11 @@
+id	label	same_directed_edges	n_edges	same_layers	n_layers	same_octets	n_octets	overlap_by_gap
+7Q48	Jrev	0	8	2	2	1	1	8
+7Q48	Jswap	4	8	0	2	1	1	8
+7SXP	Jrev	0	12	3	3	2	2	8,8
+7SXP	Jswap	8	12	1	3	1	2	8,7
+8Q4O	Jrev	0	12	3	3	2	2	8,8
+8Q4O	Jswap	8	12	1	3	1	2	8,7
+8U5R_A	Jrev	0	12	3	3	2	2	8,8
+8U5R_A	Jswap	8	12	1	3	1	2	8,7
+8TNS	Jrev	0	12	3	3	2	2	8,8
+8TNS	Jswap	8	12	1	3	1	2	8,7

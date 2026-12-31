@@ -1,0 +1,53 @@
+{
+ "target": [
+  "7Q48",
+  20261234,
+  "K2",
+  "CoordHog"
+ ],
+ "gain": 0.12,
+ "force_terms_equal": 66,
+ "tail_steps_equal": 40,
+ "conf_exact": true,
+ "tape_sha": "7a4a42b1f6448958538443dea4d4a4fb8cc48ac58abea9f8ed485fa4bc6d0863",
+ "raw": {
+  "shape": [
+   1,
+   481,
+   3
+  ],
+  "diff_count": 0,
+  "max_diff": 0.0,
+  "sha256": "a081b13f6399f0f029343eb77dc0b553d4976f360a7ad50a9be0bcc8a2ea5604"
+ },
+ "polished": {
+  "shape": [
+   1,
+   481,
+   3
+  ],
+  "diff_count": 0,
+  "max_diff": 0.0,
+  "sha256": "7887244f2d3b50f943984d6ffedb342be6e1868ea855956e3d2f5396ea2a8c32"
+ },
+ "raw_ions": {
+  "shape": [
+   1,
+   2,
+   3
+  ],
+  "diff_count": 0,
+  "max_diff": 0.0,
+  "sha256": "1de770d902934da00d9ea575a76344a156bfdd09d4261f1cc4377aec7be86ff5"
+ },
+ "polished_ions": {
+  "shape": [
+   1,
+   2,
+   3
+  ],
+  "diff_count": 0,
+  "max_diff": 0.0,
+  "sha256": "5320cc3958b85285dbca28a99d73b1ffab394b9b18f9978db313c46c9c2dd9b3"
+ }
+}

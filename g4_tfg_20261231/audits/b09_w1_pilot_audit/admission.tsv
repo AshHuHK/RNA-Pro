@@ -1,0 +1,5 @@
+budget	stage	n	native_gate	beats_both_J_safe	beats_both_J_strict	Jrev_gate	Jswap_gate	arm1_gate	repair_gate	eligible
+0.14	raw	4	0	0	0	0	0	0	0	False
+0.25	raw	4	0	0	0	0	0	0	0	False
+0.14	polished	4	0	0	0	0	0	0	0	False
+0.25	polished	4	0	0	0	0	0	0	0	False

@@ -1,0 +1,12 @@
+id	fold	ordinal1	clean18	same_pdb	shared18	same_panel_family	n_other_Post21	later_panel	latest_panel_date	Post21_in_train	train_sha
+7Q48	fold2	2022-11-16	True	False	False	[]	4	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	2025-01-29	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46
+7Q6L	fold1	2022-11-16	True	False	False	[]	3	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	2024-03-27	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628
+7QA2	fold2	2022-11-23	True	False	False	[]	4	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	2025-01-29	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46
+7SXP	fold1	2023-05-31	True	False	False	[]	3	"[""8U5J_A"",""8U5R_A""]"	2024-03-27	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628
+8EYU_A	fold2	2023-05-31	False	False	True	"[""8F0N_A""]"	4	"[""8K7W_A"",""8U5R_A""]"	2025-01-29	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46
+8F0N_A	fold1	2023-05-31	False	False	True	"[""8EYU_A""]"	3	"[""8U5J_A"",""8U5R_A""]"	2024-03-27	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628
+8K7W_A	fold1	2025-01-29	False	False	True	[]	3	[]	2024-03-27	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628
+8Q4O	fold1	2024-03-06	True	False	False	[]	3	"[""8U5J_A"",""8U5R_A""]"	2024-03-27	"[""8EYU_A"",""8U5J_A"",""8U5R_A""]"	8563a4ba48302fef7cde21df7faea7e58ee9cfe52b858e5867a0fe38d4229628
+8TNS	fold2	2023-11-15	True	False	False	[]	4	"[""8K7W_A"",""8U5R_A""]"	2025-01-29	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46
+8U5J_A	fold2	2024-03-27	False	False	True	"[""8U5R_A""]"	4	"[""8K7W_A""]"	2025-01-29	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"	bb16918d0a41d57079f2afebd840a4b0280c1e9e1b2f5054ba78925908a8ca46
+8U5R_A	fold3	2024-03-27	True	False	False	"[""8U5J_A""]"	5	"[""8K7W_A""]"	2025-01-29	"[""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	e8f6cbc1b92c669129e77826e9ce9edc95b8815b237e550943de59463d2632bf

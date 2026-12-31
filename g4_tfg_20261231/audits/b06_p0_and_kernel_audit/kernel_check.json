@@ -1,0 +1,363 @@
+{
+  "sha": {
+    "kernels.py": "ee6990e02ddd6bef92d67f57e4504d61db68eece57dc04ef18bce0ef5a495664",
+    "safety.py": "7377e769c584c04d6e559148c3b480567b82f8bb8028e0908541f1c75a430a5c",
+    "runner_tfg.py": "323deeaaebaef3d1e98946f903c89ae3fe9dfaddf1efe222ab213b28519c50e9"
+  },
+  "by_arm": {
+    "Arm1": {
+      "terms": {
+        "pair": [
+          8.77583515830338e-05,
+          0.006624136585742235
+        ]
+      },
+      "stats": {
+        "arm": "Arm1",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": []
+      }
+    },
+    "Arm1_legacy": {
+      "terms": {
+        "pair": [
+          8.77583515830338e-05,
+          0.006624136585742235
+        ]
+      },
+      "stats": {
+        "arm": "Arm1_legacy",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": []
+      }
+    },
+    "Arm2_G4Dir": {
+      "terms": {
+        "hog": [
+          0.0,
+          0.0
+        ],
+        "plan": [
+          0.05159392207860947,
+          0.05079071223735809
+        ],
+        "pore": [
+          0.010252402164041996,
+          0.09900626540184021
+        ],
+        "stack": [
+          0.7277312278747559,
+          3.5782461166381836
+        ]
+      },
+      "stats": {
+        "arm": "Arm2_G4Dir",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": [],
+        "planes": 2,
+        "plane_masked": 0,
+        "bases": 8,
+        "base_masked": 0,
+        "plane_mask_rate": 0.0,
+        "o6_zero_radius": 0,
+        "adjacent": 1,
+        "axis_masked": 0,
+        "orientation_masked": 0
+      }
+    },
+    "Jrev": {
+      "terms": {
+        "hog": [
+          14.324613571166992,
+          1.892393708229065
+        ],
+        "plan": [
+          0.05159391835331917,
+          0.050790708512067795
+        ],
+        "pore": [
+          0.010252402164041996,
+          0.09900626540184021
+        ],
+        "stack": [
+          0.7277304530143738,
+          3.5782463550567627
+        ]
+      },
+      "stats": {
+        "arm": "Jrev",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": [],
+        "planes": 2,
+        "plane_masked": 0,
+        "bases": 8,
+        "base_masked": 0,
+        "plane_mask_rate": 0.0,
+        "o6_zero_radius": 0,
+        "adjacent": 1,
+        "axis_masked": 0,
+        "orientation_masked": 0
+      }
+    },
+    "Jswap": {
+      "terms": {
+        "hog": [
+          7.929614067077637,
+          1.4079785346984863
+        ],
+        "plan": [
+          1.4438984394073486,
+          0.26869112253189087
+        ],
+        "pore": [
+          3.6571459770202637,
+          1.7921935319900513
+        ],
+        "stack": [
+          2.642988681793213,
+          4.625211238861084
+        ]
+      },
+      "stats": {
+        "arm": "Jswap",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": [],
+        "planes": 2,
+        "plane_masked": 0,
+        "bases": 8,
+        "base_masked": 0,
+        "plane_mask_rate": 0.0,
+        "o6_zero_radius": 0,
+        "adjacent": 1,
+        "axis_masked": 0,
+        "orientation_masked": 0
+      }
+    },
+    "Arm_cWW_Only": {
+      "terms": {},
+      "stats": {
+        "arm": "Arm_cWW_Only",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": []
+      }
+    },
+    "Arm_AntiTrap": {
+      "terms": {
+        "anti": [
+          0.0,
+          0.0
+        ]
+      },
+      "stats": {
+        "arm": "Arm_AntiTrap",
+        "edges": 8,
+        "no_stack_dist": false,
+        "virtual_k": false,
+        "stems": 0,
+        "dropped_stems": [],
+        "traps": 0
+      }
+    }
+  },
+  "mirror": {
+    "clash_lt15": 0,
+    "clash_lt20": 0,
+    "o3p_gt2": 0,
+    "o3p_lt13": 0,
+    "o3p_missing": 0,
+    "c1_chirality_nonpos": 22,
+    "safety_ok": false,
+    "o3p_out_152_170": 0
+  },
+  "sweep": {
+    "0.0": [
+      3.6450002193450928,
+      0.0
+    ],
+    "1.9": [
+      0.3200000524520874,
+      0.5656854510307312
+    ],
+    "2.69": [
+      4.9999904149444774e-05,
+      0.007071061059832573
+    ],
+    "2.7": [
+      0.0,
+      0.0
+    ],
+    "3.25": [
+      0.0,
+      0.0
+    ],
+    "4.1": [
+      0.0,
+      0.0
+    ],
+    "4.11": [
+      5.000228702556342e-05,
+      0.007071229629218578
+    ],
+    "5.5": [
+      0.9800001382827759,
+      0.9899495840072632
+    ]
+  },
+  "o6_only": {
+    "terms": {
+      "hog": [
+        1.511190414428711,
+        0.6146523952484131
+      ],
+      "plan": [
+        0.0,
+        0.0
+      ],
+      "pore": [
+        6.0,
+        0.7071067690849304
+      ],
+      "stack": [
+        0.0,
+        0.0
+      ]
+    },
+    "stats": {
+      "arm": "Arm2_G4Dir",
+      "edges": 8,
+      "no_stack_dist": false,
+      "virtual_k": false,
+      "stems": 0,
+      "dropped_stems": [],
+      "planes": 2,
+      "plane_masked": 0,
+      "bases": 8,
+      "base_masked": 0,
+      "plane_mask_rate": 0.0,
+      "o6_zero_radius": 8,
+      "adjacent": 1,
+      "axis_masked": 0,
+      "orientation_masked": 0
+    }
+  },
+  "all_zero": {
+    "terms": {
+      "hog": [
+        3.125,
+        0.0
+      ],
+      "plan": [
+        0.0,
+        0.0
+      ],
+      "pore": [
+        6.0,
+        0.0
+      ],
+      "stack": [
+        0.0,
+        0.0
+      ]
+    },
+    "stats": {
+      "arm": "Arm2_G4Dir",
+      "edges": 8,
+      "no_stack_dist": false,
+      "virtual_k": false,
+      "stems": 0,
+      "dropped_stems": [],
+      "planes": 2,
+      "plane_masked": 2,
+      "bases": 8,
+      "base_masked": 8,
+      "plane_mask_rate": 1.0,
+      "o6_zero_radius": 8,
+      "adjacent": 1,
+      "axis_masked": 1,
+      "orientation_masked": 1
+    }
+  },
+  "zero_force": 0.0,
+  "shake": {
+    "i": 0,
+    "step": 3.0,
+    "bonds_before": [
+      1.4221782684326172,
+      4.606685638427734,
+      1.5926730632781982
+    ],
+    "bonds_after": [
+      2.4901692867279053,
+      1.6899999380111694,
+      2.405531167984009
+    ],
+    "after": {
+      "clash_lt15": 0,
+      "clash_lt20": 0,
+      "o3p_gt2": 0,
+      "o3p_lt13": 0,
+      "o3p_missing": 0,
+      "c1_chirality_nonpos": 0,
+      "safety_ok": true,
+      "o3p_out_152_170": 0
+    }
+  },
+  "native_anti": {
+    "terms": {
+      "anti": [
+        0.14073285460472107,
+        0.30630359053611755
+      ]
+    },
+    "stats": {
+      "arm": "Arm_AntiTrap",
+      "edges": 8,
+      "no_stack_dist": false,
+      "virtual_k": false,
+      "stems": 0,
+      "dropped_stems": [],
+      "traps": 2
+    }
+  },
+  "empty_stem_force": 7.366884708404541,
+  "native_safety": {
+    "clash_lt15": 8,
+    "clash_lt20": 20,
+    "o3p_gt2": 0,
+    "o3p_lt13": 0,
+    "o3p_missing": 0,
+    "c1_chirality_nonpos": 0,
+    "safety_ok": false,
+    "o3p_out_152_170": 1
+  },
+  "intracollapse": {
+    "clash_lt15": 0,
+    "clash_lt20": 0,
+    "o3p_gt2": 0,
+    "o3p_lt13": 0,
+    "o3p_missing": 0,
+    "c1_chirality_nonpos": 0,
+    "safety_ok": true,
+    "o3p_out_152_170": 0,
+    "safe_path": true,
+    "rms": 0.10468587072033265
+  }
+}
