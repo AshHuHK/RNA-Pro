@@ -1,0 +1,31 @@
+{
+  "batch_id": "PHASE5_CARD6_C6_1_POST_HOC_ADDENDUM_V7_20261231",
+  "child_ran": true,
+  "end_utc": "2026-12-31T09:12:50Z",
+  "error": null,
+  "eval_v7_sha256": "2079f3117ffc22dd14c6a653a9c9ce572bdb78c52c3ebaa3fe46f0d4af976c7b",
+  "external_wall_s": 1100.893563,
+  "global_lock_exists": true,
+  "global_lock_sha256": "c1e52ea506c0c6f5d1e551551025217319baa081c9882da53aa01f96edfca507",
+  "global_lock_state": "COMPLETED_ONCE",
+  "launcher_sha256": "2aa717aa1f64550c68096b304db0f727c2fc6624c6f864bfef7f5d2140d01db1",
+  "output_report_exists": true,
+  "output_report_sha256": "4e9818494bb8071efbda3940b5336fbf9ea31c5afee2945d50cf42aa4d63da8e",
+  "phase_reached": "POST_RUN_ACCEPTANCE",
+  "post_hoc_status": "POST_HOC_EVALUATOR_BUGFIX_ADDENDUM_NOT_PRIMARY_UNSEALING",
+  "post_run_acceptance": {
+    "acceptance_verified": true,
+    "lock_sha256": "c1e52ea506c0c6f5d1e551551025217319baa081c9882da53aa01f96edfca507",
+    "n_pp_diagnostic_key_diffs": 40,
+    "reconciliation_status": "PR_AND_ENDPOINTS_ZERO_DRIFT_PP_WITHIN_PRESPECIFIED_1E_MINUS_6",
+    "report_sha256": "4e9818494bb8071efbda3940b5336fbf9ea31c5afee2945d50cf42aa4d63da8e"
+  },
+  "protocol_v2_sha256": "3da08c39ce08b3f4e7ce73264da5b5ef85c1d0ecb922242d8f435687b7b71f70",
+  "refs_v4_dir_mode_post_acceptance_only": "0o500",
+  "returncode": 0,
+  "schema": "phase5_card6_gate3c_c6_1_addendum_v7_external_ledger",
+  "seccomp_kernel_network_blocked": true,
+  "start_utc": "2026-12-31T08:54:29Z",
+  "status": "COMPLETED_ONCE_FROZEN",
+  "worker_v3_sha256": "13f6526183c5306a0aa200efdd11a03f556c92ce641f0427247d58c44baa4aa2"
+}
