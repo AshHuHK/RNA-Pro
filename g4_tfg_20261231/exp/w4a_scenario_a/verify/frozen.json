@@ -1,0 +1,50 @@
+{
+  "7Q48": {
+    "f_manifest_sha": "52ef4da056d480c7e91619cb0a8c09a0e6c73f5f1ee041f4f400431acd4d0019",
+    "tape_sha": "d8c794ed92a1b563b0345f101db771ac1389364d6a3154fe43d0d7d5923a3487"
+  },
+  "7Q6L": {
+    "f_manifest_sha": "1c89d493aad4d83743440f8c22298099d837dcbbeadaee6ba0ee1f8f6211aea0",
+    "tape_sha": "ec7027af8199738a81bf2024ce1f140faa34282d2149ccb92bec4a6e5adac8c3"
+  },
+  "7QA2": {
+    "f_manifest_sha": "5123977bbe496f741f2fed9d2cbe20e10108409c52dfe66d9c15a3ec4f6553dd",
+    "tape_sha": "7f83815a769aed98fc733b811ea4d0c365c66c4077c8ee8c4be4e841ded4e683"
+  },
+  "7SXP": {
+    "f_manifest_sha": "d1c2b538d2b8716cdb1ccdc117877c6c3648e5b2f83288c2eab2471fafe04fef",
+    "tape_sha": "8cd336350aa9fe6252fa64dd92b1d3c235b71704835fac72b4048639cf8b3c86"
+  },
+  "8EYU_A": {
+    "f_manifest_sha": "420ba57abbc228f3f0f240b9f5e16191bf6766f0590c4687f649f81e6bdb3169",
+    "tape_sha": "e3e4dce13ae01a92746a39d7eac655ccf45644e102d40335d6a009d4e06f98fc"
+  },
+  "8F0N_A": {
+    "f_manifest_sha": "17ca2c7535650bef68d02f607152e2a480805f13bfe90db588303fa56e6d6b34",
+    "tape_sha": "281d4acbc2f9cefc25988f3623e998580fce8252ddad1291fc609dd0c41e22f5"
+  },
+  "8FYH": {
+    "f_manifest_sha": "48d13a256e609bd2cc17bfb7f0c8cdf9dc2ab097dbafef0197e7f27bcf03e413",
+    "tape_sha": "3721740f478ee4fc44f0ab19c496a9b2356c63fefb6da4f2e50d037b732b8780"
+  },
+  "8K7W_A": {
+    "f_manifest_sha": "f45b2effa8cd30cd278b14e52e8effcb3c968ff210d00556c3f61bcfd1b9d259",
+    "tape_sha": "b0277d73d2b1df202359ab3545c69cddd1fb98a03ab6990497f3ddf6a5beae10"
+  },
+  "8Q4O": {
+    "f_manifest_sha": "76e0af9d156f0820cabe3d5fb48da61d90c6643860b6249595bd927d26c6f5a8",
+    "tape_sha": "922fa261f55bbfcf18e00cde9847d98965c292ecafb4089fff0ba69d37b62074"
+  },
+  "8TNS": {
+    "f_manifest_sha": "6ca24616159bee87a0fb71c56cfd02c89a4f8ab59836c3fd74db2177da3927b0",
+    "tape_sha": "cd529a95b8f94419a1cfb9a3a71500922ffa84d22a614fea9830adf4125282b7"
+  },
+  "8U5J_A": {
+    "f_manifest_sha": "6f5fc3fda8a2a20e329ccda10b62954976fdf6dce4e06511d9d90e55c993fc32",
+    "tape_sha": "e041ca2ef21ab878160e49acf4ec8dead9e5e2d51781b40cf6fe4e9371b767c8"
+  },
+  "8U5R_A": {
+    "f_manifest_sha": "ffcecbd1ab3a74491a9f123dfbeba513afa6cd2a269e1fe5d90e11fb14d8d080",
+    "tape_sha": "9ebeca4ac8955658c2c38dc1b35303e8bef5a05d7872ef968e59b8776575a39d"
+  }
+}

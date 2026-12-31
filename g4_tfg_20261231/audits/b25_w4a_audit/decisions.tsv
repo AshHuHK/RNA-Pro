@@ -1,0 +1,7 @@
+branch	stage	pass_gain	pass_sensitive	pass_membership
+A1_DMS_ext	raw	False	False	False
+A1_DMS_ext	polished	False	False	False
+A2_RFM_Slot1	raw	False	False	False
+A2_RFM_Slot1	polished	False	False	False
+A2_RFM_m	raw	False	False	False
+A2_RFM_m	polished	False	False	False

@@ -1,0 +1,34 @@
+{
+  "cuda_visible_devices": "",
+  "permitted_writes": [
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_rfm/rfm_sets_locked.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_rfm/access_audit.json",
+    "team_rfm_protenix_g4_tfg_20261231/exp/w4a_scenario_a/inputs_rfm/SHA256SUMS"
+  ],
+  "precision": "float32",
+  "read_events": [
+    "team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/runlist_Post21.tsv",
+    "work_rfmcofold_v4_g4_20261230/results/routes.tsv",
+    "team_rfm_protenix_g4_tfg_20261231/audits/b15_w1c_audit/oof_candidates.json",
+    "work_rfmcofold_v4_g4_20261230/results/cwh.npz"
+  ],
+  "read_manifest": {
+    "team_rfm_protenix_g4_tfg_20261231/audits/b03_panel_audit/runlist_Post21.tsv": "36400c0fcac6474b47fd504bd98ff90ac20c9b9b3b8fb8e57b89470960aa1343",
+    "team_rfm_protenix_g4_tfg_20261231/audits/b15_w1c_audit/oof_candidates.json": "0689b314e69a620cb1dcaa455fd60e8c701a003bd7eec430e229e1f50035486a",
+    "work_rfmcofold_v4_g4_20261230/results/cwh.npz": "a9fabe3217275578bf51bbe77d58eaf09d1d094c990b72c32fc8bacad4254aa7",
+    "work_rfmcofold_v4_g4_20261230/results/routes.tsv": "c8ccb3b1b219342890c03ce51cc7a88c624209e98d17ab53778721d0b471521e"
+  },
+  "unpacked_members": [
+    "fold2_7Q48.npy",
+    "fold1_7Q6L.npy",
+    "fold2_7QA2.npy",
+    "fold1_7SXP.npy",
+    "fold2_8EYU_A.npy",
+    "fold1_8F0N_A.npy",
+    "fold1_8K7W_A.npy",
+    "fold1_8Q4O.npy",
+    "fold2_8TNS.npy",
+    "fold2_8U5J_A.npy",
+    "fold3_8U5R_A.npy"
+  ]
+}

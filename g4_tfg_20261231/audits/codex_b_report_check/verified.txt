@@ -1,0 +1,47 @@
+Post21 methods: {'SOLUTION NMR': 4, 'X-RAY DIFFRACTION': 6, 'ELECTRON MICROSCOPY': 1, 'SOLUTION NMR+SOLUTION SCATTERING': 1}
+Post21 partial C1: [('7SXP', '19', '22'), ('8FYH', '18', '24'), ('8U5J_A', '35', '36')]
+7SXP raw RNA rms / safe rings / safe paths [5.300647169137543, 0, 0] rings by seed [0, 0, 0]
+7SXP raw K2 rms / safe rings / safe paths [1.1164298437829459, 3, 1] rings by seed [0, 3, 0]
+7SXP raw LI2 rms / safe rings / safe paths [3.60247848756198, 0, 0] rings by seed [0, 0, 0]
+7SXP polished RNA rms / safe rings / safe paths [5.343355290370441, 0, 0] rings by seed [0, 0, 0]
+7SXP polished K2 rms / safe rings / safe paths [1.1421348472752761, 7, 1] rings by seed [3, 2, 2]
+7SXP polished LI2 rms / safe rings / safe paths [3.6343840836910655, 1, 0] rings by seed [1, 0, 0]
+7SXP polished LI2 minus K2 rms_core_AA [0.21800749333030311, 3.689820241725993, 3.568919974191072] posthoc exact two-sided 0.25
+7SXP polished LI2 minus K2 safe_valid_full [-2.0, -2.0, -2.0] posthoc exact two-sided 0.25
+7SXP polished LI2 minus K2 safe_path_full [-1, 0, 0] posthoc exact two-sided 1
+Post21 RNA minus K2 RMSD. Target, family (n, mean, better, posthoc two-sided) [(12, 1.4751070639084076, 9, 0.005859375), (8, 1.3260138276945979, 6, 0.03125)]
+K2 extra paths versus RNA ['7SXP']
+Post21 LI2 minus K2 RMSD. Target, family (n, mean, better, posthoc two-sided) [(12, 0.2071990435561655, 4, 0.8603515625), (8, 0.08957834845694623, 4, 0.8203125)]
+K2 extra paths versus LI2 ['7SXP']
+7Q48 CoordHog [('K2_NoForceV2', '0.0625', '0.125'), ('RNA_HogOnly', '0.0625', '0.125'), ('LI2_CoordHog', '0.0625', '0.125'), ('K2_Jrev_CoordHog', '0.0625', '0.125'), ('K2_Jswap_CoordHog', '0.0625', '0.125')]
+7Q48 CoordTwoStage [('K2_NoForceV2', '0.03125', '0.0625'), ('RNA_HogOnly', '0.03125', '0.0625'), ('LI2_CoordHog', '0.03125', '0.0625'), ('K2_Jrev_CoordTwoStage', '0.03125', '0.0625'), ('K2_Jswap_CoordTwoStage', '0.03125', '0.0625')]
+7Q48 RNA TwoStage [('20261234', 0), ('20261235', 0), ('20261236', 0), ('20261237', 0), ('20261238', 1)] [3.2533239838900267, 1, 0]
+7Q48 K2 ExplicitCoord [('20261234', 0), ('20261235', 0), ('20261236', 0), ('20261237', 0), ('20261238', 0)] [4.106216782648424, 0, 0]
+7Q48 K2 CoordTwoStage [('20261234', 2), ('20261235', 2), ('20261236', 2), ('20261237', 1), ('20261238', 1)] [1.2337994733489315, 8, 3]
+W3 Post21 per-sequence C1 (observed) [8.866867585245387, 8.502459692935513]
+W3 Pre21 per-sequence C1 (observed) [4.719950718251954, 4.716061417755118]
+W2B 8Q4O K2 NoForce polished RMSD 9.035453008259386
+Seven gates 1B raw 124 6 clashes, breaks 485 1771 0
+Seven gates 1C raw 139 0 clashes, breaks 615 2327 0
+Seven gates 2A raw 78 0 clashes, breaks 609 2196 0
+Seven gates 2B raw 30 1 clashes, breaks 210 715 0
+Seven gates 3 Post21 raw 6 1 clashes, breaks 7 15 0
+Seven gates 3 Pre21 raw 20 0 clashes, breaks 27 117 0
+Seven gates 1B polished 124 124 clashes, breaks 0 0 0
+Seven gates 1C polished 139 139 clashes, breaks 0 0 0
+Seven gates 2A polished 78 77 clashes, breaks 2 5 0
+Seven gates 2B polished 30 30 clashes, breaks 0 0 0
+Seven gates 3 Post21 polished 6 6 clashes, breaks 0 0 0
+Seven gates 3 Pre21 polished 20 20 clashes, breaks 0 0 0
+R0 Jrev polished RMSD all12 5.372453040988889
+Files checked against existing per-directory SHA256SUMS: {
+  "b03_panel_audit/Post21.tsv": "2d4058761ef80db41a2c83bae05e9f7a2ddcc22238df9bdc2ec26ba50f5bb110",
+  "b12_w1b_audit/all.tsv": "b55c81bfa603002b9d0cd9c1b790155e78c5015cd59ef7fb6a58b4469928e32e",
+  "b12_w1b_audit/ion_summary.tsv": "6c46afd59e531fe4384d0486545f92e5bee6ef68a461ea73d577b23ab6f2ac5f",
+  "b12_w1b_audit/survey.tsv": "cd4e6b02d2a3001afdea1665e81e0cceeb0d28da06bae3927bf9d014eab46034",
+  "b15_w1c_audit/controls.tsv": "fd12c3a5f91586b301f781b25ef12f34435ab935dbcbdda477557ac8aec1dfbd",
+  "b15_w1c_audit/endpoints.tsv": "dfd4111ac169c7a257d7b6d7323ed7e9e0954e063073ce8dcdc9c70de711cf97",
+  "b18_w2_w3_audit/endpoints.tsv": "665cae15c19f06f0d7298c7904c7fb0e7b4c551df6e02ccda2b6a9dcc4be5674",
+  "b18_w2_w3_audit/negative_deltas.tsv": "9e78612fc749ea50ff98b3946204da284e25e98cb2ddc24371e5c61a24bd0b2c",
+  "b18_w2_w3_audit/w2a_groups.tsv": "11f493c3533de3918509f48d32021eab402f825c29e2e9ec4cb608936deefc59"
+}
