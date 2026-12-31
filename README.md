@@ -1,6 +1,8 @@
 # RNA-Pro: RNA & RNP All-Atom Structure Prediction with Zero-MSA 2D Priors, Calibrated Pairwise Ranking, and Training-Free Guided Diffusion
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
+[![TFG RNP Card 6](https://img.shields.io/badge/TFG_RNP_Card--6-12%2F12_Blind--Locked_(LocalRel_1%E2%86%9211%2F12)-brightgreen.svg)](docs/TFG_RNP_STATUS_AND_BACKUP_20261231.md)
+[![TFG RNP Card 7](https://img.shields.io/badge/TFG_RNP_Card--7-Stage_I--II_CONVERGED_%7C_Stage_III_UT_3%2F4-blue.svg)](phase6_card7_rnp_cryoem_relpose/PHASE6_CARD7_PRELOCK_V1_3.md)
 [![V3 Full-Cutoff Stage 1](https://img.shields.io/badge/V3_Stage--1_2xH800-Step_580%2F3500_(ckpt__0500_PASS)-brightgreen.svg)](docs/RNAPRO_V3_FULL250630_STATUS_AND_BACKUP_20261231.md)
 [![Stage 2 Audit](https://img.shields.io/badge/Stage--2_W17d-Codex__2_%C2%A7393_Zero--Blocker_PASS-blue.svg)](rnapro_v3_full250630/docs/codex2_verdicts/VERDICT393.md)
 [![Wave-2 Status](https://img.shields.io/badge/Wave--2_6xH800-Step_757--864%2F1050_(3x_Zero_Warnings)-blue.svg)](docs/RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md)
@@ -11,6 +13,16 @@
 > - All formal evaluations enforce pure deterministic FP32 (`TF32=False`, Math SDPA, `LAYERNORM_TYPE=torch`), `C10/S5/200` (`f0`) / `C10/S10/200` (`f2` blind `infer`), and cryptographic `SHA256SUMS` verification.
 > - **`f1_locked_confirm`, `D_2025H2_Untouched70`, `E=2026`, `Sealed71`, `Lockbox`, `MC-BlindTest`, and `Rfam 15.1` remain strictly sealed/excluded.**
 > - *(Model checkpoints `.pt`, raw coordinate `.npz`, and sealed evaluation data are intentionally excluded via `.gitignore`.)*
+
+---
+
+## Live Update (`2026-12-31 05:35 UTC`) — TFG RNP Program (`Phase 4 -> Card #5 Closed -> Card #6 Blind-Lock Audited -> Card #7 Stage I–II Converged`)
+
+See the consolidated TFG RNP progress & cryptographic backup report: **[`docs/TFG_RNP_STATUS_AND_BACKUP_20261231.md`](docs/TFG_RNP_STATUS_AND_BACKUP_20261231.md)** · Three-party RFM-vs-RNP strategic synthesis: **[`docs/STRATEGIC_SYNTHESIS_RFM_VS_RNP_20261230.md`](docs/STRATEGIC_SYNTHESIS_RFM_VS_RNP_20261230.md)**.
+
+- **Phase 5 Card #5 (`C5-1`, `RNA MSA × Seq2D Direct-x_0`) — CLOSED & BILATERALLY `CONVERGED` (`Codex #1 §256` + `Codex #2 §142`)**: `12/12` targets (`480/480` slots, `520` interfaces) locked-once evaluated ([`docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md`](docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md)); `Seq2D (μ=0.1)` yielded `0` primary binary gain (`2/12` across all 4 arms), while `M1 (RNA MSA)` rescued `T09=9XZQ` on unconstrained `Y_raw` (`0.025/0.018 -> 0.390/0.234`, `C02 ΔPR-DockQ +0.1688`), revealing raw geometry feasibility (`40/480 = 8.3%`) as the primary bottleneck.
+- **Phase 5 Card #6 (`C6-1`, Multi-Family Long-RNA RNP `<=2000 tok` × `RNA MSA × LocalRel v3`) — `12/12` BLIND-LOCK AUDITED (`~90%`, PENDING SINGLE-SHOT GATE 3C)**: `N=12 / G_enrolled=12` disjoint families (`G_active=6/12`); H800 `v4` bit-exact FP32 blind run completed (`480/480` slots, `0` failures, `46,760.6s`, `T01–T05` & `T09` SHA-256 bit-exact) + Zero-GPU Auditor `v3` **PASS** (`c2cf1f90...`): blind physical deliverability jumped **`1/12 -> 11/12`** (`+10` newly deliverable, `0` lost; set-level `M0 2/24 -> 23/24`, `M1 2/24 -> 22/24`). Zero references touched; review package ready at [`phase5_card6_multifam_rnamsa_localrel/CARD6_GATE3B_V4_BLIND_LOCK_AUDIT_PACKAGE_FOR_CODEX1.md`](phase5_card6_multifam_rnamsa_localrel/CARD6_GATE3B_V4_BLIND_LOCK_AUDIT_PACKAGE_FOR_CODEX1.md).
+- **Phase 6 Card #7 (RNP Real Independent Half-Map Cryo-EM Relative `SE(3)` Pose + `LocalRel v3`, `<=1024 tok`) — STAGE I–II `CONVERGED` & STAGE III OFFLINE UT 3/4 PASS**: Pre-Lock `v1.3` (`Codex #2 §166/§167`, `Codex #1 §304/§305`) and Stage II zero-data synthetic solver/MRC-adapter/5-arm EDM + cross-UID OS isolation (`Codex #1 §304`) all `CONVERGED`; Stage III Gate 1 metadata screener (`6/6` UT, pending `§306` sign-off), Gate 2 vault builder (`3×` cross-UID UT), and Gate 3C single-shot evaluator (`2× nobody` UT) frozen & verified offline (zero real maps/coords/GPU touched).
 
 ---
 
@@ -65,7 +77,10 @@ See the full live Chinese & technical report: **[`docs/RNAPRO_V3_PROGRESS_AND_FL
 | `benchmarks/` | `inner_train`-only Phase 1b 30-target real `S=10` stress benchmark & Phase 2 16-target TFG + experimental-hint benchmark reports. |
 | `docs/` | Live V3 progress & Flagship blueprint (`RNAPRO_V3_PROGRESS_AND_FLAGSHIP_REPORT_20261229.md`), convergence receipts, and historical V1/V2 3-party converged Master Plans. |
 | `flagship_v1_0630/`, `big_lever_ablations/`, `tbm_search3d_v2_adapter/`, `tfg_v1_0630_bridge/` | Preserved V1-0630 Flagship Stage-1/2 (`11/20` gates on `D=2025H2 (23)`, RNP Interface `+0.0351 p=0.0322`, `0/1,622` O3'-P), T001–T004 ablations, Search3D v2 certified TBM adapter, and V1-0630 TFG bridge. |
-| `phase5_rnp_directx0_cohort/` | **LIVE (2026-12-29 Gate 2 Real Complete, Codex #1 §234 & Codex #2 §138 `CONVERGED`)**: Phase 5 Card #5 independent post-cutoff RNP cohort (`[2025-12-01, 2026-12-01)`) & Zero-VJP Direct-`x_0` RNA 2D × RNA MSA (`Raw protenix-v2.pt`) pre-locks (`v1.0` + `Errata v1.1–v1.5`), audited Gate 0–2 `v4` code, frozen Gate 1 live receipts (`1,184` window -> Track 1 `N=0` / Track 2 `N=12` conditional), and **frozen Gate 2 real receipts** (`G=3` cluster weights `8/2/2`, `Rfam 14.9` + `ViennaRNA 2.8.0` + 12/12 Protenix 6-arm single-switch tensor & C1' plan audit; `evaluation_state = NOT_YET_EXECUTED`). See [`docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md`](docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md). |
+| `phase4_to_5_card4_rnp_archive/` | **ARCHIVED (Closed Historical RNP Cards, `108` `.py`/`.md` files, `SHA256SUMS`)**: Phase 4B/4C Pan-RNP upper-bound & `9ZIF` RNA MSA, Phase 5 Card #1 (multi-family RNA MSA + `LocalRel`), Card #2A (dev local Cryo-EM `DiffVJP_H1`), Cards #2B/#2C/#3 (sparse TFG / trunk / native constraint probes), and Card #4 (zero-VJP direct-`x_0` eligibility stop). |
+| `phase5_rnp_directx0_cohort/` | **CLOSED & BILATERALLY `CONVERGED` (`Codex #1 §256` + `Codex #2 §142`)**: Phase 5 Card #5 (`C5-1`) post-cutoff RNP (`N=12, G=3`, `480/480` slots) Zero-VJP Direct-`x_0` RNA 2D × RNA MSA (`Raw protenix-v2.pt`) pre-locks (`v1.0` + `Errata v1.1–v1.5`), audited Gate 0–3C code/receipts, and final locked evaluation report ([`docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md`](docs/PHASE5_CARD5_RNP_PROGRESS_AND_AUDIT_REPORT_20261229.md)). |
+| `phase5_card6_multifam_rnamsa_localrel/` | **BLIND-LOCK AUDITED (`~90%`, PENDING GATE 3C UNSEAL; `SHA256SUMS_CARD6_ALL`)**: Phase 5 Card #6 (`C6-1`) multi-family long-RNA RNP (`<=2000 tok`, `N=12 / G_enrolled=12`, `G_active=6/12`) `RNA MSA × LocalRel v3` pre-locks, `LocalRel v3` (`26fdef6b`), Gate 1–3B `v4` H800 engine & blind-safe receipts (`480/480` slots, `1/12 -> 11/12` deliverable), Zero-GPU Auditor `v3` (`c2cf1f90`), and frozen single-shot Gate 3C evaluator `v3` (`187ee09f`, zero refs touched). |
+| `phase6_card7_rnp_cryoem_relpose/` | **STAGE I–II `CONVERGED` / STAGE III OFFLINE UT 3/4 PASS (`SHA256SUMS_PHASE6_CARD7`)**: Phase 6 Card #7 (`<=1024 tok`) real independent half-map Cryo-EM relative `SE(3)` pose Pre-Lock `v1.0–v1.3`, Gate 0A census, Gate 0B `relpose_v3` (`9/9`), MRC adapter `realmap_v3` (`5/5`), Stage IIb 5-arm EDM core + OS isolation (`4/4`), and Stage III Gate 1/2/3C offline-verified scripts (zero real maps/coords/GPU touched). |
 
 ---
 

@@ -1,0 +1,14 @@
+{
+  "blind_lock_json_file": "T03_blind_lock_v3.json",
+  "blind_lock_json_sha256": "e5f3a52e679e531ab5cc43bd6f24ca636784901929a472527dea3df2b2c22eed",
+  "committed_utc": "2026-12-30T10:23:26Z",
+  "coords_pt_file": "T03_blind_coords_4arm_v3.pt",
+  "coords_pt_sha256": "9f3a4f165dfc59f55f4b9f5bbaf652863eaef506c5590261e212851b90ff9f0a",
+  "delivery_manifest_sha256": "b05392b5c911ee81860fbc09bc996291706e6c4348d3d042c02c33012b341370",
+  "model_entry_33key_summary_sha256": "f90e99c95ad93ab5146c6114b642d1449ea7456ead55d9be5b5c5d0fd886a1a5",
+  "n_atoms": 13825,
+  "n_tokens": 1539,
+  "opaque_target_id": "T03",
+  "schema": "phase5_card6_gate3b_target_commit_v3",
+  "topology_sha256": "e70961e5634c628386baa67646f6a35aaac951d89094d5ae5875556af35e0571"
+}

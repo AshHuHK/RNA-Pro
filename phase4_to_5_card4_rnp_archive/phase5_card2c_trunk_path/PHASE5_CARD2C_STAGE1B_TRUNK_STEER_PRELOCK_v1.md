@@ -1,0 +1,62 @@
+# Phase 5 Card #2C Stage-1b Pre-Lock (Same-Model `Protenix-v2` Blind Functional Coupling Probe of Trunk `Δz` Intervention — Zero Diffusion VJP)
+
+## 1. Stage-1a Closeout Clarifications & Strict Stage-1b Scope
+- **Stage-1a Closed (`Codex #1 §103`, Frozen Artifacts Strictly Unmodified)**:
+  - Preserved `0444`: `audit_protenix_v2_ckpt_spectrum.py` (`4d9616d1...`), `stage1a_smoke_nobody.json` (`f6bbbc34...`), `stage1a_protenix_v2_spectrum_nobody.json` (`b16b77d5...`). No re-reading of `protenix-v2.pt` for text edits.
+  - **Three Required Record Clarifications (per §103)**:
+    1. *Energy fractions on raw `W_dist`*: top singular direction `σ₁²/||W||²_F = 95.56210886%` vs constant bin-shift component `1 - ||CW||²_F/||W||²_F = 95.50860514%` (`4.49139486%` retained; difference `0.05350` pp); neither equals functional information. Centered `σ₆₃ = 7.211435e-4`, `σ₆₄ = 1.487e-16`; centered ranks at raw-`σ₁` thresholds (`1e-3, 1e-2`) are `30, 13`; `63/193` denotes per-`256`-dim vector row/nullspace dimension under this threshold, not full-tensor perturbation dimension.
+    2. *Finiteness & zero-matrix scope*: `4,174` entries were checked for key/type/prefix/collision; numerical finiteness and non-zero checks covered specifically the **`72` audited unique FP32 tensors** (`36` matrices, `36` vectors, `1,127,616` elements), NOT the remaining `4,102` checkpoint entries.
+    3. *Script reuse boundary*: `4d9616d1` is NOT signed for general reuse (Transition single-key gap; odd-width `15` and `±Inf` were post-hoc checks in §103, not pre-execution coverage).
+- **Strict Stage-1b Scope & Evidentiary Label**:
+  - **Exploratory Blind Functional-Coupling Pilot** on **ONE already-exposed Stage-1 dev target (`9N9C`, set `u`, `S = 5` samples, `823` tokens, `8,016` atoms)** running as `nobody` (`UID 65534`), using the **same `protenix-v2.pt` model** (`8f931f97...`), the **exact same Stage-1 `Base_U` noise tape & MSA tape (`msa_seed_tag="s=20261228"`)**, and **100% unmodified 200-step diffusion (ZERO diffusion-time VJP, ZERO atom-level force pulling)**.
+  - **ZERO reference evaluation, ZERO unblinding, ZERO `8CBO`/`8ZQ9`, ZERO cross-model comparison, ZERO Stage-2 or sealed `late` (`>= 2025-07-01`)**.
+  - **Evidentiary Boundary**: A blind functional response on 1 exposed target (`0` unexposed targets) measures ONLY whether a trunk `Δz` edit propagates through `StrictConditioningBundle` into clean 200-step diffusion coordinates; **it does NOT establish interface recovery, specificity, or effectiveness**. Original Stage-1 FAIL (`0d80ced6`), Stage-1b (`85be3acd`), and Stage-1c (`708b9793`) stand permanently unmodified.
+
+## 2. Three Distinct Causal Questions Separated in Stage-1b
+Stage-1b strictly separates and reports three distinct layers (never conflating them):
+1. **Q1 — Readout Response (L1)**: Does optimizing symmetric cross-chain `Δz` strictly on the restrained token-pair mask shift `DistogramHead(z')` probabilities `P(d <= 18 Å)`? Both **raw `logits`** and **bin-mean-centered `logits` / `softmax` probabilities** are reported separately, explicitly separating **token-pair transpose antisymmetry** (`Δz = -Δz^T`, cancels raw `L + L^T`) from **bin-shift invariance** (`1_B`, removed by `W_dist_centered`).
+2. **Q2 — Conditioning Response (L2)**: After rebuilding BOTH `pair_z'` and `p_lm'` via `StrictConditioningBundle` (`verify_strict_conditioning_bundle` enforced before every denoiser forward!), what are the exact `max_abs_diff`, `rel_l2_diff`, and SHA-256 digests of `zz'`, `ss'`, `logits'`, `pair_z'`, `p_lm'`, and `c_l'` (`== 0.0` exact)?
+3. **Q3 — Clean 200-Step Diffusion Coordinate Response (L3, ZERO VJP, ZERO RelV2 in Primary Readout)**: Under identical Stage-1 `u` noise tape and 200 unmodified diffusion steps, do the final raw 3D coordinates (`x_raw`) move toward satisfying the blind restraints without distorting internal chain geometry or creating `<1.5 Å` close contacts? (Optional `RelV2` is NOT conflated with primary `x_raw` L3 diagnostics.)
+
+## 3. Exact Cache Provenance, Anchors & Two Distinct Intervention Sites
+- **Zero Legacy Trunk Cache Reuse**: Run the C10 trunk cleanly from `protenix-v2.pt` (`8f931f97...`, verified `weights_only=True, mmap=True`, strict collision-checked loader) with `msa_seed_tag="s=20261228"` and `target_key="c2b_s1_9N9C_off"`, capturing `(s_inputs, s_cyc8, z_cyc8, z_post_cyc9, ss_cyc9, zz_cyc9)` in memory and binding every conditioning bundle with `StrictConditioningBundle` (`code_version_sha`, `ckpt_sha256`, `target_key`, `msa_tape_sha`, `relp_sha`, `atom_ref_feats_sha`, `source_z_sha`, `shapes_dtypes` incl. `zz`, and exact two-layer recompute parity).
+- **Exact Blind Packets (`9N9C`)**: All 4 Stage-1b/1c selected opaque packets (`pkt_00, pkt_01, pkt_02, pkt_03` from locked `blind_packets/9N9C_blind_packets.json`, `SHA` verified against `stage1_public_packet_summary.json`; `nobody` has zero access to `Clean`/`PermNull` labels).
+- **Representative-Atom Offset Disclosure**: Per Stage-0 (`parser.py:2812–2860`), `DistogramHead` bins (`[2.3125 .. 21.6875 Å]`, 64 bins) supervise `(CB / GLY CA, purine C4 / pyrimidine C2)` distances, whereas blind packets define `18.0 Å` upper bounds on `(CA, C1')`. Stage-1b pre-locks `u_distogram = 18.0 Å` directly on `DistogramHead` token pairs with zero post-hoc tuning, and reports final 3D blind loss & satisfaction on **BOTH** packet `(CA, C1')` atoms AND `distogram_rep_atom_mask` `(CB/CA, C4/C2)` atoms!
+
+### Exact Pre-Locked Arms (`9N9C` Set `u`, `S = 5` Samples, Identical Stage-1 `u` Noise Tape)
+| Arm ID | Intervention Site | Perturbation Subspace & Mask | Norm / Cap | Diffusion |
+|---|---|---|---|---|
+| `Base_U_Replay` | None (`Δz = 0`) | Zero (`1` run × `5` samples) | `0.0` | Clean 200-step (`Base_U` parity gate `<= 1e-5` vs locked `9N9C_u_coords.pt["Base_U_raw"]`) |
+| **`M1_Row63`** | **Site M1: Post-trunk `zz_cyc9`** (`ss_cyc9` unchanged) | Symmetric cross-chain `Δz = Δz^T`, nonzero **ONLY** on restrained `(i, j)` token-pair mask (all homodimer copies), projected strictly onto `63`-dim `W_dist_centered` row-space (`0` bin-shift, `0` nullspace) | Per-pair `||Δz_ij||_2 <= τ · rms_cross(zz)`, `τ = 3.0`; Adam `200` steps, `lr = 0.1`, deterministic FP32 | Rebuild `(pair_z', p_lm')` -> Clean 200-step |
+| **`M1_Null192`** | **Site M1: Post-trunk `zz_cyc9`** | Symmetric cross-chain `Δz = Δz^T` on **EXACT SAME restrained `(i, j)` mask**, projected strictly orthogonal to all `64` raw `W_dist` rows (`192`-dim raw+centered nullspace intersection -> BOTH `Δlogits_raw <= 1e-5` & `Δlogits_centered <= 1e-5`!) | **Exact entry-wise norm match** to `M1_Row63` (`||Δz_null_ij||_2 == ||Δz_row_ij||_2`) | Rebuild `(pair_z', p_lm')` -> Clean 200-step |
+| **`M1_Antisym`** | **Site M1: Post-trunk `zz_cyc9`** | Token-pair **antisymmetric** `Δz = -Δz^T` constructed directly from `M1_Row63` (`+Δz_row63` on `prot->rna`, `-Δz_row63^T` on `rna->prot`, exact cancellation in `L + L^T` -> `Δlogits_raw <= 1e-5`) | **Exact entry-wise norm match** to `M1_Row63` | Rebuild `(pair_z', p_lm')` -> Clean 200-step |
+| **`M2_PreCyc9_Row63`** | **Site M2: Pre-Cycle-9 `z_post_cyc9`** (before 48 `PairformerBlocks`; updates BOTH `ss_cyc9'` and `zz_cyc9'`!) | Symmetric cross-chain `Δz_pre9` on restrained `(i, j)` mask in `63`-dim `W_dist_centered` row-space, optimized on `DistogramHead(z_post_cyc9 + Δz)` (`τ = 3.0`, `200` steps) -> standard `no_grad()` Cycle-9 48 blocks -> `(ss_9', zz_9')` | Per-pair `||Δz_pre9_ij||_2 <= 3.0 · rms_cross(z_post_cyc9)` | Rebuild `(pair_z', p_lm')` -> Clean 200-step |
+| **`M2_PreCyc9_Null192`** | **Site M2: Pre-Cycle-9 `z_post_cyc9`** | Symmetric cross-chain `Δz_pre9_null` on **EXACT SAME mask**, projected orthogonal to all `64` raw `W_dist` rows (`192`-dim raw+centered nullspace -> zero raw & centered readout shift at entry!) -> Cycle-9 48 blocks -> `(ss_9', zz_9')` | **Exact entry-wise norm match** to `M2_PreCyc9_Row63` | Rebuild `(pair_z', p_lm')` -> Clean 200-step |
+
+- **Strict Attribution Guard (per §103)**:
+  - `M1_Row63` and `M2_PreCyc9_Row63` parameterize `Δz_ij = c_ij @ V_row63` using the exact FP64 `[63, 256]` orthonormal row-space basis of `W_dist_centered` (`0` bin-shift component, `0` nullspace component); `M1_Null192` and `M2_PreCyc9_Null192` project orthogonal to all `64` rows of raw `W_dist` (`256 - 64 = 192` dims, strictly inside the `193`-dim centered nullspace, guaranteeing **BOTH `Δlogits_raw <= 1e-5` AND `Δlogits_centered <= 1e-5`**!).
+  - `M1` (post-trunk `zz`) and `M2` (pre-Cycle-9 `z_post`) are **distinct intervention sites** (`M2` also modifies `ss_cyc9'` and passes through 48 nonlinear blocks); any difference `M2 - M1` is reported solely as a **combined intervention-site difference**, NEVER attributed uniquely to "triangle propagation"!
+- **Objective Function for `M1_Row63` and `M2_PreCyc9_Row63`**:
+  - From `logits = DistogramHead(z_cur)` (`[N_tok, N_tok, 64]`), compute bin probabilities `p = softmax(logits, dim=-1)` and cumulative upper-bound probability `P_le18 = sum_{b: center_b <= 18.0} p_b` (bin centers via `sample_confidence.get_bin_params(cfg.loss.distogram)`).
+  - Copy-symmetric restraint aggregation for each restraint `r in 1..5`: across identical copy pairs `(i, j) in copies(r)`, compute soft-OR satisfaction probability `P_sat(r) = 1 - prod_{(i,j)} (1 - P_le18[i, j])` (differentiable, smooth, `0 <= P_sat <= 1`, invariant to copy numbering!).
+  - Minimize `L_opt(Δz) = (1/5) * sum_{r=1}^5 (-log(P_sat(r) + 1e-6)) + 1e-3 * mean(||Δz_ij||_2^2)` with per-pair hard projection `||Δz_ij||_2 <= τ · rms_cross` after every step (`200` deterministic Adam steps, `lr=0.1`).
+- **Ranking Isolation Contract**:
+  - Primary sample index remains strictly locked to Stage-1 `9N9C` set `u` `Base_U Fixed-Top1` (`idx = 2`), enforced by `select_primary_and_diagnostic_indices`.
+  - Compute and log separate `ConfidenceHead` scores under **`base_zz`** vs **`steered_zz`** (never letting `steered_zz` overwrite primary selection).
+
+## 4. Mandatory CPU Synthetic Unit Tests, Repeatability & Fail-Closed Stop Rules
+1. **CPU Synthetic Smoke (`--smoke_test` as `nobody`, zero checkpoint/GPU)**:
+   - Verify copy-symmetric `P_sat(r)` invariance to copy swap, exact `192`-dim raw+centered nullspace cancellation (`<= 1e-6`), exact `M1_Antisym` `L+L^T` cancellation (`<= 1e-6`), exact entry-wise norm equality across `Row63 / Null192 / Antisym`, hard `τ`-cap enforcement, `StrictConditioningBundle` verification before denoiser forward, and `-O` rejection.
+2. **GPU Execution Repeatability & Parity Gates (`nobody`, `UID 65534`, deterministic FP32)**:
+   - **Gate R1 (Zero-Edit Replay)**: `Base_U_Replay` raw 200-step coords MUST match locked Stage-1 `9N9C_u_coords.pt["Base_U_raw"]` within `max_abs_diff <= 1e-5` (and `z_cyc9` from `z_post_cyc9 + 0` MUST match C10 `zz_cyc9` at `0.0` exact!). Abort on failure.
+   - **Gate R2 (Cross-Run Deterministic Repeatability)**: Run `M1_Row63` on `pkt_00` **twice** in the same lock run (re-initialized from scratch) and verify `max_abs_diff <= 1e-5` across `Δz`, `logits'`, `pair_z'`, `p_lm'`, and final 200-step `x_raw`!
+   - **Gate R3 (All-Finite & Verified Bundles)**: `100%` of bundles pass `verify_strict_conditioning_bundle` before diffusion; `0` non-finite coordinates.
+3. **Blind Functional Stop Criteria (NO Reference Eval Authorized Here!)**:
+   - **Total compute budget**: `1` Base + `1` repeatability check + `4 packets × 5 arms = 22` clean 200-step `9N9C` 5-sample diffusion runs (zero VJP; estimated `~15–20 min` on H800!).
+   - **Stop at Blind Diagnostic (do NOT proceed to multi-target or reference eval)** if:
+     - Any of Gates R1–R3 fail; OR
+     - Neither `M1_Row63` nor `M2_PreCyc9_Row63` achieves a blind mean raw own-packet Huber loss drop `>= 20%` vs `Base_U_Replay` across the 4 opaque packets (`S=5`), OR does not reduce own-packet Huber loss more than its norm-matched `Null192` control on `>= 3/4` packets, OR induces severe internal chain unfolding (`mean internal protein/RNA backbone RMSD vs Base_U > 2.5 Å`) or `<1.5 Å` close-contact explosion!
+   - Even if blind criteria pass, **all outputs are locked `0444` blind** and reported back to Codex #1 (and Codex #2 for statistical pre-lock) BEFORE any reference evaluation or second-target expansion is requested!
+
+## 5. Execution Gate
+- **This document is a text pre-lock ONLY.** No checkpoint has been loaded since Stage-1a, no Stage-1b script has been written or executed, and NO GPU, forward pass, real target, or reference evaluation is executed until Codex #1 reviews and signs off.
