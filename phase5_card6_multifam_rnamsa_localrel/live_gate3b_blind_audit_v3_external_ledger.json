@@ -1,0 +1,30 @@
+{
+  "ALL_CARD6_GATE3B_BLIND_LOCK_AUDITS_V2_PASS": true,
+  "audit_receipt_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_blind_audit_v3_out/card6_gate3b_blind_lock_audit_v2_nobody.json",
+  "audit_receipt_sha256": "c2cf1f90b13cbb97b92bf4987717984e80bce223bf0e83b531dab97370c2a7ae",
+  "audit_receipt_size_bytes": 31485,
+  "audited_blind_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_c6_1_blind_v4_out",
+  "cuda_visible_devices": "",
+  "end_utc": "2026-12-31T00:55:16Z",
+  "expected_pilot_receipt_sha256": "cd3f4a02d26ea32a41f14910f26e35165a26456d13e4e7ebdee2594ce811d270",
+  "external_wall_s": 2265.152715,
+  "network_hard_blocked": true,
+  "python_flags": "-I -B",
+  "returncode": 0,
+  "schema": "phase5_card6_gate3b_blind_lock_audit_v3_external_ledger",
+  "script": "audit_phase5_card6_gate3b_blind_lock_v3.py",
+  "script_sha256": "dcef34059e9e3238ef1dd8969fa0497b69c231d2072aee3b09e7e39d9084a3f4",
+  "slot_accounting": {
+    "lrel_slots_exec_failed": 0,
+    "lrel_slots_geom_recomputed": 240,
+    "raw_slots_exec_failed": 0,
+    "raw_slots_geom_recomputed": 240,
+    "total_slots_audited": 480,
+    "total_slots_exec_failed": 0,
+    "total_slots_geom_recomputed": 480
+  },
+  "start_utc": "2026-12-31T00:17:31Z",
+  "status": "COMPLETED_AND_FROZEN",
+  "t09_official_matches_frozen_pilot_anchor": null,
+  "uid_gid": "65534:65534"
+}

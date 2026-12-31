@@ -1,0 +1,545 @@
+{
+  "base_ckpt_sha256": "8f931f9774a396b67033d0e58628e1834f4a1448165e04254b40a780b0c0d599",
+  "bound_pilot_binding_verified": true,
+  "bound_pilot_receipt_sha256": "cd3f4a02d26ea32a41f14910f26e35165a26456d13e4e7ebdee2594ce811d270",
+  "bound_pilot_target_id": "T09",
+  "contains_source_pdb_ids_or_dates_or_clusters": false,
+  "delivery_manifest_sha256": "b05392b5c911ee81860fbc09bc996291706e6c4348d3d042c02c33012b341370",
+  "engine_script_sha256": "3755cf0f0ef00cc5766d5a3711e6e74e4e4760875348b7d6a775c1ce768fa544",
+  "evaluation_state": "BLIND_PREDICTION_LOCKED_PENDING_GATE3C_REF_EVAL",
+  "gpu_name": "NVIDIA H800",
+  "localrel_v3_sha256": "26fdef6bec7e67c91976630842c5c94f925d1c46b9f4fb61054baf1a812908ce",
+  "n_targets": 12,
+  "schema": "phase5_card6_gate3b_c6_1_master_blind_lock_v3",
+  "selection_v4_sha256": "0aa044202d47ff9a0d2b94d2a40d3515aa2604d7b5952dc7ebfe06511ede24e6",
+  "targets": [
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T01/T01_blind_lock_v3.json",
+      "blind_lock_json_sha256": "8f45bd87c415e8e9c06484e26c176ff7e4f563693fedb0c1d459963343a57332",
+      "commit_file": "T01/COMMIT_T01.json",
+      "commit_sha256": "37267817c81b2070cc9051d66115f17deb188974bb86a078bc7a67d067f8456b",
+      "coords_pt_relpath": "T01/T01_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "8322ed0d345c41f7298d4b2c686be28afd192fc9b39399893d35b4eba7615fef",
+      "n_atoms": 12356,
+      "n_tokens": 1419,
+      "opaque_target_id": "T01",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "fac2d2a414db514549563a15a5a166dddfd706ef12b0f7de5029417e13684c31",
+      "total_target_wall_s": 5452.026
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T02/T02_blind_lock_v3.json",
+      "blind_lock_json_sha256": "1840bda2215088510d522d84b67bea21909c013dba1890b8c835a97da46afcf2",
+      "commit_file": "T02/COMMIT_T02.json",
+      "commit_sha256": "3367221ff8a8e054c1e3c9d9c0686aadaa1778bca94774acb925e087dd16ae80",
+      "coords_pt_relpath": "T02/T02_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "23037c3c5096b6969f5276f6fce14c49182b79a1f4396770071e12350cff944c",
+      "n_atoms": 10618,
+      "n_tokens": 1227,
+      "opaque_target_id": "T02",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "278f162328b4ab3e3113be2a58f36fcdfd1305640cecaf16e96f5a5c4c304459",
+      "total_target_wall_s": 3898.701
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T03/T03_blind_lock_v3.json",
+      "blind_lock_json_sha256": "b001071551a55172b522daf660e158a46a30d3be5feb7f3f4bf76be555225c8c",
+      "commit_file": "T03/COMMIT_T03.json",
+      "commit_sha256": "59c6fe33d92b9917343aec443fa61e65eb488f339a235feefc618adcfbc64886",
+      "coords_pt_relpath": "T03/T03_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "9f3a4f165dfc59f55f4b9f5bbaf652863eaef506c5590261e212851b90ff9f0a",
+      "n_atoms": 13825,
+      "n_tokens": 1539,
+      "opaque_target_id": "T03",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "e70961e5634c628386baa67646f6a35aaac951d89094d5ae5875556af35e0571",
+      "total_target_wall_s": 6294.003
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T04/T04_blind_lock_v3.json",
+      "blind_lock_json_sha256": "6a9208821737659fc55ebc6dda2be1473226a33253cbd64e1586d6f3cae3071d",
+      "commit_file": "T04/COMMIT_T04.json",
+      "commit_sha256": "fbab099317030399c8ea13dcd9d70f9a48aa119da953960181abaf373727c533",
+      "coords_pt_relpath": "T04/T04_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "bce6fd07a25fe39be7ccc420f3c6862d59159828e6da85cb8b8d4d5d156949c5",
+      "n_atoms": 2129,
+      "n_tokens": 224,
+      "opaque_target_id": "T04",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "90683d94d4d285aa7f7762f7906208c442541517d67d0496bd741fabe668e7ec",
+      "total_target_wall_s": 236.933
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T05/T05_blind_lock_v3.json",
+      "blind_lock_json_sha256": "632d61eccba62b76a3d62eb3b401c04d5b9156d4d234f0b69192bd3f55404b4a",
+      "commit_file": "T05/COMMIT_T05.json",
+      "commit_sha256": "df2def5d4d4574bd501add9eaa885220b0a889645b593d75d7292f7dae6a68ce",
+      "coords_pt_relpath": "T05/T05_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "e391cfc8a43e75285d46faf44caff28ae9b5a882643ccf877941b64282ef05a6",
+      "n_atoms": 5594,
+      "n_tokens": 602,
+      "opaque_target_id": "T05",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "8154da56335e1614f905c5342bb7e7367a75aaf61f0a6e4b0b5ddbd7a83c6289",
+      "total_target_wall_s": 708.433
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T06/T06_blind_lock_v3.json",
+      "blind_lock_json_sha256": "5141f6db17c93b7f66d7757ecf43371501a388c40ccc57a9952e381f43694764",
+      "commit_file": "T06/COMMIT_T06.json",
+      "commit_sha256": "395cd77b31d9a6c2ba32a45da6f642a1985f68b7e0090240ef5b4604ba4f979e",
+      "coords_pt_relpath": "T06/T06_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "938fd8fe09674600230f8ff01f64e740267af121af6c65abd1d5efd043450768",
+      "n_atoms": 15106,
+      "n_tokens": 1790,
+      "opaque_target_id": "T06",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "eb39114e43f5a4c8410ded34f8549636404450dd46e5468a2306dd980edba89d",
+      "total_target_wall_s": 8986.918
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "LREL_slot": null,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "LREL_slot": null,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "LREL_slot": null,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T07/T07_blind_lock_v3.json",
+      "blind_lock_json_sha256": "3ce08238dc30dd7195cc86d7fe2da000c28c79c65e67d60c45ad3a0dee784722",
+      "commit_file": "T07/COMMIT_T07.json",
+      "commit_sha256": "448840ceb5b82021b003a6a78b092b24015b08580b00d8fadccb5feb70a5dbf9",
+      "coords_pt_relpath": "T07/T07_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "677208f5ee517572958e23d84cbb79f6b3bc2626cc2d68dc293c0677dcfa3484",
+      "n_atoms": 16606,
+      "n_tokens": 1970,
+      "opaque_target_id": "T07",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "b038ee6ad2be0b67322570319b6ad700a84d5c1d28ca771c5529063a60441b68",
+      "total_target_wall_s": 11575.12
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T08/T08_blind_lock_v3.json",
+      "blind_lock_json_sha256": "af8d6e7acf0bf61830250e9604ab81aacdc70d925f8087657a56a1b5fee58124",
+      "commit_file": "T08/COMMIT_T08.json",
+      "commit_sha256": "d1dba91db0bae134e07042a26aab37796c6c2ebd57ba6f144e83ce267f6e25ad",
+      "coords_pt_relpath": "T08/T08_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "41545185c44aab1ccc777fae773cb5e1a74d814643aaa64369e08e84b64fc3ad",
+      "n_atoms": 10759,
+      "n_tokens": 1230,
+      "opaque_target_id": "T08",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "99739fd8eab8c62fa1690ab2804b2423f05b15711c4ce976c88c04c141db7d65",
+      "total_target_wall_s": 3565.926
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "DELIVERED_EVAL_INCOMPLETE",
+            "RAW_slot": 1
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "DELIVERED_EVAL_INCOMPLETE",
+            "RAW_slot": 1
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "DELIVERED_EVAL_INCOMPLETE",
+            "RAW_slot": 2
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "DELIVERED_EVAL_INCOMPLETE",
+            "RAW_slot": 0
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T09/T09_blind_lock_v3.json",
+      "blind_lock_json_sha256": "f48581d4e750e05e315af3869dfcb221d5cee0cd7110ffd974bcd72b1cd20a49",
+      "commit_file": "T09/COMMIT_T09.json",
+      "commit_sha256": "55ea23d1b5f9a70718d2f39f08bcdfef6c4e25b2748e813e0ced15ebf064717b",
+      "coords_pt_relpath": "T09/T09_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "7a828cec553da2015c601969719ee99e2a80f6f1278b647f6a6edfbac677882d",
+      "n_atoms": 3522,
+      "n_tokens": 361,
+      "opaque_target_id": "T09",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "fcee594ae3ea585fed6e5a32a9be6445d1e205790a631797b7618c3a6751edce",
+      "total_target_wall_s": 318.379
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 2,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T10/T10_blind_lock_v3.json",
+      "blind_lock_json_sha256": "e6b2284f25522407e2fd333601b8f5ee3d2e89294e0237867f01881fd3abea2d",
+      "commit_file": "T10/COMMIT_T10.json",
+      "commit_sha256": "e93d738e06b0f80bdee3f83853c9ebc999369eca9f3fb6fa9ba23db4c46dcc14",
+      "coords_pt_relpath": "T10/T10_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "bce7516d523ca3174c39f3079d9eaaff2c8bceae02f51f6a9d48d2abe6022052",
+      "n_atoms": 7957,
+      "n_tokens": 915,
+      "opaque_target_id": "T10",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "ce29c33b414c5fc33d45b562dbf9f773473b16dce85c785aeff4b70fb470a9a4",
+      "total_target_wall_s": 1710.413
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 0,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 1,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 4,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T11/T11_blind_lock_v3.json",
+      "blind_lock_json_sha256": "61afdb47bddca954a10eff994858cf20e086e6efb6222bb9dd6519e6191c1e09",
+      "commit_file": "T11/COMMIT_T11.json",
+      "commit_sha256": "7b7ed56416034be83e1394163e315b8cde5e24901a535847a41970f70e45e09b",
+      "coords_pt_relpath": "T11/T11_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "bb0a421d768cbe874d70098841ae68d602452d6ddd9f226477fe91399012c309",
+      "n_atoms": 9475,
+      "n_tokens": 706,
+      "opaque_target_id": "T11",
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE",
+      "topology_sha256": "f00451bd5d4c0d3e9187ceef6949f531dc48b82ab496e4e550b96d87bb8bc4d5",
+      "total_target_wall_s": 1368.312
+    },
+    {
+      "blind_delivery_summary": {
+        "M0": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        },
+        "M1": {
+          "u": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          },
+          "v": {
+            "LREL": "DELIVERED_EVAL_INCOMPLETE",
+            "LREL_slot": 3,
+            "RAW": "NO_SOLUTION_ALL_5_INFEASIBLE",
+            "RAW_slot": null
+          }
+        }
+      },
+      "blind_lock_json_relpath": "T12/T12_blind_lock_v3.json",
+      "blind_lock_json_sha256": "d57c5ac9094cd926a126584ae059a904f7a6997f7efc92fb39c932f1957f6c7d",
+      "commit_file": "T12/COMMIT_T12.json",
+      "commit_sha256": "7629ca96f53c276b790ec545499aa2787bc0875d334980f7ca433d773c821483",
+      "coords_pt_relpath": "T12/T12_blind_coords_4arm_v3.pt",
+      "coords_pt_sha256": "5eee5a0d79e3ac85b37cf825b49ad8efb7c0da990b857de361362fb10ddad98c",
+      "n_atoms": 4810,
+      "n_tokens": 412,
+      "opaque_target_id": "T12",
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE",
+      "topology_sha256": "3a6f1070d83156f893f7ad1d5b30158b22b16e8c8f0369d0403c1e326a4b9d39",
+      "total_target_wall_s": 454.048
+    }
+  ]
+}

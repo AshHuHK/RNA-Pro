@@ -1,0 +1,12 @@
+{
+  "byte_identical_2x_cold_start": true,
+  "receipt_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_auditor_v3_mock_out/card6_gate3b_blind_lock_auditor_mock_v2_nobody.json",
+  "receipt_sha256": "cd235317a83c6a3a354f1da71eccffb6227043c509fa6845be917e507b94bac9",
+  "receipt_size_bytes": 372,
+  "run1_wall_s": 2.993611,
+  "run2_wall_s": 2.976867,
+  "script": "audit_phase5_card6_gate3b_blind_lock_v3.py",
+  "script_sha256": "dcef34059e9e3238ef1dd8969fa0497b69c231d2072aee3b09e7e39d9084a3f4",
+  "script_size_bytes": 36665,
+  "utc": "2026-12-30T11:06:14Z"
+}

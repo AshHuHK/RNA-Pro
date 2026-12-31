@@ -1,0 +1,53 @@
+{
+  "bound_pilot_binding_verified": true,
+  "bound_pilot_receipt_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3_v4_h800_parity_pilot_T09_out/card6_gate3_h800_parity_pilot_T09_v3_nobody.json",
+  "bound_pilot_receipt_sha256": "cd3f4a02d26ea32a41f14910f26e35165a26456d13e4e7ebdee2594ce811d270",
+  "cuda_visible_devices": "0",
+  "end_utc": "2026-12-31T00:17:31Z",
+  "external_wall_s": 46760.559992,
+  "frozen_dir_count": 13,
+  "frozen_file_count": 37,
+  "lrel_workers": 5,
+  "master_blind_lock_file": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_c6_1_blind_v4_out/card6_gate3b_c6_1_master_blind_lock_v3_nobody.json",
+  "master_blind_lock_sha256": "4d5c6c795822074339725b3c30091657812ae3ecf4da765a54eb9079d37f4e1e",
+  "master_blind_lock_size_bytes": 19804,
+  "n_targets": 12,
+  "network_hard_blocked": true,
+  "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_c6_1_blind_v4_out",
+  "python_flags": "-I -B",
+  "pytorch_cuda_alloc_conf": "expandable_segments:True",
+  "returncode": 0,
+  "schema": "phase5_card6_gate3b_c6_1_blind_v4_external_ledger",
+  "script": "run_phase5_card6_gate3_h800_blind_v4.py",
+  "script_sha256": "3755cf0f0ef00cc5766d5a3711e6e74e4e4760875348b7d6a775c1ce768fa544",
+  "start_utc": "2026-12-30T11:18:10Z",
+  "status": "COMPLETED_AND_FROZEN",
+  "uid_gid": "65534:65534",
+  "v3_attempt1_vs_v4_t01_t05_pt_parity": {
+    "T01": {
+      "bit_exact": true,
+      "v3_pt_sha256": "8322ed0d345c41f7298d4b2c686be28afd192fc9b39399893d35b4eba7615fef",
+      "v4_pt_sha256": "8322ed0d345c41f7298d4b2c686be28afd192fc9b39399893d35b4eba7615fef"
+    },
+    "T02": {
+      "bit_exact": true,
+      "v3_pt_sha256": "23037c3c5096b6969f5276f6fce14c49182b79a1f4396770071e12350cff944c",
+      "v4_pt_sha256": "23037c3c5096b6969f5276f6fce14c49182b79a1f4396770071e12350cff944c"
+    },
+    "T03": {
+      "bit_exact": true,
+      "v3_pt_sha256": "9f3a4f165dfc59f55f4b9f5bbaf652863eaef506c5590261e212851b90ff9f0a",
+      "v4_pt_sha256": "9f3a4f165dfc59f55f4b9f5bbaf652863eaef506c5590261e212851b90ff9f0a"
+    },
+    "T04": {
+      "bit_exact": true,
+      "v3_pt_sha256": "bce6fd07a25fe39be7ccc420f3c6862d59159828e6da85cb8b8d4d5d156949c5",
+      "v4_pt_sha256": "bce6fd07a25fe39be7ccc420f3c6862d59159828e6da85cb8b8d4d5d156949c5"
+    },
+    "T05": {
+      "bit_exact": true,
+      "v3_pt_sha256": "e391cfc8a43e75285d46faf44caff28ae9b5a882643ccf877941b64282ef05a6",
+      "v4_pt_sha256": "e391cfc8a43e75285d46faf44caff28ae9b5a882643ccf877941b64282ef05a6"
+    }
+  }
+}

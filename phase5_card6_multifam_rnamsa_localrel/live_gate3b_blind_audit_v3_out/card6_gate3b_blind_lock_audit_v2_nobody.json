@@ -1,0 +1,1070 @@
+{
+  "ALL_CARD6_GATE3B_BLIND_LOCK_AUDITS_V2_PASS": true,
+  "aggregate_j_transitions_2N24": {
+    "M0_LREL_vs_M0_RAW": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 2,
+      "BOTH_INFEASIBLE": 1,
+      "LOST_DELIVERABLE": 0,
+      "NEWLY_DELIVERABLE": 21
+    },
+    "M1_LREL_vs_M0_LREL": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 22,
+      "BOTH_INFEASIBLE": 1,
+      "LOST_DELIVERABLE": 1,
+      "NEWLY_DELIVERABLE": 0
+    },
+    "M1_LREL_vs_M1_RAW": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 2,
+      "BOTH_INFEASIBLE": 2,
+      "LOST_DELIVERABLE": 0,
+      "NEWLY_DELIVERABLE": 20
+    }
+  },
+  "aggregate_j_transitions_N12": {
+    "M0_LREL_vs_M0_RAW": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 1,
+      "BOTH_INFEASIBLE": 1,
+      "LOST_DELIVERABLE": 0,
+      "NEWLY_DELIVERABLE": 10
+    },
+    "M1_LREL_vs_M0_LREL": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 11,
+      "BOTH_INFEASIBLE": 1,
+      "LOST_DELIVERABLE": 0,
+      "NEWLY_DELIVERABLE": 0
+    },
+    "M1_LREL_vs_M1_RAW": {
+      "AT_LEAST_ONE_UNKNOWN": 0,
+      "BOTH_DELIVERABLE": 1,
+      "BOTH_INFEASIBLE": 1,
+      "LOST_DELIVERABLE": 0,
+      "NEWLY_DELIVERABLE": 10
+    }
+  },
+  "blind_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase5_card6_multifam_rnamsa_localrel/live_gate3b_c6_1_blind_v4_out",
+  "contains_source_pdb_ids_or_dates_or_clusters": false,
+  "evaluation_state": "BLIND_LOCK_AUDITED_PENDING_GATE3C_REF_EVAL",
+  "master_blind_lock_sha256": "4d5c6c795822074339725b3c30091657812ae3ecf4da765a54eb9079d37f4e1e",
+  "n_targets_audited": 12,
+  "per_target_blind_audit": [
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 4,
+          "selected_slot": 0
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T01",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T02",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 0
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 0
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T03",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T04",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T05",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T06",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 1,
+          "selected_slot": 0
+        },
+        "M0_LREL_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 0,
+        "M0_RAW": 0,
+        "M1_LREL": 0,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "LOST_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_INFEASIBLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "BOTH_INFEASIBLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_INFEASIBLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_INFEASIBLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "BOTH_INFEASIBLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_INFEASIBLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_INFEASIBLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T07",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 0
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T08",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 1
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M0_RAW_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 4,
+          "selected_slot": 1
+        },
+        "M0_RAW_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 3,
+          "selected_slot": 1
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M1_RAW_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 4,
+          "selected_slot": 2
+        },
+        "M1_RAW_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 2,
+          "selected_slot": 0
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 1,
+        "M1_LREL": 1,
+        "M1_RAW": 1
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "BOTH_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T09",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 2
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T10",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 0
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 4,
+          "selected_slot": 1
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 4
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T11",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_ACTIVE"
+    },
+    {
+      "arm_set_summary": {
+        "M0_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M0_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M0_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M0_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_LREL_u": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M1_LREL_v": {
+          "J": 1,
+          "disposition": "DELIVERED_EVAL_INCOMPLETE",
+          "n_feasible": 5,
+          "selected_slot": 3
+        },
+        "M1_RAW_u": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        },
+        "M1_RAW_v": {
+          "J": 0,
+          "disposition": "NO_SOLUTION_ALL_5_INFEASIBLE",
+          "n_feasible": 0,
+          "selected_slot": null
+        }
+      },
+      "failed_slot_records": [],
+      "j_target": {
+        "M0_LREL": 1,
+        "M0_RAW": 0,
+        "M1_LREL": 1,
+        "M1_RAW": 0
+      },
+      "j_transitions_set_u": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_set_v": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "j_transitions_target": {
+        "M0_LREL_vs_M0_RAW": "NEWLY_DELIVERABLE",
+        "M1_LREL_vs_M0_LREL": "BOTH_DELIVERABLE",
+        "M1_LREL_vs_M1_RAW": "NEWLY_DELIVERABLE"
+      },
+      "lrel_slots_exec_failed": 0,
+      "lrel_slots_geom_recomputed": 20,
+      "opaque_target_id": "T12",
+      "raw_slots_exec_failed": 0,
+      "raw_slots_geom_recomputed": 20,
+      "slots_audited": 40,
+      "slots_exec_failed": 0,
+      "slots_geom_recomputed": 40,
+      "target_m1_ge25_active_status": "PROVEN_INACTIVE"
+    }
+  ],
+  "pinned_gate3_engine_v3_sha256": "3755cf0f0ef00cc5766d5a3711e6e74e4e4760875348b7d6a775c1ce768fa544",
+  "pinned_localrel_v3_sha256": "26fdef6bec7e67c91976630842c5c94f925d1c46b9f4fb61054baf1a812908ce",
+  "pinned_selection_v4_sha256": "0aa044202d47ff9a0d2b94d2a40d3515aa2604d7b5952dc7ebfe06511ede24e6",
+  "schema": "phase5_card6_gate3b_blind_lock_audit_v2",
+  "slot_accounting": {
+    "lrel_slots_exec_failed": 0,
+    "lrel_slots_geom_recomputed": 240,
+    "raw_slots_exec_failed": 0,
+    "raw_slots_geom_recomputed": 240,
+    "total_slots_audited": 480,
+    "total_slots_exec_failed": 0,
+    "total_slots_geom_recomputed": 480
+  },
+  "t09_pilot_independent_verification": {
+    "pilot_anchor_canonical_sha256_verified": "680888993f7b170f25064bd2f64419f06e56c5a4ed2ab30c125b2c814dab2fad",
+    "pilot_receipt_sha256_verified": "cd3f4a02d26ea32a41f14910f26e35165a26456d13e4e7ebdee2594ce811d270",
+    "t09_official_matches_frozen_pilot_anchor": true
+  }
+}
