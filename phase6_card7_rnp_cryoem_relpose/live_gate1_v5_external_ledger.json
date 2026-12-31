@@ -1,0 +1,28 @@
+{
+  "codex1_authorization_section": 323,
+  "end_utc": "2026-12-31T08:29:10Z",
+  "external_wall_s": 519.306814,
+  "log_tail": "Traceback (most recent call last):\n  File \"/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7_cohort_screen_v5.py\", line 2265, in <module>\n    main()\n  File \"/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7_cohort_screen_v5.py\", line 2249, in main\n    rep = run_gate1_pipeline(\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7_cohort_screen_v5.py\", line 2025, in run_gate1_pipeline\n    raise Gate1Card7Error(f\"ERR_GRAPH_PROTEIN_COMPLETENESS_VIOLATION: {prot_violations[:10]} (n={len(prot_violations)})\")\nGate1Card7Error: ERR_GRAPH_PROTEIN_COMPLETENESS_VIOLATION: ['8B7Y:NON_L_POLYPEPTIDE_ENTITY_52:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=47,obs=46', '8Y5K:NON_L_POLYPEPTIDE_ENTITY_66:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=58,obs=57', '8Y5L:NON_L_POLYPEPTIDE_ENTITY_65:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=57,obs=56', '8Y5M:NON_L_POLYPEPTIDE_ENTITY_67:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=59,obs=58', '8Y5N:NON_L_POLYPEPTIDE_ENTITY_66:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=58,obs=57', '8Y5O:NON_L_POLYPEPTIDE_ENTITY_67:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=59,obs=58', '8Y5P:NON_L_POLYPEPTIDE_ENTITY_66:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=59,obs=58', '8YDE:NON_L_POLYPEPTIDE_ENTITY_65:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=57,obs=56', '8YDF:NON_L_POLYPEPTIDE_ENTITY_65:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=57,obs=56', '8YDG:NON_L_POLYPEPTIDE_ENTITY_67:polypeptide(D),ENTRY_INFO_PROT_COUNT_MISMATCH:declared=59,obs=58'] (n=13)\n",
+  "out_dir": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_v5_out",
+  "out_json_exists": false,
+  "out_json_sha256": null,
+  "proxy_env_snapshot": {
+    "ALL_PROXY": "socks5h://127.0.0.1:7891",
+    "HTTPS_PROXY": "http://127.0.0.1:7890",
+    "HTTP_PROXY": "http://127.0.0.1:7890",
+    "NO_PROXY": "localhost,127.0.0.1,::1",
+    "all_proxy": "socks5h://127.0.0.1:7891",
+    "http_proxy": "http://127.0.0.1:7890",
+    "https_proxy": "http://127.0.0.1:7890",
+    "no_proxy": "localhost,127.0.0.1,::1"
+  },
+  "returncode": 1,
+  "run_log_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/live_gate1_v5_run.log",
+  "run_log_sha256": "8f8d22ae016d60d4fc9f9dc00acaa49c55e5663b8c0b84f82beec6f9f08826ff",
+  "schema": "phase6_card7_stage3_gate1_v5_live_external_ledger",
+  "script_path": "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/RFM_rnp_exec/phase6_card7_rnp_cryoem_relpose/gate1_card7_cohort_screen_v5.py",
+  "script_sha256": "f5c579e19f1d6c64c6356e64d74e614421227a384f5e7f3541f20ac64426e57e",
+  "start_utc": "2026-12-31T08:20:31Z",
+  "status": "HALTED_FAILED_NO_AUTO_RETRY",
+  "summary": null
+}
