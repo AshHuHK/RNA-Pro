@@ -1,0 +1,961 @@
+stage	seed	entity	versus	unit	metric	n	K2	comparator	mean_delta	median_delta	positive	negative	equal	lower_is_better	increased	decreased
+raw	20261240	K2	RNA	family	gate	8	0.25	0.125	0.125	0.0	2	1	5	False	"[""BCL2"",""NRAS""]"	"[""polyUG""]"
+raw	20261240	K2	RNA	family	path	8	0.20833333333333331	0.0	0.20833333333333331	0.0	2	0	6	False	"[""BCL2"",""NRAS""]"	[]
+raw	20261240	K2	RNA	family	ext_path	8	0.20833333333333331	0.0	0.20833333333333331	0.0	2	0	6	False	"[""BCL2"",""NRAS""]"	[]
+raw	20261240	K2	RNA	family	probe_positive	8	1.0	1.0	0.0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	rings	8	0.20833333333333331	0.0	0.20833333333333331	0.0	2	0	6	False	"[""BCL2"",""NRAS""]"	[]
+raw	20261240	K2	RNA	family	ext_rings	8	0.20833333333333331	0.0	0.20833333333333331	0.0	2	0	6	False	"[""BCL2"",""NRAS""]"	[]
+raw	20261240	K2	RNA	family	edges	8	0.54375	0.11458333333333333	0.4291666666666667	0.425	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261240	K2	RNA	family	safe_edges	8	0.21875	0.0	0.21875	0.0	2	0	6	False	"[""BCL2"",""NRAS""]"	[]
+raw	20261240	K2	RNA	family	ext_edges	8	0.5329861111111112	0.11458333333333333	0.4184027777777778	0.3958333333333333	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261240	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261240	K2	RNA	family	rms_core_AA	8	4.786877295035667	8.008784781689506	-3.2219074866538393	-2.778213157821312	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261240	K2	RNA	family	ext_rms_core_AA	8	4.940829560740365	8.179681619497275	-3.2388520587569096	-2.778213157821312	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261240	K2	RNA	family	rms_C1	8	7.23252283471897	9.432077776531269	-2.1995549418122993	-1.8609245262886023	2	6	0	True	"[""Broccoli"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"
+raw	20261240	K2	RNA	family	rms_core_C1	8	4.364300657499656	7.67810935470116	-3.3138086972015044	-3.03231015331166	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261240	K2	RNA	family	lddt30	8	0.4554572337651019	0.34255861491352574	0.11289861885157618	0.049275026167001634	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261240	K2	RNA	family	tm_C3_fixed	8	0.27942820861377704	0.2134039265071739	0.06602428210660313	0.03302206464985753	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	20261240	K2	RNA	family	rg	8	14.43866232930882	14.114438691129955	0.3242236381788641	0.1855960022062595	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"	"[""Broccoli"",""polyUG""]"
+raw	20261240	K2	RNA	family	rg_core	8	9.984524754619667	11.294404649540892	-1.3098798949212254	-0.3920866275199755	4	4	0		"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""polyUG""]"
+raw	20261240	K2	RNA	family	clashscore	8	30.32552963075647	31.411176638074277	-1.0856470073178082	-2.345829198159886	4	4	0	True	"[""Broccoli"",""NRAS"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like""]"
+raw	20261240	K2	RNA	family	ranking_score	8	0.5706245377659798	0.08450138662010431	0.48612315114587545	0.5239919535815716	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261240	K2	RNA	family	plddt	8	83.22981405258179	80.50824435551961	2.721569697062174	3.2589454650878906	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+raw	20261240	K2	RNA	family	full_lt15	8	1.75	3.2291666666666665	-1.4791666666666667	-1.0	2	6	0	True	"[""Mango"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261240	K2	RNA	family	full_lt20	8	7.125	9.75	-2.625	-2.5	1	7	0	True	"[""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261240	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	ion_lt20	8	0.4375	0	0.4375	0.0	3	0	5	True	"[""Mango"",""TYK2"",""polyUG""]"	[]
+raw	20261240	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	RNA	target	gate	12	0.3333333333333333	0.08333333333333333	0.25	0.0	4	1	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP""]"	"[""8TNS""]"
+raw	20261240	K2	RNA	target	path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""7SXP""]"	[]
+raw	20261240	K2	RNA	target	ext_path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""7SXP""]"	[]
+raw	20261240	K2	RNA	target	probe_positive	12	1.0	1.0	0.0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""7SXP""]"	[]
+raw	20261240	K2	RNA	target	ext_rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""7SXP""]"	[]
+raw	20261240	K2	RNA	target	edges	12	0.6180555555555556	0.1388888888888889	0.4791666666666667	0.375	9	0	3	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261240	K2	RNA	target	safe_edges	12	0.2708333333333333	0.0	0.2708333333333333	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP""]"	[]
+raw	20261240	K2	RNA	target	ext_edges	12	0.6041666666666666	0.1388888888888889	0.4652777777777778	0.33333333333333337	9	0	3	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261240	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261240	K2	RNA	target	rms_core_AA	12	3.984621555249332	7.85981495459728	-3.875193399347948	-2.778213157821312	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	RNA	target	ext_rms_core_AA	12	4.206163802767658	8.08718057853608	-3.8810167757684217	-2.778213157821312	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	RNA	target	rms_C1	12	6.671715533288066	9.228359711602575	-2.55664417831451	-1.8609245262886023	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	RNA	target	rms_core_C1	12	3.591140021539025	7.4831888250421885	-3.8920488035031635	-3.03231015331166	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	RNA	target	lddt30	12	0.4800543402814466	0.3569314314571333	0.12312290882431332	0.08934117579085768	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261240	K2	RNA	target	tm_C3_fixed	12	0.30959680623748337	0.23086528317473554	0.07873152306274783	0.04426300914180274	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O""]"
+raw	20261240	K2	RNA	target	rg	12	14.452729695317778	14.027277980392267	0.4254517149255119	0.076920619663162	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8TNS""]"
+raw	20261240	K2	RNA	target	rg_core	12	9.464067429016952	11.224440862426626	-1.7603734334096746	-0.8633340559378642	5	7	0		"[""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8TNS""]"
+raw	20261240	K2	RNA	target	clashscore	12	27.00130775128872	32.189537223989674	-5.1882294727009555	-9.433076949925908	4	8	0	True	"[""7SXP"",""8K7W_A"",""8Q4O"",""8TNS""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	RNA	target	ranking_score	12	0.6029685785373052	0.08590242452919483	0.5170661540081104	0.5395385548472404	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261240	K2	RNA	target	plddt	12	84.2094128926595	80.82289759318034	3.3865152994791665	2.4640235900878906	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+raw	20261240	K2	RNA	target	full_lt15	12	1.75	3.25	-1.5	-1.0	2	7	3	True	"[""8TNS"",""8U5R_A""]"	"[""7Q6L"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O""]"
+raw	20261240	K2	RNA	target	full_lt20	12	6.833333333333333	10	-3.1666666666666665	-3.0	1	10	1	True	"[""8TNS""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+raw	20261240	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	ion_lt20	12	0.3333333333333333	0	0.3333333333333333	0.0	3	0	9	True	"[""8Q4O"",""8TNS"",""8U5J_A""]"	[]
+raw	20261240	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	family	gate	8	0.25	0.375	-0.125	0.0	1	2	5	False	"[""BCL2""]"	"[""TERRA_like"",""polyUG""]"
+raw	20261240	K2	LI2	family	path	8	0.20833333333333331	0.25	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261240	K2	LI2	family	ext_path	8	0.20833333333333331	0.25	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261240	K2	LI2	family	probe_positive	8	1.0	1.0	0.0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	family	rings	8	0.20833333333333331	0.25	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261240	K2	LI2	family	ext_rings	8	0.20833333333333331	0.25	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261240	K2	LI2	family	edges	8	0.54375	0.375	0.16875	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	20261240	K2	LI2	family	safe_edges	8	0.21875	0.25	-0.03125	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261240	K2	LI2	family	ext_edges	8	0.5329861111111112	0.37916666666666665	0.15381944444444445	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	20261240	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261240	K2	LI2	family	rms_core_AA	8	4.786877295035667	6.59173769539555	-1.8048604003598836	-0.06187531349441022	3	5	0	True	"[""Broccoli"",""NRAS"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""polyUG""]"
+raw	20261240	K2	LI2	family	ext_rms_core_AA	8	4.940829560740365	6.733787495052127	-1.7929579343117612	-0.06187531349441022	3	5	0	True	"[""Broccoli"",""NRAS"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""polyUG""]"
+raw	20261240	K2	LI2	family	rms_C1	8	7.23252283471897	8.439274177604736	-1.206751342885765	-0.8976663926603126	2	6	0	True	"[""Broccoli"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"
+raw	20261240	K2	LI2	family	rms_core_C1	8	4.364300657499656	6.222515581511991	-1.8582149240123353	-0.12199223093326045	3	5	0	True	"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+raw	20261240	K2	LI2	family	lddt30	8	0.4554572337651019	0.41121995582457044	0.04423727794053147	0.01888416039038701	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	20261240	K2	LI2	family	tm_C3_fixed	8	0.27942820861377704	0.26479469876166734	0.014633509852109695	0.004817294268779221	6	2	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TERRA_like"",""polyUG""]"	"[""NRAS"",""TYK2""]"
+raw	20261240	K2	LI2	family	rg	8	14.43866232930882	13.988329521403502	0.4503328079053166	0.2171249443299894	7	1	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"	"[""polyUG""]"
+raw	20261240	K2	LI2	family	rg_core	8	9.984524754619667	10.753136434387109	-0.768611679767442	-0.05517309393261716	3	5	0		"[""Broccoli"",""Mango"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""polyUG""]"
+raw	20261240	K2	LI2	family	clashscore	8	30.32552963075647	29.387914452539505	0.9376151782169646	-5.932127636060237	3	5	0	True	"[""Broccoli"",""NRAS"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2""]"
+raw	20261240	K2	LI2	family	ranking_score	8	0.5706245377659798	0.41400851247211296	0.1566160252938668	0.13231375068426132	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261240	K2	LI2	family	plddt	8	83.22981405258179	82.27474021911621	0.9550738334655762	-0.2757434844970703	4	4	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango""]"	"[""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261240	K2	LI2	family	full_lt15	8	1.75	3.375	-1.625	-1.5	2	4	2	True	"[""Mango"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""TYK2""]"
+raw	20261240	K2	LI2	family	full_lt20	8	7.125	9.4375	-2.3125	-4.0	3	4	1	True	"[""Mango"",""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""TYK2""]"
+raw	20261240	K2	LI2	family	ion_lt15	8	0	0.125	-0.125	0.0	0	2	6	True	[]	"[""Beetroot"",""Mango""]"
+raw	20261240	K2	LI2	family	ion_lt20	8	0.4375	0.25	0.1875	0.0	2	1	5	True	"[""TYK2"",""polyUG""]"	"[""Beetroot""]"
+raw	20261240	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261240	K2	LI2	target	gate	12	0.3333333333333333	0.25	0.08333333333333333	0.0	3	2	7	False	"[""7Q48"",""7Q6L"",""7QA2""]"	"[""8FYH"",""8TNS""]"
+raw	20261240	K2	LI2	target	path	12	0.25	0.16666666666666666	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261240	K2	LI2	target	ext_path	12	0.25	0.16666666666666666	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261240	K2	LI2	target	probe_positive	12	1.0	1.0	0.0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	target	rings	12	0.25	0.16666666666666666	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261240	K2	LI2	target	ext_rings	12	0.25	0.16666666666666666	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261240	K2	LI2	target	edges	12	0.6180555555555556	0.3333333333333333	0.2847222222222222	0.0625	6	0	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	[]
+raw	20261240	K2	LI2	target	safe_edges	12	0.2708333333333333	0.16666666666666666	0.10416666666666667	0.0	3	1	8	False	"[""7Q48"",""7Q6L"",""7QA2""]"	"[""8FYH""]"
+raw	20261240	K2	LI2	target	ext_edges	12	0.6041666666666666	0.3368055555555556	0.2673611111111111	0.0625	6	0	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	[]
+raw	20261240	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261240	K2	LI2	target	rms_core_AA	12	3.984621555249332	6.8970445000950535	-2.912422944845722	-0.7455317196756347	3	9	0	True	"[""7SXP"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	ext_rms_core_AA	12	4.206163802767658	7.088301694587613	-2.8821378918199545	-0.8232931708299082	3	9	0	True	"[""7SXP"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	rms_C1	12	6.671715533288066	8.495454098070324	-1.8237385647822577	-0.8976663926603126	4	8	0	True	"[""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8TNS"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	rms_core_C1	12	3.591140021539025	6.511049757129213	-2.9199097355901884	-0.5815118947633129	3	9	0	True	"[""7SXP"",""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	lddt30	12	0.4800543402814466	0.40743914652025875	0.07261519376118784	0.02587583706392657	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5R_A""]"	"[""8Q4O"",""8U5J_A""]"
+raw	20261240	K2	LI2	target	tm_C3_fixed	12	0.30959680623748337	0.2691705212673347	0.04042628497014863	0.005073337299805622	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7SXP"",""8Q4O""]"
+raw	20261240	K2	LI2	target	rg	12	14.452729695317778	13.932701328313687	0.5200283670040909	0.09362104686621198	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8TNS""]"
+raw	20261240	K2	LI2	target	rg_core	12	9.464067429016952	10.87892866223435	-1.4148612332173978	-0.19968521696506958	3	9	0		"[""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	clashscore	12	27.00130775128872	30.515034035138843	-3.5137262838501226	-7.826272688187448	5	7	0	True	"[""7QA2"",""7SXP"",""8K7W_A"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5R_A""]"
+raw	20261240	K2	LI2	target	ranking_score	12	0.6029685785373052	0.40428367753823596	0.1986849009990692	0.1453687623143196	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261240	K2	LI2	target	plddt	12	84.2094128926595	81.56625620524089	2.6431566874186196	0.09119033813476562	6	6	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"
+raw	20261240	K2	LI2	target	full_lt15	12	1.75	3.5	-1.75	-0.5	2	6	4	True	"[""8TNS"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+raw	20261240	K2	LI2	target	full_lt20	12	6.833333333333333	10.333333333333334	-3.5	-3.0	3	8	1	True	"[""8FYH"",""8TNS"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+raw	20261240	K2	LI2	target	ion_lt15	12	0	0.16666666666666666	-0.16666666666666666	0.0	0	2	10	True	[]	"[""8EYU_A"",""8U5J_A""]"
+raw	20261240	K2	LI2	target	ion_lt20	12	0.3333333333333333	0.3333333333333333	0	0.0	2	2	8	True	"[""8Q4O"",""8TNS""]"	"[""8EYU_A"",""8F0N_A""]"
+raw	20261240	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261240	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	family	gate	8	0.22916666666666666	0.125	0.10416666666666666	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""polyUG""]"
+raw	20261241	K2	RNA	family	path	8	0.22916666666666666	0.0	0.22916666666666666	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	RNA	family	ext_path	8	0.22916666666666666	0.0	0.22916666666666666	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	RNA	family	probe_positive	8	1.0	0.875	0.125	0.0	1	0	7	True	"[""polyUG""]"	[]
+raw	20261241	K2	RNA	family	rings	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	RNA	family	ext_rings	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	RNA	family	edges	8	0.525	0.11041666666666666	0.4145833333333333	0.325	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261241	K2	RNA	family	safe_edges	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	RNA	family	ext_edges	8	0.5208333333333334	0.10833333333333332	0.4125	0.3166666666666667	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261241	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261241	K2	RNA	family	rms_core_AA	8	4.698284902313173	8.157005635850703	-3.4587207335375307	-2.6121331472186964	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	ext_rms_core_AA	8	4.9067672874551	8.319472038227058	-3.4127047507719572	-2.444009968768143	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	rms_C1	8	6.92676067372385	9.404344748998986	-2.477584075275135	-2.05086767240629	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	rms_core_C1	8	4.312250704681195	7.816281342609203	-3.504030637928008	-2.7210422188461427	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	lddt30	8	0.4573721917897476	0.34077275947483776	0.11659943231490981	0.05720003406282129	7	1	0	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+raw	20261241	K2	RNA	family	tm_C3_fixed	8	0.2796484491481312	0.21404845165226394	0.06559999749586727	0.024953709834263024	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	20261241	K2	RNA	family	rg	8	14.28379365247979	14.036102106206016	0.24769154627377565	0.2399859401611968	7	1	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	20261241	K2	RNA	family	rg_core	8	9.918560032745724	11.495068839140053	-1.5765088063943302	-0.5566645548774369	1	7	0		"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	clashscore	8	29.220688046920966	32.443444871607696	-3.2227568246867273	-4.596403601764223	3	5	0	True	"[""BCL2"",""Broccoli"",""polyUG""]"	"[""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261241	K2	RNA	family	ranking_score	8	0.57420289888978	0.08440760103985667	0.4897952978499234	0.5244805552065372	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261241	K2	RNA	family	plddt	8	83.58661270141602	80.52714776992798	3.059464931488037	3.0787925720214844	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+raw	20261241	K2	RNA	family	full_lt15	8	3.3125	3.4583333333333335	-0.14583333333333331	-0.8333333333333333	3	5	0	True	"[""Beetroot"",""TYK2"",""polyUG""]"	"[""BCL2"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"
+raw	20261241	K2	RNA	family	full_lt20	8	10.4375	10.729166666666666	-0.2916666666666667	-2.0	2	6	0	True	"[""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"
+raw	20261241	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	family	ion_lt20	8	0.25	0	0.25	0.0	3	0	5	True	"[""Beetroot"",""Mango"",""TYK2""]"	[]
+raw	20261241	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	RNA	target	gate	12	0.25	0.08333333333333333	0.16666666666666666	0.0	3	1	8	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	"[""8TNS""]"
+raw	20261241	K2	RNA	target	path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	ext_path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	probe_positive	12	1.0	0.9166666666666666	0.08333333333333333	0.0	1	0	11	True	"[""8TNS""]"	[]
+raw	20261241	K2	RNA	target	rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	ext_rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	edges	12	0.5868055555555556	0.13541666666666666	0.4513888888888889	0.4375	8	1	3	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A""]"
+raw	20261241	K2	RNA	target	safe_edges	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	ext_edges	12	0.5902777777777778	0.1284722222222222	0.4618055555555556	0.4375	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261241	K2	RNA	target	rms_core_AA	12	3.958598761090438	7.961211873403527	-4.002613112313089	-2.768485778855208	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	ext_rms_core_AA	12	4.246469560978223	8.185071237501923	-3.9386016765237004	-2.768485778855208	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	rms_C1	12	6.483113419369516	9.151871091945967	-2.6687576725764517	-2.141996774667527	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	rms_core_C1	12	3.6037332440855008	7.560436894408125	-3.956703650322624	-2.998406718843641	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	lddt30	12	0.48233080711876153	0.3551994777675947	0.1271313293511668	0.08862231719154319	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8K7W_A""]"
+raw	20261241	K2	RNA	target	tm_C3_fixed	12	0.31371563032819433	0.2331775374214675	0.0805380929067268	0.03686011656520918	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+raw	20261241	K2	RNA	target	rg	12	14.319448253803806	14.024527541480786	0.29492071232302114	0.2434440765775685	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8Q4O""]"
+raw	20261241	K2	RNA	target	rg_core	12	9.421814493544899	11.410491409905795	-1.988676916360896	-0.6612835031265467	2	10	0		"[""8F0N_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	clashscore	12	28.984181065340668	31.98194086432125	-2.9977597989805798	-3.481215321313474	4	8	0	True	"[""7Q6L"",""7QA2"",""8K7W_A"",""8TNS""]"	"[""7Q48"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	ranking_score	12	0.6058541511495908	0.08577052472780149	0.5200836264217893	0.5397812761366367	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261241	K2	RNA	target	plddt	12	84.45850880940755	80.81771532694499	3.640793482462565	2.414020538330078	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+raw	20261241	K2	RNA	target	full_lt15	12	3.1666666666666665	3.4166666666666665	-0.25	-1.0	3	8	1	True	"[""8F0N_A"",""8Q4O"",""8TNS""]"	"[""7Q48"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	full_lt20	12	10.083333333333334	11.166666666666666	-1.0833333333333333	-2.0	4	8	0	True	"[""7Q6L"",""8F0N_A"",""8Q4O"",""8TNS""]"	"[""7Q48"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	target	ion_lt20	12	0.25	0	0.25	0.0	3	0	9	True	"[""8F0N_A"",""8Q4O"",""8U5J_A""]"	[]
+raw	20261241	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	family	gate	8	0.22916666666666666	0.125	0.10416666666666666	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""polyUG""]"
+raw	20261241	K2	LI2	family	path	8	0.22916666666666666	0.0	0.22916666666666666	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	LI2	family	ext_path	8	0.22916666666666666	0.0	0.22916666666666666	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	LI2	family	probe_positive	8	1.0	0.875	0.125	0.0	1	0	7	True	"[""polyUG""]"	[]
+raw	20261241	K2	LI2	family	rings	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	LI2	family	ext_rings	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	LI2	family	edges	8	0.525	0.38125	0.14375	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	20261241	K2	LI2	family	safe_edges	8	0.24166666666666667	0.0	0.24166666666666667	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	20261241	K2	LI2	family	ext_edges	8	0.5208333333333334	0.384375	0.13645833333333335	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	20261241	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261241	K2	LI2	family	rms_core_AA	8	4.698284902313173	6.384291643955806	-1.6860067416426334	-0.6196927713931422	3	5	0	True	"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+raw	20261241	K2	LI2	family	ext_rms_core_AA	8	4.9067672874551	6.494282824930619	-1.587515537475518	-0.6196927713931422	3	5	0	True	"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+raw	20261241	K2	LI2	family	rms_C1	8	6.92676067372385	8.398183816060353	-1.4714231423365027	-1.0248126194382297	2	6	0	True	"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	LI2	family	rms_core_C1	8	4.312250704681195	6.0455153327081375	-1.7332646280269426	-0.8058919707300184	3	5	0	True	"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+raw	20261241	K2	LI2	family	lddt30	8	0.4573721917897476	0.41678364308470056	0.04058854870504702	0.013877703430661442	6	2	0	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli"",""Mango""]"
+raw	20261241	K2	LI2	family	tm_C3_fixed	8	0.2796484491481312	0.25329719554669783	0.026351253601433342	0.009208181328259783	5	3	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TYK2""]"	"[""Mango"",""TERRA_like"",""polyUG""]"
+raw	20261241	K2	LI2	family	rg	8	14.28379365247979	13.93300233381123	0.35079131866856206	0.3123022772125399	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Broccoli"",""TYK2""]"
+raw	20261241	K2	LI2	family	rg_core	8	9.918560032745724	10.713152621043047	-0.7945925882973233	-0.04254311092084695	2	6	0		"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261241	K2	LI2	family	clashscore	8	29.220688046920966	32.88836682565983	-3.6676787787388623	-1.4405846270100855	3	5	0	True	"[""Beetroot"",""Mango"",""polyUG""]"	"[""BCL2"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261241	K2	LI2	family	ranking_score	8	0.57420289888978	0.4165667860458295	0.15763611284395057	0.13904108107089996	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261241	K2	LI2	family	plddt	8	83.58661270141602	82.26836856206258	1.3182441393534337	0.8098735809326172	5	3	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TYK2""]"	"[""NRAS"",""TERRA_like"",""polyUG""]"
+raw	20261241	K2	LI2	family	full_lt15	8	3.3125	2.7916666666666665	0.5208333333333334	0.0	3	3	2	True	"[""Mango"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""NRAS""]"
+raw	20261241	K2	LI2	family	full_lt20	8	10.4375	9.5625	0.875	-0.5	4	4	0	True	"[""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS""]"
+raw	20261241	K2	LI2	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	family	ion_lt20	8	0.25	0.125	0.125	0.0	2	1	5	True	"[""Mango"",""TYK2""]"	"[""Beetroot""]"
+raw	20261241	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261241	K2	LI2	target	gate	12	0.25	0.08333333333333333	0.16666666666666666	0.0	3	1	8	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	"[""8TNS""]"
+raw	20261241	K2	LI2	target	path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	ext_path	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	probe_positive	12	1.0	0.9166666666666666	0.08333333333333333	0.0	1	0	11	True	"[""8TNS""]"	[]
+raw	20261241	K2	LI2	target	rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	ext_rings	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	edges	12	0.5868055555555556	0.34375	0.24305555555555555	0.0	5	1	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8U5J_A""]"	"[""8F0N_A""]"
+raw	20261241	K2	LI2	target	safe_edges	12	0.25	0.0	0.25	0.0	3	0	9	False	"[""7Q48"",""7SXP"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	ext_edges	12	0.5902777777777778	0.34375	0.24652777777777776	0.0	5	1	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8U5J_A""]"	"[""8F0N_A""]"
+raw	20261241	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261241	K2	LI2	target	rms_core_AA	12	3.958598761090438	6.652049011433967	-2.6934502503435294	-0.6430298404784816	5	7	0	True	"[""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	ext_rms_core_AA	12	4.246469560978223	6.804568712842681	-2.5580991518644574	-0.6430298404784816	5	7	0	True	"[""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	rms_C1	12	6.483113419369516	8.48379689571834	-2.0006834763488253	-1.0248126194382297	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	rms_core_C1	12	3.6037332440855008	6.283690279769415	-2.6799570356839135	-0.8086545881709737	4	8	0	True	"[""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	lddt30	12	0.48233080711876153	0.4126017004558674	0.0697291066628941	0.017232745111660702	9	3	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"
+raw	20261241	K2	LI2	target	tm_C3_fixed	12	0.31371563032819433	0.2653056202942251	0.04841001003396917	0.011481792459912238	8	4	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"	"[""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	rg	12	14.319448253803806	13.898679247946255	0.42076900585755145	0.20008003588418966	7	5	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+raw	20261241	K2	LI2	target	rg_core	12	9.421814493544899	10.843759165998776	-1.421944672453876	-0.25007471397161396	3	9	0		"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	clashscore	12	28.984181065340668	30.904981562510173	-1.9208004971695067	-2.796897880000372	5	7	0	True	"[""7QA2"",""8EYU_A"",""8F0N_A"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	ranking_score	12	0.6058541511495908	0.4049439951777458	0.200910155971845	0.15571315586566925	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261241	K2	LI2	target	plddt	12	84.45850880940755	81.55507437388103	2.90343443552653	0.9060707092285156	7	5	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A""]"
+raw	20261241	K2	LI2	target	full_lt15	12	3.1666666666666665	3.4166666666666665	-0.25	0.0	3	4	5	True	"[""8Q4O"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7QA2"",""7SXP"",""8EYU_A""]"
+raw	20261241	K2	LI2	target	full_lt20	12	10.083333333333334	11.416666666666666	-1.3333333333333333	-1.5	5	7	0	True	"[""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8K7W_A"",""8U5R_A""]"
+raw	20261241	K2	LI2	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	target	ion_lt20	12	0.25	0.16666666666666666	0.08333333333333333	0.0	3	1	8	True	"[""8F0N_A"",""8Q4O"",""8U5J_A""]"	"[""8EYU_A""]"
+raw	20261241	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261241	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	family	gate	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	path	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	ext_path	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	probe_positive	8	1.0	1.0	0.0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	rings	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	ext_rings	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	edges	8	0.53125	0.125	0.40625	0.25	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261242	K2	RNA	family	safe_edges	8	0.08333333333333333	0.0	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+raw	20261242	K2	RNA	family	ext_edges	8	0.5260416666666666	0.12395833333333332	0.40208333333333335	0.23333333333333334	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	20261242	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261242	K2	RNA	family	rms_core_AA	8	4.645564966508745	8.033528498675134	-3.3879635321663883	-2.5047167669266095	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	ext_rms_core_AA	8	4.727439831691844	8.157967522401522	-3.4305276907096776	-2.6853376782702014	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	rms_C1	8	6.876800144710864	9.485039995835413	-2.608239851124548	-1.7852194659248333	0	8	0	True	[]	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	rms_core_C1	8	4.2805059322902395	7.7042125953482055	-3.4237066630579656	-2.6039559173427964	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	lddt30	8	0.46239956770829643	0.3433183210737833	0.11908124663451312	0.05404912776582213	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261242	K2	RNA	family	tm_C3_fixed	8	0.2905893461015892	0.22346986233628263	0.06711948376530658	0.02274468885382315	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	20261242	K2	RNA	family	rg	8	14.320849872201256	14.0186281555281	0.302221716673156	0.166312783299861	5	3	0		"[""BCL2"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Beetroot"",""Broccoli"",""TYK2""]"
+raw	20261242	K2	RNA	family	rg_core	8	9.83602106641689	11.356158052065348	-1.520136985648457	-0.8614920914760251	1	7	0		"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	clashscore	8	31.71676009465288	25.574220554123315	6.142539540529567	1.4460969388928646	4	3	1	True	"[""Mango"",""NRAS"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""TERRA_like""]"
+raw	20261242	K2	RNA	family	ranking_score	8	0.5647751279175282	0.08491627173498273	0.4798588561825454	0.5247359666973352	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261242	K2	RNA	family	plddt	8	83.20182800292969	80.66926542917888	2.5325625737508144	3.113412857055664	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+raw	20261242	K2	RNA	family	full_lt15	8	2.1666666666666665	3.6041666666666665	-1.4375	-0.75	2	5	1	True	"[""Broccoli"",""polyUG""]"	"[""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261242	K2	RNA	family	full_lt20	8	7.75	11.291666666666666	-3.5416666666666665	-4.25	1	7	0	True	"[""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	20261242	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	ion_lt20	8	0.1875	0	0.1875	0.0	2	0	6	True	"[""Mango"",""polyUG""]"	[]
+raw	20261242	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	RNA	target	gate	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	path	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	ext_path	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	probe_positive	12	1.0	1.0	0.0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	rings	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	ext_rings	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	edges	12	0.6006944444444444	0.16666666666666666	0.4340277777777778	0.25	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+raw	20261242	K2	RNA	target	safe_edges	12	0.16666666666666666	0.0	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+raw	20261242	K2	RNA	target	ext_edges	12	0.5972222222222222	0.16319444444444445	0.4340277777777778	0.25	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+raw	20261242	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261242	K2	RNA	target	rms_core_AA	12	3.8330891150538067	7.817511285587185	-3.9844221705333784	-2.884736660642682	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	RNA	target	ext_rms_core_AA	12	3.9496102776120168	7.989057280008042	-4.039447002396026	-3.245978483329866	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	RNA	target	rms_C1	12	6.306146014584876	9.28503935518417	-2.978893340599294	-2.1681936621980737	1	11	0	True	"[""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261242	K2	RNA	target	rms_core_C1	12	3.4742737933026655	7.404745644393337	-3.9304718510906715	-2.6877265003288078	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	RNA	target	lddt30	12	0.4882638334058379	0.3593493871810606	0.12891444622477732	0.08289842315362875	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261242	K2	RNA	target	tm_C3_fixed	12	0.3244016677552647	0.24534105662904532	0.07906061112621939	0.02575959897874243	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+raw	20261242	K2	RNA	target	rg	12	14.36077205502056	14.041416411027097	0.3193556439934631	0.16734310274928887	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O""]"
+raw	20261242	K2	RNA	target	rg_core	12	9.352268743594777	11.317315450740864	-1.965046707146085	-0.8614920914760251	2	10	0		"[""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS""]"
+raw	20261242	K2	RNA	target	clashscore	12	29.70275851025564	26.2629244884487	3.43983402180694	3.9894923046810042	7	4	1	True	"[""7Q6L"",""7QA2"",""7SXP"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""7Q48"",""8EYU_A"",""8FYH"",""8U5J_A""]"
+raw	20261242	K2	RNA	target	ranking_score	12	0.5996778060992559	0.08602684612075488	0.513650959978501	0.5402040407061577	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261242	K2	RNA	target	plddt	12	84.22163645426433	80.89114634195964	3.3304901123046875	2.4371414184570312	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+raw	20261242	K2	RNA	target	full_lt15	12	2.0833333333333335	3.1666666666666665	-1.0833333333333333	-0.5	4	6	2	True	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8TNS""]"	"[""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5J_A""]"
+raw	20261242	K2	RNA	target	full_lt20	12	7.333333333333333	10.75	-3.4166666666666665	-3.5	2	10	0	True	"[""7QA2"",""8TNS""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	ion_lt20	12	0.16666666666666666	0	0.16666666666666666	0.0	2	0	10	True	"[""8TNS"",""8U5J_A""]"	[]
+raw	20261242	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	family	gate	8	0.08333333333333333	0.2916666666666667	-0.20833333333333334	0.0	1	2	5	False	"[""BCL2""]"	"[""TERRA_like"",""polyUG""]"
+raw	20261242	K2	LI2	family	path	8	0.08333333333333333	0.125	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261242	K2	LI2	family	ext_path	8	0.08333333333333333	0.125	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261242	K2	LI2	family	probe_positive	8	1.0	1.0	0.0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	family	rings	8	0.08333333333333333	0.125	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261242	K2	LI2	family	ext_rings	8	0.08333333333333333	0.125	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261242	K2	LI2	family	edges	8	0.53125	0.3875	0.14375	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+raw	20261242	K2	LI2	family	safe_edges	8	0.08333333333333333	0.125	-0.04166666666666667	0.0	1	1	6	False	"[""BCL2""]"	"[""TERRA_like""]"
+raw	20261242	K2	LI2	family	ext_edges	8	0.5260416666666666	0.390625	0.13541666666666666	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+raw	20261242	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	20261242	K2	LI2	family	rms_core_AA	8	4.645564966508745	6.438174918345271	-1.792609951836525	-0.5133545449278213	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	ext_rms_core_AA	8	4.727439831691844	6.570583562067824	-1.8431437303759808	-0.5133545449278213	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	rms_C1	8	6.876800144710864	8.530190837410316	-1.6533906926994515	-0.8024380675991294	1	7	0	True	"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	rms_core_C1	8	4.2805059322902395	6.115049485223701	-1.834543552933461	-0.6901802071636414	2	6	0	True	"[""Broccoli"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	lddt30	8	0.46239956770829643	0.4133302852222072	0.0490692824860892	0.014510646298738536	6	2	0	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli"",""Mango""]"
+raw	20261242	K2	LI2	family	tm_C3_fixed	8	0.2905893461015892	0.2678476627131535	0.022741683388435685	-0.0018846507904748747	3	5	0	False	"[""BCL2"",""Beetroot"",""NRAS""]"	"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	rg	8	14.320849872201256	13.958626148220121	0.3622237239811352	0.15075120646580942	7	1	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+raw	20261242	K2	LI2	family	rg_core	8	9.83602106641689	10.747681768171793	-0.9116607017549019	-0.09153338264626054	3	5	0		"[""Broccoli"",""Mango"",""NRAS""]"	"[""BCL2"",""Beetroot"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	clashscore	8	31.71676009465288	25.000738376155237	6.716021718497643	7.8208095607966435	5	3	0	True	"[""BCL2"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Beetroot"",""Broccoli"",""TYK2""]"
+raw	20261242	K2	LI2	family	ranking_score	8	0.5647751279175282	0.415864701072375	0.14891042684515315	0.12378830462694168	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	20261242	K2	LI2	family	plddt	8	83.20182800292969	82.44178072611491	0.7600472768147792	-0.4606513977050781	4	4	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango""]"	"[""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	20261242	K2	LI2	family	full_lt15	8	2.1666666666666665	3.3333333333333335	-1.1666666666666665	-0.75	2	5	1	True	"[""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS""]"
+raw	20261242	K2	LI2	family	full_lt20	8	7.75	9.833333333333334	-2.0833333333333335	-3.0833333333333335	3	5	0	True	"[""NRAS"",""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TYK2""]"
+raw	20261242	K2	LI2	family	ion_lt15	8	0	0.0625	-0.0625	0.0	0	1	7	True	[]	"[""Beetroot""]"
+raw	20261242	K2	LI2	family	ion_lt20	8	0.1875	0.125	0.0625	0.0	2	1	5	True	"[""Mango"",""polyUG""]"	"[""Beetroot""]"
+raw	20261242	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	20261242	K2	LI2	target	gate	12	0.16666666666666666	0.25	-0.08333333333333333	0.0	1	2	9	False	"[""7Q48""]"	"[""8FYH"",""8TNS""]"
+raw	20261242	K2	LI2	target	path	12	0.16666666666666666	0.08333333333333333	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261242	K2	LI2	target	ext_path	12	0.16666666666666666	0.08333333333333333	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261242	K2	LI2	target	probe_positive	12	1.0	1.0	0.0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	target	rings	12	0.16666666666666666	0.08333333333333333	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261242	K2	LI2	target	ext_rings	12	0.16666666666666666	0.08333333333333333	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261242	K2	LI2	target	edges	12	0.6006944444444444	0.3541666666666667	0.2465277777777778	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+raw	20261242	K2	LI2	target	safe_edges	12	0.16666666666666666	0.08333333333333333	0.08333333333333333	0.0	2	1	9	False	"[""7Q48"",""7Q6L""]"	"[""8FYH""]"
+raw	20261242	K2	LI2	target	ext_edges	12	0.5972222222222222	0.3541666666666667	0.24305555555555555	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+raw	20261242	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	20261242	K2	LI2	target	rms_core_AA	12	3.8330891150538067	6.767298889547583	-2.934209774493777	-1.17116134331116	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	ext_rms_core_AA	12	3.9496102776120168	6.940804084597105	-2.991193806985088	-1.17116134331116	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	rms_C1	12	6.306146014584876	8.63788752924821	-2.3317415146633347	-1.2816360861561247	2	10	0	True	"[""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS""]"
+raw	20261242	K2	LI2	target	rms_core_C1	12	3.4742737933026655	6.409709826243082	-2.9354360329404168	-1.3856898493137004	2	10	0	True	"[""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	lddt30	12	0.4882638334058379	0.40909593379039183	0.07916789961544603	0.032098086731275066	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8K7W_A"",""8U5J_A""]"
+raw	20261242	K2	LI2	target	tm_C3_fixed	12	0.3244016677552647	0.2784894627191286	0.045912205036136064	0.012044449427636578	7	5	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	"[""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	rg	12	14.36077205502056	13.954731375509338	0.4060406795112222	0.1243416216535449	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A""]"
+raw	20261242	K2	LI2	target	rg_core	12	9.352268743594777	10.960407031254096	-1.6081382876593187	-0.2653663051961237	3	9	0		"[""7SXP"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	clashscore	12	29.70275851025564	24.343233823595337	5.3595246866603015	1.6783036165709282	6	6	0	True	"[""7QA2"",""7SXP"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"
+raw	20261242	K2	LI2	target	ranking_score	12	0.5996778060992559	0.4060361497104168	0.1936416563888391	0.1457771733403206	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	20261242	K2	LI2	target	plddt	12	84.22163645426433	81.67522939046223	2.5464070638020835	0.0635986328125	6	6	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"
+raw	20261242	K2	LI2	target	full_lt15	12	2.0833333333333335	3.75	-1.6666666666666667	-0.5	2	6	4	True	"[""8FYH"",""8TNS""]"	"[""7Q48"",""7QA2"",""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	full_lt20	12	7.333333333333333	11	-3.6666666666666665	-2.5	3	8	1	True	"[""7SXP"",""8FYH"",""8TNS""]"	"[""7Q48"",""7QA2"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"
+raw	20261242	K2	LI2	target	ion_lt15	12	0	0.08333333333333333	-0.08333333333333333	0.0	0	1	11	True	[]	"[""8EYU_A""]"
+raw	20261242	K2	LI2	target	ion_lt20	12	0.16666666666666666	0.16666666666666666	0	0.0	2	2	8	True	"[""8TNS"",""8U5J_A""]"	"[""8EYU_A"",""8F0N_A""]"
+raw	20261242	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	20261242	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	family	gate	8	0.1875	0.08333333333333333	0.10416666666666666	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""polyUG""]"
+raw	all3	K2	RNA	family	path	8	0.1736111111111111	0.0	0.1736111111111111	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	all3	K2	RNA	family	ext_path	8	0.1736111111111111	0.0	0.1736111111111111	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	all3	K2	RNA	family	probe_positive	8	1.0	0.9583333333333334	0.04166666666666667	0.0	1	0	7	True	"[""polyUG""]"	[]
+raw	all3	K2	RNA	family	rings	8	0.17777777777777778	0.0	0.17777777777777778	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	all3	K2	RNA	family	ext_rings	8	0.17777777777777778	0.0	0.17777777777777778	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	all3	K2	RNA	family	edges	8	0.5333333333333333	0.11666666666666667	0.4166666666666667	0.33333333333333337	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	all3	K2	RNA	family	safe_edges	8	0.18125	0.0	0.18125	0.0	3	0	5	False	"[""BCL2"",""Mango"",""NRAS""]"	[]
+raw	all3	K2	RNA	family	ext_edges	8	0.5266203703703703	0.115625	0.41099537037037037	0.31527777777777777	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+raw	all3	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	all3	K2	RNA	family	rms_core_AA	8	4.710242387952528	8.066439638738448	-3.35619725078592	-2.737200850339678	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	ext_rms_core_AA	8	4.858345559962436	8.219040393375286	-3.3606948334128486	-2.737200850339678	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	rms_C1	8	7.012027884384561	9.440487507121889	-2.4284596227373276	-1.9086083854164806	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	rms_core_C1	8	4.31901909815703	7.732867764219523	-3.4138486660624925	-2.9298125422589054	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	lddt30	8	0.45840966442104863	0.3422165651540489	0.11619309926699972	0.05079822845828216	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	all3	K2	RNA	family	tm_C3_fixed	8	0.2832220012878325	0.21697408016524017	0.06624792112259231	0.025333638246174142	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+raw	all3	K2	RNA	family	rg	8	14.347768617996621	14.05638965095469	0.29137896704193156	0.12636490914218168	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Broccoli"",""TYK2""]"
+raw	all3	K2	RNA	family	rg_core	8	9.913035284594093	11.381877180248765	-1.468841895654671	-0.6993120949071265	2	6	0		"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	clashscore	8	30.42099259077677	29.809614021268427	0.6113785695083429	-0.2646843014924105	4	4	0	True	"[""Broccoli"",""NRAS"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like""]"
+raw	all3	K2	RNA	family	ranking_score	8	0.5698675215244293	0.08460841979831457	0.48525910172611475	0.5244028251618147	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	all3	K2	RNA	family	plddt	8	83.33941825230917	80.56821918487549	2.7711990674336775	3.150383631388351	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+raw	all3	K2	RNA	family	full_lt15	8	2.4097222222222223	3.4305555555555554	-1.020833333333333	-1.333333333333333	1	6	1	True	"[""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	all3	K2	RNA	family	full_lt20	8	8.4375	10.590277777777779	-2.1527777777777777	-2.5	1	7	0	True	"[""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+raw	all3	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	family	ion_lt20	8	0.2916666666666667	0	0.2916666666666667	0.08333333333333333	4	0	4	True	"[""Beetroot"",""Mango"",""TYK2"",""polyUG""]"	[]
+raw	all3	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	RNA	target	gate	12	0.25	0.05555555555555555	0.19444444444444445	0.0	5	1	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8U5R_A""]"	"[""8TNS""]"
+raw	all3	K2	RNA	target	path	12	0.2222222222222222	0.0	0.2222222222222222	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	ext_path	12	0.2222222222222222	0.0	0.2222222222222222	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	probe_positive	12	1.0	0.9722222222222222	0.02777777777777778	0.0	1	0	11	True	"[""8TNS""]"	[]
+raw	all3	K2	RNA	target	rings	12	0.2222222222222222	0.0	0.2222222222222222	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	ext_rings	12	0.2222222222222222	0.0	0.2222222222222222	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	edges	12	0.6018518518518519	0.14699074074074073	0.4548611111111111	0.2916666666666667	9	0	3	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	safe_edges	12	0.22916666666666666	0.0	0.22916666666666666	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	ext_edges	12	0.5972222222222222	0.14351851851851852	0.4537037037037037	0.2777777777777778	9	0	3	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	all3	K2	RNA	target	rms_core_AA	12	3.9254364771311923	7.879512704529331	-3.9540762273981387	-2.737200850339678	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	RNA	target	ext_rms_core_AA	12	4.134081213785966	8.08710303201535	-3.953021818229383	-2.737200850339678	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	RNA	target	rms_C1	12	6.486991655747485	9.221756719577572	-2.7347650638300856	-1.9086083854164806	2	10	0	True	"[""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	all3	K2	RNA	target	rms_core_C1	12	3.5563823529757306	7.48279045461455	-3.9264081016388195	-2.930160592050728	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	RNA	target	lddt30	12	0.483549660268682	0.3571600988019295	0.12638956146675248	0.08867217580862691	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	tm_C3_fixed	12	0.31590470144031413	0.23646129240841612	0.079443409031898	0.030796392963755678	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+raw	all3	K2	RNA	target	rg	12	14.377650001380715	14.031073977633383	0.34657602374733215	0.1252631064762122	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O""]"
+raw	all3	K2	RNA	target	rg_core	12	9.412716888718876	11.317415907691094	-1.9046990189722186	-0.8512225987857267	3	9	0		"[""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS""]"
+raw	all3	K2	RNA	target	clashscore	12	28.562749108961675	30.144800858919876	-1.5820517499581987	-2.730643969342542	5	7	0	True	"[""7QA2"",""7SXP"",""8K7W_A"",""8Q4O"",""8TNS""]"	"[""7Q48"",""7Q6L"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	RNA	target	ranking_score	12	0.6028335119287173	0.08589993179258373	0.5169335801361336	0.539841290563345	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	all3	K2	RNA	target	plddt	12	84.29651938544379	80.84391975402832	3.452599631415475	2.4314727783203125	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+raw	all3	K2	RNA	target	full_lt15	12	2.3333333333333335	3.2777777777777777	-0.9444444444444444	-0.6666666666666667	3	8	1	True	"[""8F0N_A"",""8TNS"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+raw	all3	K2	RNA	target	full_lt20	12	8.083333333333334	10.63888888888889	-2.5555555555555554	-2.0	2	9	1	True	"[""7QA2"",""8TNS""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	target	ion_lt20	12	0.25	0	0.25	0.0	4	0	8	True	"[""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A""]"	[]
+raw	all3	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	LI2	family	gate	8	0.1875	0.2638888888888889	-0.07638888888888888	0.0	3	2	3	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like"",""polyUG""]"
+raw	all3	K2	LI2	family	path	8	0.1736111111111111	0.125	0.04861111111111112	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like""]"
+raw	all3	K2	LI2	family	ext_path	8	0.1736111111111111	0.125	0.04861111111111112	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like""]"
+raw	all3	K2	LI2	family	probe_positive	8	1.0	0.9583333333333334	0.04166666666666667	0.0	1	0	7	True	"[""polyUG""]"	[]
+raw	all3	K2	LI2	family	rings	8	0.17777777777777778	0.125	0.052777777777777785	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like""]"
+raw	all3	K2	LI2	family	ext_rings	8	0.17777777777777778	0.125	0.052777777777777785	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like""]"
+raw	all3	K2	LI2	family	edges	8	0.5333333333333333	0.38125	0.15208333333333335	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	all3	K2	LI2	family	safe_edges	8	0.18125	0.125	0.05625000000000001	0.0	3	1	4	False	"[""BCL2"",""Mango"",""NRAS""]"	"[""TERRA_like""]"
+raw	all3	K2	LI2	family	ext_edges	8	0.5266203703703703	0.38472222222222224	0.14189814814814813	0.0	3	0	5	False	"[""BCL2"",""Beetroot"",""Mango""]"	[]
+raw	all3	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+raw	all3	K2	LI2	family	rms_core_AA	8	4.710242387952528	6.471401419232209	-1.7611590312796808	-0.3736452060442842	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	LI2	family	ext_rms_core_AA	8	4.858345559962436	6.599551294016857	-1.7412057340544203	-0.3736452060442842	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	LI2	family	rms_C1	8	7.012027884384561	8.455882943691801	-1.44385505930724	-0.8325578707501968	2	6	0	True	"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	LI2	family	rms_core_C1	8	4.31901909815703	6.1276934664812766	-1.8086743683242466	-0.5280370194975419	2	6	0	True	"[""Broccoli"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TYK2"",""polyUG""]"
+raw	all3	K2	LI2	family	lddt30	8	0.45840966442104863	0.4137779613771594	0.044631703043889234	0.016700634560193203	7	1	0	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+raw	all3	K2	LI2	family	tm_C3_fixed	8	0.2832220012878325	0.26197985234050625	0.02124214894732624	0.0019675883197207075	4	4	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS""]"	"[""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+raw	all3	K2	LI2	family	rg	8	14.347768617996621	13.959986001144951	0.3877826168516709	0.2794698627036354	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	all3	K2	LI2	family	rg_core	8	9.913035284594093	10.737990274533983	-0.8249549899398891	-0.020479937485629485	3	5	0		"[""Broccoli"",""Mango"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""polyUG""]"
+raw	all3	K2	LI2	family	clashscore	8	30.42099259077677	29.092339884784856	1.3286527059919135	-1.0374475992036416	4	4	0	True	"[""Broccoli"",""Mango"",""NRAS"",""polyUG""]"	"[""BCL2"",""Beetroot"",""TERRA_like"",""TYK2""]"
+raw	all3	K2	LI2	family	ranking_score	8	0.5698675215244293	0.41547999986343914	0.15438752166099018	0.12693542242050168	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+raw	all3	K2	LI2	family	plddt	8	83.33941825230917	82.32829650243123	1.0111217498779332	0.15361277262370265	5	3	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TYK2""]"	"[""NRAS"",""TERRA_like"",""polyUG""]"
+raw	all3	K2	LI2	family	full_lt15	8	2.4097222222222223	3.1666666666666665	-0.7569444444444443	-1.1666666666666665	3	5	0	True	"[""Mango"",""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TYK2""]"
+raw	all3	K2	LI2	family	full_lt20	8	8.4375	9.61111111111111	-1.1736111111111107	-1.9999999999999996	3	5	0	True	"[""Mango"",""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TYK2""]"
+raw	all3	K2	LI2	family	ion_lt15	8	0	0.0625	-0.0625	0.0	0	2	6	True	[]	"[""Beetroot"",""Mango""]"
+raw	all3	K2	LI2	family	ion_lt20	8	0.2916666666666667	0.16666666666666669	0.125	0.0	3	1	4	True	"[""Mango"",""TYK2"",""polyUG""]"	"[""Beetroot""]"
+raw	all3	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+raw	all3	K2	LI2	target	gate	12	0.25	0.19444444444444445	0.05555555555555555	0.0	5	2	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8U5R_A""]"	"[""8FYH"",""8TNS""]"
+raw	all3	K2	LI2	target	path	12	0.2222222222222222	0.08333333333333333	0.1388888888888889	0.0	4	1	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	"[""8FYH""]"
+raw	all3	K2	LI2	target	ext_path	12	0.2222222222222222	0.08333333333333333	0.1388888888888889	0.0	4	1	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	"[""8FYH""]"
+raw	all3	K2	LI2	target	probe_positive	12	1.0	0.9722222222222222	0.02777777777777778	0.0	1	0	11	True	"[""8TNS""]"	[]
+raw	all3	K2	LI2	target	rings	12	0.2222222222222222	0.08333333333333333	0.1388888888888889	0.0	4	1	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	"[""8FYH""]"
+raw	all3	K2	LI2	target	ext_rings	12	0.2222222222222222	0.08333333333333333	0.1388888888888889	0.0	4	1	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8U5R_A""]"	"[""8FYH""]"
+raw	all3	K2	LI2	target	edges	12	0.6018518518518519	0.34375	0.25810185185185186	0.041666666666666685	6	0	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	[]
+raw	all3	K2	LI2	target	safe_edges	12	0.22916666666666666	0.08333333333333333	0.14583333333333334	0.0	5	1	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8U5R_A""]"	"[""8FYH""]"
+raw	all3	K2	LI2	target	ext_edges	12	0.5972222222222222	0.3449074074074074	0.2523148148148148	0.041666666666666685	6	0	6	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	[]
+raw	all3	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+raw	all3	K2	LI2	target	rms_core_AA	12	3.9254364771311923	6.772130800358869	-2.846694323227676	-0.7440066132543068	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	LI2	target	ext_rms_core_AA	12	4.134081213785966	6.944558164009132	-2.810476950223167	-0.699735955902165	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	LI2	target	rms_C1	12	6.486991655747485	8.539046174345625	-2.052054518598139	-1.115999557853718	2	10	0	True	"[""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	all3	K2	LI2	target	rms_core_C1	12	3.5563823529757306	6.401483287713903	-2.845100934738173	-0.7697050540864336	2	10	0	True	"[""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+raw	all3	K2	LI2	target	lddt30	12	0.483549660268682	0.409712260255506	0.07383740001317599	0.017444281213393018	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8K7W_A"",""8U5J_A""]"
+raw	all3	K2	LI2	target	tm_C3_fixed	12	0.31590470144031413	0.2709885347602295	0.044916166680084614	0.006507072352366819	8	4	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+raw	all3	K2	LI2	target	rg	12	14.377650001380715	13.928703983923093	0.4489460174576217	0.22967457555062687	10	2	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A""]"
+raw	all3	K2	LI2	target	rg_core	12	9.412716888718876	10.894364953162407	-1.4816480644435306	-0.1494237726143881	3	9	0		"[""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5R_A""]"
+raw	all3	K2	LI2	target	clashscore	12	28.562749108961675	28.58774980708145	-0.025000698119776416	-2.0141778260466587	5	7	0	True	"[""7QA2"",""7SXP"",""8K7W_A"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5R_A""]"
+raw	all3	K2	LI2	target	ranking_score	12	0.6028335119287173	0.4050879408087995	0.19774557111991775	0.14810707171758017	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+raw	all3	K2	LI2	target	plddt	12	84.29651938544379	81.59885332319472	2.6976660622490787	0.2563667297363281	7	5	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A""]"
+raw	all3	K2	LI2	target	full_lt15	12	2.3333333333333335	3.5555555555555554	-1.2222222222222223	-1.0	4	7	1	True	"[""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"
+raw	all3	K2	LI2	target	full_lt20	12	8.083333333333334	10.916666666666666	-2.8333333333333335	-3.5	4	8	0	True	"[""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"
+raw	all3	K2	LI2	target	ion_lt15	12	0	0.08333333333333333	-0.08333333333333333	0.0	0	2	10	True	[]	"[""8EYU_A"",""8U5J_A""]"
+raw	all3	K2	LI2	target	ion_lt20	12	0.25	0.2222222222222222	0.027777777777777776	0.0	3	2	7	True	"[""8Q4O"",""8TNS"",""8U5J_A""]"	"[""8EYU_A"",""8F0N_A""]"
+raw	all3	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+raw	all3	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	20261240	K2	RNA	family	path	8	0.4583333333333333	0.125	0.3333333333333333	0.0	3	0	5	False	"[""BCL2"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	ext_path	8	0.4583333333333333	0.125	0.3333333333333333	0.0	3	0	5	False	"[""BCL2"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	probe_positive	8	0.7083333333333334	0.875	-0.16666666666666669	0.0	0	2	6	True	[]	"[""BCL2"",""NRAS""]"
+polished	20261240	K2	RNA	family	rings	8	0.5083333333333333	0.125	0.3833333333333333	0.2	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	ext_rings	8	0.5	0.125	0.375	0.16666666666666666	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	edges	8	0.5375	0.17916666666666667	0.35833333333333334	0.22500000000000003	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	safe_edges	8	0.5375	0.17916666666666667	0.35833333333333334	0.22500000000000003	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	ext_edges	8	0.53125	0.18229166666666666	0.34895833333333337	0.1875	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261240	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261240	K2	RNA	family	rms_core_AA	8	4.8082905362468855	8.058908459038841	-3.2506179227919563	-2.7903646782406732	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261240	K2	RNA	family	ext_rms_core_AA	8	4.964691869349111	8.225726797617613	-3.2610349282685007	-2.7903646782406732	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261240	K2	RNA	family	rms_C1	8	7.266283181222564	9.469201783004564	-2.2029186017819997	-1.851013167869974	2	6	0	True	"[""Broccoli"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"
+polished	20261240	K2	RNA	family	rms_core_C1	8	4.397578456116027	7.731235271065891	-3.3336568149498644	-3.02269706704033	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261240	K2	RNA	family	lddt30	8	0.45330695375586894	0.3430713504109207	0.11023560334494822	0.0469274201998687	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261240	K2	RNA	family	tm_C3_fixed	8	0.27893407735507686	0.21353047939711353	0.0654035979579633	0.032801082008625845	6	2	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+polished	20261240	K2	RNA	family	rg	8	14.488162693686602	14.171275008804571	0.3168876848820317	0.1689954374759921	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"	"[""Broccoli"",""polyUG""]"
+polished	20261240	K2	RNA	family	rg_core	8	10.041997502437134	11.39037358220619	-1.3483760797690554	-0.47113708097707185	4	4	0		"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""polyUG""]"
+polished	20261240	K2	RNA	family	clashscore	8	3.322434221927813	5.87040411163117	-2.5479698897033565	-1.3850415512465375	3	4	1	True	"[""Beetroot"",""Broccoli"",""Mango""]"	"[""BCL2"",""NRAS"",""TERRA_like"",""TYK2""]"
+polished	20261240	K2	RNA	family	ranking_score	8	0.5698983694116274	0.08432819740846753	0.48557017200315994	0.5240251912424962	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261240	K2	RNA	family	plddt	8	83.18642314275105	80.44807529449463	2.7383478482564296	3.2749156951904297	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+polished	20261240	K2	RNA	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	RNA	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	20261240	K2	RNA	target	path	12	0.5	0.16666666666666666	0.3333333333333333	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	ext_path	12	0.5	0.16666666666666666	0.3333333333333333	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	probe_positive	12	0.75	0.9166666666666666	-0.16666666666666666	0.0	0	2	10	True	[]	"[""7Q48"",""7SXP""]"
+polished	20261240	K2	RNA	target	rings	12	0.5555555555555556	0.16666666666666666	0.3888888888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	ext_rings	12	0.5555555555555556	0.16666666666666666	0.3888888888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	edges	12	0.6076388888888888	0.2152777777777778	0.3923611111111111	0.1875	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	safe_edges	12	0.6076388888888888	0.2152777777777778	0.3923611111111111	0.1875	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	ext_edges	12	0.6041666666666666	0.2152777777777778	0.3888888888888889	0.16666666666666666	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261240	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261240	K2	RNA	target	rms_core_AA	12	4.005026298020003	7.910788845388354	-3.9057625473683504	-2.7903646782406732	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	RNA	target	ext_rms_core_AA	12	4.229615703187133	8.132520934704994	-3.9029052315178614	-2.7903646782406732	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	RNA	target	rms_C1	12	6.702749137553514	9.259037739224668	-2.556288601671154	-1.851013167869974	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	RNA	target	rms_core_C1	12	3.61714432243219	7.536942411337579	-3.919798088905389	-3.02269706704033	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	RNA	target	lddt30	12	0.4779117018328429	0.3574877619566561	0.12042393987618677	0.08781782918448663	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261240	K2	RNA	target	tm_C3_fixed	12	0.30915546767705354	0.2308400921905914	0.07831537548646215	0.04713796098319083	9	3	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+polished	20261240	K2	RNA	target	rg	12	14.4982041421134	14.082550226223653	0.4156539158897468	0.0733767775867733	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8TNS""]"
+polished	20261240	K2	RNA	target	rg_core	12	9.515893835497982	11.319556013977369	-1.8036621784793871	-0.968160382129871	5	7	0		"[""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8TNS""]"
+polished	20261240	K2	RNA	target	clashscore	12	3.156101527220478	5.0871254629022795	-1.9310239356818022	0.0	4	5	3	True	"[""8EYU_A"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8Q4O""]"
+polished	20261240	K2	RNA	target	ranking_score	12	0.6023626873890559	0.0857289011279742	0.5166337862610817	0.5396202858537436	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261240	K2	RNA	target	plddt	12	84.16923268636067	80.76287778218587	3.4063549041748047	2.482707977294922	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+polished	20261240	K2	RNA	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	20261240	K2	LI2	family	path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261240	K2	LI2	family	ext_path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261240	K2	LI2	family	probe_positive	8	0.7083333333333334	0.875	-0.16666666666666669	0.0	0	2	6	True	[]	"[""BCL2"",""polyUG""]"
+polished	20261240	K2	LI2	family	rings	8	0.5083333333333333	0.375	0.13333333333333333	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261240	K2	LI2	family	ext_rings	8	0.5	0.375	0.125	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261240	K2	LI2	family	edges	8	0.5375	0.3875	0.15000000000000002	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261240	K2	LI2	family	safe_edges	8	0.5375	0.3875	0.15000000000000002	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261240	K2	LI2	family	ext_edges	8	0.53125	0.390625	0.140625	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261240	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261240	K2	LI2	family	rms_core_AA	8	4.8082905362468855	6.62537165945994	-1.8170811232130544	-0.05824468879444933	3	5	0	True	"[""Broccoli"",""NRAS"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""polyUG""]"
+polished	20261240	K2	LI2	family	ext_rms_core_AA	8	4.964691869349111	6.770317954613043	-1.8056260852639316	-0.05824468879444933	3	5	0	True	"[""Broccoli"",""NRAS"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""polyUG""]"
+polished	20261240	K2	LI2	family	rms_C1	8	7.266283181222564	8.46926384754625	-1.2029806663236866	-0.8994145767609705	2	6	0	True	"[""Broccoli"",""TYK2""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"
+polished	20261240	K2	LI2	family	rms_core_C1	8	4.397578456116027	6.257999478820971	-1.8604210227049447	-0.11740031668901335	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261240	K2	LI2	family	lddt30	8	0.45330695375586894	0.40984493660408516	0.043462017151783786	0.01823903900519011	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261240	K2	LI2	family	tm_C3_fixed	8	0.27893407735507686	0.26473258357297025	0.014201493782106606	0.0022584139082226784	5	3	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TERRA_like""]"	"[""NRAS"",""TYK2"",""polyUG""]"
+polished	20261240	K2	LI2	family	rg	8	14.488162693686602	14.03977486965109	0.44838782403551347	0.194740679227281	7	1	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"	"[""polyUG""]"
+polished	20261240	K2	LI2	family	rg_core	8	10.041997502437134	10.810542312145694	-0.7685448097085599	-0.043173937829887876	4	4	0		"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""polyUG""]"
+polished	20261240	K2	LI2	family	clashscore	8	3.322434221927813	2.975511637083849	0.34692258484396443	0.6297229219143579	4	3	1	True	"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2""]"	"[""BCL2"",""Beetroot"",""polyUG""]"
+polished	20261240	K2	LI2	family	ranking_score	8	0.5698983694116274	0.41345644804338616	0.1564419213682413	0.13175714015960693	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261240	K2	LI2	family	plddt	8	83.18642314275105	82.21639490127563	0.9700282414754238	-0.24031448364257812	4	4	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango""]"	"[""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261240	K2	LI2	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261240	K2	LI2	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	20261240	K2	LI2	target	path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261240	K2	LI2	target	ext_path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261240	K2	LI2	target	probe_positive	12	0.75	0.9166666666666666	-0.16666666666666666	0.0	0	2	10	True	[]	"[""7Q48"",""8TNS""]"
+polished	20261240	K2	LI2	target	rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261240	K2	LI2	target	ext_rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261240	K2	LI2	target	edges	12	0.6076388888888888	0.3541666666666667	0.2534722222222222	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261240	K2	LI2	target	safe_edges	12	0.6076388888888888	0.3541666666666667	0.2534722222222222	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261240	K2	LI2	target	ext_edges	12	0.6041666666666666	0.3541666666666667	0.25	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261240	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261240	K2	LI2	target	rms_core_AA	12	4.005026298020003	6.930812519206549	-2.9257862211865455	-0.7390370368789276	3	9	0	True	"[""7SXP"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	ext_rms_core_AA	12	4.229615703187133	7.1261937701834315	-2.896578066996298	-0.8146139763829521	3	9	0	True	"[""7SXP"",""8K7W_A"",""8Q4O""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	rms_C1	12	6.702749137553514	8.522967527642523	-1.8202183900890083	-0.8994145767609705	4	8	0	True	"[""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8TNS"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	rms_core_C1	12	3.61714432243219	6.5441299321370545	-2.926985609704864	-0.5855030335354834	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	lddt30	12	0.4779117018328429	0.406477764433511	0.07143393739933179	0.024270495706155276	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8U5J_A""]"
+polished	20261240	K2	LI2	target	tm_C3_fixed	12	0.30915546767705354	0.26939133248504454	0.039764135192009	0.003974244063469176	8	4	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8U5J_A""]"	"[""7SXP"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	rg	12	14.4982041421134	13.985816543296599	0.5123875988168011	0.08203650310241795	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8TNS""]"
+polished	20261240	K2	LI2	target	rg_core	12	9.515893835497982	10.944885275475047	-1.4289914399770656	-0.23727643073829974	4	8	0		"[""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8TNS"",""8U5R_A""]"
+polished	20261240	K2	LI2	target	clashscore	12	3.156101527220478	3.482130608059244	-0.3260290808387662	0.0	5	4	3	True	"[""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7QA2"",""8EYU_A"",""8TNS""]"
+polished	20261240	K2	LI2	target	ranking_score	12	0.6023626873890559	0.4036698577304681	0.19869282965858778	0.1419256329536438	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261240	K2	LI2	target	plddt	12	84.16923268636067	81.50283209482829	2.666400591532389	0.09410858154296875	6	6	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"
+polished	20261240	K2	LI2	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261240	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	20261241	K2	RNA	family	path	8	0.4583333333333333	0.0625	0.3958333333333333	0.25	4	0	4	False	"[""BCL2"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	ext_path	8	0.4583333333333333	0.0625	0.3958333333333333	0.25	4	0	4	False	"[""BCL2"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	probe_positive	8	0.8333333333333334	0.875	-0.04166666666666667	0.0	1	2	5	True	"[""polyUG""]"	"[""BCL2"",""NRAS""]"
+polished	20261241	K2	RNA	family	rings	8	0.5083333333333333	0.1	0.4083333333333333	0.3	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	ext_rings	8	0.5	0.1	0.39999999999999997	0.2666666666666666	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	edges	8	0.53125	0.16666666666666666	0.36458333333333337	0.25	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	safe_edges	8	0.53125	0.16666666666666666	0.36458333333333337	0.25	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	ext_edges	8	0.5260416666666666	0.16458333333333333	0.3614583333333333	0.2375	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	20261241	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261241	K2	RNA	family	rms_core_AA	8	4.72276853325655	8.203452493848756	-3.480683960592206	-2.610525576936195	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	ext_rms_core_AA	8	4.934945392746613	8.361176546823687	-3.4262311540770742	-2.4101499024238895	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	rms_C1	8	6.957400706849053	9.452905896687215	-2.4955051898381613	-2.089660770186076	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	rms_core_C1	8	4.347182102581681	7.868657871148688	-3.521475768567007	-2.75869406433209	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	lddt30	8	0.45506641614453597	0.34008111381324435	0.11498530233129163	0.05630543351091216	7	1	0	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+polished	20261241	K2	RNA	family	tm_C3_fixed	8	0.27612678592275053	0.21339174797546506	0.06273503794728547	0.02600822200107815	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+polished	20261241	K2	RNA	family	rg	8	14.335865029785863	14.098266946936171	0.23759808284969286	0.2175232853336837	7	1	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+polished	20261241	K2	RNA	family	rg_core	8	9.970790918571183	11.583326335605358	-1.612535417034175	-0.5986541200621849	1	7	0		"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	clashscore	8	3.9408555597482673	5.780872690377896	-1.840017130629628	-1.7892631559346097	2	6	0	True	"[""Beetroot"",""polyUG""]"	"[""BCL2"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2""]"
+polished	20261241	K2	RNA	family	ranking_score	8	0.5734988587598006	0.08424094427997868	0.4892579144798219	0.5244638100266457	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261241	K2	RNA	family	plddt	8	83.54219484329224	80.46609099706014	3.0761038462320958	3.1045284271240234	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+polished	20261241	K2	RNA	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	RNA	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	20261241	K2	RNA	target	path	12	0.5	0.08333333333333333	0.4166666666666667	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	ext_path	12	0.5	0.08333333333333333	0.4166666666666667	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	probe_positive	12	0.8333333333333334	0.9166666666666666	-0.08333333333333333	0.0	1	2	9	True	"[""8TNS""]"	"[""7Q6L"",""7SXP""]"
+polished	20261241	K2	RNA	target	rings	12	0.5555555555555556	0.125	0.4305555555555556	0.25	6	0	6	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	ext_rings	12	0.5555555555555556	0.125	0.4305555555555556	0.25	6	0	6	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	edges	12	0.5972222222222222	0.19444444444444445	0.4027777777777778	0.25	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	safe_edges	12	0.5972222222222222	0.19444444444444445	0.4027777777777778	0.25	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	ext_edges	12	0.5972222222222222	0.1875	0.4097222222222222	0.25	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+polished	20261241	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261241	K2	RNA	target	rms_core_AA	12	3.9825724405114413	8.004254288213911	-4.02168184770247	-2.805776372683871	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261241	K2	RNA	target	ext_rms_core_AA	12	4.2751395986406635	8.221311779064921	-3.946172180424257	-2.805776372683871	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261241	K2	RNA	target	rms_C1	12	6.5109789087990375	9.192153476362165	-2.681174567563127	-2.154651476419977	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	RNA	target	rms_core_C1	12	3.6330665535847	7.608448092682259	-3.975381539097559	-3.045551692060159	2	10	0	True	"[""8F0N_A"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261241	K2	RNA	target	lddt30	12	0.48037140094895464	0.3546189245310556	0.12575247641789908	0.08866069159353118	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8K7W_A""]"
+polished	20261241	K2	RNA	target	tm_C3_fixed	12	0.31103301596123945	0.23267624824796818	0.07835676771327127	0.03809590319297734	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+polished	20261241	K2	RNA	target	rg	12	14.370776108104359	14.083168901363528	0.28760720674083	0.22585562808928916	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8Q4O""]"
+polished	20261241	K2	RNA	target	rg_core	12	9.47180848286495	11.497035732769167	-2.0252272499042165	-0.6547844337366842	2	10	0		"[""8F0N_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	RNA	target	clashscore	12	3.7125989744418058	5.2820908741484125	-1.5694918997066067	-1.0620643335485174	4	7	1	True	"[""7QA2"",""8EYU_A"",""8F0N_A"",""8TNS""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+polished	20261241	K2	RNA	target	ranking_score	12	0.6052584424614906	0.08561133562276761	0.5196471068387231	0.539873119443655	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261241	K2	RNA	target	plddt	12	84.41787846883138	80.7590929667155	3.6587855021158853	2.423900604248047	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+polished	20261241	K2	RNA	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	family	gate	8	1.0	0.9375	0.0625	0.0	1	0	7	False	"[""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261241	K2	LI2	family	ext_path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261241	K2	LI2	family	probe_positive	8	0.8333333333333334	0.8125	0.02083333333333333	0.0	2	2	4	True	"[""Mango"",""polyUG""]"	"[""BCL2"",""NRAS""]"
+polished	20261241	K2	LI2	family	rings	8	0.5083333333333333	0.375	0.13333333333333333	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	ext_rings	8	0.5	0.375	0.125	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	edges	8	0.53125	0.4	0.13125	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	safe_edges	8	0.53125	0.3875	0.14375	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	ext_edges	8	0.5260416666666666	0.3958333333333333	0.13020833333333331	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261241	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261241	K2	LI2	family	rms_core_AA	8	4.72276853325655	6.414334358485203	-1.6915658252286518	-0.6179243254726142	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	LI2	family	ext_rms_core_AA	8	4.934945392746613	6.524629595512091	-1.5896842027654783	-0.6179243254726142	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	LI2	family	rms_C1	8	6.957400706849053	8.423441760862005	-1.4660410540129525	-1.0233689143504012	2	6	0	True	"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	LI2	family	rms_core_C1	8	4.347182102581681	6.075545859819208	-1.7283637572375266	-0.804872936120219	3	5	0	True	"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+polished	20261241	K2	LI2	family	lddt30	8	0.45506641614453597	0.41495387764864916	0.040112538495886835	0.012950946175115288	6	2	0	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli"",""Mango""]"
+polished	20261241	K2	LI2	family	tm_C3_fixed	8	0.27612678592275053	0.2519722338968991	0.024154552025851428	0.005460998724738292	5	3	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TYK2""]"	"[""Mango"",""TERRA_like"",""polyUG""]"
+polished	20261241	K2	LI2	family	rg	8	14.335865029785863	13.976986462667336	0.3588785671185277	0.31403537459159825	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Broccoli"",""TYK2""]"
+polished	20261241	K2	LI2	family	rg_core	8	9.970790918571183	10.753087338897885	-0.7822964203267024	-0.024859865841140305	2	6	0		"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261241	K2	LI2	family	clashscore	8	3.9408555597482673	5.001898099781532	-1.0610425400332644	-0.25428966728906754	4	4	0	True	"[""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS""]"
+polished	20261241	K2	LI2	family	ranking_score	8	0.5734988587598006	0.4158372037733595	0.15766165498644114	0.13849098980426788	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261241	K2	LI2	family	plddt	8	83.54219484329224	82.2222630182902	1.319931825002035	0.8151969909667969	5	3	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TYK2""]"	"[""NRAS"",""TERRA_like"",""polyUG""]"
+polished	20261241	K2	LI2	family	full_lt15	8	0	0.4375	-0.4375	0.0	0	1	7	True	[]	"[""Beetroot""]"
+polished	20261241	K2	LI2	family	full_lt20	8	0	1.6875	-1.6875	0.0	0	1	7	True	[]	"[""Beetroot""]"
+polished	20261241	K2	LI2	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261241	K2	LI2	target	gate	12	1.0	0.9166666666666666	0.08333333333333333	0.0	1	0	11	False	"[""8F0N_A""]"	[]
+polished	20261241	K2	LI2	target	path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261241	K2	LI2	target	ext_path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261241	K2	LI2	target	probe_positive	12	0.8333333333333334	0.8333333333333334	0.0	0.0	2	2	8	True	"[""8TNS"",""8U5J_A""]"	"[""7Q6L"",""7SXP""]"
+polished	20261241	K2	LI2	target	rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261241	K2	LI2	target	ext_rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261241	K2	LI2	target	edges	12	0.5972222222222222	0.3680555555555556	0.22916666666666666	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A""]"	[]
+polished	20261241	K2	LI2	target	safe_edges	12	0.5972222222222222	0.3472222222222222	0.25	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261241	K2	LI2	target	ext_edges	12	0.5972222222222222	0.3611111111111111	0.2361111111111111	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261241	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261241	K2	LI2	target	rms_core_AA	12	3.9825724405114413	6.684262761817664	-2.7016903213062236	-0.6500811089128334	4	8	0	True	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	ext_rms_core_AA	12	4.2751395986406635	6.837108639001936	-2.561969040361274	-0.6500811089128334	4	8	0	True	"[""7SXP"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	rms_C1	12	6.5109789087990375	8.50600354216579	-1.9950246333667518	-1.0233689143504012	3	9	0	True	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	rms_core_C1	12	3.6330665535847	6.312411603340035	-2.6793450497553346	-0.8099694348491682	4	8	0	True	"[""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	lddt30	12	0.48037140094895464	0.4111860440251496	0.06918535692380509	0.01607077116621676	9	3	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"
+polished	20261241	K2	LI2	target	tm_C3_fixed	12	0.31103301596123945	0.2642509550990745	0.04678206086216499	0.00936346486047998	8	4	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"	"[""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	rg	12	14.370776108104359	13.94139751813472	0.42937858996963874	0.1853304246300942	7	5	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5J_A""]"
+polished	20261241	K2	LI2	target	rg_core	12	9.47180848286495	10.888132170312703	-1.4163236874477538	-0.2730431120552277	3	9	0		"[""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	clashscore	12	3.7125989744418058	5.9334111024017835	-2.2208121279599777	-0.06279785370891089	6	6	0	True	"[""7Q48"",""8EYU_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"	"[""7Q6L"",""7QA2"",""7SXP"",""8F0N_A"",""8K7W_A"",""8U5R_A""]"
+polished	20261241	K2	LI2	target	ranking_score	12	0.6052584424614906	0.4041071441024542	0.20115129835903645	0.1548052430152893	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261241	K2	LI2	target	plddt	12	84.41787846883138	81.50944423675537	2.9084342320760093	0.9136505126953125	7	5	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A""]"
+polished	20261241	K2	LI2	target	full_lt15	12	0	0.5833333333333334	-0.5833333333333334	0.0	0	1	11	True	[]	"[""8F0N_A""]"
+polished	20261241	K2	LI2	target	full_lt20	12	0	2.25	-2.25	0.0	0	1	11	True	[]	"[""8F0N_A""]"
+polished	20261241	K2	LI2	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261241	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	20261242	K2	RNA	family	path	8	0.4583333333333333	0.125	0.3333333333333333	0.0	3	0	5	False	"[""BCL2"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	ext_path	8	0.4583333333333333	0.125	0.3333333333333333	0.0	3	0	5	False	"[""BCL2"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	probe_positive	8	1.0	0.875	0.125	0.0	1	0	7	True	"[""polyUG""]"	[]
+polished	20261242	K2	RNA	family	rings	8	0.5083333333333333	0.125	0.3833333333333333	0.2	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	ext_rings	8	0.5	0.125	0.375	0.16666666666666666	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	edges	8	0.55625	0.17916666666666667	0.3770833333333333	0.3	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	safe_edges	8	0.55625	0.17916666666666667	0.3770833333333333	0.3	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	ext_edges	8	0.546875	0.17708333333333334	0.3697916666666667	0.2708333333333333	4	0	4	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like""]"	[]
+polished	20261242	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261242	K2	RNA	family	rms_core_AA	8	4.665099314437771	8.078787921643034	-3.4136886072052626	-2.540663068806987	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	ext_rms_core_AA	8	4.748483552707905	8.196587001567183	-3.448103448859278	-2.6906417609462836	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	rms_C1	8	6.900041996627744	9.530683421064413	-2.6306414244366696	-1.8194993674407003	0	8	0	True	[]	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	rms_core_C1	8	4.304967014279603	7.755160177663937	-3.4501931633843337	-2.645213582993486	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	lddt30	8	0.46084975823391333	0.34336778454335465	0.11748197369055867	0.052300565205738864	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261242	K2	RNA	family	tm_C3_fixed	8	0.2894302426453973	0.2222649492820543	0.06716529336334301	0.025565229022734975	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+polished	20261242	K2	RNA	family	rg	8	14.371875357752186	14.076647796413017	0.2952275613391693	0.18094908094977757	5	3	0		"[""BCL2"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Beetroot"",""Broccoli"",""TYK2""]"
+polished	20261242	K2	RNA	family	rg_core	8	9.893441329191372	11.44513353082022	-1.5516922016288492	-0.9294876427532275	1	7	0		"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	clashscore	8	2.6219509418201965	4.098574477858641	-1.4766235360384448	-0.9029584860609792	2	5	1	True	"[""TYK2"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"
+polished	20261242	K2	RNA	family	ranking_score	8	0.5641912035644054	0.08475101568425696	0.47944018788014847	0.5246594895919163	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261242	K2	RNA	family	plddt	8	83.14667002360027	80.61301628748576	2.533653736114502	3.124746322631836	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+polished	20261242	K2	RNA	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	RNA	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	20261242	K2	RNA	target	path	12	0.5	0.16666666666666666	0.3333333333333333	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	ext_path	12	0.5	0.16666666666666666	0.3333333333333333	0.0	4	0	8	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	probe_positive	12	1.0	0.9166666666666666	0.08333333333333333	0.0	1	0	11	True	"[""8TNS""]"	[]
+polished	20261242	K2	RNA	target	rings	12	0.5555555555555556	0.16666666666666666	0.3888888888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	ext_rings	12	0.5555555555555556	0.16666666666666666	0.3888888888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	edges	12	0.6388888888888888	0.2152777777777778	0.4236111111111111	0.375	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	safe_edges	12	0.6388888888888888	0.2152777777777778	0.4236111111111111	0.375	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	ext_edges	12	0.625	0.20833333333333334	0.4166666666666667	0.33333333333333337	7	0	5	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH""]"	[]
+polished	20261242	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261242	K2	RNA	target	rms_core_AA	12	3.8474208510488315	7.862828736829389	-4.015407885780557	-2.9942550255803493	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	RNA	target	ext_rms_core_AA	12	3.9658074994239803	8.025048619822686	-4.059241120398706	-3.294212409858943	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	RNA	target	rms_C1	12	6.3234920957853005	9.32327614449997	-2.9997840487146687	-2.2066282894199016	1	11	0	True	"[""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261242	K2	RNA	target	rms_core_C1	12	3.488115983206507	7.454989981541162	-3.9668739983346555	-2.68149732857209	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	RNA	target	lddt30	12	0.4865945134703303	0.35954304399665643	0.12705146947367382	0.08101976956579203	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261242	K2	RNA	target	tm_C3_fixed	12	0.32349319234248874	0.2444790274742869	0.07901416486820183	0.03315922189863889	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+polished	20261242	K2	RNA	target	rg	12	14.409925897456652	14.097319453959948	0.312606443496705	0.18224149314452287	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O""]"
+polished	20261242	K2	RNA	target	rg_core	12	9.407693465528912	11.405358042315939	-1.9976645767870265	-0.9294876427532275	2	10	0		"[""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS""]"
+polished	20261242	K2	RNA	target	clashscore	12	2.6904416078251794	4.2261945926176825	-1.5357529847925033	-1.0478346685243234	2	7	3	True	"[""8Q4O"",""8TNS""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5R_A""]"
+polished	20261242	K2	RNA	target	ranking_score	12	0.5991951748728752	0.08587096134821574	0.5133242135246595	0.5402317997068167	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261242	K2	RNA	target	plddt	12	84.17351468404134	80.83793640136719	3.335578282674154	2.4392471313476562	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+polished	20261242	K2	RNA	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	20261242	K2	LI2	family	path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261242	K2	LI2	family	ext_path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	20261242	K2	LI2	family	probe_positive	8	1.0	0.8333333333333334	0.16666666666666669	0.0	2	0	6	True	"[""BCL2"",""NRAS""]"	[]
+polished	20261242	K2	LI2	family	rings	8	0.5083333333333333	0.375	0.13333333333333333	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261242	K2	LI2	family	ext_rings	8	0.5	0.375	0.125	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261242	K2	LI2	family	edges	8	0.55625	0.38125	0.175	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261242	K2	LI2	family	safe_edges	8	0.55625	0.38125	0.175	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261242	K2	LI2	family	ext_edges	8	0.546875	0.3854166666666667	0.16145833333333331	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	20261242	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	20261242	K2	LI2	family	rms_core_AA	8	4.665099314437771	6.46541808287704	-1.8003187684392687	-0.5221471754523664	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	ext_rms_core_AA	8	4.748483552707905	6.602161022349962	-1.853677469642057	-0.5221471754523664	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	rms_C1	8	6.900041996627744	8.551517658201316	-1.6514756615735724	-0.7898266338695139	1	7	0	True	"[""Mango""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	rms_core_C1	8	4.304967014279603	6.133362163039425	-1.8283951487598213	-0.6681391401740302	2	6	0	True	"[""Broccoli"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	lddt30	8	0.46084975823391333	0.4123589474229304	0.04849081081098291	0.012899078221342813	6	2	0	False	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli"",""Mango""]"
+polished	20261242	K2	LI2	family	tm_C3_fixed	8	0.2894302426453973	0.267653589431133	0.021776653214264318	-0.0035767960334556342	3	5	0	False	"[""BCL2"",""Beetroot"",""NRAS""]"	"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	rg	8	14.371875357752186	14.005685809265712	0.3661895484864741	0.14681782605678784	7	1	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+polished	20261242	K2	LI2	family	rg_core	8	9.893441329191372	10.793268237774175	-0.8998269085828032	-0.07399699496877066	3	5	0		"[""Broccoli"",""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	clashscore	8	2.6219509418201965	4.397307475636227	-1.7753565338160304	-0.6325110689437066	2	4	2	True	"[""NRAS"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""TYK2""]"
+polished	20261242	K2	LI2	family	ranking_score	8	0.5641912035644054	0.415269679389894	0.14892152417451143	0.12394659221172333	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	20261242	K2	LI2	family	plddt	8	83.14667002360027	82.38783995310466	0.7588300704956055	-0.46983909606933594	4	4	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango""]"	"[""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	20261242	K2	LI2	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	20261242	K2	LI2	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	20261242	K2	LI2	target	path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261242	K2	LI2	target	ext_path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	20261242	K2	LI2	target	probe_positive	12	1.0	0.8333333333333334	0.16666666666666666	0.0	2	0	10	True	"[""7QA2"",""7SXP""]"	[]
+polished	20261242	K2	LI2	target	rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261242	K2	LI2	target	ext_rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	20261242	K2	LI2	target	edges	12	0.6388888888888888	0.34375	0.2951388888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261242	K2	LI2	target	safe_edges	12	0.6388888888888888	0.34375	0.2951388888888889	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261242	K2	LI2	target	ext_edges	12	0.625	0.3472222222222222	0.2777777777777778	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	20261242	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	20261242	K2	LI2	target	rms_core_AA	12	3.8474208510488315	6.796331534422327	-2.948910683373496	-1.1792880135192307	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	LI2	target	ext_rms_core_AA	12	3.9658074994239803	6.975482740650282	-3.009675241226302	-1.1792880135192307	2	10	0	True	"[""7SXP"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	LI2	target	rms_C1	12	6.3234920957853005	8.659394115225545	-2.335902019440244	-1.2512793457650397	2	10	0	True	"[""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS""]"
+polished	20261242	K2	LI2	target	rms_core_C1	12	3.488115983206507	6.431527718889719	-2.9434117356832123	-1.3475460053469663	2	10	0	True	"[""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	20261242	K2	LI2	target	lddt30	12	0.4865945134703303	0.4083338897766976	0.07826062369363267	0.030069839277894084	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8K7W_A"",""8U5J_A""]"
+polished	20261242	K2	LI2	target	tm_C3_fixed	12	0.32349319234248874	0.2787140118356035	0.04477918050688519	0.01322991340562768	7	5	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8U5J_A""]"	"[""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261242	K2	LI2	target	rg	12	14.409925897456652	14.002913695601613	0.40701220185503867	0.122746577250469	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A""]"
+polished	20261242	K2	LI2	target	rg_core	12	9.407693465528912	11.014223380049613	-1.606529914520701	-0.23872224598787728	4	8	0		"[""7SXP"",""8FYH"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	20261242	K2	LI2	target	clashscore	12	2.6904416078251794	4.7330934007974	-2.042651792972221	-0.6325110689437066	3	6	3	True	"[""7QA2"",""7SXP"",""8FYH""]"	"[""7Q48"",""7Q6L"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O""]"
+polished	20261242	K2	LI2	target	ranking_score	12	0.5991951748728752	0.40536964498460293	0.19382552988827229	0.14497187733650208	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	20261242	K2	LI2	target	plddt	12	84.17351468404134	81.62117830912273	2.5523363749186196	0.061389923095703125	6	6	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A""]"
+polished	20261242	K2	LI2	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	20261242	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	family	gate	8	1.0	1.0	0.0	0.0	0	0	8	False	[]	[]
+polished	all3	K2	RNA	family	path	8	0.4583333333333333	0.10416666666666667	0.35416666666666663	0.08333333333333331	4	0	4	False	"[""BCL2"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	ext_path	8	0.4583333333333333	0.10416666666666667	0.35416666666666663	0.08333333333333331	4	0	4	False	"[""BCL2"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	probe_positive	8	0.8472222222222222	0.875	-0.02777777777777779	0.0	1	2	5	True	"[""polyUG""]"	"[""BCL2"",""NRAS""]"
+polished	all3	K2	RNA	family	rings	8	0.5083333333333333	0.11666666666666667	0.39166666666666666	0.23333333333333334	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	ext_rings	8	0.5	0.11666666666666667	0.3833333333333333	0.19999999999999998	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	edges	8	0.5416666666666666	0.175	0.3666666666666667	0.25833333333333336	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	safe_edges	8	0.5416666666666666	0.175	0.3666666666666667	0.25833333333333336	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	ext_edges	8	0.5347222222222222	0.17465277777777777	0.36006944444444444	0.23194444444444445	5	0	3	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like""]"	[]
+polished	all3	K2	RNA	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	all3	K2	RNA	family	rms_core_AA	8	4.732052794647069	8.11371629151021	-3.381663496863142	-2.764790893801188	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	ext_rms_core_AA	8	4.8827069382678765	8.261163448669494	-3.3784565104016178	-2.764790893801188	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	rms_C1	8	7.041241961566453	9.484263700252063	-2.4430217386856095	-1.91476478532706	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	rms_core_C1	8	4.349909190992437	7.785017773292839	-3.435108582300402	-2.9578831125062703	1	7	0	True	"[""Broccoli""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	lddt30	8	0.45640770937810604	0.3421734162558399	0.11423429312226617	0.049525418859424825	8	0	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	all3	K2	RNA	family	tm_C3_fixed	8	0.28149703530774156	0.2163957255515443	0.06510130975619724	0.029395912415766307	7	1	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""TYK2""]"
+polished	all3	K2	RNA	family	rg	8	14.398634360408218	14.115396584051252	0.28323777635696534	0.1472456492314551	6	2	0		"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""polyUG""]"	"[""Broccoli"",""TYK2""]"
+polished	all3	K2	RNA	family	rg_core	8	9.968743250066563	11.472944482877256	-1.5042012328106935	-0.7254133560755269	2	6	0		"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	clashscore	8	3.2950802411654254	5.2499504266225685	-1.9548701854571429	-1.308782985406007	4	4	0	True	"[""Beetroot"",""Broccoli"",""Mango"",""polyUG""]"	"[""BCL2"",""NRAS"",""TERRA_like"",""TYK2""]"
+polished	all3	K2	RNA	family	ranking_score	8	0.5691961439119445	0.08444005245756772	0.4847560914543768	0.5243828302870195	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	all3	K2	RNA	family	plddt	8	83.29176266988118	80.50906085968018	2.7827018102010097	3.1680634816487583	6	2	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like""]"	"[""TYK2"",""polyUG""]"
+polished	all3	K2	RNA	family	full_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	full_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	RNA	target	gate	12	1.0	1.0	0.0	0.0	0	0	12	False	[]	[]
+polished	all3	K2	RNA	target	path	12	0.5	0.1388888888888889	0.3611111111111111	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	ext_path	12	0.5	0.1388888888888889	0.3611111111111111	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	probe_positive	12	0.861111111111111	0.9166666666666666	-0.05555555555555557	0.0	1	3	8	True	"[""8TNS""]"	"[""7Q48"",""7Q6L"",""7SXP""]"
+polished	all3	K2	RNA	target	rings	12	0.5555555555555556	0.1527777777777778	0.4027777777777778	0.08333333333333331	6	0	6	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	ext_rings	12	0.5555555555555556	0.1527777777777778	0.4027777777777778	0.08333333333333331	6	0	6	False	"[""7Q48"",""7Q6L"",""7SXP"",""8EYU_A"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	edges	12	0.6145833333333334	0.20833333333333331	0.40625	0.22916666666666666	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	safe_edges	12	0.6145833333333334	0.20833333333333331	0.40625	0.22916666666666666	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	ext_edges	12	0.6087962962962963	0.2037037037037037	0.4050925925925926	0.2222222222222222	8	0	4	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8U5J_A""]"	[]
+polished	all3	K2	RNA	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	all3	K2	RNA	target	rms_core_AA	12	3.945006529860092	7.925957290143884	-3.980950760283793	-2.764790893801188	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	all3	K2	RNA	target	ext_rms_core_AA	12	4.156854267083926	8.1262937778642	-3.969439510780275	-2.764790893801188	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	all3	K2	RNA	target	rms_C1	12	6.512406714045951	9.258155786695601	-2.74574907264965	-1.91476478532706	2	10	0	True	"[""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	RNA	target	rms_core_C1	12	3.579442286407799	7.533460161853667	-3.954017875445868	-2.9291150869120077	1	11	0	True	"[""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	all3	K2	RNA	target	lddt30	12	0.48162587208404256	0.3572165768281227	0.12440929525591989	0.08642977493304627	12	0	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	all3	K2	RNA	target	tm_C3_fixed	12	0.31456055866026056	0.23599845597094884	0.07856210268931174	0.03399839591597703	11	1	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""8Q4O""]"
+polished	all3	K2	RNA	target	rg	12	14.426302049224804	14.087679527182376	0.33862252204242765	0.14846350122083773	8	4	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O""]"
+polished	all3	K2	RNA	target	rg_core	12	9.465131927963947	11.407316596354157	-1.9421846683902102	-0.8820908638695162	3	9	0		"[""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS""]"
+polished	all3	K2	RNA	target	clashscore	12	3.1863807031624876	4.8651369765561245	-1.6787562733936372	0.0028926145764633926	6	6	0	True	"[""7QA2"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7SXP"",""8FYH"",""8Q4O"",""8U5R_A""]"
+polished	all3	K2	RNA	target	ranking_score	12	0.6022721015744739	0.08573706603298585	0.516535035541488	0.5399084016680717	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	all3	K2	RNA	target	plddt	12	84.25354194641113	80.78663571675618	3.4669062296549504	2.444488525390625	9	3	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8FYH"",""8K7W_A"",""8U5J_A"",""8U5R_A""]"	"[""8F0N_A"",""8Q4O"",""8TNS""]"
+polished	all3	K2	RNA	target	full_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	full_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	RNA	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	family	gate	8	1.0	0.9791666666666666	0.02083333333333333	0.0	1	0	7	False	"[""Beetroot""]"	[]
+polished	all3	K2	LI2	family	path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	all3	K2	LI2	family	ext_path	8	0.4583333333333333	0.375	0.08333333333333333	0.0	1	0	7	False	"[""BCL2""]"	[]
+polished	all3	K2	LI2	family	probe_positive	8	0.8472222222222222	0.8402777777777778	0.0069444444444444475	0.0	1	1	6	True	"[""Mango""]"	"[""BCL2""]"
+polished	all3	K2	LI2	family	rings	8	0.5083333333333333	0.375	0.13333333333333333	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	all3	K2	LI2	family	ext_rings	8	0.5	0.375	0.125	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	all3	K2	LI2	family	edges	8	0.5416666666666666	0.38958333333333334	0.15208333333333335	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	all3	K2	LI2	family	safe_edges	8	0.5416666666666666	0.3854166666666667	0.15625	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	all3	K2	LI2	family	ext_edges	8	0.5347222222222222	0.390625	0.1440972222222222	0.0	2	0	6	False	"[""BCL2"",""Beetroot""]"	[]
+polished	all3	K2	LI2	family	cww	3	0.5769230769230769	0.5769230769230769	0.0	0.0	0	0	3	False	[]	[]
+polished	all3	K2	LI2	family	rms_core_AA	8	4.732052794647069	6.501708033607394	-1.769655238960325	-0.38461293920655604	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	LI2	family	ext_rms_core_AA	8	4.8827069382678765	6.6323695241583644	-1.7496625858904888	-0.38461293920655604	2	6	0	True	"[""Broccoli"",""NRAS""]"	"[""BCL2"",""Beetroot"",""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	LI2	family	rms_C1	8	7.041241961566453	8.481407755536523	-1.44016579397007	-0.8269542456631251	2	6	0	True	"[""Broccoli"",""Mango""]"	"[""BCL2"",""Beetroot"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	LI2	family	rms_core_C1	8	4.349909190992437	6.155635833893202	-1.8057266429007641	-0.520433888706084	2	6	0	True	"[""Broccoli"",""TERRA_like""]"	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TYK2"",""polyUG""]"
+polished	all3	K2	LI2	family	lddt30	8	0.45640770937810604	0.4123859205585549	0.044021788819551155	0.01513477566809078	7	1	0	False	"[""BCL2"",""Beetroot"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	"[""Broccoli""]"
+polished	all3	K2	LI2	family	tm_C3_fixed	8	0.28149703530774156	0.26145280230033413	0.020044233007407437	0.0004859268938128755	4	4	0	False	"[""BCL2"",""Beetroot"",""Broccoli"",""NRAS""]"	"[""Mango"",""TERRA_like"",""TYK2"",""polyUG""]"
+polished	all3	K2	LI2	family	rg	8	14.398634360408218	14.007482380528046	0.39115197988017236	0.2780380674878282	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	all3	K2	LI2	family	rg_core	8	9.968743250066563	10.785632629605917	-0.8168893795393553	-0.012584887099833075	4	4	0		"[""Broccoli"",""Mango"",""TERRA_like"",""TYK2""]"	"[""BCL2"",""Beetroot"",""NRAS"",""polyUG""]"
+polished	all3	K2	LI2	family	clashscore	8	3.2950802411654254	4.124905737500535	-0.8298254963351102	-0.0008900756564309553	3	4	1	True	"[""Mango"",""TERRA_like"",""polyUG""]"	"[""BCL2"",""Beetroot"",""Broccoli"",""TYK2""]"
+polished	all3	K2	LI2	family	ranking_score	8	0.5691961439119445	0.41485444373554653	0.15434170017639798	0.12629539767901102	8	0	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""NRAS"",""TERRA_like"",""TYK2"",""polyUG""]"	[]
+polished	all3	K2	LI2	family	plddt	8	83.29176266988118	82.27549929089017	1.0162633789910203	0.16209856669107836	5	3	0		"[""BCL2"",""Beetroot"",""Broccoli"",""Mango"",""TYK2""]"	"[""NRAS"",""TERRA_like"",""polyUG""]"
+polished	all3	K2	LI2	family	full_lt15	8	0	0.14583333333333334	-0.14583333333333334	0.0	0	1	7	True	[]	"[""Beetroot""]"
+polished	all3	K2	LI2	family	full_lt20	8	0	0.5625	-0.5625	0.0	0	1	7	True	[]	"[""Beetroot""]"
+polished	all3	K2	LI2	family	ion_lt15	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	ion_lt20	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	short_lt13	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	break_gt2	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	missing_link	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	c1_wrong	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	family	outliers	8	0	0	0	0.0	0	0	8	True	[]	[]
+polished	all3	K2	LI2	target	gate	12	1.0	0.9722222222222222	0.02777777777777778	0.0	1	0	11	False	"[""8F0N_A""]"	[]
+polished	all3	K2	LI2	target	path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	all3	K2	LI2	target	ext_path	12	0.5	0.3333333333333333	0.16666666666666666	0.0	2	0	10	False	"[""7Q48"",""7Q6L""]"	[]
+polished	all3	K2	LI2	target	probe_positive	12	0.861111111111111	0.861111111111111	0.0	0.0	2	2	8	True	"[""7QA2"",""8U5J_A""]"	"[""7Q48"",""7Q6L""]"
+polished	all3	K2	LI2	target	rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	all3	K2	LI2	target	ext_rings	12	0.5555555555555556	0.3333333333333333	0.2222222222222222	0.0	3	0	9	False	"[""7Q48"",""7Q6L"",""8EYU_A""]"	[]
+polished	all3	K2	LI2	target	edges	12	0.6145833333333334	0.35532407407407407	0.25925925925925924	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	all3	K2	LI2	target	safe_edges	12	0.6145833333333334	0.34837962962962965	0.2662037037037037	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	all3	K2	LI2	target	ext_edges	12	0.6087962962962963	0.3541666666666667	0.25462962962962965	0.0	5	0	7	False	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A""]"	[]
+polished	all3	K2	LI2	target	cww	5	0.6923076923076923	0.6923076923076923	0.0	0.0	0	0	5	False	[]	[]
+polished	all3	K2	LI2	target	rms_core_AA	12	3.945006529860092	6.803802271815513	-2.8587957419554217	-0.7416522093093612	3	9	0	True	"[""7SXP"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	LI2	target	ext_rms_core_AA	12	4.156854267083926	6.979595049945217	-2.822740782861291	-0.6944880447628599	3	9	0	True	"[""7SXP"",""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	LI2	target	rms_C1	12	6.512406714045951	8.562788395011285	-2.0503816809653346	-1.1045346583488718	2	10	0	True	"[""8K7W_A"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	LI2	target	rms_core_C1	12	3.579442286407799	6.4293564181222695	-2.8499141317144705	-0.7578068814614465	2	10	0	True	"[""8FYH"",""8K7W_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"
+polished	all3	K2	LI2	target	lddt30	12	0.48162587208404256	0.40866589941178605	0.07295997267225651	0.016707314448655794	10	2	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""8K7W_A"",""8U5J_A""]"
+polished	all3	K2	LI2	target	tm_C3_fixed	12	0.31456055866026056	0.27078543313990755	0.04377512552035305	0.0072146719527236974	8	4	0	False	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8U5J_A""]"	"[""8FYH"",""8Q4O"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	LI2	target	rg	12	14.426302049224804	13.97670925234431	0.4495927968804933	0.22264831214901992	9	3	0		"[""7Q48"",""7Q6L"",""7SXP"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5R_A""]"	"[""7QA2"",""8EYU_A"",""8U5J_A""]"
+polished	all3	K2	LI2	target	rg_core	12	9.465131927963947	10.94908027527912	-1.4839483473151736	-0.13006459898740985	4	8	0		"[""8FYH"",""8K7W_A"",""8Q4O"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8TNS"",""8U5R_A""]"
+polished	all3	K2	LI2	target	clashscore	12	3.1863807031624876	4.716211703752809	-1.5298310005903215	-0.3372219421813918	3	8	1	True	"[""8FYH"",""8TNS"",""8U5J_A""]"	"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8F0N_A"",""8K7W_A"",""8Q4O"",""8U5R_A""]"
+polished	all3	K2	LI2	target	ranking_score	12	0.6022721015744739	0.40438221560584175	0.19788988596863216	0.14705536762873336	12	0	0		"[""7Q48"",""7Q6L"",""7QA2"",""7SXP"",""8EYU_A"",""8F0N_A"",""8FYH"",""8K7W_A"",""8Q4O"",""8TNS"",""8U5J_A"",""8U5R_A""]"	[]
+polished	all3	K2	LI2	target	plddt	12	84.25354194641113	81.54448488023546	2.709057066175674	0.2656008402506558	7	5	0		"[""7Q48"",""7Q6L"",""7QA2"",""8EYU_A"",""8K7W_A"",""8Q4O"",""8U5R_A""]"	"[""7SXP"",""8F0N_A"",""8FYH"",""8TNS"",""8U5J_A""]"
+polished	all3	K2	LI2	target	full_lt15	12	0	0.19444444444444445	-0.19444444444444445	0.0	0	1	11	True	[]	"[""8F0N_A""]"
+polished	all3	K2	LI2	target	full_lt20	12	0	0.75	-0.75	0.0	0	1	11	True	[]	"[""8F0N_A""]"
+polished	all3	K2	LI2	target	ion_lt15	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	ion_lt20	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	short_lt13	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	break_gt2	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	missing_link	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	c1_wrong	12	0	0	0	0.0	0	0	12	True	[]	[]
+polished	all3	K2	LI2	target	outliers	12	0	0	0	0.0	0	0	12	True	[]	[]

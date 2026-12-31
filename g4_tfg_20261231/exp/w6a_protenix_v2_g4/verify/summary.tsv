@@ -1,0 +1,7 @@
+group	state	n	all_safety_ok	all_clash_lt15	all_clash_lt20	ion_clash_lt15	ion_clash_lt20	ccd_bond_outliers	c1_chirality_nonpos	o3p_missing	o3p_lt13	o3p_gt2	probe_clashes	mean_probe_clashscore	nonzero_probe	cpu_gpu_discrepancies	bad_end_nonzero
+panel	raw	60	20	140	457	4	10	0	0	0	1	0	1465	22.14754295349121	60	0	
+panel	polished	60	59	0	1	0	0	0	0	0	0	0	305	4.546640396118164	56	0	0
+negative	raw	6	3	0	6	0	0	0	0	0	0	0	79	7.940401077270508	6	0	
+negative	polished	6	6	0	0	0	0	0	0	0	0	0	6	0.6515092253684998	5	0	0
+all	raw	66	23	140	463	4	10	0	0	0	1	0	1544	20.85598373413086	66	0	
+all	polished	66	65	0	1	0	0	0	0	0	0	0	311	4.192538261413574	61	0	0

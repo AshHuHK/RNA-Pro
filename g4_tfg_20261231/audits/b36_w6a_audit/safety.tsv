@@ -1,0 +1,11 @@
+version	group	stage	n	safe7_full	full_lt15	full_lt20	ion_lt15	ion_lt20	lt15	lt20	short_lt13	break_gt2	missing_link	c1_wrong	outliers	out152_170	mean_clashscore	probe_positive	false_safe_if_bad_end
+v05	G4	raw	60	4	248	844	1	13	247	831	6	0	0	0	0	194	40.26636923394754	60	
+v05	G4	polished	60	60	0	0	0	0	0	0	0	0	0	0	0	0	5.400117759142897	58	0
+v05	negative	raw	6	1	7	15	0	1	7	14	0	0	0	0	0	9	13.80449793146873	6	
+v05	negative	polished	6	6	0	0	0	0	0	0	0	0	0	0	0	0	2.2905918039438755	6	0
+v1	G4	raw	60	10	224	656	1	8	223	648	0	1	0	0	0	91	31.33677684395758	58	
+v1	G4	polished	60	58	3	11	0	0	3	11	0	1	0	0	0	1	4.57325855962579	51	1
+v2	G4	raw	60	20	140	457	4	10	136	447	1	0	0	0	0	36	22.147544717535265	60	
+v2	G4	polished	60	59	0	1	0	0	0	1	0	0	0	0	0	1	4.546640974040028	56	1
+v2	negative	raw	6	3	0	6	0	0	0	6	0	0	0	0	0	0	7.94040136336663	6	
+v2	negative	polished	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0.6515092485506135	5	0

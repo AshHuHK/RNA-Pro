@@ -1,0 +1,305 @@
+scope	slot	id	seed	entity	stage	source	centers	unexpected	events	G20_C4	ideal_G_C4
+a	v1	7Q48	20261240	RNA	raw	exp/w6b_v1def_confirm/results/7Q48/20261240/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261240	RNA	polished	exp/w6b_v1def_confirm/results/7Q48/20261240/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261240	K2	raw	exp/w6b_v1def_confirm/results/7Q48/20261240/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261240	K2	polished	exp/w6b_v1def_confirm/results/7Q48/20261240/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261240	LI2	raw	exp/w6b_v1def_confirm/results/7Q48/20261240/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261240	LI2	polished	exp/w6b_v1def_confirm/results/7Q48/20261240/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	RNA	raw	exp/w6b_v1def_confirm/results/7Q48/20261241/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	RNA	polished	exp/w6b_v1def_confirm/results/7Q48/20261241/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	K2	raw	exp/w6b_v1def_confirm/results/7Q48/20261241/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	K2	polished	exp/w6b_v1def_confirm/results/7Q48/20261241/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	LI2	raw	exp/w6b_v1def_confirm/results/7Q48/20261241/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q48	20261241	LI2	polished	exp/w6b_v1def_confirm/results/7Q48/20261241/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	RNA	raw	exp/w6b_v1def_confirm/results/7Q6L/20261240/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	RNA	polished	exp/w6b_v1def_confirm/results/7Q6L/20261240/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	K2	raw	exp/w6b_v1def_confirm/results/7Q6L/20261240/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	K2	polished	exp/w6b_v1def_confirm/results/7Q6L/20261240/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	LI2	raw	exp/w6b_v1def_confirm/results/7Q6L/20261240/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261240	LI2	polished	exp/w6b_v1def_confirm/results/7Q6L/20261240/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	RNA	raw	exp/w6b_v1def_confirm/results/7Q6L/20261241/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	RNA	polished	exp/w6b_v1def_confirm/results/7Q6L/20261241/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	K2	raw	exp/w6b_v1def_confirm/results/7Q6L/20261241/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	K2	polished	exp/w6b_v1def_confirm/results/7Q6L/20261241/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	LI2	raw	exp/w6b_v1def_confirm/results/7Q6L/20261241/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7Q6L	20261241	LI2	polished	exp/w6b_v1def_confirm/results/7Q6L/20261241/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	RNA	raw	exp/w6b_v1def_confirm/results/7QA2/20261240/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	RNA	polished	exp/w6b_v1def_confirm/results/7QA2/20261240/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	K2	raw	exp/w6b_v1def_confirm/results/7QA2/20261240/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	K2	polished	exp/w6b_v1def_confirm/results/7QA2/20261240/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	LI2	raw	exp/w6b_v1def_confirm/results/7QA2/20261240/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261240	LI2	polished	exp/w6b_v1def_confirm/results/7QA2/20261240/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	RNA	raw	exp/w6b_v1def_confirm/results/7QA2/20261241/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	RNA	polished	exp/w6b_v1def_confirm/results/7QA2/20261241/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	K2	raw	exp/w6b_v1def_confirm/results/7QA2/20261241/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	K2	polished	exp/w6b_v1def_confirm/results/7QA2/20261241/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	LI2	raw	exp/w6b_v1def_confirm/results/7QA2/20261241/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7QA2	20261241	LI2	polished	exp/w6b_v1def_confirm/results/7QA2/20261241/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	RNA	raw	exp/w6b_v1def_confirm/results/7SXP/20261240/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	RNA	polished	exp/w6b_v1def_confirm/results/7SXP/20261240/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	K2	raw	exp/w6b_v1def_confirm/results/7SXP/20261240/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	K2	polished	exp/w6b_v1def_confirm/results/7SXP/20261240/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	LI2	raw	exp/w6b_v1def_confirm/results/7SXP/20261240/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261240	LI2	polished	exp/w6b_v1def_confirm/results/7SXP/20261240/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	RNA	raw	exp/w6b_v1def_confirm/results/7SXP/20261241/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	RNA	polished	exp/w6b_v1def_confirm/results/7SXP/20261241/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	K2	raw	exp/w6b_v1def_confirm/results/7SXP/20261241/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	K2	polished	exp/w6b_v1def_confirm/results/7SXP/20261241/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	LI2	raw	exp/w6b_v1def_confirm/results/7SXP/20261241/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+a	v1	7SXP	20261241	LI2	polished	exp/w6b_v1def_confirm/results/7SXP/20261241/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261240/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261240/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	K2	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261240/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	K2	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261240/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261240/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261240/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261241/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261241/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	K2	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261241/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	K2	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261241/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8EYU_A/20261241/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8EYU_A	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8EYU_A/20261241/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8F0N_A	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261240/RNA_NoForceV2/raw.npz	196	0	[]	-2.5261144137698546	-2.6995144480000004
+a	v1	8F0N_A	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261240/RNA_NoForceV2/polished.npz	196	0	[]	-2.71133552021034	-2.6995144480000004
+a	v1	8F0N_A	20261240	K2	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261240/K2_NoForceV2/raw.npz	196	0	[]	-2.5163297196477976	-2.6995144480000004
+a	v1	8F0N_A	20261240	K2	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261240/K2_NoForceV2/polished.npz	196	0	[]	-2.674535239494982	-2.6995144480000004
+a	v1	8F0N_A	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261240/LI2_NoForceV2/raw.npz	196	0	[]	-2.537958703163828	-2.6995144480000004
+a	v1	8F0N_A	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261240/LI2_NoForceV2/polished.npz	196	0	[]	-2.672424074781272	-2.6995144480000004
+a	v1	8F0N_A	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261241/RNA_NoForceV2/raw.npz	196	0	[]	-2.4974911161269664	-2.6995144480000004
+a	v1	8F0N_A	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261241/RNA_NoForceV2/polished.npz	196	0	[]	-2.6855551141623533	-2.6995144480000004
+a	v1	8F0N_A	20261241	K2	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261241/K2_NoForceV2/raw.npz	196	0	[]	-2.517822623968745	-2.6995144480000004
+a	v1	8F0N_A	20261241	K2	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261241/K2_NoForceV2/polished.npz	196	0	[]	-2.468168025596437	-2.6995144480000004
+a	v1	8F0N_A	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8F0N_A/20261241/LI2_NoForceV2/raw.npz	196	0	[]	-2.530800871299104	-2.6995144480000004
+a	v1	8F0N_A	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8F0N_A/20261241/LI2_NoForceV2/polished.npz	196	0	[]	-2.5374943370278995	-2.6995144480000004
+a	v1	8FYH	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8FYH/20261240/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8FYH/20261240/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261240	K2	raw	exp/w6b_v1def_confirm/results/8FYH/20261240/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261240	K2	polished	exp/w6b_v1def_confirm/results/8FYH/20261240/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8FYH/20261240/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8FYH/20261240/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8FYH/20261241/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8FYH/20261241/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	K2	raw	exp/w6b_v1def_confirm/results/8FYH/20261241/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	K2	polished	exp/w6b_v1def_confirm/results/8FYH/20261241/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8FYH/20261241/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8FYH	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8FYH/20261241/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261240/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261240/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	K2	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261240/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	K2	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261240/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261240/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261240/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261241/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261241/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	K2	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261241/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	K2	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261241/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8K7W_A/20261241/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+a	v1	8K7W_A	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8K7W_A/20261241/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8Q4O/20261240/RNA_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8Q4O/20261240/RNA_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	K2	raw	exp/w6b_v1def_confirm/results/8Q4O/20261240/K2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	K2	polished	exp/w6b_v1def_confirm/results/8Q4O/20261240/K2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8Q4O/20261240/LI2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8Q4O/20261240/LI2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8Q4O/20261241/RNA_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8Q4O/20261241/RNA_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	K2	raw	exp/w6b_v1def_confirm/results/8Q4O/20261241/K2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	K2	polished	exp/w6b_v1def_confirm/results/8Q4O/20261241/K2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8Q4O/20261241/LI2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+a	v1	8Q4O	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8Q4O/20261241/LI2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8TNS/20261240/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8TNS/20261240/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	K2	raw	exp/w6b_v1def_confirm/results/8TNS/20261240/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	K2	polished	exp/w6b_v1def_confirm/results/8TNS/20261240/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8TNS/20261240/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8TNS/20261240/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8TNS/20261241/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8TNS/20261241/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	K2	raw	exp/w6b_v1def_confirm/results/8TNS/20261241/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	K2	polished	exp/w6b_v1def_confirm/results/8TNS/20261241/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8TNS/20261241/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+a	v1	8TNS	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8TNS/20261241/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261240/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261240/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	K2	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261240/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	K2	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261240/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261240/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261240/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261241/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261241/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	K2	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261241/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	K2	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261241/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8U5J_A/20261241/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5J_A	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8U5J_A/20261241/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	RNA	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261240/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	RNA	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261240/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	K2	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261240/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	K2	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261240/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	LI2	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261240/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261240	LI2	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261240/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	RNA	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261241/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	RNA	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261241/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	K2	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261241/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	K2	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261241/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	LI2	raw	exp/w6b_v1def_confirm/results/8U5R_A/20261241/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	8U5R_A	20261241	LI2	polished	exp/w6b_v1def_confirm/results/8U5R_A/20261241/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	9L6X_B	20261231	RNA	raw	exp/w6b_v1def_confirm/results/9L6X_B/20261231/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	9L6X_B	20261231	RNA	polished	exp/w6b_v1def_confirm/results/9L6X_B/20261231/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	9L6X_B	20261231	K2	raw	exp/w6b_v1def_confirm/results/9L6X_B/20261231/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	9L6X_B	20261231	K2	polished	exp/w6b_v1def_confirm/results/9L6X_B/20261231/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	8K30_A	20261231	RNA	raw	exp/w6b_v1def_confirm/results/8K30_A/20261231/RNA_NoForceV2/raw.npz	224	0	[]		-2.6995144480000004
+a	v1	8K30_A	20261231	RNA	polished	exp/w6b_v1def_confirm/results/8K30_A/20261231/RNA_NoForceV2/polished.npz	224	0	[]		-2.6995144480000004
+a	v1	8K30_A	20261231	K2	raw	exp/w6b_v1def_confirm/results/8K30_A/20261231/K2_NoForceV2/raw.npz	224	0	[]		-2.6995144480000004
+a	v1	8K30_A	20261231	K2	polished	exp/w6b_v1def_confirm/results/8K30_A/20261231/K2_NoForceV2/polished.npz	224	0	[]		-2.6995144480000004
+a	v1	6XJQ_A	20261231	RNA	raw	exp/w6b_v1def_confirm/results/6XJQ_A/20261231/RNA_NoForceV2/raw.npz	232	0	[]		-2.6995144480000004
+a	v1	6XJQ_A	20261231	RNA	polished	exp/w6b_v1def_confirm/results/6XJQ_A/20261231/RNA_NoForceV2/polished.npz	232	0	[]		-2.6995144480000004
+a	v1	6XJQ_A	20261231	K2	raw	exp/w6b_v1def_confirm/results/6XJQ_A/20261231/K2_NoForceV2/raw.npz	232	0	[]		-2.6995144480000004
+a	v1	6XJQ_A	20261231	K2	polished	exp/w6b_v1def_confirm/results/6XJQ_A/20261231/K2_NoForceV2/polished.npz	232	0	[]		-2.6995144480000004
+a	v1	2HW8_B	20261231	RNA	raw	exp/w6b_v1def_confirm/results/2HW8_B/20261231/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	2HW8_B	20261231	RNA	polished	exp/w6b_v1def_confirm/results/2HW8_B/20261231/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	2HW8_B	20261231	K2	raw	exp/w6b_v1def_confirm/results/2HW8_B/20261231/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+a	v1	2HW8_B	20261231	K2	polished	exp/w6b_v1def_confirm/results/2HW8_B/20261231/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+a	v1	1I6U_C	20261231	RNA	raw	exp/w6b_v1def_confirm/results/1I6U_C/20261231/RNA_NoForceV2/raw.npz	148	0	[]		-2.6995144480000004
+a	v1	1I6U_C	20261231	RNA	polished	exp/w6b_v1def_confirm/results/1I6U_C/20261231/RNA_NoForceV2/polished.npz	148	0	[]		-2.6995144480000004
+a	v1	1I6U_C	20261231	K2	raw	exp/w6b_v1def_confirm/results/1I6U_C/20261231/K2_NoForceV2/raw.npz	148	0	[]		-2.6995144480000004
+a	v1	1I6U_C	20261231	K2	polished	exp/w6b_v1def_confirm/results/1I6U_C/20261231/K2_NoForceV2/polished.npz	148	0	[]		-2.6995144480000004
+a	v1	6D12_C	20261231	RNA	raw	exp/w6b_v1def_confirm/results/6D12_C/20261231/RNA_NoForceV2/raw.npz	152	0	[]		-2.6995144480000004
+a	v1	6D12_C	20261231	RNA	polished	exp/w6b_v1def_confirm/results/6D12_C/20261231/RNA_NoForceV2/polished.npz	152	0	[]		-2.6995144480000004
+a	v1	6D12_C	20261231	K2	raw	exp/w6b_v1def_confirm/results/6D12_C/20261231/K2_NoForceV2/raw.npz	152	0	[]		-2.6995144480000004
+a	v1	6D12_C	20261231	K2	polished	exp/w6b_v1def_confirm/results/6D12_C/20261231/K2_NoForceV2/polished.npz	152	0	[]		-2.6995144480000004
+a	v1	1YKV_B	20261231	RNA	raw	exp/w6b_v1def_confirm/results/1YKV_B/20261231/RNA_NoForceV2/raw.npz	152	0	[]		-2.6995144480000004
+a	v1	1YKV_B	20261231	RNA	polished	exp/w6b_v1def_confirm/results/1YKV_B/20261231/RNA_NoForceV2/polished.npz	152	0	[]		-2.6995144480000004
+a	v1	1YKV_B	20261231	K2	raw	exp/w6b_v1def_confirm/results/1YKV_B/20261231/K2_NoForceV2/raw.npz	152	0	[]		-2.6995144480000004
+a	v1	1YKV_B	20261231	K2	polished	exp/w6b_v1def_confirm/results/1YKV_B/20261231/K2_NoForceV2/polished.npz	152	0	[]		-2.6995144480000004
+a	v1	2D6F_E	20261231	RNA	raw	exp/w6b_v1def_confirm/results/2D6F_E/20261231/RNA_NoForceV2/raw.npz	296	0	[]		-2.6995144480000004
+a	v1	2D6F_E	20261231	RNA	polished	exp/w6b_v1def_confirm/results/2D6F_E/20261231/RNA_NoForceV2/polished.npz	296	0	[]		-2.6995144480000004
+a	v1	2D6F_E	20261231	K2	raw	exp/w6b_v1def_confirm/results/2D6F_E/20261231/K2_NoForceV2/raw.npz	296	0	[]		-2.6995144480000004
+a	v1	2D6F_E	20261231	K2	polished	exp/w6b_v1def_confirm/results/2D6F_E/20261231/K2_NoForceV2/polished.npz	296	0	[]		-2.6995144480000004
+a	v1	1J2B_C	20261231	RNA	raw	exp/w6b_v1def_confirm/results/1J2B_C/20261231/RNA_NoForceV2/raw.npz	308	0	[]		-2.6995144480000004
+a	v1	1J2B_C	20261231	RNA	polished	exp/w6b_v1def_confirm/results/1J2B_C/20261231/RNA_NoForceV2/polished.npz	308	0	[]		-2.6995144480000004
+a	v1	1J2B_C	20261231	K2	raw	exp/w6b_v1def_confirm/results/1J2B_C/20261231/K2_NoForceV2/raw.npz	308	0	[]		-2.6995144480000004
+a	v1	1J2B_C	20261231	K2	polished	exp/w6b_v1def_confirm/results/1J2B_C/20261231/K2_NoForceV2/polished.npz	308	0	[]		-2.6995144480000004
+a	v1	3AM1_B	20261231	RNA	raw	exp/w6b_v1def_confirm/results/3AM1_B/20261231/RNA_NoForceV2/raw.npz	324	0	[]		-2.6995144480000004
+a	v1	3AM1_B	20261231	RNA	polished	exp/w6b_v1def_confirm/results/3AM1_B/20261231/RNA_NoForceV2/polished.npz	324	0	[]		-2.6995144480000004
+a	v1	3AM1_B	20261231	K2	raw	exp/w6b_v1def_confirm/results/3AM1_B/20261231/K2_NoForceV2/raw.npz	324	0	[]		-2.6995144480000004
+a	v1	3AM1_B	20261231	K2	polished	exp/w6b_v1def_confirm/results/3AM1_B/20261231/K2_NoForceV2/polished.npz	324	0	[]		-2.6995144480000004
+a	v1	3ADD_C	20261231	RNA	raw	exp/w6b_v1def_confirm/results/3ADD_C/20261231/RNA_NoForceV2/raw.npz	368	0	[]		-2.6995144480000004
+a	v1	3ADD_C	20261231	RNA	polished	exp/w6b_v1def_confirm/results/3ADD_C/20261231/RNA_NoForceV2/polished.npz	368	0	[]		-2.6995144480000004
+a	v1	3ADD_C	20261231	K2	raw	exp/w6b_v1def_confirm/results/3ADD_C/20261231/K2_NoForceV2/raw.npz	368	0	[]		-2.6995144480000004
+a	v1	3ADD_C	20261231	K2	polished	exp/w6b_v1def_confirm/results/3ADD_C/20261231/K2_NoForceV2/polished.npz	368	0	[]		-2.6995144480000004
+a	v1	4L81_A	20261231	RNA	raw	exp/w6b_v1def_confirm/results/4L81_A/20261231/RNA_NoForceV2/raw.npz	384	0	[]		-2.6995144480000004
+a	v1	4L81_A	20261231	RNA	polished	exp/w6b_v1def_confirm/results/4L81_A/20261231/RNA_NoForceV2/polished.npz	384	0	[]		-2.6995144480000004
+a	v1	4L81_A	20261231	K2	raw	exp/w6b_v1def_confirm/results/4L81_A/20261231/K2_NoForceV2/raw.npz	384	0	[]		-2.6995144480000004
+a	v1	4L81_A	20261231	K2	polished	exp/w6b_v1def_confirm/results/4L81_A/20261231/K2_NoForceV2/polished.npz	384	0	[]		-2.6995144480000004
+a	v1	4OQU_A	20261231	RNA	raw	exp/w6b_v1def_confirm/results/4OQU_A/20261231/RNA_NoForceV2/raw.npz	388	0	[]		-2.6995144480000004
+a	v1	4OQU_A	20261231	RNA	polished	exp/w6b_v1def_confirm/results/4OQU_A/20261231/RNA_NoForceV2/polished.npz	388	0	[]		-2.6995144480000004
+a	v1	4OQU_A	20261231	K2	raw	exp/w6b_v1def_confirm/results/4OQU_A/20261231/K2_NoForceV2/raw.npz	388	0	[]		-2.6995144480000004
+a	v1	4OQU_A	20261231	K2	polished	exp/w6b_v1def_confirm/results/4OQU_A/20261231/K2_NoForceV2/polished.npz	388	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/7Q48/20261242/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/7Q48/20261242/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/7Q48/20261242/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/7Q48/20261242/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/7Q48/20261242/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q48	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/7Q48/20261242/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7Q6L	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/7Q6L/20261242/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/7QA2/20261242/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/7QA2/20261242/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/7QA2/20261242/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/7QA2/20261242/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/7QA2/20261242/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7QA2	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/7QA2/20261242/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/7SXP/20261242/RNA_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/7SXP/20261242/RNA_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/7SXP/20261242/K2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/7SXP/20261242/K2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/7SXP/20261242/LI2_NoForceV2/raw.npz	88	0	[]		-2.6995144480000004
+b	v1	7SXP	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/7SXP/20261242/LI2_NoForceV2/polished.npz	88	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8EYU_A	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8EYU_A/20261242/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8F0N_A	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/RNA_NoForceV2/raw.npz	196	0	[]	-2.5346339626020247	-2.6995144480000004
+b	v1	8F0N_A	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/RNA_NoForceV2/polished.npz	196	0	[]	-2.7519885941547537	-2.6995144480000004
+b	v1	8F0N_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/K2_NoForceV2/raw.npz	196	0	[]	-2.5255826334043303	-2.6995144480000004
+b	v1	8F0N_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/K2_NoForceV2/polished.npz	196	0	[]	-2.6306998969582547	-2.6995144480000004
+b	v1	8F0N_A	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/LI2_NoForceV2/raw.npz	196	0	[]	-2.5387021104551106	-2.6995144480000004
+b	v1	8F0N_A	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8F0N_A/20261242/LI2_NoForceV2/polished.npz	196	0	[]	-2.6785325117698764	-2.6995144480000004
+b	v1	8FYH	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8FYH/20261242/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8FYH	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8FYH/20261242/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8FYH	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8FYH/20261242/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8FYH	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8FYH/20261242/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8FYH	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8FYH/20261242/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8FYH	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8FYH/20261242/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/RNA_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/RNA_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/K2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/K2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/LI2_NoForceV2/raw.npz	196	0	[]		-2.6995144480000004
+b	v1	8K7W_A	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8K7W_A/20261242/LI2_NoForceV2/polished.npz	196	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/RNA_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/RNA_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/K2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/K2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/LI2_NoForceV2/raw.npz	92	0	[]		-2.6995144480000004
+b	v1	8Q4O	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8Q4O/20261242/LI2_NoForceV2/polished.npz	92	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8TNS/20261242/RNA_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8TNS/20261242/RNA_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8TNS/20261242/K2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8TNS/20261242/K2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8TNS/20261242/LI2_NoForceV2/raw.npz	96	0	[]		-2.6995144480000004
+b	v1	8TNS	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8TNS/20261242/LI2_NoForceV2/polished.npz	96	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5J_A	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8U5J_A/20261242/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	RNA	raw	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/RNA_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	RNA	polished	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/RNA_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/K2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/K2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	LI2	raw	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/LI2_NoForceV2/raw.npz	144	0	[]		-2.6995144480000004
+b	v1	8U5R_A	20261242	LI2	polished	exp/w6b_v1def_audit_runs/results/8U5R_A/20261242/LI2_NoForceV2/polished.npz	144	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Q/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Q/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Jrev/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Jrev/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Jswap/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261240/Jswap/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Q/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Q/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Jrev/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Jrev/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Jswap/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261241/Jswap/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Q/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8EYU_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Q/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Jrev/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jrev	8EYU_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Jrev/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Jswap/raw.npz	196	0	[]		-2.6995144480000004
+oracle	Jswap	8EYU_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8EYU_A/20261242/Jswap/polished.npz	196	0	[]		-2.6995144480000004
+oracle	Q	8F0N_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Q/raw.npz	196	0	[]	-2.5175282116153426	-2.6995144480000004
+oracle	Q	8F0N_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Q/polished.npz	196	0	[]	-2.6518258282619307	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Jrev/raw.npz	196	0	[]	-2.52293641478157	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Jrev/polished.npz	196	0	[]	-2.6605565419575883	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261240	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Jswap/raw.npz	196	0	[]	-2.5258700540794887	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261240	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261240/Jswap/polished.npz	196	0	[]	-2.6769211612724817	-2.6995144480000004
+oracle	Q	8F0N_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Q/raw.npz	196	0	[]	-2.5278395519785057	-2.6995144480000004
+oracle	Q	8F0N_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Q/polished.npz	196	0	[]	-2.534765638314155	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Jrev/raw.npz	196	0	[]	-2.4880780244411382	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Jrev/polished.npz	196	1	"[[20,""G"",""C4'"",2.5587950083361615]]"	2.5587950083361615	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261241	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Jswap/raw.npz	196	0	[]	-2.520241895232583	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261241	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261241/Jswap/polished.npz	196	0	[]	-2.6385963366312017	-2.6995144480000004
+oracle	Q	8F0N_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Q/raw.npz	196	0	[]	-2.4862340806434617	-2.6995144480000004
+oracle	Q	8F0N_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Q/polished.npz	196	0	[]	-2.613423398519927	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Jrev/raw.npz	196	0	[]	-2.5230746701035263	-2.6995144480000004
+oracle	Jrev	8F0N_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Jrev/polished.npz	196	0	[]	-2.683464751451398	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261242	K2	raw	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Jswap/raw.npz	196	0	[]	-2.5316942431759206	-2.6995144480000004
+oracle	Jswap	8F0N_A	20261242	K2	polished	exp/w6b_v1def_audit_runs/oracle/8F0N_A/20261242/Jswap/polished.npz	196	0	[]	-2.639844362505343	-2.6995144480000004
