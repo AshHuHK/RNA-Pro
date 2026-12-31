@@ -1,0 +1,23 @@
+{
+  "ALL_ADDENDUM_V7_LIFECYCLE_TESTS_PASS": true,
+  "eval_v7_sha256": "2079f3117ffc22dd14c6a653a9c9ce572bdb78c52c3ebaa3fe46f0d4af976c7b",
+  "full_480_slot_real_nobody_reducer_verified": true,
+  "pp_full_untruncated_diffs_count": 40,
+  "pp_tamper_cases_rejected": 6,
+  "protocol_v2_sha256": "3da08c39ce08b3f4e7ce73264da5b5ef85c1d0ecb922242d8f435687b7b71f70",
+  "proxy_env_unmodified": true,
+  "real_frozen_eval_v4_sbs_verified_all_branches_ce_and_te": true,
+  "reconciliation_status": "PR_AND_ENDPOINTS_ZERO_DRIFT_PP_WITHIN_PRESPECIFIED_1E_MINUS_6",
+  "schema": "phase5_card6_addendum_v7_full_lifecycle_ut",
+  "seccomp_bpf_inherited_across_protenix_and_alphalink2_t22": true,
+  "shared_finalize_and_launcher_acceptance_drills_verified": true,
+  "slot_structure_type_ieee754_cases_rejected": 5,
+  "synth_v4_D": "2/3",
+  "synth_v7_D_with_residual_T12_missing": "11/12",
+  "three_file_ref_and_blind_tree_preflight_verified": true,
+  "utc": "2026-12-31T08:39:45Z",
+  "wall_s": 11.747,
+  "worker_v3_sha256": "13f6526183c5306a0aa200efdd11a03f556c92ce641f0427247d58c44baa4aa2",
+  "zero_import_time_refs_stat": true,
+  "zero_real_refs_or_coords_touched": true
+}
