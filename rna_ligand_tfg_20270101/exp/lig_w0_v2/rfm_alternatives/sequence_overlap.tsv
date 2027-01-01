@@ -1,0 +1,25 @@
+panel	id	length	same_sequence	query_contained	n_pdb18	n_pdb20	exact_witness	witness18	witness20
+pure_train	7E9I	33	1	1	10	5	3GCA,3Q50,6VUH,6VUI	3GCA,3Q50,3Q51	3GCA,3Q50,3Q51
+pure_train	7EOI	49	0	0	0	0			
+pure_train	7TD7	83	1	1	12	12	2HOO	2GDI,2HOJ,2HOK	2GDI,2HOJ,2HOK
+pure_train	8Q6N	46	0	0	0	0			
+pure_train	8U5J	36	0	0	2	2		6E8U,6PQ7	6E8U,6PQ7
+pure_train	9BZC	89	0	0	0	0			
+pure_train	8D28	33	0	0	2	2		1EHT,1O15	1EHT,1O15
+pure_train	8KHH	71	0	0	0	0			
+pure_struct_rnp_train	7E9I	33	1	1	10	5	3GCA,3Q50,6VUH,6VUI	3GCA,3Q50,3Q51	3GCA,3Q50,3Q51
+pure_struct_rnp_train	7EOI	49	0	0	0	0			
+pure_struct_rnp_train	7TD7	83	1	1	12	12	2HOO	2GDI,2HOJ,2HOK	2GDI,2HOJ,2HOK
+pure_struct_rnp_train	8Q6N	46	0	0	0	0			
+pure_struct_rnp_train	8U5J	36	0	0	2	2		6E8U,6PQ7	6E8U,6PQ7
+pure_struct_rnp_train	9BZC	89	0	0	0	0			
+pure_struct_rnp_train	8D28	33	0	0	2	2		1EHT,1O15	1EHT,1O15
+pure_struct_rnp_train	8KHH	71	0	0	0	0			
+pure_dev	7E9I	33	0	0	0	0			
+pure_dev	7EOI	49	0	0	0	0			
+pure_dev	7TD7	83	0	0	0	0			
+pure_dev	8Q6N	46	0	0	0	0			
+pure_dev	8U5J	36	0	0	0	0			
+pure_dev	9BZC	89	0	0	0	0			
+pure_dev	8D28	33	0	0	0	0			
+pure_dev	8KHH	71	0	0	0	0			

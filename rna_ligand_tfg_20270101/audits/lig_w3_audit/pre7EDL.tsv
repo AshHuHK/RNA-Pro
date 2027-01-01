@@ -1,0 +1,5 @@
+pre	date	equal_RNA	same_CCD	nonpoly	sha
+4PDQ	2015-01-07	True	False	"[""HOH"", ""MG"", ""NMZ""]"	3d56baadcc83929921ab42fc7df8a5be1e713a7b55fbc9a44cf6aaf46235a77c
+5Z1H	2018-05-30	True	False	"[""FSJ"", ""HOH""]"	d8d7c51fe628bf6c889378436c5c9cf8c5ba143d06cee4098c88452050d3af8f
+6JBF	2020-01-29	True	False	"[""HOH"", ""V71""]"	a0e7a345661a0de8072d544d0fb36a3e1d19dc91ea5d0e49cc8ac2bcc100a916
+6JBG	2020-01-29	True	False	"[""HOH"", ""S81""]"	d51e68b0252f7272e39a3531e9c4f32d239743dee353df3c645002a515b9b217

@@ -1,0 +1,9 @@
+pdb	ccd	release	ordinal1	method	models	model	assembly	RNA	ligand	polymer_length	observed_RNA	missing_RNA	modified_RNA	nonpolymers	covalent	ligand_metal	ligand_covalent	heavy	ref_mask	positive_occ	zero	partial	name_element_order	adjacency	heavy_bonds	stereo_perms	conformers	native_ACGU_and_ligand_screen	reason
+7KVU	2ZY	2022-01-19	2022-01-19	X-RAY DIFFRACTION	1	1	1	A	G	83	83		1=GTP	"{""2ZY"": 1, ""HOH"": 1, ""K"": 3, ""MG"": 4}"	A/GTP1/O3'-A/G2/P@1.562		0	22	22	22			PASS	PASS	23	12	0	EXCLUDE	1=GTP
+7FHI	53D	2021-12-01	2021-12-01	SOLUTION NMR	11	1	1	A	B	20	20			"{""53D"": 1}"			0	32	32	32			PASS	PASS	35	8	0	PASS	
+8ZNQ	NAZ	2025-06-04	2025-06-04	SOLUTION NMR	10	1	1	A	B	30	30			"{""NAZ"": 1}"			0	34	34	34			PASS	PASS	37	1	0	PASS	
+7RWR	FMN	2022-07-20	2022-07-20	SOLUTION NMR	10	1	1	A	B	38	38			"{""FMN"": 1}"			0	31	31	31			PASS	PASS	33	2	0	PASS	
+8T5O	TAC	2025-02-19	2025-02-19	ELECTRON MICROSCOPY	1	1	1	A	B	124	111	1,2,3,4,113,114,118,119,120,121,122,123,124		"{""HOH"": 1, ""MG"": 15, ""TAC"": 1}"		B/TAC/O11-C/MG/MG@1.900|B/TAC/O12-C/MG/MG@1.818	0	32	32	32			PASS	PASS	35	2	0	PASS	
+7WII	NPR	2023-01-18	2023-01-18	X-RAY DIFFRACTION	1	1	1	A	B	50	50		1=GTP	"{""NPR"": 1}"	A/GTP1/O3'-A/G2/P@1.599		0	18	18	17	C17	O18=0.4	PASS	PASS	19	1	0	EXCLUDE	1=GTP,C17=zero_occupancy
+8ZAU	GUN	2025-03-19	2025-03-19	X-RAY DIFFRACTION	1	1	1	A	B	69	69		63=1MA	"{""BA"": 5, ""GUN"": 1, ""HOH"": 1, ""NA"": 2, ""PO4"": 1}"	A/G62/O3'-A/1MA63/P@1.602|A/1MA63/O3'-A/G64/P@1.605		0	11	11	11			PASS	PASS	12	1	0	EXCLUDE	63=1MA
+9IWF	XAN	2025-06-04	2025-06-04	X-RAY DIFFRACTION	1	1	1	A	L	69	69			"{""GTP"": 1, ""HOH"": 1, ""MG"": 8, ""XAN"": 1}"	A/G1/P-C/GTP/O3'@1.560	J/MG/MG-L/XAN/O6@2.986	0	11	11	11			PASS	PASS	12	1	0	REVIEW_cap	external_GTP

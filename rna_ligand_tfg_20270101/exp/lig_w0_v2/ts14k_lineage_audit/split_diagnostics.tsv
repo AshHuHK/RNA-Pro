@@ -1,0 +1,5 @@
+training	development	unique_chain_overlap	distinct_20mer_overlap	mother_overlap
+train	dev	0	0	
+mc_train	mc_dev	0	0	
+cb_train	strictneg_dev	0	0	0
+aux_train	strictneg_dev	4	1101	7

@@ -1,0 +1,140 @@
+id	panel	status	group_anchor	title
+6XKN	A	header_exclusion		Class III PreQ1 riboswitch mutant A52G
+6XKO	A	header_exclusion		Class III PreQ1 riboswitch mutant A84G
+7E9E	A	header_exclusion		Crystal structure of a class I PreQ1 riboswitch aptamer (ab13-14) complexed with a cognate ligand-derived photoaffinity probe
+7EDL	A	PROPOSE		Crystal structure of the bacterial ribosomal decoding site in complex with G418 and Hg(II)
+7EDM	A	repeat_family	7EDL	Crystal structure of the eukaryotic ribosomal decoding site in complex with G418 and Hg(II)
+7EDT	A	header_exclusion		RNA duplex containing CC mispairs
+7EDU	A	metal_or_inorganic		RNA duplex containing C-Au-C base pair
+7EOG	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC, iridium hexammine soak
+7EOH	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC
+7EOJ	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC, cesium soak
+7EOK	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC485
+7EOL	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC497
+7EOM	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC508
+7EON	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC514
+7EOO	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC525
+7EOP	A	header_exclusion		Crystal structure of the Pepper aptamer in complex with HBC620
+7KVT	A	header_exclusion		Crystal structure of Squash RNA aptamer in complex with DFHBI-1T with iridium (III) ions
+7KVU	A	header_exclusion		Crystal structure of Squash RNA aptamer in complex with DFHBI-1T
+7KVV	A	header_exclusion		Crystal structure of Squash RNA aptamer in complex with DFHBI-1T
+7MKT	A	not_advanced		Crystal structure of r(GU)11G-NMM complex
+7MLW	A	not_advanced		Burkholderia sp. TJI49 Guanidine-I riboswitch
+7P8Q	B	header_exclusion		Structure of E.coli RlmJ in complex with an RNA conjugate (GA-SAM)
+7P9I	B	header_exclusion		Structure of E.coli RlmJ in complex with an RNA conjugate (GAA-SAM)
+7PO6	B	header_exclusion		Xist (m6A)UCG tetraloop RNA bound to the YTH domain of YTHDC1
+7Q7X	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1 (with 1-methyl-adenosine)
+7Q7Y	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1 (1-benzyl-adenosine derivative)
+7Q7Z	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1 (with 1-benzylamine-adenosine)
+7Q80	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1, no Magnesium condition (with 1-methyl-adenosine)
+7Q81	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1, 2'-Selenomethyl-Uridine modified (with 1-methyl-adenosine)
+7Q82	A	header_exclusion		Crystal structure of the methyltransferase-ribozyme 1, Thallium derivative (with 1-methyl-adenosine)
+7QSH	A	header_exclusion		23S ribosomal RNA Sarcin Ricin Loop 27-nt fragment containing a Xanthosine residue at position 2648
+7REX	A	prior_broad_group	7E9I	PreQ1-1 (type-1) riboswitch in complex with tandem stacked metabolites
+7SXP	A	not_advanced		G-quadruplex structure formed in the NRAS mRNA with a G8U substitution
+7TDA	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch in complex with thiamine pyrophosphate, manganese ions
+7TDB	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch in complex with thiamine bisphosphonate, manganese ions
+7TDC	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch in complex with thiamine bisphosphonate, calcium ions
+7TZR	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch bound to N-methyl-1-(quinoxalin-6-yl)methanamine (compound 16)
+7TZS	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch in complex with quinoxalin-6-ylmethanamine (compound 17)
+7TZT	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch in complex with N1,N1-dimethyl-N2-(quinoxalin-6-ylmethyl)ethane-1,2-diamine (linked compound 37)
+7TZU	A	header_exclusion		Crystal structure of the E. coli thiM riboswitch bound to 1-(4-(piperazin-1-yl)pyridin-3-yl)-N-(quinoxalin-6-ylmethyl)methanamine (linked compound 38)
+7U87	A	header_exclusion		Product of 13mer primer with activated G monomer diastereomer 1
+7U88	A	header_exclusion		Product of 13mer primer with activated G monomer diastereomer 2
+7U89	A	header_exclusion		Product of 14mer primer with activated G monomer diastereomer 1
+7U8A	A	header_exclusion		Product of 14mer primer with activated G monomer diastereomer 2
+7U8B	A	header_exclusion		Product of 14mer primer with activated asymmetric GA dimer diastereomer 1
+7V9E	A	EXCLUDE		Crystal structure of a methyl transferase ribozyme
+7WI9	A	header_exclusion		The THF-II riboswitch bound to THF and soaking with SeUrea
+7WIB	A	header_exclusion		The THF-II riboswitch bound to THF
+7WIE	A	EXCLUDE		The THF-II riboswitch bound to 7DG
+7WIF	A	header_exclusion		The THF-II riboswitch bound to H4B
+7WII	A	header_exclusion		The THF-II riboswitch bound to NPR
+7WKV	B	header_exclusion		Crystal structure of human ALKBH5 in complex with 2-oxoglutarate (2OG) and m6A-containing ssRNA
+7WL0	B	header_exclusion		Crystal structure of human ALKBH5 in complex with N-oxalylglycine (NOG) and m6A-containing ssRNA
+7Y8P	A	header_exclusion		Crystal structure of 4'-selenoRNA duplex
+8D2A	A	header_exclusion		Crystal structure of theophylline aptamer in complex with TAL3
+8D2B	A	header_exclusion		Crystal structure of theophylline aptamer in complex with TAL2
+8D5L	A	header_exclusion		Crystal structure of theophylline aptamer in complex with TAL1
+8D5O	A	header_exclusion		Crystal structure of theophylline aptamer in complex with TAL4
+8EYU	A	not_advanced		Structure of Beetroot dimer bound to DFAME
+8EYV	A	not_advanced		Structure of Beetroot dimer bound to DFHO
+8EYW	A	not_advanced		Beetroot dimer bound to ThT
+8F0N	A	not_advanced		Wobble Beetroot (A16U-U38G) dimer bound to DFHO
+8FB3	A	prior_broad_group	7E9I	PreQ1-1 (type-1) riboswitch with stacked metabolites and a C10-G34 base pair in the expression platform
+8FZA	A	prior_broad_group	7E9I	Class I type III preQ1 riboswitch from E. coli
+8HB1	A	header_exclusion		Crystal structure of NAD-II riboswitch (two strands) with NMN
+8HB3	A	header_exclusion		Crystal structure of NAD-II riboswitch (two strands) with NR
+8HB8	A	PROPOSE		Crystal structure of NAD-II riboswitch (single strand) with NMN
+8HBA	A	header_exclusion		Crystal structure of NAD-II riboswitch (single strand) with NAD
+8HZD	A	header_exclusion		A new fluorescent RNA aptamer bound with N618
+8HZE	A	header_exclusion		A new fluorescent RNA aptamer bound with N
+8HZF	A	header_exclusion		A new fluorescent RNA aptamer bound with N565
+8HZJ	A	header_exclusion		A new fluorescent RNA aptamer bound with N571
+8HZK	A	metal_or_inorganic		A new fluorescent RNA aptamer bound with N, iridium hexammine soak
+8HZL	A	metal_or_inorganic		A new fluorescent RNA aptamer_III bound with N
+8HZM	A	header_exclusion		A new fluorescent RNA aptamer bound with N, manganese soak
+8I3Z	A	header_exclusion		Crystal structure of NAD-II riboswitch (two strands) with NMN at 1.67 angstrom
+8JY0	B	header_exclusion		Crystal structure of RhoBAST complexed with TMR-DN
+8K7W	A	PROPOSE		Crystal structure of Broccoli aptamer with DFHBI-1T
+8K85	A	EXCLUDE	8K7W	Crystal structure of Red Broccoli aptamer with OBI
+8KBF	B	EXCLUDE		Structure of CbTad1 complexed with 1',3'-cADPR and cA3
+8KEB	A	header_exclusion		Crystal structure of 2'-dG-III riboswitch with 2'-dG
+8KED	A	header_exclusion		Crystal structure of 2'-dG-III riboswitch with guanine
+8OLS	A	header_exclusion		Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+ and intronistat B
+8OLV	A	header_exclusion		Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+ and ARN25850
+8OLY	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron post first step of splicing in the presence of K+, Mg2+ and intronistat B
+8OLZ	A	header_exclusion		Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and intronistat B after 2h30 soaking
+8OM0	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of Na+, Mg2+ and intronistat B
+8QMH	A	EXCLUDE		Crystal structure of RNA G2C4 repeats in complex with small synthetic molecule ANP77
+8RUI	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and intronistat B after 1h soaking
+8RUJ	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and ARN25850 after 1h soaking
+8RUK	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of Na+, Mg2+, and ARN25850
+8RUM	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of Li+, Mg2+, and intronistat B
+8RUN	A	not_advanced		Structure of Oceanobacillus iheyensis group II intron in the presence of Li+, Mg2+, and ARN25850
+8SWG	A	header_exclusion		RNA duplex bound with GpppA dinucleotide ligand
+8SWO	A	header_exclusion		GpppA dinucleotide ligand binding to RNA UC template
+8SX5	A	header_exclusion		GpppA dinucleotide binding to RNA CU template
+8SX6	A	header_exclusion		RNA duplex bound with GMP and AMP monomers
+8SXL	A	header_exclusion		RNA UU template binding to AMP monomer
+8SY1	A	header_exclusion		RNA duplex bound with imidazolium bridged GA dinucleotide
+8SYK	A	header_exclusion		Crystal structure of RNA device 43 truncation mutant 3 (U100C), holo state
+8TDZ	A	header_exclusion		16mer self-complementary duplex RNA with D:U pair sequence 2
+8TG4	B	PROPOSE		"tRNA 2'-phosphotransferase (Tpt1) from Aeropyrum pernix in complex with ADP-ribose-2""-phosphate and 2'-OH RNA"
+8TOZ	A	header_exclusion		Class III PreQ1 riboswitch double mutant U8C/A85G
+8U5K	A	prior_broad_group	8U5J	Structure of Mango II aptamer bound to T01-6A
+8U5P	A	prior_broad_group	8U5J	Structure of Mango II aptamer bound to T01-6A-B
+8U5T	A	prior_broad_group	8U5J	Structure of Mango II variant aptamer bound to T01-6A-B
+8U60	A	prior_broad_group	8U5J	Structure of Mango II variant2 aptamer bound to T01-6A
+8VAW	A	header_exclusion		Magnesium catalyzed primer extension product with 14mer primer and mixed phosphorothioate activated G monomer
+8VAX	A	header_exclusion		Cadmium catalyzed primer extension product with 14mer primer and mixed phosphorothioate activated G monomer
+8VPV	A	header_exclusion		Class III PreQ1 riboswitch mutant delta84
+8VQV	A	prior_broad_group	9BZC	Structure of S. odontolytica ZTP riboswitch bound to m-1-pyridinyl-AICA
+8VVJ	A	prior_broad_group	9BZC	Structure of S. odontolytica ZTP riboswitch bound to m-1-pyridinyl-AICA
+8VXX	A	prior_broad_group	8U5J	Mango II bound to 365A-061
+8VXZ	A	prior_broad_group	8U5J	Mango II bound to 365A-084
+8VY0	A	prior_broad_group	8U5J	Mango II bound to 365A-087
+8VY1	A	prior_broad_group	8U5J	Mango II bound to 365A-088
+8XZE	A	header_exclusion		Crystal structure of THF-II riboswitch with THF and soaked with Ir
+8XZL	A	header_exclusion		Crystal structure of folE riboswitch with DHF
+8XZM	A	header_exclusion		Crystal structure of folE riboswitch with DHN
+8XZN	A	header_exclusion		Crystal structure of folE riboswitch with BH4
+8XZO	A	header_exclusion		Crystal structure of folE riboswitch with Guanine
+8XZP	A	header_exclusion		Crystal structure of folE riboswitch with 8-CH3 Guanine
+8XZQ	A	header_exclusion		Crystal structure of folE riboswitch with 8-N Guanine
+8XZR	A	header_exclusion		Crystal structure of folE riboswitch with 8-NH2 Guanine
+8XZW	A	header_exclusion		Crystal structure of THF-II riboswitch with THF and soaked with Ir
+8YAM	A	header_exclusion		Crystal structure of a class I PreQ1 riboswitch complexed with a synthetic compound
+8YAN	A	header_exclusion		Crystal structure of a class I PreQ1 riboswitch complexed with a synthetic compound
+8YNO	A	header_exclusion		RNA duplex containing Formamide
+8Z8Q	A	header_exclusion		Crystal structure of 2'-dG riboswitch
+8ZAU	A	header_exclusion		Crystal structure of a methyl transferase ribozyme mutant - C29U and A59G
+9BUN	A	PROPOSE		RhoBAST aptamer RNA in complex with 5(6)-carboxytetramethylrhodamine
+9BZ1	A	header_exclusion		Cocrystal structure of Clostridium beijerinckii ZTP riboswitch with AICA
+9DID	A	not_advanced		Rous sarcoma virus frameshifting pseudoknot RNA
+9DXL	A	repeat_family	9BUN	RhoBAST RNA aptamer in complex with the SpyRho555 analogue, MaP555
+9FN2	A	header_exclusion		Crystal structure of the alkyltransferase ribozyme SAMURI co-crystallized with SAM
+9FN3	A	header_exclusion		Crystal structure of the alkyltransferase ribozyme SAMURI co-crystalized with ProSeDMA
+9IWF	A	header_exclusion		crystal structure of P. beijingensis xanthine-II riboswitch in complex with xanthine
+9IWG	A	header_exclusion		crystal structure of xanthine-II ML2/3 in complex with xanthine
+9J6P	A	not_advanced		pre-mir-125a internal loop in complex with G-clamp

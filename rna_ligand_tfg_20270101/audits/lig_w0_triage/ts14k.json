@@ -1,0 +1,438 @@
+{
+  "admit": false,
+  "aliases": {
+    "8CF2": "2024-02-21",
+    "8R62": "2024-03-06",
+    "8R63": "2024-03-06",
+    "8SXL": "2023-05-31",
+    "9YD3": "unresolved_or_outside"
+  },
+  "bound": 5938,
+  "discrepancies": [
+    [
+      "3AMT",
+      "2011-10-12",
+      "2011-10-19"
+    ]
+  ],
+  "hits": [
+    [
+      "train",
+      58,
+      1,
+      "8D28",
+      false,
+      12,
+      false
+    ],
+    [
+      "train",
+      215,
+      1,
+      "8D28",
+      false,
+      12,
+      false
+    ],
+    [
+      "train",
+      473,
+      1,
+      "7TD7",
+      false,
+      58,
+      false
+    ],
+    [
+      "train",
+      473,
+      2,
+      "7TD7",
+      false,
+      58,
+      false
+    ],
+    [
+      "train",
+      486,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      487,
+      1,
+      "7TD7",
+      false,
+      25,
+      false
+    ],
+    [
+      "train",
+      488,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      489,
+      1,
+      "7TD7",
+      false,
+      46,
+      false
+    ],
+    [
+      "train",
+      490,
+      1,
+      "7TD7",
+      true,
+      64,
+      false
+    ],
+    [
+      "train",
+      491,
+      1,
+      "7TD7",
+      false,
+      14,
+      false
+    ],
+    [
+      "train",
+      844,
+      1,
+      "7E9I",
+      true,
+      14,
+      false
+    ],
+    [
+      "train",
+      926,
+      1,
+      "7E9I",
+      true,
+      14,
+      false
+    ],
+    [
+      "train",
+      927,
+      1,
+      "7E9I",
+      false,
+      1,
+      false
+    ],
+    [
+      "train",
+      1079,
+      1,
+      "7TD7",
+      false,
+      58,
+      false
+    ],
+    [
+      "train",
+      1079,
+      2,
+      "7TD7",
+      false,
+      58,
+      false
+    ],
+    [
+      "train",
+      1080,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      1081,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      1082,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      1083,
+      1,
+      "7TD7",
+      false,
+      43,
+      false
+    ],
+    [
+      "train",
+      1484,
+      1,
+      "8U5J",
+      false,
+      3,
+      false
+    ],
+    [
+      "train",
+      1634,
+      1,
+      "8U5J",
+      false,
+      3,
+      false
+    ],
+    [
+      "train",
+      1717,
+      1,
+      "7E9I",
+      true,
+      14,
+      false
+    ],
+    [
+      "train",
+      1718,
+      1,
+      "7E9I",
+      true,
+      14,
+      false
+    ]
+  ],
+  "overlaps": [
+    [
+      "train",
+      "dev",
+      0,
+      0
+    ],
+    [
+      "train",
+      "strictneg_dev",
+      0,
+      0
+    ],
+    [
+      "train",
+      "mc_dev",
+      0,
+      0
+    ],
+    [
+      "k23_train",
+      "dev",
+      0,
+      0
+    ],
+    [
+      "k23_train",
+      "strictneg_dev",
+      0,
+      0
+    ],
+    [
+      "k23_train",
+      "mc_dev",
+      0,
+      0
+    ],
+    [
+      "mc_train",
+      "dev",
+      0,
+      0
+    ],
+    [
+      "mc_train",
+      "strictneg_dev",
+      0,
+      0
+    ],
+    [
+      "mc_train",
+      "mc_dev",
+      0,
+      0
+    ],
+    [
+      "aux_train",
+      "dev",
+      0,
+      0
+    ],
+    [
+      "aux_train",
+      "strictneg_dev",
+      4,
+      7
+    ],
+    [
+      "aux_train",
+      "mc_dev",
+      0,
+      0
+    ],
+    [
+      "cb_train",
+      "dev",
+      0,
+      0
+    ],
+    [
+      "cb_train",
+      "strictneg_dev",
+      0,
+      0
+    ],
+    [
+      "cb_train",
+      "mc_dev",
+      0,
+      0
+    ]
+  ],
+  "policy": "No post-cutoff or unknown training/selection labels; feature bank provenance also needed",
+  "selection": [
+    [
+      2000,
+      0.6212,
+      0.55387,
+      0.06734
+    ],
+    [
+      4000,
+      0.6413,
+      0.57165,
+      0.06963
+    ],
+    [
+      6000,
+      0.6827,
+      0.61624,
+      0.06647
+    ],
+    [
+      8000,
+      0.6555,
+      0.58488,
+      0.07057
+    ],
+    [
+      10000,
+      0.7026,
+      0.63409,
+      0.06847
+    ],
+    [
+      12000,
+      0.6911,
+      0.62105,
+      0.07006
+    ],
+    [
+      14000,
+      0.653,
+      0.58274,
+      0.07031
+    ]
+  ],
+  "streams": {
+    "aux_train": {
+      "max_index_date": null,
+      "n": 674,
+      "nchain": 1069,
+      "sources": {
+        "bpRNA_aux_mono": 279,
+        "bpRNA_aux_negative": 128,
+        "bpRNA_aux_positive": 267
+      }
+    },
+    "cb_train": {
+      "max_index_date": null,
+      "n": 2031,
+      "nchain": 5490,
+      "sources": {
+        "RNAStrAlign_positive": 882,
+        "bpRNA_negative": 695,
+        "bpRNA_positive": 454
+      }
+    },
+    "dev": {
+      "max_index_date": "2021-03-03",
+      "n": 50,
+      "nchain": 90,
+      "sources": {
+        "other": 2,
+        "pure": 31,
+        "structured": 17
+      }
+    },
+    "k23_train": {
+      "max_index_date": "2021-09-08",
+      "n": 214,
+      "nchain": 428,
+      "sources": {}
+    },
+    "mc_dev": {
+      "max_index_date": null,
+      "n": 24,
+      "nchain": 24,
+      "sources": {
+        "10C": 16,
+        "37C": 8
+      }
+    },
+    "mc_train": {
+      "max_index_date": null,
+      "n": 1003,
+      "nchain": 1003,
+      "sources": {
+        "10C": 654,
+        "37C": 349
+      }
+    },
+    "strictneg_dev": {
+      "max_index_date": null,
+      "n": 40,
+      "nchain": 95,
+      "sources": {
+        "bpRNA_negative": 40
+      }
+    },
+    "train": {
+      "max_index_date": "2021-09-29",
+      "n": 1902,
+      "nchain": 3221,
+      "sources": {
+        "other": 211,
+        "pure": 1095,
+        "structured": 596
+      }
+    }
+  }
+}

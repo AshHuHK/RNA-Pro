@@ -1,0 +1,17 @@
+id	panel	L	exact_train	exact_dev	kmer_train	kmer_dev	kmer_other_w0	cww	nc17	shared_pairs	multi_nc	multi_cww
+7E9I	w0	33	False	False	0	0	0	8	0	0	0	2
+7EOI	w0	49	False	False	0	0	0	16	1	0	0	1
+7TD7	w0	83	False	False	0	0	0	12	0	0	0	0
+8Q6N	w0	46	False	False	0	0	0	14	0	0	0	0
+8U5J	w0	36	False	False	0	0	0	10	0	0	0	3
+9BZC	w0	89	False	False	0	0	0	30	2	0	0	1
+8D28	w0	33	False	False	0	0	0	8	0	0	0	0
+8KHH	w0	71	False	False	0	0	0	26	0	0	0	3
+7KVU	reserve	83	False	False	0	0	0					
+6XKN	reserve	101	False	False	45	0	0					
+7FHI	reserve	20	False	False	0	0	0					
+8ZNQ	reserve	30	False	False	0	0	0					
+7RWR	reserve	38	False	False	0	0	0					
+8T5O	reserve	124	False	False	0	0	0					
+8HB8	reserve	55	False	False	0	0	0					
+8D5O	reserve	33	False	False	0	0	14					

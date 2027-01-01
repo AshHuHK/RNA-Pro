@@ -1,0 +1,13 @@
+id	seed	skip	rollback	why	max_move	ligand_move	shape_error	raw_safe	raw_nb15	raw_nb20	raw_narrow	raw_bond_bad	raw_flipped	fixed_safe	fixed_nb15	fixed_nb20	fixed_narrow	fixed_bond_bad	fixed_flipped	accepted_safe	accepted_nb15	accepted_nb20	accepted_narrow	accepted_bond_bad	accepted_flipped	raw_pb_pass	raw_pb_complete	raw_lig_chiral_fail	raw_lig_ez_fail	fixed_pb_pass	fixed_pb_complete	fixed_lig_chiral_fail	fixed_lig_ez_fail	accepted_pb_pass	accepted_pb_complete	accepted_lig_chiral_fail	accepted_lig_ez_fail
+7FHI	20270111	True	False		0.0	0.0	0.0	True	0	0	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	True	True	0	0	True	True	0	0	True	True	0	0
+7FHI	20270112	False	False		0.901317298412323	0.0	0.0	False	3	3	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	True	True	0	0	True	True	0	0	True	True	0	0
+7FHI	20270113	False	False		1.4800002574920654	0.10832684487104416	9.5367431640625e-07	False	1	1	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8ZNQ	20270111	False	False		0.7613093852996826	0.048706892877817154	1.9073486328125e-06	False	0	4	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8ZNQ	20270112	False	False		0.2810986042022705	0.02119428850710392	1.9073486328125e-06	False	0	2	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8ZNQ	20270113	False	False		0.3056196868419647	0.013534641824662685	1.9073486328125e-06	False	0	1	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+7RWR	20270111	False	False		1.4800000190734863	0.13409416377544403	9.5367431640625e-07	False	2	9	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+7RWR	20270112	False	False		0.7486205101013184	0.03189615160226822	1.9073486328125e-06	False	2	5	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+7RWR	20270113	False	False		0.8104572892189026	0.029632093384861946	9.5367431640625e-07	False	2	13	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8T5O	20270111	False	False		0.5379424095153809	0.027760976925492287	9.5367431640625e-07	False	4	22	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8T5O	20270112	False	False		1.480000376701355	0.16325940191745758	1.9073486328125e-06	False	8	27	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
+8T5O	20270113	False	False		1.0794053077697754	0.113982655107975	1.9073486328125e-06	False	3	18	0	0	0	True	0	0	0	0	0	True	0	0	0	0	0	False	True	0	0	True	True	0	0	True	True	0	0
