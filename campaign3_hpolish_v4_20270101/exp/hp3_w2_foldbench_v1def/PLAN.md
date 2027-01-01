@@ -1,0 +1,1 @@
+§62 运行版本。仅使用 §59 的匿名 foldbench_inputs.json。固定 v2 与 v1def 的 fb01 20270201 跨卡哨兵，之后 v1def 原生 27 份。只读 W0 宿主，局部副本只替换物理设备检查。沿用官方原生采样、置信头、末端氧修正和 DataDumper，存 FP32 坐标、200 步哈希、tape、置信 JSON 及官方原件。无引导。B=1，10 循环，200 步，FP32 Math SDPA，无模板或 MSA。CLI 冻结 wheel 在隔离路径独立安装，CPU 单线程，两模式各两遍，pb 与 probe 均 off。注册见 ../../audits/hp3_w2_audit/PLAN.md。

@@ -1,0 +1,196 @@
+{
+  "after": {
+    "bond_bad": 0,
+    "bond_max": 1.6133904457092285,
+    "bond_min": 1.2201398611068726,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "9SO",
+          "energy_ratio": 4.939365454941803,
+          "lig_chiral_fail": 1,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [
+            "C25"
+          ],
+          "pb_complete": true,
+          "pb_failed": [],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": true,
+          "pb_status": "checked",
+          "stereo_ok": false
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": true,
+      "pb_status": "checked",
+      "stereo_ok": false
+    },
+    "extra_min": 1.4434584379196167,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 4,
+    "link_max": 1.5799102783203125,
+    "link_min": 1.5237789154052734,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.3752167224884033,
+    "max_move": 0.0,
+    "narrow": 0,
+    "nb15": 1,
+    "nb20": 1,
+    "pb_verified": true,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": 0.045506954193115234,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": null,
+    "rl_pb_margin": null,
+    "rms_move": 0.0,
+    "rp15": 1,
+    "rp20": 1,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.4113004207611084,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.426936388015747
+  },
+  "before": {
+    "bond_bad": 0,
+    "bond_max": 1.6133904457092285,
+    "bond_min": 1.2201398611068726,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "9SO",
+          "energy_ratio": 4.939365454941803,
+          "lig_chiral_fail": 1,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [
+            "C25"
+          ],
+          "pb_complete": true,
+          "pb_failed": [],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": true,
+          "pb_status": "checked",
+          "stereo_ok": false
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": true,
+      "pb_status": "checked",
+      "stereo_ok": false
+    },
+    "extra_min": 1.4434584379196167,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 4,
+    "link_max": 1.5799102783203125,
+    "link_min": 1.5237789154052734,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.3752167224884033,
+    "max_move": 0.0,
+    "narrow": 0,
+    "nb15": 1,
+    "nb20": 1,
+    "pb_verified": true,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": 0.045506954193115234,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": null,
+    "rl_pb_margin": null,
+    "rms_move": 0.0,
+    "rp15": 1,
+    "rp20": 1,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.4113004207611084,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.426936388015747
+  },
+  "device": "cpu",
+  "entities": {
+    "ligands": [
+      {
+        "atoms": 40,
+        "ccd": "9SO"
+      }
+    ],
+    "n_ions": 0,
+    "n_protein": 1644,
+    "n_rna": 106,
+    "rna_lengths": [
+      5
+    ],
+    "total": 1790
+  },
+  "input_sha256": "08ad0663532309985dbb5f2d367b118729d4903ee51fa290c37a81e18e2e4f62",
+  "mode": "v4_allh",
+  "operation": "polish",
+  "output_sha256": "08ad0663532309985dbb5f2d367b118729d4903ee51fa290c37a81e18e2e4f62",
+  "pb_policy": "on",
+  "probe_policy": "off",
+  "reasons": [
+    "LIGAND_STEREO"
+  ],
+  "status": "rollback"
+}

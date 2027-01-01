@@ -1,0 +1,104 @@
+{
+  "operation": "batch",
+  "rows": [
+    {
+      "error": null,
+      "id": "p0001",
+      "output_sha256": "99d8892442b1dd15d20cd3c7313be432d31628e5e88b6f2b6126912d2d91e61c",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0016",
+      "output_sha256": "893e4a3ce55cb5de2b73a1a852109157bfd418c2893a14ffa8c9f0d5eeda1377",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0017",
+      "output_sha256": "0aa8fff40dd49eb8b3b6467776f9e547967d5e31d9aef1b783cdec6d5d82cba8",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0037",
+      "output_sha256": "4a86831dfcb88f862f424d2ed116228e1d731979e57b40ff1ab8514972d80d1e",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0051",
+      "output_sha256": "701625ca1f6acda2618a81414274440e8e563a77555ff08e2b16cab631d85431",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0082",
+      "output_sha256": "ed2502c458653bf3ba2170c4e5cf86a849d51d888ec61d4b22f3702e583be863",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0090",
+      "output_sha256": "7b1e58163b6f3b7d8233432a096d0f9d2092e0cfd478b6a8f099c3e0f6b6b979",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0091",
+      "output_sha256": "999e6cb081f5dfaa8eb8bfb9bb7fdae3b6b38a00878ff6c96cb09813b9d92082",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0094",
+      "output_sha256": "1290998fa43d1fb9a2a90fa0533813b06d0055ebfa83b29f40ebf17ffc8bfdbc",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0128",
+      "output_sha256": "63aee9f3a15429008767d12534825f3eea5df4c4c3947aaba5c69d89750e4877",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    },
+    {
+      "error": null,
+      "id": "p0131",
+      "output_sha256": "0128c924fe28c1c56f0fa73fa0518bdb05ed405e8618107b8cd9db7e2cae422a",
+      "reasons": [
+        "PROBE_REGRESSION"
+      ],
+      "status": "rollback"
+    }
+  ]
+}

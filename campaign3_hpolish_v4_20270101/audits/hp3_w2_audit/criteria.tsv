@@ -1,0 +1,33 @@
+base	panel	selection	mode	safety	probe	lddt_rna	lddt_interface	strict	bounded	no_new_unsafe
+v2	RNA	top1	v31	True	False	True		False	True	True
+v2	RNA	top1	v4_allh	True	True	True		True	True	True
+v2	RNA	all	v31	True	False	False		False	True	True
+v2	RNA	all	v4_allh	True	True	True		True	True	True
+v2	RNP	top1	v31	True	False	True	False	False	True	True
+v2	RNP	top1	v4_allh	True	True	True	False	False	True	True
+v2	RNP	all	v31	False	False	True	False	False	True	True
+v2	RNP	all	v4_allh	False	True	False	False	False	True	True
+v2	related	top1	v31	True	False	True		False	True	True
+v2	related	top1	v4_allh	True	True	True		True	True	True
+v2	related	all	v31	True	False	True		False	True	True
+v2	related	all	v4_allh	True	True	True		True	True	True
+v2	partial	top1	v31	False	True	True	True	False	True	True
+v2	partial	top1	v4_allh	False	True	True	True	False	True	True
+v2	partial	all	v31	False	True	True	True	False	True	True
+v2	partial	all	v4_allh	False	True	True	True	False	True	True
+v1def	RNA	top1	v31	True	False	True		False	True	True
+v1def	RNA	top1	v4_allh	True	True	True		True	True	True
+v1def	RNA	all	v31	True	False	True		False	True	True
+v1def	RNA	all	v4_allh	True	True	True		True	True	True
+v1def	RNP	top1	v31	False	True	True	True	False	True	True
+v1def	RNP	top1	v4_allh	False	True	True	False	False	True	True
+v1def	RNP	all	v31	False	True	False	True	False	True	True
+v1def	RNP	all	v4_allh	False	True	False	False	False	True	True
+v1def	related	top1	v31	True	True	False		False	True	True
+v1def	related	top1	v4_allh	True	True	False		False	True	True
+v1def	related	all	v31	True	False	True		False	True	True
+v1def	related	all	v4_allh	True	True	True		True	True	True
+v1def	partial	top1	v31	True	False	False	False	False	True	True
+v1def	partial	top1	v4_allh	True	True	False	True	False	True	True
+v1def	partial	all	v31	True	False	False	True	False	True	True
+v1def	partial	all	v4_allh	True	True	False	True	False	True	True

@@ -1,0 +1,12 @@
+slug	panel	base	target	seed	arm	rank	raw	v4	raw_safe	v4_safe	raw_valid	v4_valid
+p0001	C4	v2	7FHI	20270112	L0	1	3	6	False	True	False	False
+p0016	C4	v1def	8ZNQ	20270112	L0	2	4	6	False	True	False	False
+p0017	C4	v1def	8ZNQ	20270113	L0	1	4	7	False	True	False	False
+p0037	X4	v2	9BUN	20270122	L0	3	39	60	False	True	False	False
+p0051	X4	v1def	9BUN	20270121	L0	2	51	56	False	True	False	False
+p0082	G4	v1def	8F0N_A	20261240	K2		62	93	False	True	0	0
+p0090	G4	v1def	8TNS	20261240	K2		29	44	False	True	0	0
+p0091	G4	v1def	8TNS	20261241	K2		22	56	False	True	0	0
+p0094	G4	v1def	8U5R_A	20261240	K2		15	16	False	True	3	3
+p0128	G4	v1def	8FYH	20261242	K2		22	39	False	True	3	3
+p0131	G4	v1def	8TNS	20261242	K2		23	28	False	True	0	0

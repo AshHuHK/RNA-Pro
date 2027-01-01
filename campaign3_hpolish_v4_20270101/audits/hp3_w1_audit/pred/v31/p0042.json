@@ -1,0 +1,346 @@
+{
+  "after": {
+    "bond_bad": 0,
+    "bond_max": 1.6110894680023193,
+    "bond_min": 1.2145156860351562,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.888144825760836,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        },
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.934650946144277,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 96,
+    "link_max": 1.6323983669281006,
+    "link_min": 1.4951529502868652,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.669297695159912,
+    "max_move": 0.0,
+    "narrow": 2,
+    "nb15": 27,
+    "nb20": 68,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 13,
+    "rl20": 32,
+    "rl_min": 0.42997097969055176,
+    "rl_pb_margin": -1.9700291156768799,
+    "rms_move": 0.0,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 14,
+    "rr20": 36,
+    "rr_min": 0.7216293215751648,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.265414237976074
+  },
+  "before": {
+    "bond_bad": 0,
+    "bond_max": 1.6110894680023193,
+    "bond_min": 1.2145156860351562,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.888144825760836,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        },
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.934650946144277,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 96,
+    "link_max": 1.6323983669281006,
+    "link_min": 1.4951529502868652,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.669297695159912,
+    "max_move": 0.0,
+    "narrow": 2,
+    "nb15": 27,
+    "nb20": 68,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 13,
+    "rl20": 32,
+    "rl_min": 0.42997097969055176,
+    "rl_pb_margin": -1.9700291156768799,
+    "rms_move": 0.0,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 14,
+    "rr20": 36,
+    "rr_min": 0.7216293215751648,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.265414237976074
+  },
+  "candidate": {
+    "bond_bad": 2,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.888152100903993,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        },
+        {
+          "ccd": "2ZY",
+          "energy_ratio": 1.934649249000159,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein",
+            "volume_overlap_with_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 1.9073486328125e-06,
+    "lig_move": 0.2200007438659668,
+    "link_bad": 0,
+    "link_max": 1.634378433227539,
+    "link_min": 1.5520691871643066,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.6692960262298584,
+    "max_move": 1.4800009727478027,
+    "narrow": 0,
+    "nb15": 0,
+    "nb20": 2,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 2,
+    "rl_min": 1.7757883071899414,
+    "rl_pb_margin": -0.6242117881774902,
+    "rms_move": 0.16689766943454742,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.134626626968384,
+    "safe": false,
+    "volume_delta_max": 0.33261799812316895,
+    "volume_min_signed": 2.0805933475494385
+  },
+  "device": "cpu",
+  "entities": {
+    "ligands": [
+      {
+        "atoms": 22,
+        "ccd": "2ZY"
+      },
+      {
+        "atoms": 22,
+        "ccd": "2ZY"
+      }
+    ],
+    "n_ions": 0,
+    "n_protein": 0,
+    "n_rna": 2108,
+    "rna_lengths": [
+      49,
+      49
+    ],
+    "total": 2152
+  },
+  "input_sha256": "fb10e8a466950ac5f18a1a104404eeffa2169ce2ec43b83e7baf9c9ed19dfbb1",
+  "mode": "v31",
+  "operation": "polish",
+  "output_sha256": "fb10e8a466950ac5f18a1a104404eeffa2169ce2ec43b83e7baf9c9ed19dfbb1",
+  "pb_policy": "on",
+  "probe_policy": "off",
+  "reasons": [
+    "INCOMPLETE_SAFETY",
+    "PB_MARGIN"
+  ],
+  "stages": [
+    {
+      "evaluations": 51,
+      "hard": 24,
+      "loss": 123.22138214111328,
+      "steps": 48
+    },
+    {
+      "evaluations": 76,
+      "hard": 256,
+      "loss": 566.2564697265625,
+      "steps": 72
+    },
+    {
+      "evaluations": 97,
+      "hard": 4096,
+      "loss": 6444.77392578125,
+      "steps": 77
+    }
+  ],
+  "status": "rollback"
+}

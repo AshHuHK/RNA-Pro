@@ -1,0 +1,313 @@
+{
+  "after": {
+    "bond_bad": 0,
+    "bond_max": 1.6477429866790771,
+    "bond_min": 1.2194112539291382,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "NAZ",
+          "energy_ratio": 2.5324430080585874,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 29,
+    "link_max": 1.627478837966919,
+    "link_min": 1.497694492340088,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.360524892807007,
+    "max_move": 0.0,
+    "narrow": 2,
+    "nb15": 0,
+    "nb20": 1,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "probe": {
+      "added_H": 321,
+      "atoms": 960,
+      "clashes": 4,
+      "clashscore": 4.166666666666667,
+      "status": "checked",
+      "worst": 0.483
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": 2.0832321643829346,
+    "rl_pb_margin": -0.2792680263519287,
+    "rms_move": 0.0,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 0,
+    "rr20": 1,
+    "rr_min": 1.5530040264129639,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.346912384033203
+  },
+  "before": {
+    "bond_bad": 0,
+    "bond_max": 1.6477429866790771,
+    "bond_min": 1.2194112539291382,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "NAZ",
+          "energy_ratio": 2.5324430080585874,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 29,
+    "link_max": 1.627478837966919,
+    "link_min": 1.497694492340088,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.360524892807007,
+    "max_move": 0.0,
+    "narrow": 2,
+    "nb15": 0,
+    "nb20": 1,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "probe": {
+      "added_H": 321,
+      "atoms": 960,
+      "clashes": 4,
+      "clashscore": 4.166666666666667,
+      "status": "checked",
+      "worst": 0.483
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": 2.0832321643829346,
+    "rl_pb_margin": -0.2792680263519287,
+    "rms_move": 0.0,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 0,
+    "rr20": 1,
+    "rr_min": 1.5530040264129639,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.346912384033203
+  },
+  "candidate": {
+    "bond_bad": 0,
+    "bond_max": 1.6457785367965698,
+    "bond_min": 1.2189382314682007,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "NAZ",
+          "energy_ratio": 2.5324428600745352,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": true,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": true,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": null,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 9.5367431640625e-07,
+    "lig_move": 0.034384872764348984,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 29,
+    "link_max": 1.6294633150100708,
+    "link_min": 1.5549958944320679,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.360524892807007,
+    "max_move": 0.7960484623908997,
+    "narrow": 0,
+    "nb15": 0,
+    "nb20": 0,
+    "pb_verified": true,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 0,
+    "pl_pb_margin": null,
+    "probe": {
+      "added_H": 323,
+      "atoms": 962,
+      "clashes": 7,
+      "clashscore": 7.276507276507276,
+      "status": "checked",
+      "worst": 0.485
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": 2.5248665809631348,
+    "rl_pb_margin": 0.12497639656066895,
+    "rms_move": 0.061273571103811264,
+    "rp15": 0,
+    "rp20": 0,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.3414623737335205,
+    "safe": true,
+    "safe_with_pb": true,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.02866673469543457,
+    "volume_min_signed": 2.347797393798828
+  },
+  "device": "cpu",
+  "entities": {
+    "ligands": [
+      {
+        "atoms": 34,
+        "ccd": "NAZ"
+      }
+    ],
+    "n_ions": 0,
+    "n_protein": 0,
+    "n_rna": 639,
+    "rna_lengths": [
+      30
+    ],
+    "total": 673
+  },
+  "input_sha256": "0aa8fff40dd49eb8b3b6467776f9e547967d5e31d9aef1b783cdec6d5d82cba8",
+  "mode": "v4_allh",
+  "operation": "polish",
+  "output_sha256": "0aa8fff40dd49eb8b3b6467776f9e547967d5e31d9aef1b783cdec6d5d82cba8",
+  "pb_policy": "on",
+  "probe_policy": "on",
+  "reasons": [
+    "PROBE_REGRESSION"
+  ],
+  "stages": [
+    {
+      "evaluations": 51,
+      "hard": 24,
+      "loss": 4.886882305145264,
+      "steps": 48
+    },
+    {
+      "evaluations": 46,
+      "hard": 256,
+      "loss": 4.895173072814941,
+      "steps": 40
+    },
+    {
+      "evaluations": 30,
+      "hard": 4096,
+      "loss": 4.896373748779297,
+      "steps": 13
+    }
+  ],
+  "status": "rollback"
+}
