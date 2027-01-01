@@ -1,0 +1,3666 @@
+#!/usr/bin/env python3
+"""
+Phase 7 Card #8 — Stage III (`Gate 0A V1.1`) Trusted Outer Controller & 27-Test
+Offline Synthetic-Fixture Adversarial Self-Test Suite (`run_card8_gate0a_controller_v1_1.py`).
+
+Closes 100% of Codex #1 (§389–§399) & Codex #2 (§227–§237):
+  - Pure-stdlib bootstrap + irreversible kernel `seccomp-BPF EPERM` in `--mode offline_ut`;
+  - `--mode live_metadata_only` fails closed BEFORE lock creation in `RC7`
+    (`ERR_LIVE_GATE0A_RC7_LOCKED_PENDING_DUAL_CODEX_LIVE_AUTHORIZATION`);
+  - Hardened once-only ledger verifying BOTH external manifests' FULL CONTENT CONSTRAINTS on disk
+    BEFORE `START_LOCK` (`historical_80_manifest`: exact 80 unique canonical PDBs, zero `9U47`,
+    non-empty entity maps; `local_assets_manifest`: all 5 pinned assets with valid 64-hex SHA-256),
+    AND verifying FULL-PAYLOAD receipt conservation (5-source fetch counts/unique keys, 4 local step
+    receipts, full census `4x4` registry/strata/primary-R2/worklist conservation, strict non-negative
+    ints, and explicit distinction between `COMPLETED_PROVEN_SCIENTIFIC_STOP`, `COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD`, `COMPLETED_ELIGIBLE_PRELOCK`,
+    and `FAILED_RETRIEVAL_OR_LOCAL_STEP`)!
+  - 27 comprehensive pure-synthetic offline tests (`u1..u27`) covering EVERY Codex #1 `§393` &
+    Codex #2 `§231` counterexample + positive path with 3x cold-start cross-UID bit-exactness!
+"""
+from __future__ import annotations
+
+import argparse
+import ctypes
+import errno
+import hashlib
+import io
+import json
+import os
+import platform
+import shutil
+import socket
+import stat
+import sys
+import inspect
+import subprocess
+import time
+import tempfile
+import traceback
+import urllib.error
+from datetime import datetime, timezone
+from fractions import Fraction
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Set, Tuple
+
+THIS_DIR = Path(__file__).resolve().parent
+PARENT_CARD8_DIR = THIS_DIR.parent
+PROTENIX_PY = "/inspire/ssd/project/sais-lifescience/public/linzq_hzh/3078-linziqian/miniconda/envs/protenix/bin/python"
+OFFICIAL_ANNEX_PATH = (THIS_DIR / "PHASE7_CARD8_GATE0A_EXECUTION_ANNEX_V1_1.md").resolve()
+DEV_ANNEX_DEFAULT_PATH = (THIS_DIR / "PHASE7_CARD8_GATE0A_EXECUTION_ANNEX_V1_1.md").resolve()
+
+LIVE_START_LOCK_NAME = "LIVE_GATE0A_START_LOCK.json"
+LIVE_TERMINAL_STATE_NAME = "LIVE_GATE0A_TERMINAL_STATE.json"
+LIVE_FAILURE_RECEIPT_NAME = "LIVE_GATE0A_FAILURE_RECEIPT.json"
+
+LIVE_MANIFEST_SCHEMA = "phase7_card8_gate0a_live_manifest_v1_1"
+LIVE_RECEIPT_SCHEMA = "phase7_card8_gate0a_live_receipt_v1_1"
+HISTORICAL_80_MANIFEST_SCHEMA = "phase7_card8_gate0a_historical80_manifest_v1_0"
+LOCAL_ASSETS_MANIFEST_SCHEMA = "phase7_card8_gate0a_local_assets_manifest_v1_0"
+REQUIRED_BOUND_FILE_KEYS: Tuple[str, ...] = ("prelock", "stage2_report", "annex", "power", "registry", "census", "controller")
+REQUIRED_LOCAL_ASSET_KEYS: Tuple[str, ...] = ("nodes_dmp", "mmseqs_bin", "cmscan_bin", "rfam_cm_14_9", "protenix_ccd")
+REQUIRED_RFAM_INDEX_KEYS: Tuple[str, ...] = ("Rfam.cm.i1f", "Rfam.cm.i1i", "Rfam.cm.i1m", "Rfam.cm.i1p")
+REQUIRED_H80_LEDGER_KEYS: Tuple[str, ...] = (
+    "exposed56_v4", "card5_gate1_v6", "card6_gate2_step2a_v5", "card7b_gate1_v7_historical80_accounting_only",
+)
+REQUIRED_FIVE_SOURCES: Tuple[str, ...] = ("RCSB_SEARCH", "RCSB_GRAPHQL", "SASBDB", "BMRB", "EuropePMC")
+REQUIRED_LOCAL_STEPS: Tuple[str, ...] = ("taxonomy_nodes_dmp", "mmseqs_protein_graph", "cmscan_rfam_14_9", "ba1_ccd_accounting")
+ALLOWED_SOURCE_STATUSES = frozenset({"COMPLETE", "COMPLETE_ZERO", "COMPLETE_HITS", "TRUNCATED_PAGE_CAP", "NOT_QUERIED", "FAILED"})
+COMPLETE_SOURCE_STATUSES = frozenset({"COMPLETE", "COMPLETE_ZERO", "COMPLETE_HITS"})
+ALLOWED_RUN_OUTCOMES = frozenset({
+    "COMPLETED_PROVEN_SCIENTIFIC_STOP",
+    "COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD",
+    "COMPLETED_ELIGIBLE_PRELOCK",
+    "FAILED_RETRIEVAL_OR_LOCAL_STEP",
+})
+REQUIRED_FRAMEWORK_SOURCES: Tuple[str, ...] = ("RCSB_SEARCH", "RCSB_GRAPHQL")
+
+# Pure-Stdlib Canonical JSON, Strict No-Dup Parser, & Seccomp-BPF Deny
+# ============================================================================
+
+def _stdlib_canonical_bytes(obj: Any) -> bytes:
+    return (json.dumps(obj, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n").encode("utf-8")
+
+
+def _stdlib_sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _stdlib_load_json_strict_no_dup(raw: bytes) -> Any:
+    def _no_dup(pairs: List[Tuple[str, Any]]) -> Dict[str, Any]:
+        out: Dict[str, Any] = {}
+        for k, v in pairs:
+            if k in out:
+                raise ValueError(f"ERR_JSON_DUPLICATE_KEY:{k!r}")
+            out[k] = v
+        return out
+
+    def _reject_const(s: str) -> Any:
+        raise ValueError(f"ERR_JSON_NONFINITE_CONST:{s!r}")
+
+    return json.loads(raw.decode("utf-8", errors="strict"), object_pairs_hook=_no_dup, parse_constant=_reject_const)
+
+
+def _stdlib_verify_bootstrap_env(mode: str) -> Dict[str, Any]:
+    real_exe = os.path.realpath(sys.executable)
+    if real_exe != os.path.realpath(PROTENIX_PY):
+        raise RuntimeError(f"ERR_BAD_PYTHON_EXECUTABLE:actual={real_exe},expected={PROTENIX_PY}")
+    if not sys.flags.isolated or not sys.flags.dont_write_bytecode:
+        raise RuntimeError(f"ERR_BAD_PYTHON_FLAGS:isolated={sys.flags.isolated},dont_write_bytecode={sys.flags.dont_write_bytecode}")
+    if os.environ.get("CUDA_VISIBLE_DEVICES") != "":
+        raise RuntimeError(f"ERR_CUDA_NOT_HIDDEN:CUDA_VISIBLE_DEVICES={os.environ.get('CUDA_VISIBLE_DEVICES')!r}")
+    for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+        if os.environ.get(k) != "1":
+            raise RuntimeError(f"ERR_THREAD_ENV_NOT_ONE:{k}={os.environ.get(k)!r}")
+    if os.environ.get("HF_HUB_OFFLINE") != "1":
+        raise RuntimeError("ERR_HF_HUB_OFFLINE_NOT_ONE")
+    uid, euid, gid, egid = os.getuid(), os.geteuid(), os.getgid(), os.getegid()
+    groups = sorted(os.getgroups())
+    if (uid, euid, gid, egid) == (0, 0, 0, 0):
+        role = "root_controller"
+    elif (uid, euid, gid, egid) == (65534, 65534, 65534, 65534) and groups == []:
+        role = "unprivileged_nobody"
+    else:
+        raise RuntimeError(f"ERR_UNEXPECTED_UID_IDENTITY:uid={uid},euid={euid},gid={gid},egid={egid},groups={groups}")
+    return {
+        "mode": mode, "python_executable": real_exe, "python_version": sys.version.split()[0],
+        "platform": platform.platform(), "role": role, "uid": uid, "euid": euid, "gid": gid, "egid": egid,
+        "groups": groups, "sys_flags_isolated": bool(sys.flags.isolated),
+        "sys_flags_dont_write_bytecode": bool(sys.flags.dont_write_bytecode),
+    }
+
+
+def _stdlib_install_seccomp_deny() -> Dict[str, Any]:
+    lib = ctypes.CDLL("libseccomp.so.2", use_errno=True)
+    lib.seccomp_init.argtypes = [ctypes.c_uint32]
+    lib.seccomp_init.restype = ctypes.c_void_p
+    lib.seccomp_rule_add.argtypes = [ctypes.c_void_p, ctypes.c_uint32, ctypes.c_int, ctypes.c_uint]
+    lib.seccomp_rule_add.restype = ctypes.c_int
+    lib.seccomp_load.argtypes = [ctypes.c_void_p]
+    lib.seccomp_load.restype = ctypes.c_int
+    lib.seccomp_release.argtypes = [ctypes.c_void_p]
+    lib.seccomp_release.restype = None
+    lib.seccomp_syscall_resolve_name.argtypes = [ctypes.c_char_p]
+    lib.seccomp_syscall_resolve_name.restype = ctypes.c_int
+
+    SCMP_ACT_ALLOW = 0x7FFF0000
+    SCMP_ACT_ERRNO_EPERM = 0x00050000 | errno.EPERM
+    ctx = lib.seccomp_init(SCMP_ACT_ALLOW)
+    if not ctx:
+        raise RuntimeError("ERR_SECCOMP_INIT_FAILED")
+    denied: List[str] = []
+    try:
+        for name in ("socket", "connect", "sendto", "sendmsg", "sendmmsg", "io_uring_setup"):
+            nr = lib.seccomp_syscall_resolve_name(name.encode("ascii"))
+            if nr >= 0:
+                rc = lib.seccomp_rule_add(ctx, SCMP_ACT_ERRNO_EPERM, nr, 0)
+                if rc != 0:
+                    raise RuntimeError(f"ERR_SECCOMP_RULE_ADD:{name}:rc={rc}")
+                denied.append(name)
+        rc = lib.seccomp_load(ctx)
+        if rc != 0:
+            raise RuntimeError(f"ERR_SECCOMP_LOAD_FAILED:rc={rc}")
+    finally:
+        lib.seccomp_release(ctx)
+
+    probes: Dict[str, Any] = {}
+    for label, fam in (("AF_INET", socket.AF_INET), ("AF_INET6", socket.AF_INET6)):
+        try:
+            s = socket.socket(fam, socket.SOCK_STREAM)
+            s.close()
+            probes[label] = {"blocked_eperm": False, "errno": None}
+        except OSError as exc:
+            probes[label] = {"blocked_eperm": (exc.errno == errno.EPERM), "errno": exc.errno}
+    if not all(v["blocked_eperm"] for v in probes.values()):
+        raise RuntimeError(f"ERR_SECCOMP_PROBE_FAILED:{probes}")
+    return {"installed": True, "denied_syscalls": denied, "probes": probes}
+
+
+# ============================================================================
+# Hardened Pre-Consumption Once-Only Live Ledger (`Codex #1 §391.6`)
+# ============================================================================
+
+def _fsync_dir(d: Path) -> None:
+    try:
+        fd = os.open(str(d), os.O_RDONLY)
+        try:
+            os.fsync(fd)
+        finally:
+            os.close(fd)
+    except OSError:
+        pass
+
+
+def _write_immutable_excl_json(path: Path, obj: Dict[str, Any]) -> str:
+    raw = _stdlib_canonical_bytes(obj)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        fd = os.open(str(path), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o644)
+    except FileExistsError as exc:
+        raise RuntimeError(f"ERR_IMMUTABLE_FILE_ALREADY_EXISTS:{path}") from exc
+    try:
+        os.write(fd, raw)
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+    os.chmod(path, 0o444)
+    _fsync_dir(path.parent)
+    if path.read_bytes() != raw:
+        raise RuntimeError(f"ERR_IMMUTABLE_READBACK_MISMATCH:{path}")
+    return hashlib.sha256(raw).hexdigest()
+
+
+def _check_raw_not_symlink(path: Path) -> None:
+    try:
+        st = path.lstat()
+    except FileNotFoundError:
+        return
+    if stat.S_ISLNK(st.st_mode):
+        raise RuntimeError(f"ERR_SYMLINK_FORBIDDEN:{path}")
+
+
+def _is_sha256_hex(val: Any) -> bool:
+    return isinstance(val, str) and len(val) == 64 and all(c in "0123456789abcdef" for c in val)
+
+
+def _check_frozen_0444_root(path: Path, expected_sha: Optional[str] = None) -> Dict[str, Any]:
+    _check_raw_not_symlink(path)
+    if not path.is_file():
+        raise RuntimeError(f"ERR_MISSING_FROZEN_FILE:{path}")
+    st = path.lstat()
+    mode = stat.S_IMODE(st.st_mode)
+    sha = _stdlib_sha256_file(path)
+    if expected_sha is not None and sha != expected_sha:
+        raise RuntimeError(f"ERR_SHA_MISMATCH:{path}:{sha}!={expected_sha}")
+    if mode != 0o444 or (st.st_uid, st.st_gid) != (0, 0):
+        raise RuntimeError(f"ERR_NOT_FROZEN_0444_0_0:{path}:mode={oct(mode)},uid={st.st_uid},gid={st.st_gid}")
+    return {"path": str(path), "bytes": st.st_size, "mode": oct(mode), "uid": st.st_uid, "gid": st.st_gid, "sha256": sha}
+
+
+
+
+def _stdlib_strict_nonneg_int(val: Any, name: str) -> int:
+    if not isinstance(val, int) or isinstance(val, bool) or val < 0:
+        raise RuntimeError(f"ERR_LEDGER_NONNEG_INT_REQUIRED:{name}={val!r}")
+    return val
+
+
+def _stdlib_validate_asset_rec_v1_0(info: Any, label: str, *, verify_on_disk: bool = False) -> Dict[str, Any]:
+    if not isinstance(info, dict):
+        raise RuntimeError(f"ERR_LOCAL_ASSET_NOT_DICT:{label}")
+    p = info.get("path")
+    sha = info.get("sha256")
+    ver = info.get("version")
+    nb = info.get("bytes")
+    if not isinstance(p, str) or not p.strip():
+        raise RuntimeError(f"ERR_LOCAL_ASSET_BAD_PATH:{label}")
+    if not _is_sha256_hex(sha):
+        raise RuntimeError(f"ERR_LOCAL_ASSET_BAD_SHA:{label}")
+    if not isinstance(ver, str) or not ver.strip():
+        raise RuntimeError(f"ERR_LOCAL_ASSET_BAD_VERSION:{label}")
+    if not isinstance(nb, int) or isinstance(nb, bool) or nb <= 0:
+        raise RuntimeError(f"ERR_LOCAL_ASSET_BAD_BYTES:{label}:{nb!r}")
+    rec = {"path": p.strip(), "sha256": sha, "version": ver.strip(), "bytes": nb}
+    if verify_on_disk:
+        fp = Path(rec["path"])
+        if not fp.is_file():
+            raise RuntimeError(f"ERR_LOCAL_ASSET_DISK_MISSING:{label}:{fp}")
+        st = fp.stat()
+        if int(st.st_size) != nb:
+            raise RuntimeError(f"ERR_LOCAL_ASSET_DISK_BYTES_MISMATCH:{label}:disk={st.st_size},expected={nb}")
+        act = _stdlib_sha256_file(fp)
+        if act != sha:
+            raise RuntimeError(f"ERR_LOCAL_ASSET_DISK_SHA_MISMATCH:{label}:disk={act},expected={sha}")
+    return rec
+
+
+def _stdlib_validate_external_manifests_content(
+    la_obj: Any,
+    h80_obj: Any,
+    *,
+    verify_disk_assets: bool = False,
+) -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Any]]:
+    """
+    Pure-stdlib content validation of BOTH external manifests BEFORE START_LOCK (`Codex #1 §393.6 & §403.3 #2`):
+      - All 5 primary local assets + 4 Rfam index files + Rfam provenance ledger (`path`, `version`, `bytes`, `sha256`),
+        plus optional full on-disk byte/SHA-256 verification before live `START_LOCK`;
+      - Exact 80 unique canonical historical PDB IDs (zero `9U47`), 1:1 `entry_to_protein_entities` <->
+        `entity_to_prot_seq_sha256`, and all 4 frozen source ledgers!
+    """
+    # 1. local_assets_manifest
+    if not isinstance(la_obj, dict) or la_obj.get("schema") != LOCAL_ASSETS_MANIFEST_SCHEMA:
+        raise RuntimeError("ERR_LOCAL_ASSETS_MANIFEST_BAD_SCHEMA")
+    assets = la_obj.get("assets")
+    if not isinstance(assets, dict):
+        raise RuntimeError("ERR_LOCAL_ASSETS_MANIFEST_MISSING_ASSETS")
+    validated_assets: Dict[str, Dict[str, Any]] = {
+        k: _stdlib_validate_asset_rec_v1_0(assets.get(k), f"assets.{k}", verify_on_disk=verify_disk_assets)
+        for k in REQUIRED_LOCAL_ASSET_KEYS
+    }
+    rfam_idx_raw = la_obj.get("rfam_cm_index_files")
+    if not isinstance(rfam_idx_raw, dict):
+        raise RuntimeError("ERR_LOCAL_ASSETS_MISSING_RFAM_INDEX_FILES")
+    validated_rfam_idx = {
+        k: _stdlib_validate_asset_rec_v1_0(rfam_idx_raw.get(k), f"rfam_cm_index_files.{k}", verify_on_disk=verify_disk_assets)
+        for k in REQUIRED_RFAM_INDEX_KEYS
+    }
+    validated_rfam_ledger = _stdlib_validate_asset_rec_v1_0(
+        la_obj.get("rfam_provenance_ledger"), "rfam_provenance_ledger", verify_on_disk=verify_disk_assets,
+    )
+
+    # 2. historical_80_manifest (EXACT 80 unique canonical IDs, zero 9U47, 1:1 entity<->seq_sha256, 4 source ledgers!)
+    if not isinstance(h80_obj, dict) or h80_obj.get("schema") != HISTORICAL_80_MANIFEST_SCHEMA:
+        raise RuntimeError("ERR_HISTORICAL80_MANIFEST_BAD_SCHEMA")
+    raw_ids = h80_obj.get("historical_80_pdb_ids")
+    if not isinstance(raw_ids, list) or len(raw_ids) != 80:
+        raise RuntimeError(f"ERR_HISTORICAL80_COUNT_NOT_80:{len(raw_ids) if isinstance(raw_ids, list) else None}")
+    norm_ids = [str(x).strip().upper() for x in raw_ids if isinstance(x, str) and str(x).strip()]
+    if len(norm_ids) != 80 or len(set(norm_ids)) != 80:
+        raise RuntimeError("ERR_HISTORICAL80_NONUNIQUE_OR_BAD_IDS")
+    if "9U47" in set(norm_ids):
+        raise RuntimeError("ERR_HISTORICAL80_CONTAINS_9U47")
+    ent_raw = h80_obj.get("entry_to_protein_entities")
+    if not isinstance(ent_raw, dict):
+        raise RuntimeError("ERR_HISTORICAL80_MISSING_ENTITY_MAP")
+    canon_ent: Dict[str, List[str]] = {}
+    for rk, rv in ent_raw.items():
+        if not isinstance(rk, str) or not rk.strip():
+            raise RuntimeError("ERR_HISTORICAL80_BAD_ENTITY_KEY")
+        ck = rk.strip().upper()
+        if ck in canon_ent:
+            raise RuntimeError(f"ERR_HISTORICAL80_ALIAS_COLLISION:{ck}")
+        if not isinstance(rv, list):
+            raise RuntimeError(f"ERR_HISTORICAL80_ENTITY_VAL_NOT_LIST:{ck}")
+        cleaned = sorted({str(x).strip().upper() for x in rv if isinstance(x, str) and x.strip()})
+        canon_ent[ck] = cleaned
+    if set(canon_ent.keys()) != set(norm_ids):
+        raise RuntimeError("ERR_HISTORICAL80_ENTITY_MAP_DOMAIN_MISMATCH")
+    for pid in norm_ids:
+        if len(canon_ent.get(pid, [])) == 0:
+            raise RuntimeError(f"ERR_HISTORICAL80_MISSING_OR_EMPTY_ENTITIES:{pid}")
+    seq_shas_raw = h80_obj.get("entity_to_prot_seq_sha256")
+    if not isinstance(seq_shas_raw, dict):
+        raise RuntimeError("ERR_HISTORICAL80_MISSING_SEQ_SHA256_MAP")
+    canon_seq_shas: Dict[str, str] = {}
+    for rk, rv in seq_shas_raw.items():
+        if not isinstance(rk, str) or not rk.strip():
+            raise RuntimeError("ERR_HISTORICAL80_BAD_SEQ_KEY")
+        ck = rk.strip().upper()
+        if ck in canon_seq_shas:
+            raise RuntimeError(f"ERR_HISTORICAL80_SEQ_KEY_COLLISION:{ck}")
+        if not _is_sha256_hex(rv):
+            raise RuntimeError(f"ERR_HISTORICAL80_BAD_SEQ_SHA256:{ck}")
+        canon_seq_shas[ck] = rv
+    expected_eks = sorted(ek for eks in canon_ent.values() for ek in eks)
+    if sorted(canon_seq_shas.keys()) != expected_eks:
+        raise RuntimeError("ERR_HISTORICAL80_SEQ_SHA256_DOMAIN_MISMATCH")
+    ledgers_raw = h80_obj.get("source_ledgers")
+    if not isinstance(ledgers_raw, dict):
+        raise RuntimeError("ERR_HISTORICAL80_MISSING_SOURCE_LEDGERS")
+    validated_ledgers = {
+        k: _stdlib_validate_asset_rec_v1_0(ledgers_raw.get(k), f"source_ledgers.{k}", verify_on_disk=False)
+        for k in REQUIRED_H80_LEDGER_KEYS
+    }
+    return validated_assets, {
+        "n_historical": 80,
+        "historical_ids": sorted(norm_ids),
+        "entry_to_protein_entities": dict(sorted(canon_ent.items())),
+        "entity_to_prot_seq_sha256": dict(sorted(canon_seq_shas.items())),
+        "rfam_cm_index_files": validated_rfam_idx,
+        "rfam_provenance_ledger": validated_rfam_ledger,
+        "source_ledgers": validated_ledgers,
+    }
+
+
+def verify_live_preconditions_and_acquire_lock(
+    *,
+    lock_dir: Path,
+    out_path: Path,
+    annex_path: Path,
+    manifest_path: Path,
+    ctrl_env: Dict[str, Any],
+    expected_bound_paths: Optional[Dict[str, Path]] = None,
+    require_root_0444_check: bool = True,
+    verify_disk_assets: bool = False,
+    auth_record: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Validate ALL live preconditions — including ON-DISK existence, digest, strict JSON, AND full
+    content constraints of BOTH external manifests (`local_assets_manifest` & `historical_80_manifest`) —
+    BEFORE creating `START_LOCK` (`Codex #1 §393.6`).
+    """
+    res_lock = lock_dir.resolve()
+    res_out = out_path.resolve()
+    if not res_lock.is_dir():
+        raise RuntimeError(f"ERR_LOCK_DIR_MISSING:{res_lock}")
+    if res_out.exists() or res_out.is_symlink():
+        raise RuntimeError(f"ERR_OUT_PATH_ALREADY_EXISTS:{res_out}")
+
+    start_lock_path = res_lock / LIVE_START_LOCK_NAME
+    terminal_state_path = res_lock / LIVE_TERMINAL_STATE_NAME
+    failure_receipt_path = res_lock / LIVE_FAILURE_RECEIPT_NAME
+    for p in (start_lock_path, terminal_state_path, failure_receipt_path):
+        if p.exists() or p.is_symlink():
+            raise RuntimeError(f"ERR_ONCE_ONLY_LOCK_ALREADY_CONSUMED:{p}")
+
+    bound_paths = expected_bound_paths or {
+        "prelock": PARENT_CARD8_DIR / "PHASE7_CARD8_GATE0_PRELOCK_V1_0.md",
+        "stage2_report": PARENT_CARD8_DIR / "PHASE7_CARD8_STAGE2_GATE0B_OFFICIAL_REPORT_V1_0.md",
+        "annex": annex_path,
+        "power": THIS_DIR / "card8_gate0a_power_v1_1.py",
+        "registry": THIS_DIR / "card8_gate0a_registry_v1_1.py",
+        "census": THIS_DIR / "card8_gate0a_census_v1_1.py",
+        "controller": THIS_DIR / "run_card8_gate0a_controller_v1_1.py",
+    }
+
+    _check_raw_not_symlink(manifest_path)
+    if require_root_0444_check:
+        man_info = _check_frozen_0444_root(manifest_path)
+    else:
+        if not manifest_path.is_file():
+            raise RuntimeError(f"ERR_MISSING_MANIFEST:{manifest_path}")
+        man_info = {"path": str(manifest_path), "sha256": _stdlib_sha256_file(manifest_path)}
+
+    man_obj = _stdlib_load_json_strict_no_dup(manifest_path.read_bytes())
+    if not isinstance(man_obj, dict) or man_obj.get("schema") != LIVE_MANIFEST_SCHEMA:
+        raise RuntimeError(f"ERR_BAD_LIVE_MANIFEST_SCHEMA:{man_obj.get('schema') if isinstance(man_obj, dict) else None}")
+    if "manifest_sha256" in man_obj:
+        raise RuntimeError("ERR_LIVE_MANIFEST_SELF_REFERENCE_FORBIDDEN")
+    if man_obj.get("dedicated_lock_dir") is not None:
+        if res_lock != Path(str(man_obj["dedicated_lock_dir"])).resolve():
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_LOCK_DIR_MISMATCH:{res_lock}!={man_obj['dedicated_lock_dir']}")
+    if man_obj.get("dedicated_out_json") is not None:
+        if res_out != Path(str(man_obj["dedicated_out_json"])).resolve():
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_OUT_JSON_MISMATCH:{res_out}!={man_obj['dedicated_out_json']}")
+
+    for req_field in (
+        "run_id", "snapshot_date_iso", "authorized_capture_date_iso", "approval_ref", "budgets",
+        "local_assets_manifest_path", "local_assets_manifest_sha256",
+        "historical_80_manifest_path", "historical_80_manifest_sha256",
+    ):
+        if not man_obj.get(req_field):
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_MISSING_FIELD:{req_field}")
+
+    buds = man_obj["budgets"]
+    if not isinstance(buds, dict):
+        raise RuntimeError("ERR_LIVE_MANIFEST_BUDGETS_NOT_DICT")
+    for bk_b in ("max_total_requests", "max_wall_s"):
+        bv = buds.get(bk_b)
+        if not isinstance(bv, (int, float)) or isinstance(bv, bool) or bv <= 0:
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_BAD_BUDGET:{bk_b}={bv!r}")
+
+    ref_manifests: Dict[str, Any] = {}
+    parsed_refs: Dict[str, Any] = {}
+    for label, p_key, sha_key in (
+        ("local_assets", "local_assets_manifest_path", "local_assets_manifest_sha256"),
+        ("historical_80", "historical_80_manifest_path", "historical_80_manifest_sha256"),
+    ):
+        exp_s = man_obj[sha_key]
+        if not _is_sha256_hex(exp_s):
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_BAD_REF_SHA:{sha_key}")
+        rp = Path(str(man_obj[p_key]))
+        _check_raw_not_symlink(rp)
+        if require_root_0444_check:
+            ref_manifests[label] = _check_frozen_0444_root(rp, exp_s)
+        else:
+            if not rp.is_file():
+                raise RuntimeError(f"ERR_MISSING_REF_MANIFEST:{rp}")
+            act = _stdlib_sha256_file(rp)
+            if act != exp_s:
+                raise RuntimeError(f"ERR_REF_MANIFEST_SHA_MISMATCH:{label}:{act}!={exp_s}")
+            ref_manifests[label] = {"path": str(rp), "sha256": act}
+        parsed_refs[label] = _stdlib_load_json_strict_no_dup(rp.read_bytes())
+
+    validated_assets, validated_h80 = _stdlib_validate_external_manifests_content(
+        parsed_refs["local_assets"], parsed_refs["historical_80"],
+        verify_disk_assets=verify_disk_assets,
+    )
+
+    files_sha = man_obj.get("files_sha256")
+    if not isinstance(files_sha, dict) or set(files_sha.keys()) != set(REQUIRED_BOUND_FILE_KEYS):
+        raise RuntimeError(f"ERR_LIVE_MANIFEST_BAD_KEYS:{list(files_sha.keys()) if isinstance(files_sha, dict) else None}")
+
+    bound_records: Dict[str, Any] = {}
+    for bk in REQUIRED_BOUND_FILE_KEYS:
+        val = files_sha[bk]
+        if not _is_sha256_hex(val):
+            raise RuntimeError(f"ERR_LIVE_MANIFEST_BAD_SHA_HEX:{bk}:{val!r}")
+        if require_root_0444_check:
+            bound_records[bk] = _check_frozen_0444_root(bound_paths[bk], val)
+        else:
+            actual = _stdlib_sha256_file(bound_paths[bk])
+            if actual != val:
+                raise RuntimeError(f"ERR_SHA_MISMATCH:{bound_paths[bk]}:{actual}!={val}")
+            bound_records[bk] = {"path": str(bound_paths[bk]), "sha256": actual}
+
+    start_lock_sha = _write_immutable_excl_json(
+        start_lock_path,
+        {
+            "state": "STARTED",
+            "run_id": man_obj["run_id"],
+            "started_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "out_json": str(res_out),
+            "snapshot_date_iso": man_obj["snapshot_date_iso"],
+            "authorized_capture_date_iso": man_obj["authorized_capture_date_iso"],
+            "approval_ref": man_obj["approval_ref"],
+            "auth_record": auth_record,
+            "budgets": buds,
+            "manifest_info": man_info,
+            "referenced_manifests": ref_manifests,
+            "bound_files": bound_records,
+            "controller_env": ctrl_env,
+        },
+    )
+    return {
+        "run_id": man_obj["run_id"],
+        "start_lock_path": start_lock_path,
+        "start_lock_sha256": start_lock_sha,
+        "terminal_state_path": terminal_state_path,
+        "failure_receipt_path": failure_receipt_path,
+        "manifest_info": man_info,
+        "referenced_manifests": ref_manifests,
+        "validated_local_assets": validated_assets,
+        "validated_h80": validated_h80,
+        "bound_records": bound_records,
+        "budgets": buds,
+        "manifest_obj": man_obj,
+        "auth_record": auth_record,
+    }
+
+
+
+def _verify_live_receipt_before_terminal_pass(
+    out_path: Path,
+    *,
+    lc_state: Dict[str, Any],
+) -> Dict[str, Any]:
+    """
+    FULL-PAYLOAD itemized-recomputation conservation audit (`Codex #1 §395.4`, `Codex #2 §233 #1–#2`):
+      - Recomputes `raw_entry_ids_sha256` from `in_frame_records ∪ out_of_frame_excluded` and enforces
+        BOTH framework sources (`RCSB_SEARCH` & `RCSB_GRAPHQL`) count/key conservation (`uc == rc == n_tot`,
+        optional `unique_keys`/`unique_keys_sha256` equality — NEVER forcing auxiliary sources to equal `n_tot`);
+      - Recomputes `4×4` matrix, `nested_verified_summary`, `R1..R4` unexposed/exposed/unknown counts,
+        method counts, and worklist `counts_by_kind` directly from itemized records;
+      - Enforces 4 mutually exclusive `run_outcome` classes:
+          * `FAILED_RETRIEVAL_OR_LOCAL_STEP` -> `COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE`
+          * `COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD` -> `COMPLETED_ONCE_VERIFIED_INCOMPLETE_OR_UNPROVEN`
+          * `COMPLETED_PROVEN_SCIENTIFIC_STOP` -> `COMPLETED_ONCE_VERIFIED`
+          * `COMPLETED_ELIGIBLE_PRELOCK` -> `COMPLETED_ONCE_VERIFIED`
+        NEVER conflating incomplete per-entry/aux/graph coverage or unproven holds with proven scientific stops!
+    """
+    if not out_path.is_file():
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_MISSING_AFTER_RC0:{out_path}")
+    st = out_path.lstat()
+    if stat.S_IMODE(st.st_mode) != 0o444:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_NOT_0444:{oct(stat.S_IMODE(st.st_mode))}")
+    raw = out_path.read_bytes()
+    obj = _stdlib_load_json_strict_no_dup(raw)
+    if not isinstance(obj, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_NOT_DICT")
+    det = obj.get("deterministic_payload")
+    if not isinstance(det, dict) or det.get("schema") != LIVE_RECEIPT_SCHEMA:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_SCHEMA:{det.get('schema') if isinstance(det, dict) else None}")
+    recomputed = hashlib.sha256(_stdlib_canonical_bytes(det)).hexdigest()
+    if obj.get("det_payload_sha256") != recomputed:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_DET_SHA_MISMATCH:{obj.get('det_payload_sha256')}!={recomputed}")
+
+    if det.get("run_id") != lc_state["run_id"] or det.get("manifest_sha256") != lc_state["manifest_info"]["sha256"]:
+        raise RuntimeError("ERR_LIVE_RECEIPT_RUN_ID_OR_MANIFEST_MISMATCH")
+    if det.get("local_assets_manifest_sha256") != lc_state["referenced_manifests"]["local_assets"]["sha256"]:
+        raise RuntimeError("ERR_LIVE_RECEIPT_LOCAL_ASSETS_SHA_MISMATCH")
+    if det.get("historical_80_manifest_sha256") != lc_state["referenced_manifests"]["historical_80"]["sha256"]:
+        raise RuntimeError("ERR_LIVE_RECEIPT_HISTORICAL80_SHA_MISMATCH")
+
+    # 1. Full census payload & itemized record recomputation (`#1 §395.4`)
+    census = det.get("census_payload")
+    if not isinstance(census, dict) or census.get("schema") != "phase7_card8_gate0a_census_v1_1":
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_OR_BAD_CENSUS_PAYLOAD")
+    rcl = census.get("retrieval_completeness_ledger")
+    reg = census.get("cartesian_registry")
+    strata_r = census.get("stratified_by_deexposure_rule_R1_to_R4")
+    strata_m = census.get("stratified_by_method")
+    wl = census.get("bounded_unresolved_adjudication_worklist")
+    if not all(isinstance(x, dict) for x in (rcl, reg, strata_r, strata_m, wl)):
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_CORE_SECTIONS")
+
+    n_tot = _stdlib_strict_nonneg_int(reg.get("n_total_entries_input"), "n_total_entries_input")
+    n_in = _stdlib_strict_nonneg_int(reg.get("n_in_frame_entries"), "n_in_frame_entries")
+    n_out = _stdlib_strict_nonneg_int(reg.get("n_out_of_frame_excluded"), "n_out_of_frame_excluded")
+    if n_in + n_out != n_tot:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_ENTRY_CONSERVATION:{n_in}+{n_out}!={n_tot}")
+    in_recs = reg.get("in_frame_records")
+    out_recs = reg.get("out_of_frame_excluded")
+    if not isinstance(in_recs, list) or len(in_recs) != n_in:
+        raise RuntimeError("ERR_LIVE_RECEIPT_IN_FRAME_LIST_MISMATCH")
+    if not isinstance(out_recs, list) or len(out_recs) != n_out:
+        raise RuntimeError("ERR_LIVE_RECEIPT_OUT_OF_FRAME_LIST_MISMATCH")
+    uniq_in_ids = {str(r.get("entry_id", "")).strip().upper() for r in in_recs if isinstance(r, dict) and r.get("entry_id")}
+    uniq_out_ids = {str(r.get("entry_id", "")).strip().upper() for r in out_recs if isinstance(r, dict) and r.get("entry_id")}
+    if len(uniq_in_ids) != n_in or len(uniq_out_ids) != n_out or (uniq_in_ids & uniq_out_ids):
+        raise RuntimeError("ERR_LIVE_RECEIPT_UNIQUE_ENTRY_IDS_MISMATCH")
+    all_raw_sorted = sorted(uniq_in_ids | uniq_out_ids)
+    if len(all_raw_sorted) != n_tot:
+        raise RuntimeError("ERR_LIVE_RECEIPT_ALL_RAW_IDS_LEN_MISMATCH")
+    recomputed_raw_ids_sha = hashlib.sha256(_stdlib_canonical_bytes(all_raw_sorted)).hexdigest()
+    if rcl.get("n_raw_entries_reconciled") != n_tot or rcl.get("raw_entry_ids_sha256") != recomputed_raw_ids_sha:
+        raise RuntimeError("ERR_LIVE_RECEIPT_RAW_IDS_SHA_MISMATCH_LEDGER")
+
+    # Recompute 4x4 matrix & nested summary directly from `in_frame_records`!
+    mat = reg.get("cartesian_4x4_counts")
+    if not isinstance(mat, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_4X4_MATRIX")
+    recomp_mat: Dict[str, Dict[str, int]] = {ls: {ss: 0 for ss in row.keys()} for ls, row in mat.items() if isinstance(row, dict)}
+    recomp_e1_v = 0
+    recomp_e2_v = 0
+    recomp_meth_cnt: Dict[str, int] = {}
+    recomp_rule_cnt: Dict[str, Dict[str, int]] = {r: {"UNEXPOSED": 0, "EXPOSED": 0, "UNKNOWN": 0} for r in ("R1", "R2", "R3", "R4")}
+    for rec in in_recs:
+        ls = rec.get("localization_status")
+        ss = rec.get("scattering_status")
+        if ls not in recomp_mat or ss not in recomp_mat[ls]:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_RECORD_CELL:{ls},{ss}")
+        recomp_mat[ls][ss] += 1
+        if rec.get("e1_question_eligibility") == "VERIFIED":
+            recomp_e1_v += 1
+        if rec.get("e2_question_eligibility") == "VERIFIED":
+            recomp_e2_v += 1
+        m_name = str(rec.get("method", ""))
+        recomp_meth_cnt[m_name] = recomp_meth_cnt.get(m_name, 0) + 1
+        gexp = rec.get("graph_exposure_by_rule") or {}
+        for rname in ("R1", "R2", "R3", "R4"):
+            st_r = gexp.get(f"{rname}_status")
+            if st_r == "UNEXPOSED":
+                recomp_rule_cnt[rname]["UNEXPOSED"] += 1
+            elif st_r == "EXPOSED":
+                recomp_rule_cnt[rname]["EXPOSED"] += 1
+            else:
+                recomp_rule_cnt[rname]["UNKNOWN"] += 1
+    if recomp_mat != mat:
+        raise RuntimeError("ERR_LIVE_RECEIPT_4X4_MATRIX_RECOMP_MISMATCH")
+    ns = reg.get("nested_verified_summary")
+    if not isinstance(ns, dict) or ns.get("E1_verified_entries") != recomp_e1_v or ns.get("E2_verified_entries_subset_of_E1") != recomp_e2_v:
+        raise RuntimeError("ERR_LIVE_RECEIPT_NESTED_SUMMARY_RECOMP_MISMATCH")
+    for m_k, m_obj in strata_m.items():
+        if not isinstance(m_obj, dict) or m_obj.get("n_in_frame_entries") != recomp_meth_cnt.get(m_k, 0):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_METHOD_COUNT_MISMATCH:{m_k}")
+
+    # 2. 5-source fetch receipts conservation — BOTH framework sources (`RCSB_SEARCH` & `RCSB_GRAPHQL`)!
+    qs = rcl.get("queried_sources")
+    s_rec = det.get("source_fetch_receipts")
+    if not isinstance(qs, dict) or not isinstance(s_rec, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_SOURCE_RECEIPTS")
+    any_source_failed = False
+    reconciled_acc = rcl.get("source_accounting_reconciled") or {}
+    both_framework_complete = all(
+        isinstance(s_rec.get(fs), dict) and s_rec[fs].get("status") in COMPLETE_SOURCE_STATUSES
+        for fs in REQUIRED_FRAMEWORK_SOURCES
+    )
+    for src in REQUIRED_FIVE_SOURCES:
+        if src not in qs or src not in s_rec or not isinstance(s_rec[src], dict):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_MISSING_SOURCE:{src}")
+        sr = s_rec[src]
+        sst = sr.get("status")
+        if not isinstance(sst, str) or sst not in ALLOWED_SOURCE_STATUSES or sst != qs[src]:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_SOURCE_STATUS_MISMATCH:{src}:{sst}!={qs.get(src)}")
+        rc = _stdlib_strict_nonneg_int(sr.get("raw_count"), f"{src}.raw_count")
+        uc = _stdlib_strict_nonneg_int(sr.get("unique_count"), f"{src}.unique_count")
+        if uc > rc:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_SOURCE_UNIQUE_GT_RAW:{src}:{uc}>{rc}")
+        psha = sr.get("payload_sha256")
+        if psha is None:
+            if sst in COMPLETE_SOURCE_STATUSES and not (src == "EuropePMC" and sst == "COMPLETE_ZERO" and n_in == 0):
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_COMPLETE_SOURCE_MISSING_SHA:{src}")
+            if sr.get("payload_sha256_kind") not in ("NO_RESPONSE_BODY_RECEIVED", "ZERO_IN_FRAME_NO_REQUESTS"):
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_SOURCE_NONE_SHA_BAD_KIND:{src}")
+        elif not _is_sha256_hex(psha):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_SOURCE_BAD_SHA:{src}")
+        if sst == "COMPLETE_ZERO" and (rc != 0 or uc != 0):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_COMPLETE_ZERO_NONZERO:{src}")
+        if sst == "COMPLETE_HITS" and (rc == 0 or uc == 0):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_COMPLETE_HITS_ZERO:{src}")
+        if sst not in COMPLETE_SOURCE_STATUSES:
+            any_source_failed = True
+        # Cross-check BOTH framework sources against pre-exclusion unique entries (`#1 §395.4`, `#1 §405.3 #4`, `#2 §233 #1`)!
+        if src in REQUIRED_FRAMEWORK_SOURCES and sst in COMPLETE_SOURCE_STATUSES:
+            if not _is_sha256_hex(sr.get("unique_keys_sha256")):
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_FRAMEWORK_KEYS_SHA_MISSING:{src}")
+            if both_framework_complete:
+                if uc != n_tot or rc != n_tot:
+                    raise RuntimeError(f"ERR_LIVE_RECEIPT_FRAMEWORK_SOURCE_COUNT_MISMATCH:{src}:raw={rc},unique={uc},n_tot={n_tot}")
+                if sr["unique_keys_sha256"] != recomputed_raw_ids_sha:
+                    raise RuntimeError(f"ERR_LIVE_RECEIPT_FRAMEWORK_KEYS_SHA_MISMATCH:{src}")
+                if "unique_keys" in sr and sr["unique_keys"] is not None:
+                    uk = sr["unique_keys"]
+                    if not isinstance(uk, list) or sorted({str(x).strip().upper() for x in uk}) != all_raw_sorted or len(uk) != n_tot:
+                        raise RuntimeError(f"ERR_LIVE_RECEIPT_FRAMEWORK_KEYS_LIST_MISMATCH:{src}")
+            else:
+                # Partial window failure (`RCSB_SEARCH` succeeded while `RCSB_GRAPHQL` failed): keep Search evidence intact & forbid COMPLETE_PROVEN/ELIGIBLE!
+                if uc != rc:
+                    raise RuntimeError(f"ERR_LIVE_RECEIPT_PARTIAL_FRAMEWORK_UC_NE_RC:{src}:raw={rc},unique={uc}")
+        if src in reconciled_acc and isinstance(reconciled_acc[src], dict):
+            if reconciled_acc[src].get("raw_count") != rc or reconciled_acc[src].get("unique_count") != uc:
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_SOURCE_ACC_CROSS_LAYER_MISMATCH:{src}")
+
+    # 2a. Zero silent EuropePMC drop verification (`#2 §243 II #1`)
+    epmc_sr = s_rec["EuropePMC"]
+    if "entry_abstract_associations_fetched" in epmc_sr and epmc_sr["entry_abstract_associations_fetched"] is not None:
+        ep_fetched = _stdlib_strict_nonneg_int(epmc_sr["entry_abstract_associations_fetched"], "EuropePMC.entry_abstract_associations_fetched")
+        ep_deliv_obj = (census.get("separate_rna_rfam_audit") or {}).get("epmc_delivery_to_extractor")
+        if not isinstance(ep_deliv_obj, dict) or ep_deliv_obj.get("entry_abstract_associations_delivered") != ep_fetched:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_EPMC_SILENT_DROP:fetched={ep_fetched},delivered={ep_deliv_obj}")
+
+    # 2b. Separate historical_80_fetch_receipt conservation & window-denominator isolation (`#1 §403.3 #3`, `#1 §405.3 #3`, `#2 §241`)
+    h80_rec = det.get("historical_80_fetch_receipt")
+    if not isinstance(h80_rec, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_HISTORICAL80_FETCH_RECEIPT")
+    if h80_rec.get("isolated_from_window_denominator_n_tot") is not True:
+        raise RuntimeError("ERR_LIVE_RECEIPT_H80_NOT_MARKED_ISOLATED")
+    h80_st = h80_rec.get("status")
+    if h80_st not in ("COMPLETE_80", "FAILED", "NOT_QUERIED"):
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_H80_STATUS:{h80_st!r}")
+    if _stdlib_strict_nonneg_int(h80_rec.get("n_requested"), "h80.n_requested") != 80:
+        raise RuntimeError("ERR_LIVE_RECEIPT_H80_N_REQUESTED_NOT_80")
+    h80_fetched = _stdlib_strict_nonneg_int(h80_rec.get("n_fetched"), "h80.n_fetched")
+    h80_reqs = _stdlib_strict_nonneg_int(h80_rec.get("requests_used"), "h80.requests_used")
+    h80_ent_exp = _stdlib_strict_nonneg_int(h80_rec.get("n_entities_expected"), "h80.n_entities_expected")
+    h80_ent_ver = _stdlib_strict_nonneg_int(h80_rec.get("n_entities_verified"), "h80.n_entities_verified")
+    max_h80_reqs = lc_state.get("budgets", {}).get("max_historical80_requests", 10)
+    if h80_reqs > max_h80_reqs:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_H80_REQUEST_BUDGET_EXCEEDED:{h80_reqs}>{max_h80_reqs}")
+    h80_psha = h80_rec.get("payload_sha256")
+    if h80_psha is None:
+        if h80_st == "COMPLETE_80" or h80_rec.get("payload_sha256_kind") != "NO_RESPONSE_BODY_RECEIVED":
+            raise RuntimeError("ERR_LIVE_RECEIPT_H80_NONE_PAYLOAD_SHA_INVALID")
+    elif not _is_sha256_hex(h80_psha):
+        raise RuntimeError("ERR_LIVE_RECEIPT_H80_BAD_PAYLOAD_SHA")
+    h80_mism = h80_rec.get("seq_sha_mismatches")
+    if not isinstance(h80_mism, list):
+        raise RuntimeError("ERR_LIVE_RECEIPT_H80_BAD_MISMATCH_LIST")
+    manifest_h80_ent_cnt = len(lc_state["validated_h80"]["entity_to_prot_seq_sha256"])
+    if h80_ent_exp != manifest_h80_ent_cnt:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_H80_ENTITIES_EXPECTED_MISMATCH:{h80_ent_exp}!={manifest_h80_ent_cnt}")
+    if h80_st == "COMPLETE_80":
+        expected_h80_keys_sha = hashlib.sha256(_stdlib_canonical_bytes(lc_state["validated_h80"]["historical_ids"])).hexdigest()
+        if (
+            h80_fetched != 80
+            or len(h80_mism) != 0
+            or h80_ent_ver != manifest_h80_ent_cnt
+            or h80_reqs < 1
+            or h80_rec.get("unique_keys_sha256") != expected_h80_keys_sha
+        ):
+            raise RuntimeError("ERR_LIVE_RECEIPT_H80_COMPLETE_80_INCONSISTENT")
+    else:
+        any_source_failed = True
+        if rcl.get("protein_graph_complete") is True:
+            raise RuntimeError("ERR_LIVE_RECEIPT_H80_INCOMPLETE_BUT_PROT_GRAPH_COMPLETE_TRUE")
+
+    # 3. Local tool step receipts conservation vs frozen local_assets_manifest
+    step_rec = det.get("local_step_receipts")
+    if not isinstance(step_rec, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_MISSING_LOCAL_STEPS")
+    step_asset_binding = {
+        "taxonomy_nodes_dmp": "nodes_dmp",
+        "mmseqs_protein_graph": "mmseqs_bin",
+        "cmscan_rfam_14_9": "cmscan_bin",
+        "ba1_ccd_accounting": "protenix_ccd",
+    }
+    any_local_step_failed = False
+    for stp in REQUIRED_LOCAL_STEPS:
+        sr = step_rec.get(stp)
+        if not isinstance(sr, dict):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_MISSING_LOCAL_STEP:{stp}")
+        st_val = sr.get("status")
+        if st_val not in ("COMPLETED", "FAILED"):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_STEP_STATUS:{stp}:{st_val!r}")
+        rc_s = sr.get("returncode")
+        if not isinstance(rc_s, int) or isinstance(rc_s, bool):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_STEP_RC:{stp}:{rc_s!r}")
+        expected_asset_sha = lc_state["validated_local_assets"][step_asset_binding[stp]]["sha256"]
+        if sr.get("asset_sha256") != expected_asset_sha:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_STEP_ASSET_SHA_MISMATCH:{stp}")
+        if not _is_sha256_hex(sr.get("output_sha256")):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_STEP_BAD_OUT_SHA:{stp}")
+        if st_val != "COMPLETED" or rc_s != 0:
+            any_local_step_failed = True
+    if step_rec["mmseqs_protein_graph"]["status"] != "COMPLETED" and rcl.get("protein_graph_complete") is True:
+        raise RuntimeError("ERR_LIVE_RECEIPT_MMSEQS_FAILED_BUT_PROT_GRAPH_COMPLETE_TRUE")
+    if step_rec["cmscan_rfam_14_9"]["status"] != "COMPLETED" and rcl.get("rna_rfam_complete") is True:
+        raise RuntimeError("ERR_LIVE_RECEIPT_CMSCAN_FAILED_BUT_RFAM_COMPLETE_TRUE")
+
+    # 4. Strata R1..R4 recomputation & primary R2 conservation + permanent UNEXECUTED check
+    for rname in ("R1", "R2", "R3", "R4"):
+        rd = strata_r.get(rname)
+        if not isinstance(rd, dict):
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_MISSING_RULE_STRATUM:{rname}")
+        nu = _stdlib_strict_nonneg_int(rd.get("n_in_frame_unexposed_entries"), f"{rname}.unexp")
+        ne = _stdlib_strict_nonneg_int(rd.get("n_in_frame_exposed_entries"), f"{rname}.exp")
+        nk = _stdlib_strict_nonneg_int(rd.get("n_in_frame_exposure_unknown_entries"), f"{rname}.unk")
+        if nu != recomp_rule_cnt[rname]["UNEXPOSED"] or ne != recomp_rule_cnt[rname]["EXPOSED"] or nk != recomp_rule_cnt[rname]["UNKNOWN"]:
+            raise RuntimeError(f"ERR_LIVE_RECEIPT_STRATUM_RECOMP_MISMATCH:{rname}")
+        for rkey in ("unexposed_E1_routing", "unexposed_E2_routing"):
+            rt = rd.get(rkey)
+            if not isinstance(rt, dict) or rt.get("confirmatory_real_data_promoted") is not False or rt.get("downstream_status") != "UNEXECUTED":
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_PROMOTION_OR_DOWNSTREAM_VIOLATION:{rname}.{rkey}")
+
+    r2_block = strata_r["R2"]
+    if r2_block.get("decision_authority") != "PRIMARY_DECISION_LAYER":
+        raise RuntimeError("ERR_LIVE_RECEIPT_R2_NOT_PRIMARY")
+    r2_e1_rt = r2_block["unexposed_E1_routing"]
+    r2_e2_rt = r2_block["unexposed_E2_routing"]
+    r2_e1_dec = r2_e1_rt["routing_decision"]
+    r2_e2_dec = r2_e2_rt["routing_decision"]
+    r2_e1_cat = r2_e1_rt["stop_category"]
+    r2_e2_cat = r2_e2_rt["stop_category"]
+    if det.get("primary_r2_e1_routing") != r2_e1_dec or det.get("primary_r2_e2_routing") != r2_e2_dec:
+        raise RuntimeError("ERR_LIVE_RECEIPT_PRIMARY_R2_SUMMARY_MISMATCH")
+
+    # 5. Worklist recomputation & conservation
+    wl_tot = _stdlib_strict_nonneg_int(wl.get("total_items"), "wl.total_items")
+    wl_unem = _stdlib_strict_nonneg_int(wl.get("unemitted_item_count"), "wl.unemitted_item_count")
+    wl_items = wl.get("items")
+    wl_cbk = wl.get("counts_by_kind")
+    if not isinstance(wl_items, list) or not isinstance(wl_cbk, dict):
+        raise RuntimeError("ERR_LIVE_RECEIPT_BAD_WORKLIST")
+    cbk_sum = sum(_stdlib_strict_nonneg_int(v, "wl.kind_cnt") for v in wl_cbk.values())
+    if len(wl_items) + wl_unem != wl_tot or cbk_sum != wl_tot or wl.get("truncated") is not (wl_unem > 0):
+        raise RuntimeError("ERR_LIVE_RECEIPT_WORKLIST_CONSERVATION_FAILED")
+    emitted_by_kind: Dict[str, int] = {}
+    for it in wl_items:
+        if not isinstance(it, dict) or not isinstance(it.get("item_kind"), str):
+            raise RuntimeError("ERR_LIVE_RECEIPT_BAD_WORKLIST_ITEM")
+        emitted_by_kind[it["item_kind"]] = emitted_by_kind.get(it["item_kind"], 0) + 1
+    if wl_unem == 0:
+        if emitted_by_kind != wl_cbk:
+            raise RuntimeError("ERR_LIVE_RECEIPT_WORKLIST_COUNTS_BY_KIND_MISMATCH")
+    else:
+        for k, v in emitted_by_kind.items():
+            if v > wl_cbk.get(k, -1):
+                raise RuntimeError(f"ERR_LIVE_RECEIPT_WORKLIST_TRUNC_KIND_EXCEEDED:{k}")
+
+    # 6. Four-way outcome classification (`#1 §395.4`, `#2 §233 #2`):
+    #    Explicitly separates retrieval/step failure, incomplete-coverage/unproven hold,
+    #    proven scientific stop, and eligible-for-prelock!
+    has_contras = bool(
+        rcl.get("framework_reconciliation_contradictions")
+        or rcl.get("auxiliary_loc_reconciliation_contradictions")
+        or rcl.get("auxiliary_scat_reconciliation_contradictions")
+        or rcl.get("n_rfam_contradictions", 0) > 0
+    )
+    retrieval_or_step_failed = (
+        any_source_failed
+        or any_local_step_failed
+        or (rcl.get("frame_complete") is not True)
+        or has_contras
+    )
+    miss_pe = list(rcl.get("missing_per_entry_completeness_ids") or [])
+    coverage_or_graph_incomplete = (
+        (rcl.get("all_in_frame_e1_aux_complete") is not True)
+        or (rcl.get("all_in_frame_e2_aux_complete") is not True)
+        or (rcl.get("conflict_graph_complete") is not True)
+        or (len(miss_pe) > 0)
+    )
+    any_r2_elig = (
+        r2_e1_dec == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        or r2_e2_dec == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+    )
+    proven_stop_cats = frozenset({"PROVEN_EMPTY_WITHIN_QUERIED_SCOPE", "PROVEN_FAIL_EXACT_WITNESS"})
+    both_r2_proven_stop = (r2_e1_cat in proven_stop_cats) and (r2_e2_cat in proven_stop_cats)
+
+    declared_outcome = det.get("run_outcome")
+    if declared_outcome not in ALLOWED_RUN_OUTCOMES:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_BAD_RUN_OUTCOME:{declared_outcome!r}")
+
+    if retrieval_or_step_failed:
+        expected_outcome = "FAILED_RETRIEVAL_OR_LOCAL_STEP"
+    elif any_r2_elig and (not coverage_or_graph_incomplete):
+        expected_outcome = "COMPLETED_ELIGIBLE_PRELOCK"
+    elif (not coverage_or_graph_incomplete) and both_r2_proven_stop:
+        expected_outcome = "COMPLETED_PROVEN_SCIENTIFIC_STOP"
+    else:
+        expected_outcome = "COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD"
+
+    if declared_outcome != expected_outcome:
+        raise RuntimeError(f"ERR_LIVE_RECEIPT_RUN_OUTCOME_MISMATCH:declared={declared_outcome},expected={expected_outcome}")
+
+    return {
+        "receipt_file_sha256": hashlib.sha256(raw).hexdigest(),
+        "receipt_det_payload_sha256": recomputed,
+        "run_outcome": declared_outcome,
+        "primary_r2_e1_routing": r2_e1_dec,
+        "primary_r2_e1_stop_category": r2_e1_cat,
+        "primary_r2_e2_routing": r2_e2_dec,
+        "primary_r2_e2_stop_category": r2_e2_cat,
+        "missing_per_entry_completeness_ids": miss_pe,
+        "retrieval_or_step_failed": retrieval_or_step_failed,
+        "coverage_or_graph_incomplete": coverage_or_graph_incomplete,
+    }
+
+
+def _execute_live_with_terminal_ledger(
+    *,
+    out_path: Path,
+    ctrl_env: Dict[str, Any],
+    lc_state: Dict[str, Any],
+    run_fn: Any,
+) -> int:
+    def _record_failure(err_type: str, err_msg: str, rc_val: int, tb: Optional[str] = None) -> int:
+        fail_obj = {
+            "deterministic_payload": {
+                "schema": "phase7_card8_gate0a_controller_failure_receipt_v1_1",
+                "receipt_kind": "CONTROLLER_FAILURE_RECEIPT",
+                "run_id": lc_state["run_id"],
+                "error_type": err_type, "error_message": err_msg, "exit_code": rc_val,
+            },
+            "operational_metadata": {
+                "utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "traceback": tb, "controller_env": ctrl_env,
+            },
+        }
+        fail_obj["det_payload_sha256"] = hashlib.sha256(_stdlib_canonical_bytes(fail_obj["deterministic_payload"])).hexdigest()
+        fail_sha = _write_immutable_excl_json(lc_state["failure_receipt_path"], fail_obj)
+        _write_immutable_excl_json(
+            lc_state["terminal_state_path"],
+            {
+                "state": "FAILED_HALTED",
+                "run_id": lc_state["run_id"],
+                "finished_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "exit_code": rc_val,
+                "error_type": err_type, "error_message": err_msg,
+                "start_lock_sha256": lc_state["start_lock_sha256"],
+                "manifest_sha256": lc_state["manifest_info"]["sha256"],
+                "failure_receipt_path": str(lc_state["failure_receipt_path"]),
+                "failure_receipt_sha256": fail_sha,
+            },
+        )
+        return rc_val
+
+    try:
+        rc = int(run_fn(out_path=out_path, lc_state=lc_state))
+        if rc != 0:
+            return _record_failure("NONZERO_EXIT_CODE", f"run_fn returned rc={rc}", rc)
+        ver = _verify_live_receipt_before_terminal_pass(out_path, lc_state=lc_state)
+        if ver["run_outcome"] == "FAILED_RETRIEVAL_OR_LOCAL_STEP":
+            term_state = "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+        elif ver["run_outcome"] == "COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD":
+            term_state = "COMPLETED_ONCE_VERIFIED_INCOMPLETE_OR_UNPROVEN"
+        else:
+            term_state = "COMPLETED_ONCE_VERIFIED"
+        _write_immutable_excl_json(
+            lc_state["terminal_state_path"],
+            {
+                "state": term_state,
+                "run_outcome": ver["run_outcome"],
+                "primary_r2_e1_routing": ver["primary_r2_e1_routing"],
+                "primary_r2_e1_stop_category": ver["primary_r2_e1_stop_category"],
+                "primary_r2_e2_routing": ver["primary_r2_e2_routing"],
+                "primary_r2_e2_stop_category": ver["primary_r2_e2_stop_category"],
+                "missing_per_entry_completeness_ids": ver["missing_per_entry_completeness_ids"],
+                "run_id": lc_state["run_id"],
+                "finished_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "exit_code": 0,
+                "start_lock_sha256": lc_state["start_lock_sha256"],
+                "manifest_sha256": lc_state["manifest_info"]["sha256"],
+                "receipt_path": str(out_path),
+                "receipt_file_sha256": ver["receipt_file_sha256"],
+                "receipt_det_payload_sha256": ver["receipt_det_payload_sha256"],
+            },
+        )
+        return 0
+    except BaseException as exc:
+        return _record_failure(type(exc).__name__, str(exc), 2, traceback.format_exc())
+
+def _mk_verified_adj(
+    entry_id: str,
+    modality: str,
+    key: str,
+    *,
+    rec_id: Optional[str] = None,
+    construct_ref: str = "BA1_CONSTRUCT_A",
+    state_ref: str = "BUFFER_PH7_4",
+    paired_loc_key: Optional[str] = None,
+    e2_compat: Optional[bool] = True,
+    e2_compat_ref: Optional[str] = "COMPAT_REF_SAME_SAMPLE",
+    source_ts: str = "2026-01-15T00:00:00Z",
+) -> Dict[str, Any]:
+    rec: Dict[str, Any] = {
+        "entry_id": entry_id,
+        "modality": modality,
+        "record_id": rec_id or f"ADJ_{key}",
+        "stable_record_key": key,
+        "source_db": "CURATED_LITERATURE",
+        "source_timestamp": source_ts,
+        "evidence_origin": ("xlms_curated" if modality == "localization" else "sasbdb_curated"),
+        "adjudication_mode": "audited_adjudication_manifest",
+        "forward_circular": False,
+        "reverse_circular": False,
+        "same_construct_verified": True,
+        "same_state_verified": True,
+        "correspondence_verified": True,
+        "reviewer_id": "AUDIT_REVIEWER_SYNTH",
+        "evidence_rationale": "Independent wet-lab experiment verified against primary methods.",
+        "construct_identity_ref": construct_ref,
+        "state_condition_ref": state_ref,
+        "correspondence_ref": "ENTITY_1_RES_42_ENTITY_2_NT_10",
+    }
+    if modality == "scattering":
+        rec["auditable_continuous_q_block"] = True
+        rec["continuous_q_block_evidence_ref"] = "SAS_Q_0.015_0.28_INV_A_240PTS"
+        rec["e2_paired_loc_record_key"] = paired_loc_key
+        rec["e2_same_object_state_compatible"] = e2_compat
+        rec["e2_compatibility_evidence_ref"] = e2_compat_ref
+    return rec
+
+
+def _mk_ci_att(strata: List[str]) -> Dict[str, Any]:
+    return {"justified": True, "evidence_ref": "SYNTH_CI_AUDIT_REF_V7", "applicable_strata": strata}
+
+
+def _full_comp(eids: List[str]) -> Dict[str, Any]:
+    return {
+        "frame_complete": True, "global_loc_sources_complete": True, "global_scat_sources_complete": True,
+        "queried_sources": {"RCSB_SEARCH": "COMPLETE_HITS", "RCSB_GRAPHQL": "COMPLETE", "SASBDB": "COMPLETE", "BMRB": "COMPLETE", "EuropePMC": "COMPLETE"},
+        "per_entry_modality_complete": {e: {"localization_complete": True, "scattering_complete": True} for e in eids},
+    }
+
+
+def run_offline_ut_suite(out_json: Path, annex_md: Path, ctrl_env: Dict[str, Any], seccomp_info: Dict[str, Any]) -> int:
+    if str(THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(THIS_DIR))
+    import card8_gate0a_power_v1_1 as pw
+    import card8_gate0a_registry_v1_1 as reg
+    import card8_gate0a_census_v1_1 as cen
+
+    pw.clear_power_caches()
+    tests: Dict[str, Any] = {}
+    syn_nodes = cen.parse_ncbi_nodes_lines(["1\t|\t1\t|\tno rank\t|", "9606\t|\t1\t|\tspecies\t|", "10239\t|\t1\t|\tsuperkingdom\t|", "2697049\t|\t10239\t|\tspecies\t|"])
+
+    # u1: Kernel seccomp-BPF blocks AF_INET & AF_INET6 with EPERM
+    tests["u1_seccomp_blocks_network_eperm"] = {
+        "installed": seccomp_info["installed"], "probes": seccomp_info["probes"],
+        "pass": bool(seccomp_info["installed"] and all(v["blocked_eperm"] for v in seccomp_info["probes"].values())),
+    }
+
+    # u2: Exact Pre-Lock §5.3 power table & Bernstein reproduction (12, 182, 183, k=9/10)
+    p183_10 = pw.frac_to_pct_str(pw.exact_power_at_q(183, Fraction(1, 2)), 10)
+    c182 = pw.certify_continuous_power_on_interval(182, k=0)
+    c183 = pw.certify_continuous_power_on_interval(183, k=0)
+    u2_ok = (
+        pw.frac_to_pct_str(pw.exact_power_at_q(12, Fraction(1, 2)), 3) == "3.845%"
+        and pw.frac_to_pct_str(pw.exact_power_at_q(182, Fraction(1, 2)), 3) == "79.760%"
+        and p183_10 == "80.0025197645%"
+        and pw.frac_to_pct_str(pw.exact_power_at_q(183, Fraction(1, 2), k=10), 5) == "31.98123%"
+        and (c182["passes_continuous_interval"] is False) and (c183["passes_continuous_interval"] is True)
+    )
+    tests["u2_exact_prelock_5_3_power_and_bernstein_reproduction"] = {"G183_10dp": p183_10, "pass": u2_ok}
+
+    # u3: 5% stress (479/480/481) + 4,401-digit Fraction serialization safety + post-item 1ms wall budget (`Codex #1 §391.5`)!
+    c479 = pw.certify_continuous_power_on_interval(479, k=24)
+    c480 = pw.certify_continuous_power_on_interval(480, k=24)
+    c481 = pw.certify_continuous_power_on_interval(481, k=25)
+    huge_frac = Fraction(10 ** 4400 + 7, 10 ** 4401 + 13)  # >4300 digits -> MUST NOT raise ValueError!
+    hf_repr = pw.bounded_frac_repr(huge_frac)
+    # Single G=120 under 1e-6s post-item wall budget -> MUST catch & mark evaluation_complete=False!
+    pw.clear_power_caches()
+    tiny_wall = pw.evaluate_G_range_confirmatory_power(120, 120, max_wall_s=1e-6, max_single_G_wall_s=1e-6, use_cache=False)
+    u3_ok = (
+        c479["passes_continuous_interval"] is False and c479["endpoint_q_hi_pct"] == "79.8631963116%"
+        and c480["passes_continuous_interval"] is True and c480["exact_lower_bound_pct"] == "80.0671442563%"
+        and c481["passes_continuous_interval"] is False and c481["endpoint_q_hi_pct"] == "77.9925936239%"
+        and hf_repr["truncated"] is True and hf_repr["exact_fraction"] is None and hf_repr["decimal_20dp"].startswith("0.1000000000")
+        and (not tiny_wall["evaluation_complete"]) and tiny_wall["any_G_in_range_unproven"]
+    )
+    tests["u3_5pct_stress_4401digit_safe_repr_and_post_item_wall_budget"] = {
+        "G480_lb": c480["exact_lower_bound_pct"], "huge_frac_truncated": hf_repr["truncated"],
+        "tiny_wall_caught": (not tiny_wall["evaluation_complete"]), "pass": u3_ok,
+    }
+
+    # u4: Full 16-cell 4x4 Cartesian matrix fill + E2 paired compatibility + double-verified cell split
+    def _mk_m(eid: str, mod: str, kind: str) -> List[Dict[str, Any]]:
+        if kind == "absent":
+            return []
+        if kind == "verified":
+            return [_mk_verified_adj(eid, mod, f"KEY_{eid}_{mod}", paired_loc_key=f"KEY_{eid}_localization")]
+        if kind == "unresolved":
+            return [{"record_id": f"U_{eid}_{mod}", "stable_record_key": f"KEY_{eid}_{mod}", "source_db": "EPMC", "source_timestamp": "2026-01-01T00:00:00Z", "evidence_origin": "epmc", "adjudication_mode": "automated_metadata_only", "forward_circular": None, "reverse_circular": None, "same_construct_verified": None, "same_state_verified": None, "correspondence_verified": None, "auditable_continuous_q_block": None}]
+        return [{"record_id": f"I_{eid}_{mod}", "stable_record_key": f"KEY_{eid}_{mod}", "source_db": "CURATED", "source_timestamp": "2026-01-01T00:00:00Z", "reviewer_id": "R1", "evidence_rationale": "Confirmed circular", "evidence_origin": "curated", "adjudication_mode": "audited_adjudication_manifest", "forward_circular": True}]
+
+    kinds = ("verified", "unresolved", "confirmed_ineligible", "absent")
+    syn_16 = []
+    for i16, (lk, sk) in enumerate(((a, b) for a in kinds for b in kinds), 1):
+        eid = f"C{i16:02d}"
+        syn_16.append({
+            "entry_id": eid, "in_frame": True, "method": "X-ray",
+            "loc_retrieval_complete": True, "scat_retrieval_complete": True,
+            "control_cluster_id": f"CL_{eid}", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL",
+            "localization_records": _mk_m(eid, "localization", lk),
+            "scattering_records": _mk_m(eid, "scattering", sk),
+        })
+    cart16 = reg.build_cartesian_registry(syn_16)
+    ns16 = cart16["nested_verified_summary"]
+    u4_ok = all(cart16["cartesian_4x4_counts"][ls][ss] == 1 for ls in reg.LOC_STATUSES for ss in reg.SCAT_STATUSES) and ns16["E1_verified_entries"] == 4 and ns16["E2_verified_entries_subset_of_E1"] == 1 and ns16["E1_only_verified_entries"] == 3
+    tests["u4_cartesian_4x4_full_16_cell_fill_and_nesting"] = {"nested": ns16, "pass": u4_ok}
+
+    # u5: Hard Track 2B bar & single-chain auto-pair bar
+    t2b_ok = sc_ok = False
+    try:
+        reg.adjudicate_single_evidence_record({"record_id": "T2B", "evidence_origin": "track_2b"}, modality="localization")
+    except reg.Gate0ARegistryError as exc:
+        t2b_ok = (exc.code == "ERR_TRACK_2B_FORBIDDEN_IN_GATE0A")
+    try:
+        reg.adjudicate_single_evidence_record({"record_id": "SC", "evidence_origin": "eclip", "is_separate_single_chain_marks_only": True, "claimed_pairwise_distance": True}, modality="localization")
+    except reg.Gate0ARegistryError as exc:
+        sc_ok = (exc.code == "ERR_SINGLE_CHAIN_AUTO_PAIR_FORBIDDEN")
+    tests["u5_track2b_and_single_chain_autopair_hard_rejected"] = {"pass": t2b_ok and sc_ok}
+
+    # u6: Shared-feature 479 vs 480 + mixed-feature split (Codex #1 §389.3.1 preserved!)
+    u6_recs = [
+        {"entry_id": "A", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CA", "representative_sort_key": "A"},
+        {"entry_id": "B", "e1_question_eligibility": "INELIGIBLE", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CB", "representative_sort_key": "B"},
+        {"entry_id": "C", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CC", "representative_sort_key": "C"},
+    ] + [{"entry_id": f"I{i:03d}", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": f"CI{i:03d}", "representative_sort_key": f"I{i:03d}"} for i in range(478)]
+    d_479 = reg.solve_four_denominators_for_question(u6_recs, question="E1", confirmed_feature_groups=[{"group_id": "SCC", "feature_kind": "protein_S_component", "members": ["A", "B", "C"]}])
+    r_479 = reg.route_gate0a_question(d_479, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    d_mix = reg.solve_four_denominators_for_question(
+        u6_recs[:3], question="E1",
+        confirmed_feature_groups=[{"group_id": "F1", "feature_kind": "protein_S_component", "members": ["A", "B"]}, {"group_id": "F2", "feature_kind": "rfam_14_9_family", "members": ["B", "C"]}],
+    )
+    u6_ok = (d_479["G_min"] == 479 and r_479["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_UNDERPOWERED_OR_UNCONTROLLABLE" and d_mix["G_min"] == 2)
+    tests["u6_shared_feature_479_not_480_and_mixed_feature_split"] = {"G_479": d_479["G_min"], "mix_G": d_mix["G_min"], "pass": u6_ok}
+
+    # u7: Codex #1 §391.3.1 & #2 #1: u7 XOR routed end-to-end (`G_verified=3` vs `[2,2]`), cert.py (`G_verified=481` vs `[480,480]` -> ELIGIBLE!), AND stratum projection `{A,C}` -> `[1,2]`!
+    u7_abc = [
+        {"entry_id": "A", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CA", "representative_sort_key": "A"},
+        {"entry_id": "B", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CB", "representative_sort_key": "B"},
+        {"entry_id": "C", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CC", "representative_sort_key": "C"},
+    ]
+    xor_c = [{"kind": "xor_edge_group", "trigger_node": "C", "edges": [["A", "C"], ["B", "C"]]}]
+    d_u7_all = reg.solve_four_denominators_for_question(u7_abc, question="E1", unresolved_pairwise_edges=[("A", "C"), ("B", "C")], scenario_constraints=xor_c)
+    r_u7_all = reg.route_gate0a_question(d_u7_all, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    # Projected onto stratum `{A, C}` (B outside stratum!) -> MUST be `[1, 2]` (NOT `[1, 1]`!)
+    d_u7_ac = reg.solve_four_denominators_for_question(u7_abc, question="E1", stratum_entry_ids=["A", "C"], unresolved_pairwise_edges=[("A", "C"), ("B", "C")], scenario_constraints=xor_c)
+    # cert.py: add 478 independent verified -> G_verified=481 (unfeasible!), exact [480, 480], globally controllable -> ELIGIBLE (still UNEXECUTED)!
+    u7_481 = list(u7_abc) + [{"entry_id": f"K{i:03d}", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "VERIFIED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": f"CK{i:03d}", "representative_sort_key": f"K{i:03d}"} for i in range(478)]
+    d_cert = reg.solve_four_denominators_for_question(u7_481, question="E1", unresolved_pairwise_edges=[("A", "C"), ("B", "C")], scenario_constraints=xor_c)
+    r_cert = reg.route_gate0a_question(d_cert, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    u7_ok = (
+        d_u7_all["G_verified"] == 3 and (not d_u7_all["confirmed_baseline_scenario_feasible"])
+        and d_u7_all["G_min"] == 2 and d_u7_all["G_max"] == 2
+        and r_u7_all["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_G_LT_6"
+        and d_u7_ac["G_min"] == 1 and d_u7_ac["G_max"] == 2
+        and d_cert["G_verified"] == 481 and d_cert["G_min"] == 480 and d_cert["G_max"] == 480
+        and r_cert["routing_decision"] == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        and (not r_cert["confirmatory_real_data_promoted"]) and r_cert["downstream_status"] == "UNEXECUTED"
+    )
+    tests["u7_xor_end_to_end_routing_cert481_to_480_and_stratum_projection"] = {
+        "u7_bounds": [d_u7_all["G_min"], d_u7_all["G_max"]], "u7_route": r_u7_all["routing_decision"],
+        "ac_proj": [d_u7_ac["G_min"], d_u7_ac["G_max"]], "cert_route": r_cert["routing_decision"], "pass": u7_ok,
+    }
+
+    # u8: Codex #1 §391.3.2 (`core.py`): Cross-method `shared_decision_group` (X-ray + NMR) -> BOTH methods give `[0, 1]` (NOT `[0, 0] / EMPTY`!)
+    one_xr = {"entry_id": "XR1", "release_date": "2025-10-01", "exptl_methods": ["X-RAY DIFFRACTION"], "epmc_abstracts": [{"stable_key": "PMX", "pmid": "1", "title": "XL-MS", "abstract": "XL-MS"}], "ba1_polymer_entities": [{"entity_id": "XR1_1", "polymer_type": "polypeptide(L)", "raw_sequence": "ACDEFGHIKL", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}, {"entity_id": "XR1_2", "polymer_type": "polyribonucleotide", "raw_sequence": "ACGUACGUACGU", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}]}
+    one_nm = {"entry_id": "NM1", "release_date": "2025-10-01", "exptl_methods": ["SOLUTION NMR"], "epmc_abstracts": [{"stable_key": "PMN", "pmid": "2", "title": "XL-MS", "abstract": "XL-MS"}], "ba1_polymer_entities": [{"entity_id": "NM1_1", "polymer_type": "polypeptide(L)", "raw_sequence": "MNPQRSTVWY", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}, {"entity_id": "NM1_2", "polymer_type": "polyribonucleotide", "raw_sequence": "GGGGCCCCAAAA", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}]}
+    c_core = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr, one_nm],
+        retrieval_completeness=_full_comp(["XR1", "NM1"]), ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"], "NM1": ["NM1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT", "NM1": "RFAM_NO_HIT"},
+        scenario_constraints=[{"kind": "shared_decision_group", "nodes": ["XR1", "NM1"]}],
+    )
+    xr_d = c_core["stratified_by_method"]["X-ray"]["E1_denominators"]
+    nm_d = c_core["stratified_by_method"]["NMR"]["E1_denominators"]
+    u8_ok = (xr_d["G_min"] == 0 and xr_d["G_max"] == 1 and nm_d["G_min"] == 0 and nm_d["G_max"] == 1 and c_core["stratified_by_method"]["X-ray"]["E1_routing"]["routing_decision"] != "EMPTY_REAL_ESTIMAND")
+    tests["u8_codex1_core_cross_method_shared_decision_group_not_false_empty"] = {
+        "xray_bounds": [xr_d["G_min"], xr_d["G_max"]], "nmr_bounds": [nm_d["G_min"], nm_d["G_max"]], "pass": u8_ok,
+    }
+
+    # u9: Codex #1 §391.3.3 (`cases.py`): active-induced edge endpoint enforcement + edge-to-edge implication + replayable witnesses & clique members!
+    recs_c1 = [
+        {"entry_id": "A", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CA", "representative_sort_key": "A"},
+        {"entry_id": "B", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CB", "representative_sort_key": "B"},
+        {"entry_id": "C", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CC", "representative_sort_key": "C"},
+    ]
+    d_c1 = reg.solve_four_denominators_for_question(
+        recs_c1, question="E1", confirmed_pairwise_edges=[("B", "C")], unresolved_pairwise_edges=[("A", "B")],
+        scenario_constraints=[{"kind": "at_least_one_edge_group", "trigger_node": "A", "edges": [["A", "B"]]}],
+    )
+    recs_c2 = [
+        {"entry_id": x, "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"C{x}", "representative_sort_key": x}
+        for x in ("A", "B", "C", "D")
+    ]
+    d_c2 = reg.solve_four_denominators_for_question(
+        recs_c2, question="E1", unresolved_pairwise_edges=[("A", "B"), ("C", "D")],
+        scenario_constraints=[
+            {"kind": "at_least_one_edge_group", "edges": [["A", "B"]]},
+            {"kind": "implication", "if_edge": ["A", "B"], "then_edge": ["C", "D"]},
+        ],
+    )
+    # Also check star (1 center + 15 leaves -> exact [1,1]) & oversized clique cover has explicit `u_prime_clique_cover_members`!
+    u9_big = [{"entry_id": "V0", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CV", "representative_sort_key": "V0"}] + [
+        {"entry_id": f"Q{g}_{i:02d}", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"C{g}_{i:02d}", "representative_sort_key": f"Q{g}_{i:02d}"}
+        for g in (1, 2) for i in range(13)
+    ]
+    d_big = reg.solve_four_denominators_for_question(
+        u9_big, question="E1",
+        confirmed_feature_groups=[{"group_id": "CLQ1", "feature_kind": "protein_S_component", "members": [f"Q1_{i:02d}" for i in range(13)]}, {"group_id": "CLQ2", "feature_kind": "protein_S_component", "members": [f"Q2_{i:02d}" for i in range(13)]}],
+        unresolved_pairwise_edges=[("V0", "Q1_00"), ("Q1_00", "Q2_00")],
+    )
+    bad_c_caught = False
+    try:
+        reg._validate_and_normalize_constraints([{"kind": "implication", "if_node": "A", "bogus_field": 1}])
+    except reg.Gate0ARegistryError:
+        bad_c_caught = True
+    u9_ok = (
+        d_c1["G_min"] == 1 and d_c1["G_max"] == 1 and d_c1["enrolled_min_witness"]["projected_active_unresolved_edges"] == [["A", "B"]]
+        and d_c2["G_min"] == 2 and d_c2["G_max"] == 2 and d_c2["n_scenario_constraints_in_coupled_scope"] == 2
+        and d_big["G_min"] == 1 and d_big["G_max"] == 3 and len(d_big["component_audits"][0]["u_prime_clique_cover_members"]) == 2
+        and bad_c_caught
+    )
+    tests["u9_codex1_cases_active_endpoints_edge_implication_and_clique_members"] = {
+        "c1_G": [d_c1["G_min"], d_c1["G_max"]], "c2_G": [d_c2["G_min"], d_c2["G_max"]],
+        "clique_members_len": len(d_big["component_audits"][0]["u_prime_clique_cover_members"]), "pass": u9_ok,
+    }
+
+    # u10: Codex #1 §391.3.4 & #2 #4: Exact closed derangeable subset (`A->B, B->C` => matching_edges=2, closed_subset=0!) + separate unknown vs proven-uncontrollable!
+    tri = [
+        {"entry_id": x, "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"C{x}", "representative_sort_key": x}
+        for x in ("A", "B", "C")
+    ]
+    ce_chain = reg.evaluate_global_family_derangement(tri, ctrl_state_key="loc_control_state", allowed_control_pairs={("A", "B"), ("B", "C")})
+    ce_2cyc = reg.evaluate_global_family_derangement(tri, ctrl_state_key="loc_control_state", allowed_control_pairs={("A", "B"), ("B", "A"), ("B", "C")})
+    # Scenario with BOTH one unknown-control scenario AND one proven-uncontrollable scenario -> BOTH witnesses recorded separately!
+    u10_both = [
+        {"entry_id": "V1", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "SAME", "representative_sort_key": "V1"},
+        {"entry_id": "V2", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "SAME", "representative_sort_key": "V2"},
+        {"entry_id": "U1", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "UNKNOWN", "scat_control_state": "UNKNOWN", "control_cluster_id": None, "representative_sort_key": "U1"},
+    ]
+    d_both_ctrl = reg.solve_four_denominators_for_question(u10_both, question="E1")
+    u10_ok = (
+        ce_chain["G_controlled"] == 0 and ce_chain["max_bipartite_directed_matching_edges"] == 2 and ce_chain["max_closed_derangeable_subset_size"] == 0
+        and ce_2cyc["G_controlled"] == 0 and ce_2cyc["max_closed_derangeable_subset_size"] == 2
+        and d_both_ctrl["proven_uncontrollable_witness"] is not None and d_both_ctrl["unknown_control_witness"] is not None
+        and d_both_ctrl["controlled_bounds_kind"] == "UNPROVEN_UNKNOWN_CONTROL_STATUS_CONDITIONAL_ON_VERIFIED_EDGES"
+    )
+    tests["u10_exact_closed_derangeable_subset_and_separate_ctrl_witnesses"] = {
+        "chain_edges_vs_closed": [ce_chain["max_bipartite_directed_matching_edges"], ce_chain["max_closed_derangeable_subset_size"]],
+        "2cyc_closed": ce_2cyc["max_closed_derangeable_subset_size"], "pass": u10_ok,
+    }
+
+    # u11: Codex #1 §391.4.1 (`oracle.py`): 480 verified + 2 failed/missing RNA scans -> R2 MUST STOP (`STOP_CONFIRMATORY_UNPROVEN_CONFLICT_GRAPH_INCOMPLETE`), NEVER ELIGIBLE!
+    # Also verify explicit clean scan -> R2 ELIGIBLE (still UNEXECUTED) and missing historical entity mapping -> EXPOSURE_UNKNOWN!
+    raw_480 = [
+        {"entry_id": f"P{i:03d}", "release_date": "2025-10-01", "exptl_methods": ["X-RAY DIFFRACTION"],
+         "control_cluster_id": f"CL{i:03d}", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL",
+         "ba1_polymer_entities": [{"entity_id": f"P{i:03d}_1", "polymer_type": "polypeptide(L)", "raw_sequence": "ACDEFGHIKL", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}, {"entity_id": f"P{i:03d}_2", "polymer_type": "polyribonucleotide", "raw_sequence": "ACGUACGUACGU", "ba1_copies": 1, "ncbi_taxonomy_ids": [9606]}]}
+        for i in range(480)
+    ]
+    eids_480 = [r["entry_id"] for r in raw_480]
+    adj_480 = {"schema": cen.ADJUDICATION_MANIFEST_SCHEMA, "records": [_mk_verified_adj(e, "localization", f"K_{e}") for e in eids_480]}
+    h80_ids = [f"H{i:03d}" for i in range(80)]
+    ent_map_ok = {h: [f"{h}_1"] for h in h80_ids}
+    for e in eids_480:
+        ent_map_ok[e] = [f"{e}_1"]
+    rfam_st_fail2 = {e: ("RFAM_NOT_RUN_OR_FAILED" if e in ("P000", "P001") else "RFAM_NO_HIT") for e in eids_480}
+    c_ora_fail = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480,
+        retrieval_completeness=_full_comp(eids_480), ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok, s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry=rfam_st_fail2, adjudication_manifest=adj_480,
+        conditional_independence_attestation_e1=_mk_ci_att(["R2_unexposed"]),
+    )
+    # Missing historical entity list (empty `[]` for H000) -> R2 exposure_unknown -> STOP_COVERAGE_INCOMPLETE_FRAME!
+    ent_map_bad_h = dict(ent_map_ok); ent_map_bad_h["H000"] = []
+    c_ora_badh = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480[:10],
+        retrieval_completeness=_full_comp(eids_480[:10]), ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_bad_h, s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={e: "RFAM_NO_HIT" for e in eids_480[:10]},
+    )
+    r2_fail_dec = c_ora_fail["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]["routing_decision"]
+    r2_badh_unk = c_ora_badh["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["n_in_frame_exposure_unknown_entries"]
+    u11_ok = (
+        r2_fail_dec == "STOP_CONFIRMATORY_UNPROVEN_CONFLICT_GRAPH_INCOMPLETE"
+        and c_ora_fail["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["decision_authority"] == "PRIMARY_DECISION_LAYER"
+        and r2_badh_unk == 10 and (not c_ora_badh["exposure_audit_protein_only_R1_to_R4"]["protein_graph_complete"])
+    )
+    tests["u11_codex1_oracle480_failed_scan_blocks_and_empty_h_mapping_unknown"] = {
+        "ora_fail_R2_route": r2_fail_dec, "badh_unknown_cnt": r2_badh_unk, "pass": u11_ok,
+    }
+
+    # u12: Codex #1 §391.4.2 & #2 #2: Parse failure downgrades frame (NEVER EMPTY!); BMRB FAILED or missing per-entry completeness overrides claimed True; string "false" rejected!
+    gql_no_gen = {"rcsb_id": "8NG1", "rcsb_accession_info": {"initial_release_date": "2025-10-01T00:00:00Z"}, "exptl": [{"method": "X-RAY DIFFRACTION"}], "assemblies": [{"rcsb_assembly_container_identifiers": {"assembly_id": "1"}, "rcsb_assembly_info": {"polymer_entity_instance_count": 2}, "polymer_entity_instances": [{"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "1", "asym_id": "A"}}]}], "polymer_entities": [{"rcsb_polymer_entity_container_identifiers": {"entity_id": "1"}, "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code": "ACDE"}, "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]}]}
+    raw_no_gen = cen.parse_rcsb_graphql_entry_to_raw(gql_no_gen)
+    c_pf = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[raw_no_gen],
+        retrieval_completeness=_full_comp([]), ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"]}, s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+    )
+    # BMRB FAILED despite claimed global_loc_sources_complete=True -> derived aux_e1_complete=False!
+    comp_bmrb_fail = _full_comp(["XR1"]); comp_bmrb_fail["queried_sources"]["BMRB"] = "FAILED"
+    c_bf = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr],
+        retrieval_completeness=comp_bmrb_fail, ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"]}, s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT"},
+    )
+    str_bool_rej = False
+    try:
+        cen.derive_retrieval_completeness_strict({"frame_complete": "false", "queried_sources": {}}, in_frame_ids=[], n_parse_failure_entries=0)
+    except cen.Gate0AInputError:
+        str_bool_rej = True
+    u12_ok = (
+        c_pf["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and (not c_bf["retrieval_completeness_ledger"]["all_in_frame_e1_aux_complete"])
+        and c_bf["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_CONFIRMATORY_UNPROVEN_G_MIN_LT_6"
+        and str_bool_rej
+    )
+    tests["u12_itemized_completeness_parse_fail_downgrade_and_bmrb_override"] = {
+        "parse_fail_route": c_pf["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"],
+        "bmrb_fail_route": c_bf["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"], "pass": u12_ok,
+    }
+
+    # u13: Codex #1 §391.4.4: BA1 missing declared count / unaccounted asym_id rejected; Search dup `X,X,Y` rejected; EPMC drift `26->27` & `0 with rows` rejected; SASBDB/BMRB missing field rejected!
+    def _t_err(fn: Any, needle: str) -> bool:
+        try:
+            fn()
+            return False
+        except cen.Gate0ATransportError as exc:
+            return needle in str(exc)
+
+    gql_no_decl = {"rcsb_id": "8ND1", "rcsb_accession_info": {"initial_release_date": "2025-10-01T00:00:00Z"}, "exptl": [{"method": "X-RAY DIFFRACTION"}], "assemblies": [{"rcsb_assembly_container_identifiers": {"assembly_id": "1"}, "pdbx_struct_assembly_gen": [{"asym_id_list": ["A", "Z_UNK"], "oper_expression": "1"}], "polymer_entity_instances": [{"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "1", "asym_id": "A"}}]}], "polymer_entities": [{"rcsb_polymer_entity_container_identifiers": {"entity_id": "1"}, "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code": "ACDE"}, "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]}]}
+    raw_nd = cen.parse_rcsb_graphql_entry_to_raw(gql_no_decl)
+    s_dup_rej = _t_err(lambda: cen.fetch_rcsb_post_cutoff_rnp_ids(lambda u, p: {"total_count": 2, "result_set": [{"identifier": "X"}, {"identifier": "X"}, {"identifier": "Y"}]}, snapshot_date_iso="2026-12-31"), "ERR_RCSB_SEARCH_RAW_COUNT_MISMATCH")
+    def _epmc_drift(u: str, p: Any = None) -> Any:
+        if "cursorMark=%2A" in u:
+            return {"hitCount": 26, "nextCursorMark": "C2", "resultList": {"result": [{"id": f"P{i}"} for i in range(25)]}}
+        return {"hitCount": 27, "nextCursorMark": "C2", "resultList": {"result": [{"id": "P25"}]}}
+    ep_drift_rej = _t_err(lambda: cen.fetch_epmc_mentions_for_pdb(_epmc_drift, "8SY1"), "ERR_EPMC_HITCOUNT_DRIFT")
+    ep_zero_rows_rej = _t_err(lambda: cen.fetch_epmc_mentions_for_pdb(lambda u, p: {"hitCount": 0, "nextCursorMark": "*", "resultList": {"result": [{"id": "P0"}]}}, "8SY1"), "ERR_EPMC_ZERO_HITCOUNT_WITH_ROWS")
+    sas_miss_rej = _t_err(lambda: cen.index_sasbdb_summaries_metadata(lambda u, p: [{"code": "S1", "pdb_ids": []}]), "ERR_MISSING_REQUIRED_FIELD")
+    bmrb_miss_rej = _t_err(lambda: cen.fetch_bmrb_pdb_mapping(lambda u, p: [{"pdb_id": "8SY1"}]), "ERR_MISSING_REQUIRED_FIELD")
+    u13_ok = (
+        "PARSE_BA1_MISSING_DECLARED_INSTANCE_COUNT" in raw_nd["parse_errors"]
+        and any("PARSE_BA1_UNACCOUNTED_GEN_ASYM_ID" in e for e in raw_nd["parse_errors"])
+        and s_dup_rej and ep_drift_rej and ep_zero_rows_rej and sas_miss_rej and bmrb_miss_rej
+    )
+    tests["u13_codex1_ba1_declared_count_unaccounted_asym_search_dup_and_epmc_drift"] = {"pass": u13_ok}
+
+    # u14: Codex #1 §391.5 & #2 #3 (`judge.py`): Permutation-invariant same-key semantic conflict quarantine, no field fallbacks, negative provenance required, & paired E2 compat!
+    s_true = _mk_verified_adj("9J1", "scattering", "SAS:1", rec_id="ADJ_SAME", paired_loc_key="LOC:1", e2_compat=True)
+    s_false = _mk_verified_adj("9J1", "scattering", "SAS:1", rec_id="ADJ_SAME", paired_loc_key="LOC:1", e2_compat=False)
+    r_ord1 = reg.resolve_entry_modality_status([s_true, s_false], modality="scattering", retrieval_complete=True)
+    r_ord2 = reg.resolve_entry_modality_status([s_false, s_true], modality="scattering", retrieval_complete=True)
+    # Unsubstantiated negative ruling (missing reviewer_id/rationale) CANNOT shrink G_max -> stays unresolved!
+    neg_unsub = reg.adjudicate_single_evidence_record({"record_id": "N1", "stable_record_key": "K1", "source_db": "BMRB", "source_timestamp": "2026-01-01", "adjudication_mode": "audited_adjudication_manifest", "forward_circular": True}, modality="localization")
+    # Invalid/future timestamp or missing stable_record_key cannot verify!
+    bad_ts = reg.adjudicate_single_evidence_record(_mk_verified_adj("9J1", "localization", "L1", source_ts="unknown"), modality="localization", authorized_capture_date_iso="2026-12-31")
+    fut_ts = reg.adjudicate_single_evidence_record(_mk_verified_adj("9J1", "localization", "L1", source_ts="2027-01-05"), modality="localization", authorized_capture_date_iso="2026-12-31")
+    # Scattering flag=True CANNOT override mismatched construct_identity_ref!
+    cart_mism = reg.build_cartesian_registry([{
+        "entry_id": "9MM", "in_frame": True, "method": "X-ray", "loc_retrieval_complete": True, "scat_retrieval_complete": True,
+        "localization_records": [_mk_verified_adj("9MM", "localization", "LOC:1", construct_ref="C_A", state_ref="S_A")],
+        "scattering_records": [_mk_verified_adj("9MM", "scattering", "SAS:1", construct_ref="C_B", state_ref="S_B", paired_loc_key="LOC:1", e2_compat=True)],
+    }])
+    u14_ok = (
+        r_ord1["base_status"] == "unresolved" and r_ord2["base_status"] == "unresolved"
+        and len(r_ord1["quarantined_conflicts"]) == 1 and len(r_ord2["quarantined_conflicts"]) == 1
+        and reg.sha256_canonical(r_ord1) == reg.sha256_canonical(r_ord2)
+        and neg_unsub["tier_status"] == "unresolved"
+        and bad_ts["tier_status"] == "unresolved" and fut_ts["tier_status"] == "unresolved"
+        and cart_mism["in_frame_records"][0]["e1_question_eligibility"] == "VERIFIED"
+        and cart_mism["in_frame_records"][0]["e2_question_eligibility"] == "UNRESOLVED"
+        and cart_mism["nested_verified_summary"]["double_verified_compat_unverified"] == 1
+    )
+    tests["u14_codex1_judge_permutation_invariant_neg_prov_and_paired_e2_compat"] = {
+        "perm_invariant_sha_eq": (reg.sha256_canonical(r_ord1) == reg.sha256_canonical(r_ord2)),
+        "neg_unsub": neg_unsub["tier_status"], "mism_e2": cart_mism["in_frame_records"][0]["e2_question_eligibility"], "pass": u14_ok,
+    }
+
+    # u15: Exact `#7B` R1 <= R2 <= R3 <= R4 + production H80 rejects <80, empty entity lists, & 9U47!
+    exp15 = cen.compute_exact_card7b_r1_to_r4_exposure(
+        target_entry_ids=["E1", "E2", "E3", "E4", "E5"],
+        entry_prot_entities={"H1": ["pH"], "E1": ["p1"], "E2": ["p2"], "E3": ["p3"], "B1": ["p3", "pB"], "E4": ["p4"], "E5": []},
+        historical_entry_ids=["H1"], s_entity_edges=[("pH", "p1"), ("pB", "p4")], p_entity_edges=[("p1", "p2"), ("p2", "p3")], protein_graph_complete=True,
+    )
+    pe15 = exp15["per_entry_exposure"]
+    prod_lt80_rej = prod_empty_rej = False
+    try:
+        cen.validate_historical_80_manifest_production({"schema": cen.HISTORICAL_80_MANIFEST_SCHEMA, "historical_80_pdb_ids": ["H1"], "entry_to_protein_entities": {"H1": ["H1_1"]}})
+    except cen.Gate0AInputError:
+        prod_lt80_rej = True
+    try:
+        cen.validate_historical_80_manifest_production({"schema": cen.HISTORICAL_80_MANIFEST_SCHEMA, "historical_80_pdb_ids": [f"H{i:03d}" for i in range(80)], "entry_to_protein_entities": {f"H{i:03d}": [] for i in range(80)}})
+    except cen.Gate0AInputError:
+        prod_empty_rej = True
+    u15_ok = (
+        pe15["E1"]["R1_status"] == "EXPOSED" and pe15["E2"]["R1_status"] == "UNEXPOSED" and pe15["E2"]["R2_status"] == "EXPOSED"
+        and pe15["E3"]["R2_status"] == "UNEXPOSED" and pe15["E3"]["R3_status"] == "EXPOSED"
+        and pe15["E4"]["R3_status"] == "UNEXPOSED" and pe15["E4"]["R4_status"] == "EXPOSED"
+        and pe15["E5"]["R2_status"] == "EXPOSURE_UNKNOWN"
+        and prod_lt80_rej and prod_empty_rej
+    )
+    tests["u15_exact_card7b_r1_r4_empty_target_unknown_and_strict_prod_h80"] = {"pass": u15_ok}
+
+    # u16: Hardened Clash transport preserves received `raw_sha256` & `body_read_status` EVEN on JSON parse failure!
+    good_env = {"http_proxy": "http://127.0.0.1:7890", "HTTP_PROXY": "http://127.0.0.1:7890", "https_proxy": "http://127.0.0.1:7890", "HTTPS_PROXY": "http://127.0.0.1:7890", "no_proxy": "localhost,127.0.0.1,::1", "NO_PROXY": "localhost,127.0.0.1,::1"}
+    parse_log: List[Dict[str, Any]] = []
+    class _BadJsonResp:
+        status = 200
+        headers = {"Content-Type": "application/json"}
+        def read(self, n: int = -1) -> bytes:
+            return b'{"a":1,"a":2}'
+        def __enter__(self) -> "_BadJsonResp":
+            return self
+        def __exit__(self, *a: Any) -> None:
+            pass
+    t_badj = cen.make_clash_metadata_transport(audit_log=parse_log, proxy_check_fn=lambda probe_tcp=True: good_env, sleep_fn=lambda s: None, opener_open_fn=lambda req, timeout=30: _BadJsonResp())
+    badj_caught = _t_err(lambda: t_badj(cen.SASBDB_ALL_SUMMARY_URL, batch_key="sas_all"), "ERR_JSON_PARSE_FAILED")
+    u16_ok = (
+        badj_caught and len(parse_log) == 1
+        and parse_log[0]["body_read_status"] == "READ_NONEMPTY"
+        and parse_log[0]["raw_bytes"] == 13
+        and parse_log[0]["raw_sha256"] == hashlib.sha256(b'{"a":1,"a":2}').hexdigest()
+        and _t_err(lambda: cen.validate_metadata_only_request("https://files.rcsb.org/download/9U47.cif", method="GET"), "ERR_RAW_DATA_DOWNLOAD_FORBIDDEN")
+    )
+    tests["u16_clash_transport_preserves_raw_sha_on_parse_error"] = {"log_status": parse_log[0]["body_read_status"], "pass": u16_ok}
+
+    # u17: BOTH `mock_mmseqs.sh` AND `mock_cmscan.sh` subprocess substitutes + full-length diagonal self-hit check (`Codex #1 §391.4.3 & §391.6`)!
+    tmp_t = Path(tempfile.mkdtemp(prefix="c8_g0a_tool3_"))
+    try:
+        os.chmod(tmp_t, 0o777)
+        mock_mm = tmp_t / "mock_mmseqs.sh"
+        mock_mm.write_text("#!/bin/sh\nprintf 'P1\\tP1\\t1.0\\t100\\t1\\t100\\t100\\t1\\t100\\t100\\nP2\\tP2\\t1.0\\t100\\t1\\t100\\t100\\t1\\t100\\t100\\nP1\\tP2\\t0.45\\t60\\t1\\t60\\t100\\t1\\t60\\t100\\n' > \"$1\"\n", encoding="utf-8")
+        mock_cm = tmp_t / "mock_cmscan.sh"
+        mock_cm.write_text("#!/bin/sh\nprintf '# cmscan\\ntRNA RF00005 E001 - cm 1 70 1 70 + no 1 0.5 0.0 80.0 1.2e-18 !\\n' > \"$1\"\n", encoding="utf-8")
+        os.chmod(mock_mm, 0o755); os.chmod(mock_cm, 0o755)
+        mm_out = tmp_t / "mm.tsv"; cm_out = tmp_t / "cm.tblout"
+        mm_rec = cen.run_isolated_local_tool_subprocess(tool_name="mock_mmseqs", binary_path=mock_mm, expected_binary_sha256=_stdlib_sha256_file(mock_mm), argv_args=[str(mm_out)], expected_output_path=mm_out, drop_to_nobody_if_root=True)
+        cm_rec = cen.run_isolated_local_tool_subprocess(tool_name="mock_cmscan", binary_path=mock_cm, expected_binary_sha256=_stdlib_sha256_file(mock_cm), argv_args=[str(cm_out)], expected_output_path=cm_out, drop_to_nobody_if_root=True)
+        mm_edges, mm_aud = cen.parse_mmseqs_bilateral_hits(mm_out.read_text(encoding="utf-8").splitlines(), valid_entity_ids={"P1", "P2"})
+        # Truncated diagonal self-hit MUST fail `complete=False`!
+        _, mm_trunc = cen.parse_mmseqs_bilateral_hits(["P1\tP1\t1.0\t50\t1\t50\t100\t1\t50\t100"], valid_entity_ids={"P1"})
+        cm_hits, cm_aud = cen.parse_cmscan_rfam_tblout(cm_out.read_text(encoding="utf-8").splitlines())
+        u17_ok = (mm_rec["returncode"] == 0 and cm_rec["returncode"] == 0 and mm_edges == [("P1", "P2")] and mm_aud["complete"] and (not mm_trunc["complete"]) and cm_hits == {"E001": ["RF00005"]})
+        tests["u17_both_mmseqs_and_cmscan_subprocesses_and_full_self_hit"] = {"mm_ok": mm_aud["complete"], "trunc_rejected": (not mm_trunc["complete"]), "cm_hits": cm_hits, "pass": u17_ok}
+    finally:
+        shutil.rmtree(tmp_t, ignore_errors=True)
+
+    # u18: Full end-to-end synthetic multi-method offline census + audited adjudication replay
+    def _mk_gql(rid: str, rel: str, meth: str, doi: str, pmid: int, up: str, rel_dbs: List[Dict[str, Any]]) -> Dict[str, Any]:
+        return {
+            "rcsb_id": rid, "rcsb_accession_info": {"initial_release_date": f"{rel}T00:00:00Z"},
+            "exptl": [{"method": meth}], "rcsb_primary_citation": {"pdbx_database_id_DOI": doi, "pdbx_database_id_PubMed": pmid, "title": rid},
+            "pdbx_database_related": rel_dbs,
+            "assemblies": [{"rcsb_assembly_container_identifiers": {"assembly_id": "1"}, "rcsb_assembly_info": {"polymer_entity_instance_count": 2},
+                            "pdbx_struct_assembly_gen": [{"asym_id_list": ["A", "B", "L1"], "oper_expression": "1"}],
+                            "polymer_entity_instances": [{"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "1", "asym_id": "A"}},
+                                                         {"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "2", "asym_id": "B"}}],
+                            "nonpolymer_entity_instances": [{"rcsb_nonpolymer_entity_instance_container_identifiers": {"asym_id": "L1"}}]}],
+            "polymer_entities": [{"rcsb_polymer_entity_container_identifiers": {"entity_id": "1", "uniprot_ids": [up]}, "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code": "ACDEFGHIKL"}, "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]},
+                                 {"rcsb_polymer_entity_container_identifiers": {"entity_id": "2"}, "entity_poly": {"type": "polyribonucleotide", "pdbx_seq_one_letter_code": "ACGUACGUACGU"}, "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]}],
+        }
+    gql_e2e = [
+        _mk_gql("8SY1", "2025-10-01", "X-RAY DIFFRACTION", "10.1/sy1", 9001, "P11111", []),
+        _mk_gql("8SY2", "2025-11-01", "ELECTRON MICROSCOPY", "10.1/sy2", 9002, "P22222", []),
+        _mk_gql("8SY3", "2025-12-01", "SOLUTION NMR", "10.1/sy3", 9003, "P33333", [{"db_name": "BMRB", "db_id": "31000", "content_type": "unspecified"}]),
+    ]
+    def _mock_e2e(url: str, payload: Optional[Dict[str, Any]] = None) -> Any:
+        cen.validate_metadata_only_request(url, method=("POST" if payload is not None else "GET"))
+        if url == cen.RCSB_SEARCH_URL:
+            return {"total_count": 3, "result_set": [{"identifier": "8SY1"}, {"identifier": "8SY2"}, {"identifier": "8SY3"}]}
+        if url == cen.RCSB_GRAPHQL_URL:
+            return {"data": {"entries": gql_e2e}}
+        if url == cen.SASBDB_ALL_SUMMARY_URL:
+            return [{"code": "SASDSY1", "experiment_type": "SAXS", "pdb_ids": [], "uniprot_ids": ["P11111"], "dois": ["10.1/indep"], "pmids": [], "q_min": 0.01, "q_max": 0.35}]
+        if url == cen.BMRB_PDB_MAP_URL:
+            return [{"pdb_id": "8SY3", "bmrb_ids": ["31000"]}]
+        if url.startswith(cen.EPMC_SEARCH_BASE_URL):
+            if "8SY1" in url:
+                return {"hitCount": 1, "nextCursorMark": "*", "resultList": {"result": [{"id": "PM9999", "pmid": "9999", "doi": "10.1/xl1", "title": "XL-MS", "abstractText": "XL-MS and SAXS"}]}}
+            return {"hitCount": 0, "nextCursorMark": "*", "resultList": {"result": []}}
+        raise RuntimeError(f"UNEXPECTED:{url}")
+
+    m_ids, m_smeta = cen.fetch_rcsb_post_cutoff_rnp_ids(_mock_e2e, snapshot_date_iso="2026-12-31")
+    m_raw = cen.fetch_rcsb_entries_metadata(_mock_e2e, m_ids)
+    m_sas = cen.index_sasbdb_summaries_metadata(_mock_e2e)
+    m_bmrb = cen.fetch_bmrb_pdb_mapping(_mock_e2e)
+    pe_c: Dict[str, Any] = {}
+    for r in m_raw:
+        r["bmrb_ids"] = m_bmrb.get(r["entry_id"], [])
+        r["sasbdb_matches"] = cen.match_sasbdb_for_entry(r, m_sas)
+        eps, ep_m = cen.fetch_epmc_mentions_for_pdb(_mock_e2e, r["entry_id"], r.get("primary_doi"))
+        r["epmc_abstracts"] = eps
+        pe_c[r["entry_id"]] = {"localization_complete": ep_m["complete"], "scattering_complete": ep_m["complete"]}
+    syn_census = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=m_raw,
+        retrieval_completeness={"frame_complete": True, "global_loc_sources_complete": True, "global_scat_sources_complete": True, "per_entry_modality_complete": pe_c, "queried_sources": {"RCSB_SEARCH": m_smeta["status"], "RCSB_GRAPHQL": "COMPLETE", "SASBDB": m_sas["status"], "BMRB": "COMPLETE", "EuropePMC": "COMPLETE"}},
+        ncbi_parents=syn_nodes, historical_entry_ids=["HIST1"],
+        entry_prot_entities={"HIST1": ["HIST1_1"], "8SY1": ["8SY1_1"], "8SY2": ["8SY2_1"], "8SY3": ["8SY3_1"]},
+        s_entity_edges=[("HIST1_1", "8SY2_1")], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={"8SY1": "RFAM_NO_HIT", "8SY2": "RFAM_NO_HIT", "8SY3": "RFAM_NO_HIT"},
+        adjudication_manifest={"schema": cen.ADJUDICATION_MANIFEST_SCHEMA, "records": [
+            _mk_verified_adj("8SY1", "localization", "EPMC_LOC:PM9999"),
+            _mk_verified_adj("8SY1", "scattering", "SASBDB:SASDSY1", paired_loc_key="EPMC_LOC:PM9999"),
+            {"entry_id": "8SY3", "modality": "localization", "record_id": "ADJ_CIRC", "stable_record_key": "BMRB:31000", "source_db": "BMRB", "source_timestamp": "2026-01-01T00:00:00Z", "reviewer_id": "R1", "evidence_rationale": "Used in NMR solve", "adjudication_mode": "audited_adjudication_manifest", "forward_circular": True},
+        ]},
+    )
+    r2_e1 = syn_census["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_denominators"]
+    r2_e2 = syn_census["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E2_denominators"]
+    u18_ok = (r2_e1["G_min"] == 1 and r2_e1["G_max"] == 1 and r2_e2["G_min"] == 1 and r2_e2["G_max"] == 1 and syn_census["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_G_LT_6")
+    tests["u18_end_to_end_synthetic_census_and_nonpolymer_accounting"] = {"r2_e1_G": [r2_e1["G_min"], r2_e1["G_max"]], "r2_e2_G": [r2_e2["G_min"], r2_e2["G_max"]], "pass": u18_ok}
+
+
+    # u19: Full-Payload Itemized-Recomputation Once-Only Ledger (`Codex #1 §395.4`, `Codex #2 §233 #1–#2`):
+    #   - Validates BOTH framework sources (`RCSB_SEARCH` & `RCSB_GRAPHQL`) counts & raw ID digest;
+    #   - Recomputes 4x4 matrix, R1..R4 strata, method counts, and worklist counts from itemized rows;
+    #   - Verifies 4 distinct outcomes: COMPLETED_PROVEN_SCIENTIFIC_STOP, COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD
+    #     (missing per-entry completeness!), FAILED_RETRIEVAL_OR_LOCAL_STEP, AND rejects GraphQL 479!=480 /
+    #     tampered 4x4 matrix / conflated outcome (`FAILED_HALTED`)!
+    tmp_dir = Path(tempfile.mkdtemp(prefix="c8_g0a_lc7_"))
+    u19_full_root_0444_checked = (os.geteuid() == 0)
+    try:
+        is_root = u19_full_root_0444_checked
+        bdir = tmp_dir / "bound"; bdir.mkdir()
+        fake_bound: Dict[str, Path] = {}
+        f_shas: Dict[str, str] = {}
+        for bk, fn in (
+            ("prelock", "PHASE7_CARD8_GATE0_PRELOCK_V1_0.md"),
+            ("stage2_report", "PHASE7_CARD8_STAGE2_GATE0B_OFFICIAL_REPORT_V1_0.md"),
+            ("annex", "PHASE7_CARD8_GATE0A_EXECUTION_ANNEX_V1_1.md"),
+            ("power", "card8_gate0a_power_v1_1.py"),
+            ("registry", "card8_gate0a_registry_v1_1.py"),
+            ("census", "card8_gate0a_census_v1_1.py"),
+            ("controller", "run_card8_gate0a_controller_v1_1.py"),
+        ):
+            fp = bdir / fn
+            fp.write_text(f"MOCK_G0A_V7_{bk}\n", encoding="utf-8")
+            if is_root:
+                os.chown(fp, 0, 0); os.chmod(fp, 0o444)
+            fake_bound[bk] = fp; f_shas[bk] = _stdlib_sha256_file(fp)
+
+        la_body = {
+            "schema": LOCAL_ASSETS_MANIFEST_SCHEMA,
+            "assets": {
+                k: {"path": f"/synth/assets/{k}", "bytes": 1024, "sha256": hashlib.sha256(f"ASSET_{k}".encode()).hexdigest(), "version": "1.0-synth"}
+                for k in REQUIRED_LOCAL_ASSET_KEYS
+            },
+            "rfam_cm_index_files": {
+                k: {"path": f"/synth/rfam/{k}", "bytes": 512, "sha256": hashlib.sha256(f"RFIDX_{k}".encode()).hexdigest(), "version": "14.9-synth"}
+                for k in REQUIRED_RFAM_INDEX_KEYS
+            },
+            "rfam_provenance_ledger": {"path": "/synth/rfam/ledger.json", "bytes": 256, "sha256": hashlib.sha256(b"RFLEDGER").hexdigest(), "version": "1.0-synth"},
+        }
+        la_f = tmp_dir / "local_assets.json"; la_f.write_bytes(_stdlib_canonical_bytes(la_body))
+        h80_ids_ok = [f"H{i:03d}" for i in range(80)]
+        h80_src_ledgers = {
+            k: {"path": f"/synth/h80/{k}.json", "bytes": 2048, "sha256": hashlib.sha256(f"LED_{k}".encode()).hexdigest(), "version": "1.0-synth"}
+            for k in REQUIRED_H80_LEDGER_KEYS
+        }
+        h80_body = {
+            "schema": HISTORICAL_80_MANIFEST_SCHEMA,
+            "source_ledgers": h80_src_ledgers,
+            "historical_80_pdb_ids": h80_ids_ok,
+            "entry_to_protein_entities": {h: [f"{h}_1"] for h in h80_ids_ok},
+            "entity_to_prot_seq_sha256": {f"{h}_1": hashlib.sha256(f"SEQ_{h}_1".encode()).hexdigest() for h in h80_ids_ok},
+        }
+        h80_f = tmp_dir / "h80.json"; h80_f.write_bytes(_stdlib_canonical_bytes(h80_body))
+        h80_bad9u = tmp_dir / "h80_bad.json"
+        h80_bad9u_ids = ["9U47"] + h80_ids_ok[1:]
+        h80_bad9u.write_bytes(_stdlib_canonical_bytes({
+            "schema": HISTORICAL_80_MANIFEST_SCHEMA,
+            "source_ledgers": h80_src_ledgers,
+            "historical_80_pdb_ids": h80_bad9u_ids,
+            "entry_to_protein_entities": {h: [f"{h}_1"] for h in h80_bad9u_ids},
+            "entity_to_prot_seq_sha256": {f"{h}_1": hashlib.sha256(f"SEQ_{h}_1".encode()).hexdigest() for h in h80_bad9u_ids},
+        }))
+        if is_root:
+            for rf in (la_f, h80_f, h80_bad9u):
+                os.chown(rf, 0, 0); os.chmod(rf, 0o444)
+
+        man_body = {
+            "schema": LIVE_MANIFEST_SCHEMA, "run_id": "RUN_SYNTH_V7_001",
+            "snapshot_date_iso": "2026-12-31", "authorized_capture_date_iso": "2026-12-31",
+            "approval_ref": "SYNTH_APPROVAL_ONLY", "budgets": {"max_total_requests": 100, "max_wall_s": 60},
+            "local_assets_manifest_path": str(la_f), "local_assets_manifest_sha256": _stdlib_sha256_file(la_f),
+            "historical_80_manifest_path": str(h80_f), "historical_80_manifest_sha256": _stdlib_sha256_file(h80_f),
+            "files_sha256": f_shas,
+        }
+        man_f = tmp_dir / "man.json"; man_f.write_bytes(_stdlib_canonical_bytes(man_body))
+        man_bad9u = tmp_dir / "man_bad9u.json"
+        man_bad9u.write_bytes(_stdlib_canonical_bytes(dict(man_body, historical_80_manifest_path=str(h80_bad9u), historical_80_manifest_sha256=_stdlib_sha256_file(h80_bad9u))))
+        if is_root:
+            for mf in (man_f, man_bad9u):
+                os.chown(mf, 0, 0); os.chmod(mf, 0o444)
+
+        # (a) Bad H80 manifest (9U47) rejected BEFORE START_LOCK
+        ld0 = tmp_dir / "l0"; ld0.mkdir()
+        bad9u_caught = False
+        try:
+            verify_live_preconditions_and_acquire_lock(lock_dir=ld0, out_path=ld0 / "o.json", annex_path=fake_bound["annex"], manifest_path=man_bad9u, ctrl_env=ctrl_env, expected_bound_paths=fake_bound, require_root_0444_check=is_root)
+        except RuntimeError as exc:
+            bad9u_caught = ("ERR_HISTORICAL80_CONTAINS_9U47" in str(exc))
+        zero_cons = not (ld0 / LIVE_START_LOCK_NAME).exists()
+
+        # Synthetic census with 5 sources COMPLETE but missing one per_entry_modality_complete -> INCOMPLETE_OR_UNPROVEN!
+        comp_miss_pe = _full_comp(["XR1"])  # NM1 missing from per_entry_modality_complete!
+        c_miss_pe = cen.run_gate0a_census_core(
+            snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr, one_nm],
+            retrieval_completeness=comp_miss_pe, ncbi_parents=syn_nodes,
+            historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"], "NM1": ["NM1_1"]},
+            s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+            rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT", "NM1": "RFAM_NO_HIT"},
+        )
+
+        def _mk_full_receipt(lc_s: Dict[str, Any], census_obj: Dict[str, Any], outcome: str, *, bad_gql_cnt: bool = False, tamper_mat: bool = False) -> Dict[str, Any]:
+            c_copy = json.loads(json.dumps(census_obj))
+            if tamper_mat:
+                c_copy["cartesian_registry"]["cartesian_4x4_counts"]["E1_verified"]["E2_scat_verified"] += 99
+            qs_c = c_copy["retrieval_completeness_ledger"]["queried_sources"]
+            n_tot_c = c_copy["cartesian_registry"]["n_total_entries_input"]
+            raw_sha_c = c_copy["retrieval_completeness_ledger"]["raw_entry_ids_sha256"]
+            src_r = {}
+            for sn in REQUIRED_FIVE_SOURCES:
+                st_s = qs_c[sn]
+                if sn in REQUIRED_FRAMEWORK_SOURCES:
+                    cnt = (0 if st_s == "COMPLETE_ZERO" else (max(0, n_tot_c - 1) if (sn == "RCSB_GRAPHQL" and bad_gql_cnt) else n_tot_c))
+                    src_r[sn] = {"status": st_s, "raw_count": cnt, "unique_count": cnt, "unique_keys_sha256": raw_sha_c, "payload_sha256": hashlib.sha256(f"SRC_{sn}".encode()).hexdigest()}
+                else:
+                    cnt = 0 if st_s == "COMPLETE_ZERO" else 1
+                    src_r[sn] = {"status": st_s, "raw_count": cnt, "unique_count": cnt, "payload_sha256": hashlib.sha256(f"SRC_{sn}".encode()).hexdigest()}
+            step_bind = {"taxonomy_nodes_dmp": "nodes_dmp", "mmseqs_protein_graph": "mmseqs_bin", "cmscan_rfam_14_9": "cmscan_bin", "ba1_ccd_accounting": "protenix_ccd"}
+            stp_r = {
+                stp: {
+                    "status": "COMPLETED", "returncode": 0,
+                    "asset_sha256": lc_s["validated_local_assets"][ak]["sha256"],
+                    "output_sha256": hashlib.sha256(f"OUT_{stp}".encode()).hexdigest(),
+                }
+                for stp, ak in step_bind.items()
+            }
+            r2_c = c_copy["stratified_by_deexposure_rule_R1_to_R4"]["R2"]
+            det = {
+                "schema": LIVE_RECEIPT_SCHEMA,
+                "run_id": lc_s["run_id"],
+                "manifest_sha256": lc_s["manifest_info"]["sha256"],
+                "local_assets_manifest_sha256": lc_s["referenced_manifests"]["local_assets"]["sha256"],
+                "historical_80_manifest_sha256": lc_s["referenced_manifests"]["historical_80"]["sha256"],
+                "run_outcome": outcome,
+                "primary_r2_e1_routing": r2_c["unexposed_E1_routing"]["routing_decision"],
+                "primary_r2_e2_routing": r2_c["unexposed_E2_routing"]["routing_decision"],
+                "source_fetch_receipts": src_r,
+                "historical_80_fetch_receipt": {
+                    "status": "COMPLETE_80",
+                    "isolated_from_window_denominator_n_tot": True,
+                    "n_requested": 80, "n_fetched": 80,
+                    "unique_keys_sha256": hashlib.sha256(_stdlib_canonical_bytes(lc_s["validated_h80"]["historical_ids"])).hexdigest(),
+                    "n_entities_expected": 80, "n_entities_verified": 80,
+                    "seq_sha_mismatches": [], "requests_used": 2, "max_requests": 10,
+                    "payload_sha256": hashlib.sha256(b"SYNTH_H80_PAYLOAD").hexdigest(),
+                },
+                "local_step_receipts": stp_r,
+                "census_payload": c_copy,
+            }
+            return {"deterministic_payload": det, "det_payload_sha256": hashlib.sha256(_stdlib_canonical_bytes(det)).hexdigest()}
+
+        def _run_case(sub: str, census_obj: Dict[str, Any], outcome: str, **kw: Any) -> Tuple[int, Dict[str, Any]]:
+            ld = tmp_dir / sub; ld.mkdir()
+            lc = verify_live_preconditions_and_acquire_lock(lock_dir=ld, out_path=ld / "r.json", annex_path=fake_bound["annex"], manifest_path=man_f, ctrl_env=ctrl_env, expected_bound_paths=fake_bound, require_root_0444_check=is_root)
+            rc = _execute_live_with_terminal_ledger(
+                out_path=ld / "r.json", ctrl_env=ctrl_env, lc_state=lc,
+                run_fn=lambda out_path, lc_state: (_write_immutable_excl_json(out_path, _mk_full_receipt(lc_state, census_obj, outcome, **kw)) and 0),
+            )
+            return rc, json.loads(lc["terminal_state_path"].read_text(encoding="utf-8"))
+
+        # (b) Complete clean proven scientific stop -> COMPLETED_ONCE_VERIFIED (`COMPLETED_PROVEN_SCIENTIFIC_STOP`)
+        rc1, t1 = _run_case("l1", syn_census, "COMPLETED_PROVEN_SCIENTIFIC_STOP")
+        # (c) Missing per_entry_modality_complete (5 sources COMPLETE!) -> COMPLETED_ONCE_VERIFIED_INCOMPLETE_OR_UNPROVEN!
+        rc2, t2 = _run_case("l2", c_miss_pe, "COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD")
+        # (d) Misclassifying missing per_entry_modality_complete as COMPLETED_PROVEN_SCIENTIFIC_STOP -> FAILED_HALTED!
+        rc3, t3 = _run_case("l3", c_miss_pe, "COMPLETED_PROVEN_SCIENTIFIC_STOP")
+        # (e) Clean retrieval failure (`c_bf` BMRB=FAILED) -> COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE
+        rc4, t4 = _run_case("l4", c_bf, "FAILED_RETRIEVAL_OR_LOCAL_STEP")
+        # (f) GraphQL count 2 != 3 mismatch -> FAILED_HALTED!
+        rc5, t5 = _run_case("l5", syn_census, "COMPLETED_PROVEN_SCIENTIFIC_STOP", bad_gql_cnt=True)
+        # (g) Tampered 4x4 matrix mismatch against itemized records -> FAILED_HALTED!
+        rc6, t6 = _run_case("l6", syn_census, "COMPLETED_PROVEN_SCIENTIFIC_STOP", tamper_mat=True)
+
+        u19_ok = (
+            bad9u_caught and zero_cons
+            and rc1 == 0 and t1["state"] == "COMPLETED_ONCE_VERIFIED" and t1["run_outcome"] == "COMPLETED_PROVEN_SCIENTIFIC_STOP"
+            and rc2 == 0 and t2["state"] == "COMPLETED_ONCE_VERIFIED_INCOMPLETE_OR_UNPROVEN" and t2["missing_per_entry_completeness_ids"] == ["NM1"]
+            and rc3 == 2 and t3["state"] == "FAILED_HALTED"
+            and rc4 == 0 and t4["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and rc5 == 2 and t5["state"] == "FAILED_HALTED"
+            and rc6 == 2 and t6["state"] == "FAILED_HALTED"
+        )
+        tests["u19_full_payload_itemized_recomp_and_4way_outcome_ledger"] = {
+            "proven_stop": t1["state"], "missing_pe_state": t2["state"],
+            "conflate_pe_rej": t3["state"], "gql_mismatch_rej": t5["state"], "tamper_mat_rej": t6["state"], "pass": u19_ok,
+        }
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+
+    # u20: Complete worklist truncation warning wording (`TRUNCATED_VIEW_ONLY`) + Stage I/II frozen SHA bindings
+    pre_sha = _stdlib_sha256_file(PARENT_CARD8_DIR / "PHASE7_CARD8_GATE0_PRELOCK_V1_0.md")
+    s2_sha = _stdlib_sha256_file(PARENT_CARD8_DIR / "PHASE7_CARD8_STAGE2_GATE0B_OFFICIAL_REPORT_V1_0.md")
+    c_wl_cap = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr, one_nm],
+        retrieval_completeness=_full_comp(["XR1", "NM1"]), ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"], "NM1": ["NM1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT", "NM1": "RFAM_NO_HIT"},
+        max_worklist_items=1,
+    )
+    wl_s = c_wl_cap["bounded_unresolved_adjudication_worklist"]
+    u20_ok = (
+        pre_sha == cen.PRELOCK_V1_0_SHA256 and s2_sha == cen.STAGE2_REPORT_V1_0_SHA256
+        and wl_s["truncated"] is True and wl_s["unemitted_item_count"] == (wl_s["total_items"] - 1)
+        and wl_s["termination_criterion"].startswith("TRUNCATED_VIEW_ONLY:") and len(wl_s["counts_by_kind"]) >= 2
+    )
+    tests["u20_worklist_truncation_warning_and_stage12_sha_binding"] = {
+        "wl_total": wl_s["total_items"], "wl_unemitted": wl_s["unemitted_item_count"],
+        "trunc_warn_ok": wl_s["termination_criterion"].startswith("TRUNCATED_VIEW_ONLY:"), "pass": u20_ok,
+    }
+
+    # u21: Codex #1 §393.3 #1-2 (`logic.py`, `test.py`, `xor_off`) & Codex #2 §231 #1:
+    #   - 15-bit (32768 > 16384) out-of-stratum contradiction (shared_decision_group + at_least_one + mutex) -> REJECTED!
+    #   - 15-leaf D+xor+2 implications out-of-stratum contradiction -> REJECTED!
+    #   - Feasible out-of-stratum `xor_off` (`{A}` stratum, out-of-stratum `B, C, D` XOR) & empty projection ->
+    #     min/max global witnesses contain ALL mandatory verified nodes + chosen out-of-stratum edge!
+    #   - Budget-exceeded out-of-stratum component (`exact_feasibility_step_cap=1`) -> UNPROVEN_BUDGET_EXCEEDED ->
+    #     STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY (NEVER ELIGIBLE, NEVER EMPTY, NEVER PROVEN_FAIL_EXACT_WITNESS)!
+    r480_in = [
+        {"entry_id": f"S{i:03d}", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"CS{i:03d}", "representative_sort_key": f"S{i:03d}"}
+        for i in range(480)
+    ]
+    s480_ids = [r["entry_id"] for r in r480_in]
+    out_logic = (
+        [{"entry_id": "VOUT", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CVO", "representative_sort_key": "VOUT"}]
+        + [{"entry_id": f"UOUT{j:02d}", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"CUO{j:02d}", "representative_sort_key": f"UOUT{j:02d}"} for j in range(13)]
+    )
+    logic_infeas_caught = False
+    try:
+        reg.solve_four_denominators_for_question(
+            r480_in + out_logic, question="E1", stratum_entry_ids=s480_ids,
+            unresolved_pairwise_edges=[("VOUT", "UOUT00"), ("VOUT", "UOUT01")],
+            scenario_constraints=[
+                {"kind": "shared_decision_group", "nodes": ["VOUT"] + [f"UOUT{j:02d}" for j in range(13)]},
+                {"kind": "at_least_one_edge_group", "edges": [["VOUT", "UOUT00"]]},
+                {"kind": "at_least_one_edge_group", "edges": [["VOUT", "UOUT01"]]},
+                {"kind": "mutex_edge_group", "edges": [["VOUT", "UOUT00"], ["VOUT", "UOUT01"]]},
+            ],
+        )
+    except reg.Gate0ARegistryError as exc:
+        logic_infeas_caught = (exc.code == "ERR_INFEASIBLE_GLOBAL_SCENARIO_CONSTRAINTS")
+
+    out_c2 = (
+        [{"entry_id": "DCEN", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CDC", "representative_sort_key": "DCEN"}]
+        + [{"entry_id": f"DLF{j:02d}", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"CDL{j:02d}", "representative_sort_key": f"DLF{j:02d}"} for j in range(15)]
+    )
+    c2_15leaf_caught = False
+    try:
+        reg.solve_four_denominators_for_question(
+            r480_in + out_c2, question="E1", stratum_entry_ids=s480_ids,
+            unresolved_pairwise_edges=[("DCEN", f"DLF{j:02d}") for j in range(15)],
+            scenario_constraints=[
+                {"kind": "xor_edge_group", "trigger_node": "DCEN", "edges": [["DCEN", f"DLF{j:02d}"] for j in range(15)]},
+                {"kind": "implication", "if_node": "DCEN", "then_edge": ["DCEN", "DLF00"]},
+                {"kind": "implication", "if_node": "DCEN", "then_edge": ["DCEN", "DLF01"]},
+            ],
+        )
+    except reg.Gate0ARegistryError as exc:
+        c2_15leaf_caught = (exc.code == "ERR_INFEASIBLE_GLOBAL_SCENARIO_CONSTRAINTS")
+
+    # Feasible `xor_off`: A,B,C,D all verified, stratum={A}, D XOR {B-D, C-D} -> global_active_nodes MUST contain A,B,C,D + 1 edge!
+    abcd = [
+        {"entry_id": x, "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": f"C{x}", "representative_sort_key": x}
+        for x in ("A", "B", "C", "D")
+    ]
+    d_xoff = reg.solve_four_denominators_for_question(
+        abcd, question="E1", stratum_entry_ids=["A"],
+        unresolved_pairwise_edges=[("B", "D"), ("C", "D")],
+        scenario_constraints=[{"kind": "xor_edge_group", "trigger_node": "D", "edges": [["B", "D"], ["C", "D"]]}],
+    )
+    d_empty_proj = reg.solve_four_denominators_for_question(
+        abcd, question="E1", stratum_entry_ids=[],
+        unresolved_pairwise_edges=[("B", "D"), ("C", "D")],
+        scenario_constraints=[{"kind": "xor_edge_group", "trigger_node": "D", "edges": [["B", "D"], ["C", "D"]]}],
+    )
+    # Budget exceeded on ambiguous out-of-stratum component (`exact_feasibility_step_cap=1`) -> conservative hold!
+    d_bud = reg.solve_four_denominators_for_question(
+        r480_in + abcd[1:], question="E1", stratum_entry_ids=s480_ids,
+        unresolved_pairwise_edges=[("B", "D"), ("C", "D")],
+        scenario_constraints=[{"kind": "xor_edge_group", "trigger_node": "D", "edges": [["B", "D"], ["C", "D"]]}],
+        exact_feasibility_step_cap=1,
+    )
+    r_bud = reg.route_gate0a_question(d_bud, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    d_bud_empty = reg.solve_four_denominators_for_question(
+        abcd[1:], question="E1", stratum_entry_ids=[],
+        unresolved_pairwise_edges=[("B", "D"), ("C", "D")],
+        scenario_constraints=[{"kind": "xor_edge_group", "trigger_node": "D", "edges": [["B", "D"], ["C", "D"]]}],
+        exact_feasibility_step_cap=1,
+    )
+    r_bud_empty = reg.route_gate0a_question(d_bud_empty, stratum_name="R2_unexposed")
+    u21_ok = (
+        logic_infeas_caught and c2_15leaf_caught
+        and d_xoff["G_min"] == 1 and d_xoff["enrolled_min_witness"]["global_active_nodes"] == ["A", "B", "C", "D"]
+        and len(d_xoff["enrolled_min_witness"]["global_active_unresolved_edges"]) == 1
+        and d_empty_proj["G_max"] == 0 and d_empty_proj["enrolled_min_witness"]["global_active_nodes"] == ["A", "B", "C", "D"]
+        and len(d_empty_proj["enrolled_min_witness"]["global_active_unresolved_edges"]) == 1
+        and d_bud["global_feasibility_status"] == "UNPROVEN_BUDGET_EXCEEDED"
+        and r_bud["routing_decision"] == "STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY"
+        and r_bud_empty["routing_decision"] == "STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY"
+    )
+    tests["u21_out_of_stratum_infeasibility_global_witnesses_and_budget_hold"] = {
+        "logic_15bit_rej": logic_infeas_caught, "c2_15leaf_rej": c2_15leaf_caught,
+        "xoff_g_nodes": len(d_xoff["enrolled_min_witness"]["global_active_nodes"]),
+        "bud_route": r_bud["routing_decision"], "pass": u21_ok,
+    }
+
+    # u22: Codex #1 §393.3 #3 & Codex #2 §231 #1: Infeasible baseline with C=UNKNOWN (and C=VERIFIED_ILLEGAL)
+    #   must NOT pollute compatible-scenario control flags when C never survives as representative in 481->480 XOR!
+    u22_base_unk = [dict(r) for r in u7_481]
+    u22_base_unk[2]["loc_control_state"] = "UNKNOWN"
+    d_22_unk = reg.solve_four_denominators_for_question(u22_base_unk, question="E1", unresolved_pairwise_edges=[("A", "C"), ("B", "C")], scenario_constraints=xor_c)
+    r_22_unk = reg.route_gate0a_question(d_22_unk, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    u22_base_ill = [dict(r) for r in u7_481]
+    u22_base_ill[2]["loc_control_state"] = "VERIFIED_ILLEGAL"
+    d_22_ill = reg.solve_four_denominators_for_question(u22_base_ill, question="E1", unresolved_pairwise_edges=[("A", "C"), ("B", "C")], scenario_constraints=xor_c)
+    r_22_ill = reg.route_gate0a_question(d_22_ill, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    u22_ok = (
+        d_22_unk["confirmed_baseline_control_diagnostic"]["has_unknown_control_status"] is True
+        and d_22_unk["confirmed_baseline_control_diagnostic"]["confirmed_baseline_scenario_feasible"] is False
+        and d_22_unk["any_scenario_has_unknown_control_status"] is False
+        and d_22_unk["G_controlled_min"] == 480 and d_22_unk["G_controlled_max"] == 480
+        and d_22_unk["all_compatible_scenarios_globally_controllable"] is True
+        and r_22_unk["routing_decision"] == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        and d_22_ill["any_scenario_has_verified_illegal_control"] is False
+        and r_22_ill["routing_decision"] == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        and d_both_ctrl["proven_uncontrollable_witness"]["scenario_index"] is not None
+        and "global_active_nodes" in d_both_ctrl["proven_uncontrollable_witness"]
+    )
+    tests["u22_infeasible_baseline_control_isolation_and_replayable_ctrl_witnesses"] = {
+        "unk_route": r_22_unk["routing_decision"], "ill_route": r_22_ill["routing_decision"],
+        "unk_flag": d_22_unk["any_scenario_has_unknown_control_status"], "pass": u22_ok,
+    }
+
+    # u23: Codex #1 §393.4 (`oracle.py` 7 variants, `bounds.py` lowercase S/P, `core.py` COMPLETE_HITS+0 rows)
+    #      & Codex #2 §231 #3 (per-entry loc_complete=True + non-empty incomplete_sources on 0 records,
+    #      `protein_graph_complete="false"` rejected, `protein_graph_complete=None` conservative hold, alias collision rejected)!
+    # (1) Lowercase Rfam keys share family -> [479, 479] PROVEN_FAIL (identical to uppercase!)
+    rfam_lc = {e: ([] if e not in ("P000", "P001") else ["RF00001"]) for e in eids_480}
+    rfam_lc_map = {(e.lower() if e in ("P000", "P001") else e): v for e, v in rfam_lc.items()}
+    c_lc_rfam = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480,
+        retrieval_completeness=_full_comp(eids_480), ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok, s_entity_edges=[], p_entity_edges=[],
+        protein_graph_complete=True, entry_rfam_families=rfam_lc_map, adjudication_manifest=adj_480,
+        conditional_independence_attestation_e1=_mk_ci_att(["R2_unexposed"]),
+    )
+    # (2) Lowercase protein map keys in direct `build_conflict_feature_groups_and_edges` -> S/P conflict preserved (`[1,1]`)!
+    fg_lc, cp_lc, _ = cen.build_conflict_feature_groups_and_edges(
+        in_frame_entry_ids=["E1", "E2"], entry_prot_entities={"e1": ["p1"], "e2": ["p2"]},
+        s_entity_edges=[("P1", "P2")], p_entity_edges=[],
+    )
+    # (3) Explicit RFAM_HIT missing family list -> conflict_graph_complete=False -> UNPROVEN stop + worklist >= 2!
+    rfam_hit_empty_st = {e: ("RFAM_HIT" if e in ("P000", "P001") else "RFAM_NO_HIT") for e in eids_480}
+    c_hit_nofam = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480[:10],
+        retrieval_completeness=_full_comp(eids_480[:10]), ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok, s_entity_edges=[], p_entity_edges=[],
+        protein_graph_complete=True, rna_rfam_status_by_entry={k: v for k, v in rfam_hit_empty_st.items() if k in eids_480[:10]},
+    )
+    # (4) Unscreened short RNA + explicit RFAM_NO_HIT contradiction -> conflict_graph_complete=False!
+    c_short_contra = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480[:10],
+        retrieval_completeness=_full_comp(eids_480[:10]), ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok, s_entity_edges=[], p_entity_edges=[],
+        protein_graph_complete=True, rna_rfam_status_by_entry={e: "RFAM_NO_HIT" for e in eids_480[:10]},
+        unscreened_short_rna_entries=["P000", "P001"],
+    )
+    # (5) Per-entry loc_complete=True + non-empty incomplete_sources=["BMRB"] -> aux_e1_complete=False!
+    comp_contra_bmrb = _full_comp(["XR1"])
+    comp_contra_bmrb["per_entry_modality_complete"]["XR1"]["localization_incomplete_sources"] = ["BMRB"]
+    c_inc_contra = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr],
+        retrieval_completeness=comp_contra_bmrb, ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True, rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT"},
+    )
+    # (6) 5 sources COMPLETE + per-entry loc_complete=True with incomplete_sources=["EuropePMC"] + 0 records -> STOP_COVERAGE_INCOMPLETE_AUXILIARY (NEVER EMPTY!)
+    comp_zero_contra = {
+        "frame_complete": True, "global_loc_sources_complete": True, "global_scat_sources_complete": True,
+        "queried_sources": {"RCSB_SEARCH": "COMPLETE_ZERO", "RCSB_GRAPHQL": "COMPLETE_ZERO", "SASBDB": "COMPLETE", "BMRB": "COMPLETE", "EuropePMC": "COMPLETE"},
+        "per_entry_modality_complete": {"GHOST": {"localization_complete": True, "scattering_complete": True, "localization_incomplete_sources": ["EuropePMC"]}},
+    }
+    c_z_contra = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[],
+        retrieval_completeness=comp_zero_contra, ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+    )
+    # (7) RCSB_SEARCH COMPLETE_ZERO with 1 entry AND reverse COMPLETE_HITS with 0 entries -> STOP_COVERAGE_INCOMPLETE_FRAME!
+    comp_cz_1 = _full_comp(["XR1"]); comp_cz_1["queried_sources"]["RCSB_SEARCH"] = "COMPLETE_ZERO"
+    c_cz_1 = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[one_xr],
+        retrieval_completeness=comp_cz_1, ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"], "XR1": ["XR1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True, rna_rfam_status_by_entry={"XR1": "RFAM_NO_HIT"},
+    )
+    c_ch_0 = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[],
+        retrieval_completeness=_full_comp([]), ncbi_parents=syn_nodes,
+        historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+    )
+    # (8) protein_graph_complete="false" rejected; None -> conservative EXPOSURE_UNKNOWN; alias collision rejected!
+    pg_str_rej = alias_rej = False
+    try:
+        cen.compute_exact_card7b_r1_to_r4_exposure(target_entry_ids=["E1"], entry_prot_entities={"H1": ["P0"], "E1": ["P1"]}, historical_entry_ids=["H1"], s_entity_edges=[], p_entity_edges=[], protein_graph_complete="false")  # type: ignore[arg-type]
+    except cen.Gate0AInputError:
+        pg_str_rej = True
+    exp_none = cen.compute_exact_card7b_r1_to_r4_exposure(target_entry_ids=["E1"], entry_prot_entities={"H1": ["P0"], "E1": ["P1"]}, historical_entry_ids=["H1"], s_entity_edges=[], p_entity_edges=[])
+    try:
+        cen.canonicalize_entry_keyed_map({"1abc": ["P1"], "1ABC": ["P2"]}, map_name="test_alias")
+    except cen.Gate0AInputError:
+        alias_rej = True
+
+    r2_lc_d = c_lc_rfam["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_denominators"]
+    r2_lc_r = c_lc_rfam["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]
+    u23_ok = (
+        r2_lc_d["G_min"] == 479 and r2_lc_d["G_max"] == 479 and r2_lc_r["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_UNDERPOWERED_OR_UNCONTROLLABLE"
+        and len(fg_lc) == 1 and fg_lc[0]["members"] == ["E1", "E2"]
+        and (not c_hit_nofam["retrieval_completeness_ledger"]["conflict_graph_complete"]) and c_hit_nofam["separate_rna_rfam_audit"]["n_rfam_contradictions"] == 2
+        and (not c_short_contra["retrieval_completeness_ledger"]["conflict_graph_complete"]) and c_short_contra["separate_rna_rfam_audit"]["n_rfam_contradictions"] == 2
+        and (not c_inc_contra["retrieval_completeness_ledger"]["all_in_frame_e1_aux_complete"])
+        and c_z_contra["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_AUXILIARY"
+        and c_cz_1["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and c_ch_0["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and pg_str_rej and (not exp_none["protein_graph_complete"]) and exp_none["per_entry_exposure"]["E1"]["R2_status"] == "EXPOSURE_UNKNOWN" and alias_rej
+    )
+    tests["u23_unified_canonical_maps_rfam_and_coverage_conservation"] = {
+        "lc_rfam_G": [r2_lc_d["G_min"], r2_lc_d["G_max"]],
+        "zero_contra_route": c_z_contra["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"],
+        "ch0_route": c_ch_0["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"], "pass": u23_ok,
+    }
+
+    # u24: Codex #1 §393.5 (`date.py`) & Codex #2 §231 #2:
+    #   - T25:00:00Z, T99:99:99Z, and TZ rollover > authorized_capture_date_iso rejected!
+    #   - Unsubstantiated single-chain mark stays unresolved (never shrinks G_max); audited single-chain confirms ineligible!
+    #   - E2 negative without paired key, with nonexistent key, or without evidence_ref stays UNRESOLVED ([0, 1], NEVER EMPTY)!
+    #   - {L1, L2} verified + S1 verified with negative ONLY on L1 -> E2 UNRESOLVED ([0,1], worklist has L2), E1=VERIFIED;
+    #     adding verified negative on L2 via `e2_pair_assessments` -> E2 INELIGIBLE (`E2_COMPAT_CONFIRMED_INCOMPATIBLE`), E1=VERIFIED!
+    ts_25 = reg.adjudicate_single_evidence_record(_mk_verified_adj("9D1", "localization", "L1", source_ts="2026-01-01T25:00:00Z"), modality="localization", authorized_capture_date_iso="2026-12-31")
+    ts_99 = reg.adjudicate_single_evidence_record(_mk_verified_adj("9D1", "localization", "L1", source_ts="2026-01-01T99:99:99Z"), modality="localization", authorized_capture_date_iso="2026-12-31")
+    ts_tz_roll = reg.adjudicate_single_evidence_record(_mk_verified_adj("9D1", "localization", "L1", source_ts="2026-12-31T23:30:00-05:00"), modality="localization", authorized_capture_date_iso="2026-12-31")
+    sc_unsub = reg.adjudicate_single_evidence_record({"record_id": "SC1", "is_separate_single_chain_marks_only": True}, modality="localization")
+    sc_aud = reg.adjudicate_single_evidence_record({
+        "record_id": "SC2", "stable_record_key": "K_SC2", "source_db": "CURATED", "source_timestamp": "2026-01-01T00:00:00Z",
+        "reviewer_id": "R1", "evidence_rationale": "Only individual single-chain clips", "adjudication_mode": "audited_adjudication_manifest",
+        "is_separate_single_chain_marks_only": True,
+    }, modality="localization", authorized_capture_date_iso="2026-12-31")
+
+    def _e2_check(locs: List[Dict[str, Any]], scats: List[Dict[str, Any]]) -> Dict[str, Any]:
+        return reg.build_cartesian_registry([{
+            "entry_id": "9E2", "in_frame": True, "method": "X-ray", "loc_retrieval_complete": True, "scat_retrieval_complete": True,
+            "localization_records": locs, "scattering_records": scats,
+        }])["in_frame_records"][0]
+
+    l1 = _mk_verified_adj("9E2", "localization", "L1")
+    l2 = _mk_verified_adj("9E2", "localization", "L2")
+    e2_nokey = _e2_check([l1], [_mk_verified_adj("9E2", "scattering", "S1", paired_loc_key=None, e2_compat=False, e2_compat_ref="REF_NEG")])
+    e2_badkey = _e2_check([l1], [_mk_verified_adj("9E2", "scattering", "S1", paired_loc_key="L_NOPE", e2_compat=False, e2_compat_ref="REF_NEG")])
+    e2_noref = _e2_check([l1], [_mk_verified_adj("9E2", "scattering", "S1", paired_loc_key="L1", e2_compat=False, e2_compat_ref=None)])
+    e2_partial = _e2_check([l1, l2], [_mk_verified_adj("9E2", "scattering", "S1", paired_loc_key="L1", e2_compat=False, e2_compat_ref="REF_NEG_L1")])
+    s_exh = _mk_verified_adj("9E2", "scattering", "S1", paired_loc_key="L1", e2_compat=False, e2_compat_ref="REF_NEG_L1")
+    s_exh["e2_pair_assessments"] = [{"loc_record_key": "L2", "compatible": False, "evidence_ref": "REF_NEG_L2"}]
+    e2_exh = _e2_check([l1, l2], [s_exh])
+    u24_ok = (
+        ts_25["tier_status"] == "unresolved" and ts_99["tier_status"] == "unresolved" and ts_tz_roll["tier_status"] == "unresolved"
+        and sc_unsub["tier_status"] == "unresolved" and sc_aud["tier_status"] == "confirmed_ineligible"
+        and e2_nokey["e2_question_eligibility"] == "UNRESOLVED"
+        and e2_badkey["e2_question_eligibility"] == "UNRESOLVED"
+        and e2_noref["e2_question_eligibility"] == "UNRESOLVED"
+        and e2_partial["e1_question_eligibility"] == "VERIFIED" and e2_partial["e2_question_eligibility"] == "UNRESOLVED"
+        and len(e2_partial["e2_unverified_candidate_pairs"]) == 1 and e2_partial["e2_unverified_candidate_pairs"][0]["loc_stable_record_key"] == "L2"
+        and e2_exh["e1_question_eligibility"] == "VERIFIED" and e2_exh["e2_question_eligibility"] == "INELIGIBLE"
+        and e2_exh["e2_compat_status"] == "E2_COMPAT_CONFIRMED_INCOMPATIBLE"
+    )
+    tests["u24_e2_pairwise_negative_coverage_single_chain_prov_and_full_iso_time"] = {
+        "bad_times_unres": (ts_25["tier_status"] == ts_99["tier_status"] == ts_tz_roll["tier_status"] == "unresolved"),
+        "partial_e2": e2_partial["e2_question_eligibility"], "exh_e2": e2_exh["e2_question_eligibility"], "pass": u24_ok,
+    }
+
+
+    # u25: Codex #1 §395.3 (`nest.py`, `scope.py`, `extra.py`):
+    #   - Joint nested (`E2 ⊆ E1`) solver closes `nest.py` (`B, C` E1-verified E2-ineligible, `A` E1/E2-unr,
+    #     confirmed `AB, BC`, `mutex([AB, BC])` -> E2 MUST be `[0, 0]`, `EMPTY_REAL_ESTIMAND`, invariant to order!);
+    #   - Explicit constraint `scope`: `scope.py` (`A` E1/E2-unr, `B` E1-unr E2-inelig, `shared_decision_group([A,B])`):
+    #     `scope="E1"`/`"SHARED_GRAPH"` -> `E2=[0,1]`; explicit `scope="BOTH_SEPARATE"` -> `E2=[0,0]`;
+    #   - `extra.py`: constraint referencing unregistered ID -> `ERR_CONSTRAINT_REFERENCES_UNREGISTERED_ENTRY_ID`;
+    #   - Embedded deterministic 216-case 3-node joint nested `(E1, E2)` brute-force cross-check (`0` errors)!
+    nest_recs = [
+        {"entry_id": "A", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "UNRESOLVED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CA", "representative_sort_key": "A"},
+        {"entry_id": "B", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CB", "representative_sort_key": "B"},
+        {"entry_id": "C", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CC", "representative_sort_key": "C"},
+    ]
+    nest_c = [{"kind": "mutex_edge_group", "edges": [["A", "B"], ["B", "C"]]}]
+    d_nest_e1 = reg.solve_four_denominators_for_question(nest_recs, question="E1", confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=nest_c)
+    d_nest_e2 = reg.solve_four_denominators_for_question(nest_recs, question="E2", confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=nest_c)
+    d_nest_e2_rev = reg.solve_four_denominators_for_question(list(reversed(nest_recs)), question="E2", confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=nest_c)
+    r_nest_e2 = reg.route_gate0a_question(d_nest_e2, stratum_name="R2_unexposed")
+    d_nest_nomutex = reg.solve_four_denominators_for_question(nest_recs, question="E2", confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=[])
+    nest_a_ver = [dict(nest_recs[0], e1_question_eligibility="VERIFIED"), nest_recs[1], nest_recs[2]]
+    nest_infeas = False
+    try:
+        reg.solve_four_denominators_for_question(nest_a_ver, question="E2", confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=nest_c)
+    except reg.Gate0ARegistryError as exc:
+        nest_infeas = (exc.code == "ERR_INFEASIBLE_GLOBAL_SCENARIO_CONSTRAINTS")
+
+    scope_recs = [
+        {"entry_id": "A", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "UNRESOLVED", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL", "control_cluster_id": "CA", "representative_sort_key": "A"},
+        {"entry_id": "B", "e1_question_eligibility": "UNRESOLVED", "e2_question_eligibility": "INELIGIBLE", "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN", "control_cluster_id": "CB", "representative_sort_key": "B"},
+    ]
+    d_sc_e1 = reg.solve_four_denominators_for_question(scope_recs, question="E2", scenario_constraints=[{"kind": "shared_decision_group", "scope": "E1", "nodes": ["A", "B"]}])
+    d_sc_def = reg.solve_four_denominators_for_question(scope_recs, question="E2", scenario_constraints=[{"kind": "shared_decision_group", "nodes": ["A", "B"]}])
+    d_sc_both = reg.solve_four_denominators_for_question(scope_recs, question="E2", scenario_constraints=[{"kind": "shared_decision_group", "scope": "BOTH_SEPARATE", "nodes": ["A", "B"]}])
+
+    unreg_rej = False
+    try:
+        reg.solve_four_denominators_for_question(scope_recs, question="E1", scenario_constraints=[{"kind": "shared_decision_group", "nodes": ["A", "GHOST_999"]}])
+    except reg.Gate0ARegistryError as exc:
+        unreg_rej = (exc.code == "ERR_CONSTRAINT_REFERENCES_UNREGISTERED_ENTRY_ID")
+    # Known protocol-excluded out-of-frame ID is NOT rejected as unregistered (treated cleanly as known ineligible False!)
+    d_oof_ok = reg.solve_four_denominators_for_question(scope_recs, question="E1", known_out_of_frame_ids=["OOF_EXCL"], scenario_constraints=[{"kind": "shared_decision_group", "nodes": ["A", "OOF_EXCL"]}])
+
+    # Embedded INDEPENDENT 8x8 bitmask brute-force cross-check across ALL 216 joint `(E1, E2)` cases
+    # verifying exact infeasibility, exact `[G_min, G_max]`, AND bit-exact outcome-vector SHA-256 (`Codex #2 §235`)!
+    import itertools as _it
+    joint_states_per_node = [("VERIFIED", "INELIGIBLE"), ("UNRESOLVED", "UNRESOLVED"), ("UNRESOLVED", "INELIGIBLE")]
+    joint_bf_checked = 0
+    joint_bf_mismatches = 0
+    u25_codes: List[str] = []
+    u25_counts_by_code: Dict[str, int] = {"X": 0, "00": 0, "01": 0, "02": 0}
+    for elig_3 in _it.product(joint_states_per_node, repeat=3):  # 27
+        j_recs = [
+            {"entry_id": nm, "e1_question_eligibility": e1s, "e2_question_eligibility": e2s,
+             "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "VERIFIED_LEGAL",
+             "control_cluster_id": f"C{nm}", "representative_sort_key": nm}
+            for nm, (e1s, e2s) in zip(("A", "B", "C"), elig_3)
+        ]
+        for st_sub in ([], ["A"], ["A", "B"], ["A", "B", "C"]):  # 4
+            st_set_bf = set(st_sub)
+            for idx_sc, sc_c in enumerate((nest_c, [{"kind": "shared_decision_group", "scope": "E1", "nodes": ["A", "B"]}])):  # 2 -> 216
+                # Independent 8x8 mask brute force on chain A--B--C
+                bf_gs: List[int] = []
+                for m1 in range(8):
+                    for m2 in range(8):
+                        if (m2 & ~m1) != 0:
+                            continue  # E2 must be subset of E1!
+                        ok_elig = True
+                        for bit_i, (e1s, e2s) in enumerate(elig_3):
+                            b1 = bool((m1 >> bit_i) & 1)
+                            b2 = bool((m2 >> bit_i) & 1)
+                            if (e1s == "VERIFIED" and not b1) or (e1s == "INELIGIBLE" and b1):
+                                ok_elig = False; break
+                            if (e2s == "VERIFIED" and not b2) or (e2s == "INELIGIBLE" and b2):
+                                ok_elig = False; break
+                        if not ok_elig:
+                            continue
+                        a1, b1_v, c1 = bool(m1 & 1), bool(m1 & 2), bool(m1 & 4)
+                        if idx_sc == 0:  # mutex([AB, BC]) on E1
+                            if (a1 and b1_v) and (b1_v and c1):
+                                continue
+                        else:  # shared_decision_group(scope="E1", nodes=["A", "B"])
+                            if a1 != b1_v:
+                                continue
+                        proj2 = [nm for bi, nm in enumerate(("A", "B", "C")) if ((m2 >> bi) & 1) and nm in st_set_bf]
+                        p2s = set(proj2)
+                        internal_edges = int("A" in p2s and "B" in p2s) + int("B" in p2s and "C" in p2s)
+                        bf_gs.append(len(proj2) - internal_edges)
+                exp_code = "X" if not bf_gs else f"{min(bf_gs)}{max(bf_gs)}"
+                try:
+                    out_e2 = reg.solve_four_denominators_for_question(j_recs, question="E2", stratum_entry_ids=st_sub, confirmed_pairwise_edges=[("A", "B"), ("B", "C")], scenario_constraints=sc_c)
+                    w_min = out_e2["enrolled_min_witness"]; w_max = out_e2["enrolled_max_witness"]
+                    assert w_min is not None and w_max is not None
+                    assert set(w_min["global_e2_active_nodes"]).issubset(set(w_min["global_e1_active_nodes"]))
+                    assert set(w_max["global_e2_active_nodes"]).issubset(set(w_max["global_e1_active_nodes"]))
+                    act_code = f"{out_e2['G_min']}{out_e2['G_max']}"
+                except reg.Gate0ARegistryError as exc:
+                    assert exc.code == "ERR_INFEASIBLE_GLOBAL_SCENARIO_CONSTRAINTS"
+                    act_code = "X"
+                joint_bf_checked += 1
+                if act_code != exp_code:
+                    joint_bf_mismatches += 1
+                u25_codes.append(act_code)
+                u25_counts_by_code[act_code] = u25_counts_by_code.get(act_code, 0) + 1
+
+    u25_vec_sha256 = hashlib.sha256(",".join(u25_codes).encode("ascii")).hexdigest()
+    u25_ok = (
+        d_nest_e1["G_min"] == 1 and d_nest_e1["G_max"] == 1
+        and d_nest_e2["G_min"] == 0 and d_nest_e2["G_max"] == 0
+        and d_nest_e2["enrolled_min_witness"]["global_e1_active_nodes"] == ["B", "C"]
+        and d_nest_e2["enrolled_min_witness"]["global_e2_active_nodes"] == []
+        and d_nest_e2_rev["G_min"] == 0 and d_nest_e2_rev["G_max"] == 0
+        and r_nest_e2["routing_decision"] == "EMPTY_REAL_ESTIMAND"
+        and d_nest_nomutex["G_min"] == 0 and d_nest_nomutex["G_max"] == 1
+        and nest_infeas
+        and d_sc_e1["G_min"] == 0 and d_sc_e1["G_max"] == 1
+        and d_sc_def["G_min"] == 0 and d_sc_def["G_max"] == 1
+        and d_sc_both["G_min"] == 0 and d_sc_both["G_max"] == 0
+        and unreg_rej and d_oof_ok["G_min"] == 0 and d_oof_ok["G_max"] == 1
+        and joint_bf_checked == 216 and joint_bf_mismatches == 0
+        and u25_counts_by_code == {"X": 4, "00": 132, "01": 75, "02": 5}
+        and u25_vec_sha256 == "863120a6a7da5618956a39c2d29b091e84a3cb149b6abba8ade8e9d95446ec42"
+    )
+    tests["u25_joint_nested_e2_subset_e1_scope_unreg_id_and_216_bf"] = {
+        "nest_e2_bounds": [d_nest_e2["G_min"], d_nest_e2["G_max"]], "nest_e2_route": r_nest_e2["routing_decision"],
+        "scope_e1_vs_both": [[d_sc_e1["G_min"], d_sc_e1["G_max"]], [d_sc_both["G_min"], d_sc_both["G_max"]]],
+        "unreg_rej": unreg_rej, "joint_bf_checked": joint_bf_checked, "joint_bf_mismatches": joint_bf_mismatches,
+        "u25_216_counts": u25_counts_by_code, "u25_216_vector_sha256": u25_vec_sha256, "pass": u25_ok,
+    }
+
+    # u26: Codex #1 §395.4 (`range.py`, `frame.py`) & Codex #2 §233 #1, #3:
+    #   - GraphQL 479 != 480 WITHOUT `unique_keys` -> STOP_COVERAGE_INCOMPLETE_FRAME (NEVER ELIGIBLE!);
+    #   - GraphQL COMPLETE with 0 != 480 -> STOP_COVERAGE_INCOMPLETE_FRAME;
+    #   - Search=0, raw=[] while GraphQL=1 -> STOP_COVERAGE_INCOMPLETE_FRAME (NEVER EMPTY!);
+    #   - `route_gate0a_question` rejects/holds hand-crafted `denom_report` missing `global_feasibility_status`
+    #     or missing `global_feasible_witness` -> STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY;
+    #   - Complete coverage + conservative outer bound -> `coverage_and_feasibility_complete=True`,
+    #     `bounds_and_control_exact=False`, `observed_counts_conditional_only=True`!
+    comp_gql479 = _full_comp(eids_480)
+    comp_gql479["source_accounting"] = {
+        "RCSB_SEARCH": {"raw_count": 480, "unique_count": 480},
+        "RCSB_GRAPHQL": {"raw_count": 479, "unique_count": 479},
+    }
+    c_gql479 = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480,
+        retrieval_completeness=comp_gql479, ncbi_parents=syn_nodes,
+        historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok, s_entity_edges=[], p_entity_edges=[],
+        protein_graph_complete=True, rna_rfam_status_by_entry={e: "RFAM_NO_HIT" for e in eids_480},
+        adjudication_manifest=adj_480, conditional_independence_attestation_e1=_mk_ci_att(["R2_unexposed"]),
+    )
+    comp_gql0_480 = _full_comp(eids_480)
+    comp_gql0_480["source_accounting"] = {"RCSB_GRAPHQL": {"raw_count": 0, "unique_count": 0}}
+    c_gql0 = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=raw_480[:5],
+        retrieval_completeness={**_full_comp(eids_480[:5]), "source_accounting": {"RCSB_GRAPHQL": {"raw_count": 0, "unique_count": 0}}},
+        ncbi_parents=syn_nodes, historical_entry_ids=h80_ids, entry_prot_entities=ent_map_ok,
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+        rna_rfam_status_by_entry={e: "RFAM_NO_HIT" for e in eids_480[:5]},
+    )
+    c_zero_gql1 = cen.run_gate0a_census_core(
+        snapshot_date_iso="2026-12-31", retrieval_utc="2026-12-31T00:00:00Z", raw_entries=[],
+        retrieval_completeness={
+            "frame_complete": True, "global_loc_sources_complete": True, "global_scat_sources_complete": True,
+            "queried_sources": {"RCSB_SEARCH": "COMPLETE", "RCSB_GRAPHQL": "COMPLETE", "SASBDB": "COMPLETE", "BMRB": "COMPLETE", "EuropePMC": "COMPLETE"},
+            "source_accounting": {"RCSB_SEARCH": {"raw_count": 0, "unique_count": 0}, "RCSB_GRAPHQL": {"raw_count": 1, "unique_count": 1}},
+        },
+        ncbi_parents=syn_nodes, historical_entry_ids=["H1"], entry_prot_entities={"H1": ["H1_1"]},
+        s_entity_edges=[], p_entity_edges=[], protein_graph_complete=True,
+    )
+    # Missing OR contradictory feasibility credentials (`Codex #2 §233 #3 & §235`) -> ALL STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY!
+    stub_no_status = {"question": "E1", "G_min": 0, "G_max": 0, "G_controlled_min": 0, "G_controlled_max": 0, "all_compatible_scenarios_globally_controllable": True, "enrolled_bounds_kind": "EXACT_COMPATIBLE_SCENARIO_EXTREMA", "controlled_bounds_kind": "EXACT_COMPATIBLE_SCENARIO_EXTREMA"}
+    stub_no_wit = {**stub_no_status, "G_min": 480, "G_max": 480, "G_controlled_min": 480, "G_controlled_max": 480, "global_feasibility_status": "PROVEN_FEASIBLE", "joint_nested_feasibility_verified": True, "global_feasible_witness": None}
+    empty_wit = {"G_realized": 0, "global_e1_active_nodes": [], "global_e2_active_nodes": [], "projected_active_nodes": [], "family_partition": [], "representative_ids": []}
+    # Contradiction 1: [480,480] with empty G_realized=0 witness from another empty stratum!
+    stub_480_empty_wit = {**stub_no_wit, "global_feasible_witness": empty_wit, "enrolled_min_witness": empty_wit, "enrolled_max_witness": empty_wit, "proven_reachable_G_values": [480]}
+    # Contradiction 2: [480,480] with G_realized=480 claimed but empty nodes/partition!
+    fake_480_empty_nodes = {**empty_wit, "G_realized": 480}
+    stub_480_fake_wit = {**stub_no_wit, "global_feasible_witness": fake_480_empty_nodes, "enrolled_min_witness": fake_480_empty_nodes, "enrolled_max_witness": fake_480_empty_nodes, "proven_reachable_G_values": [480]}
+    # Contradiction 3: [0,0] paired with G_realized=1 witness (must NEVER claim EMPTY!)
+    one_wit = {"G_realized": 1, "global_e1_active_nodes": ["A"], "global_e2_active_nodes": [], "projected_active_nodes": ["A"], "family_partition": [["A"]], "representative_ids": ["A"]}
+    stub_0_wit1 = {**stub_no_status, "global_feasibility_status": "PROVEN_FEASIBLE", "joint_nested_feasibility_verified": True, "global_feasible_witness": one_wit, "enrolled_min_witness": one_wit, "enrolled_max_witness": one_wit, "proven_reachable_G_values": [0]}
+    # Contradiction 4: valid witnesses for [480,480] + all_ctrl=True but G_ctrl_min=0 != 480!
+    stub_480_bad_ctrl = dict(d_cert, G_controlled_min=0)
+
+    r_stub0 = reg.route_gate0a_question(stub_no_status, stratum_name="R2_unexposed")
+    r_stub480 = reg.route_gate0a_question(stub_no_wit, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    r_contra1 = reg.route_gate0a_question(stub_480_empty_wit, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    r_contra2 = reg.route_gate0a_question(stub_480_fake_wit, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    r_contra3 = reg.route_gate0a_question(stub_0_wit1, stratum_name="R2_unexposed")
+    r_contra4 = reg.route_gate0a_question(stub_480_bad_ctrl, stratum_name="R2_unexposed", conditional_independence_attestation=_mk_ci_att(["R2_unexposed"]))
+    r_outer_disc = reg.route_gate0a_question(d_big, stratum_name="R2_unexposed")
+    all_contras_halted = all(
+        rr["routing_decision"] == "STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY"
+        for rr in (r_stub0, r_stub480, r_contra1, r_contra2, r_contra3, r_contra4)
+    )
+    u26_ok = (
+        c_gql479["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and c_gql0["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and c_zero_gql1["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"] == "STOP_COVERAGE_INCOMPLETE_FRAME"
+        and all_contras_halted
+        and r_outer_disc["coverage_and_feasibility_complete"] is True
+        and r_outer_disc["bounds_and_control_exact"] is False
+        and r_outer_disc["observed_counts_conditional_only"] is True
+    )
+    tests["u26_framework_graphql_conservation_and_feasibility_credentials"] = {
+        "gql479_route": c_gql479["stratified_by_deexposure_rule_R1_to_R4"]["R2"]["unexposed_E1_routing"]["routing_decision"],
+        "zero_gql1_route": c_zero_gql1["overall_in_frame_all_exposure_strata"]["E1_routing"]["routing_decision"],
+        "all_6_bad_or_contradictory_credentials_halted": all_contras_halted,
+        "outer_cond_only": r_outer_disc["observed_counts_conditional_only"], "pass": u26_ok,
+    }
+
+
+    # u27: Codex #1 §399.2 — ALL 7 control-witness / control-flag summary contradictions + 4 native controls + Priority 1 override!
+    recs_480_leg = [
+        {"entry_id": f"M{i:03d}", "e1_question_eligibility": "VERIFIED", "e2_question_eligibility": "INELIGIBLE",
+         "loc_control_state": "VERIFIED_LEGAL", "scat_control_state": "UNKNOWN",
+         "control_cluster_id": f"CM{i:03d}", "representative_sort_key": f"M{i:03d}"}
+        for i in range(480)
+    ]
+    recs_480_ill = [dict(recs_480_leg[0], loc_control_state="VERIFIED_ILLEGAL")] + recs_480_leg[1:]
+    recs_480_unk = [dict(recs_480_leg[0], loc_control_state="UNKNOWN")] + recs_480_leg[1:]
+
+    d_480_leg = reg.solve_four_denominators_for_question(recs_480_leg, question="E1")
+    d_480_ill = reg.solve_four_denominators_for_question(recs_480_ill, question="E1")
+    d_480_unk = reg.solve_four_denominators_for_question(recs_480_unk, question="E1")
+    d_empty_nat = reg.solve_four_denominators_for_question([], question="E1")
+
+    ci_r2 = _mk_ci_att(["R2_unexposed"])
+    # 4 native controls
+    rt_nat_leg = reg.route_gate0a_question(d_480_leg, stratum_name="R2_unexposed", conditional_independence_attestation=ci_r2)
+    rt_nat_ill = reg.route_gate0a_question(d_480_ill, stratum_name="R2_unexposed", conditional_independence_attestation=ci_r2)
+    rt_nat_unk = reg.route_gate0a_question(d_480_unk, stratum_name="R2_unexposed", conditional_independence_attestation=ci_r2)
+    rt_nat_emp = reg.route_gate0a_question(d_empty_nat, stratum_name="R2_unexposed", conditional_independence_attestation=ci_r2)
+    nat_4_ok = (
+        rt_nat_leg["routing_decision"] == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        and rt_nat_ill["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_UNDERPOWERED_OR_UNCONTROLLABLE"
+        and rt_nat_unk["routing_decision"] == "STOP_CONFIRMATORY_UNPROVEN_CONSERVATIVE_HOLD"
+        and rt_nat_emp["routing_decision"] == "EMPTY_REAL_ESTIMAND"
+    )
+
+    # 7 single-field contradictions from Codex #1 §399.2
+    contradictory_7 = [
+        {**d_480_leg, "proven_uncontrollable_witness": d_480_ill["proven_uncontrollable_witness"]},
+        {**d_480_leg, "unknown_control_witness": d_480_unk["unknown_control_witness"]},
+        {**d_480_leg, "any_scenario_has_unknown_control_status": True},
+        {**d_480_leg, "any_scenario_has_verified_illegal_control": True},
+        {**d_480_leg, "exact_ctrl_enumeration_completed": False},
+        {**d_empty_nat, "proven_uncontrollable_witness": d_480_ill["proven_uncontrollable_witness"]},
+        {**d_480_unk, "proven_uncontrollable_witness": d_480_ill["proven_uncontrollable_witness"]},
+    ]
+    all_7_halted_p15 = True
+    all_7_frame_p1_first = True
+    for bad_d in contradictory_7:
+        rr = reg.route_gate0a_question(bad_d, stratum_name="R2_unexposed", conditional_independence_attestation=ci_r2)
+        if rr["routing_decision"] != "STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY" or rr["power_audit"] is not None:
+            all_7_halted_p15 = False
+        rr_f = reg.route_gate0a_question(bad_d, stratum_name="R2_unexposed", frame_retrieval_complete=False, conditional_independence_attestation=ci_r2)
+        if rr_f["routing_decision"] != "STOP_COVERAGE_INCOMPLETE_FRAME":
+            all_7_frame_p1_first = False
+
+    # Also confirm native legitimate simultaneous unknown + proven_uncontrollable (`u10`'s `d_both_ctrl`) still passes credentials cleanly!
+    rt_both_nat = reg.route_gate0a_question(d_both_ctrl, stratum_name="R2_unexposed")
+    u27_ok = nat_4_ok and all_7_halted_p15 and all_7_frame_p1_first and rt_both_nat["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_G_LT_6"
+    tests["u27_codex1_399_control_witness_and_flag_self_consistency"] = {
+        "nat_4_ok": nat_4_ok, "all_7_halted_p15_no_power": all_7_halted_p15,
+        "all_7_frame_p1_first": all_7_frame_p1_first, "both_nat_route": rt_both_nat["routing_decision"], "pass": u27_ok,
+    }
+
+
+    # u28: V1.0 Live-Readiness Guards (§401.3 cap guard, 10-file local_assets + 1:1 H80 seq_sha256,
+    #      pure-stdlib Protenix CCD counter, solvent-safe polymer-complete BA1 parser, mandatory
+    #      unique_keys_sha256 & isolated historical_80_fetch_receipt, and mock live_worker end-to-end!)
+    # (a) §401.3 exact_comp_state_cap < exact_ctrl_global_cap hard rejection
+    cap_guard_ok = False
+    try:
+        reg.solve_four_denominators_for_question([], question="E1", exact_comp_state_cap=8, exact_ctrl_global_cap=16)
+    except reg.Gate0ARegistryError as exc:
+        cap_guard_ok = (exc.code == "ERR_COMPONENT_STATE_CAP_LT_CTRL_STATE_CAP")
+
+    # (b) V1.0 local_assets & historical_80 strict validators reject missing bytes / Rfam index / mismatched seq_sha256
+    u28_tmp = Path(tempfile.mkdtemp(prefix="c8_g0a_u28_"))
+    try:
+        la_v10_ok = {
+            "schema": LOCAL_ASSETS_MANIFEST_SCHEMA,
+            "assets": {k: {"path": f"/synth/{k}", "bytes": 128, "sha256": hashlib.sha256(f"V10_{k}".encode()).hexdigest(), "version": "1.0"} for k in REQUIRED_LOCAL_ASSET_KEYS},
+            "rfam_cm_index_files": {k: {"path": f"/synth/{k}", "bytes": 64, "sha256": hashlib.sha256(f"V10_{k}".encode()).hexdigest(), "version": "14.9"} for k in REQUIRED_RFAM_INDEX_KEYS},
+            "rfam_provenance_ledger": {"path": "/synth/ledger.json", "bytes": 64, "sha256": hashlib.sha256(b"V10_LED").hexdigest(), "version": "1.0"},
+        }
+        la_miss_idx = json.loads(json.dumps(la_v10_ok))
+        del la_miss_idx["rfam_cm_index_files"]["Rfam.cm.i1p"]
+        miss_rfidx_rej = False
+        try:
+            cen.validate_local_assets_manifest_v1_0_strict(la_miss_idx)
+        except cen.Gate0AInputError:
+            miss_rfidx_rej = True
+
+        h80_ids_u28 = [f"H{i:03d}" for i in range(80)]
+        h80_seqs_u28 = {f"{h}_1": "ACDEFGHIKLMNPQRSTVWY" for h in h80_ids_u28}
+        h80_v10_ok = {
+            "schema": HISTORICAL_80_MANIFEST_SCHEMA,
+            "source_ledgers": {k: {"path": f"/synth/{k}.json", "bytes": 64, "sha256": hashlib.sha256(f"SL_{k}".encode()).hexdigest(), "version": "1.0"} for k in REQUIRED_H80_LEDGER_KEYS},
+            "historical_80_pdb_ids": h80_ids_u28,
+            "entry_to_protein_entities": {h: [f"{h}_1"] for h in h80_ids_u28},
+            "entity_to_prot_seq_sha256": {ek: hashlib.sha256(s.encode("utf-8")).hexdigest() for ek, s in h80_seqs_u28.items()},
+        }
+        h80_bad_dom = json.loads(json.dumps(h80_v10_ok))
+        del h80_bad_dom["entity_to_prot_seq_sha256"]["H079_1"]
+        bad_h80_dom_rej = False
+        try:
+            cen.validate_historical_80_manifest_v1_0_strict(h80_bad_dom)
+        except cen.Gate0AInputError:
+            bad_h80_dom_rej = True
+
+        # (c) Pure-stdlib Protenix CCD heavy-atom counter on synthetic mini-CIF
+        mini_cif = u28_tmp / "mini_components.cif"
+        mini_cif.write_text(
+            "data_MSE\nloop_\n_chem_comp_atom.atom_id\n_chem_comp_atom.type_symbol\n_chem_comp_atom.pdbx_leaving_atom_flag\n"
+            "N N N\nCA C N\nC C N\nO O N\nCB C N\nCG C N\nSE SE N\nCE C N\nOXT O Y\nH H N\n"
+            "data_MG\n_chem_comp_atom.type_symbol MG\n_chem_comp_atom.pdbx_leaving_atom_flag N\n",
+            encoding="utf-8",
+        )
+        ccd_res = cen.load_protenix_ccd_heavy_atom_counts(mini_cif, ["MSE", "MG"])
+        ccd_ok = (ccd_res == {"MSE": 8, "MG": 1})
+
+        # (d) Solvent-safe polymer-complete BA1 parser vs unaccounted polymer asym rejection
+        gql_water_ok = {
+            "rcsb_id": "8WAT",
+            "rcsb_accession_info": {"initial_release_date": "2026-08-01T00:00:00Z"},
+            "exptl": [{"method": "X-RAY DIFFRACTION"}],
+            "rcsb_entry_info": {"polymer_entity_count": 2},
+            "rcsb_primary_citation": {"pdbx_database_id_DOI": "10.1000/wat", "pdbx_database_id_PubMed": 12345, "title": "Hydrated RNP"},
+            "pdbx_database_related": [],
+            "assemblies": [{
+                "rcsb_assembly_container_identifiers": {"assembly_id": "1"},
+                "rcsb_assembly_info": {"polymer_entity_instance_count": 2},
+                "pdbx_struct_assembly_gen": [{"asym_id_list": ["A", "B", "W1"], "oper_expression": "1"}],
+                "polymer_entity_instances": [
+                    {"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "1", "asym_id": "A"}},
+                    {"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "2", "asym_id": "B"}},
+                ],
+                "nonpolymer_entity_instances": [],
+                "branched_entity_instances": [],
+            }],
+            "polymer_entities": [
+                {"rcsb_polymer_entity_container_identifiers": {"entity_id": "1", "asym_ids": ["A"], "uniprot_ids": ["P11111"]},
+                 "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code": "ACDEFGHIKL", "pdbx_seq_one_letter_code_can": "ACDEFGHIKL"},
+                 "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]},
+                {"rcsb_polymer_entity_container_identifiers": {"entity_id": "2", "asym_ids": ["B"], "uniprot_ids": []},
+                 "entity_poly": {"type": "polyribonucleotide", "pdbx_seq_one_letter_code": "AUGCAUGCAUGCAUG", "pdbx_seq_one_letter_code_can": "AUGCAUGCAUGCAUG"},
+                 "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}]},
+            ],
+        }
+        parsed_wat = cen.parse_rcsb_graphql_entry_to_raw(gql_water_ok)
+        gql_unacc_poly = json.loads(json.dumps(gql_water_ok))
+        gql_unacc_poly["polymer_entities"][0]["rcsb_polymer_entity_container_identifiers"]["asym_ids"] = ["A", "W1"]
+        parsed_unacc_poly = cen.parse_rcsb_graphql_entry_to_raw(gql_unacc_poly)
+        solvent_ba1_ok = (
+            parsed_wat["parse_errors"] == []
+            and parsed_wat["ba1_solvent_or_other_nonpoly_gen_asyms"] == ["W1"]
+            and any("PARSE_BA1_UNACCOUNTED_GEN_ASYM_ID" in e for e in parsed_unacc_poly["parse_errors"])
+        )
+
+        # (e) End-to-end mock execute_live_worker_pipeline (1: clean pass verified by controller; 2: early SASBDB fail -> RCSB_SEARCH NOT_QUERIED!)
+        bdir_u28 = u28_tmp / "bound"; bdir_u28.mkdir()
+        fb_u28: Dict[str, Path] = {}
+        fshas_u28: Dict[str, str] = {}
+        for bk in REQUIRED_BOUND_FILE_KEYS:
+            fp = bdir_u28 / f"{bk}.txt"
+            fp.write_text(f"U28_{bk}\n", encoding="utf-8")
+            fb_u28[bk] = fp; fshas_u28[bk] = _stdlib_sha256_file(fp)
+        la_u28_p = u28_tmp / "la_u28.json"; la_u28_p.write_bytes(_stdlib_canonical_bytes(la_v10_ok))
+        h80_u28_p = u28_tmp / "h80_u28.json"; h80_u28_p.write_bytes(_stdlib_canonical_bytes(h80_v10_ok))
+        man_u28 = {
+            "schema": LIVE_MANIFEST_SCHEMA, "run_id": "RUN_U28_MOCK_001",
+            "snapshot_date_iso": "2026-12-31", "authorized_capture_date_iso": "2026-12-31",
+            "approval_ref": "SYNTH_U28_ONLY",
+            "budgets": {"max_total_requests": 200, "max_wall_s": 60, "max_historical80_requests": 10},
+            "local_assets_manifest_path": str(la_u28_p), "local_assets_manifest_sha256": _stdlib_sha256_file(la_u28_p),
+            "historical_80_manifest_path": str(h80_u28_p), "historical_80_manifest_sha256": _stdlib_sha256_file(h80_u28_p),
+            "files_sha256": fshas_u28,
+        }
+        man_u28_p = u28_tmp / "man_u28.json"; man_u28_p.write_bytes(_stdlib_canonical_bytes(man_u28))
+        man_u28_sha = _stdlib_sha256_file(man_u28_p)
+
+        def _mock_transport_ok(url: str, payload: Any) -> Any:
+            if url == cen.SASBDB_ALL_SUMMARY_URL:
+                return [{"code": "SASD001", "experiment_type": "SAXS", "pdb_ids": [], "uniprot_ids": [], "dois": [], "pmids": []}]
+            if url == cen.BMRB_PDB_MAP_URL:
+                return [{"pdb_id": "9ZZZ", "bmrb_ids": ["99999"]}]
+            if url == cen.RCSB_SEARCH_URL:
+                return {"total_count": 1, "result_set": [{"identifier": "8WAT"}]}
+            if url == cen.RCSB_GRAPHQL_URL:
+                req_ids = (payload.get("variables") or {}).get("ids") or []
+                if req_ids == ["8WAT"]:
+                    return {"data": {"entries": [gql_water_ok]}}
+                return {"data": {"entries": [
+                    {"rcsb_id": hid, "pdbx_database_PDB_obs_spr": [], "polymer_entities": [
+                        {"rcsb_polymer_entity_container_identifiers": {"entity_id": "1", "uniprot_ids": []},
+                         "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code_can": h80_seqs_u28[f"{hid}_1"]},
+                         "rcsb_cluster_membership": [], "rcsb_polymer_entity_annotation": []}
+                    ]} for hid in req_ids
+                ]}}
+            if url.startswith(cen.EPMC_SEARCH_BASE_URL):
+                return {"hitCount": 0, "resultList": {"result": []}}
+            raise AssertionError(f"Unexpected mock URL: {url}")
+
+        def _mock_mm(**kw: Any) -> Tuple[List[Tuple[str, str]], List[Tuple[str, str]], bool, Dict[str, Any]]:
+            return [], [], True, {"status": "COMPLETED", "returncode": 0, "asset_sha256": kw["mmseqs_sha256"], "output_sha256": hashlib.sha256(b"MOCK_MM").hexdigest()}
+
+        def _mock_cm(**kw: Any) -> Tuple[Dict[str, List[str]], Dict[str, str], List[str], Dict[str, Any]]:
+            return {"8WAT": []}, {"8WAT": "RFAM_NO_HIT"}, [], {"status": "COMPLETED", "returncode": 0, "asset_sha256": kw["cmscan_sha256"], "output_sha256": hashlib.sha256(b"MOCK_CM").hexdigest()}
+
+        ld_ok = u28_tmp / "ld_ok"; ld_ok.mkdir()
+        lc_ok = verify_live_preconditions_and_acquire_lock(
+            lock_dir=ld_ok, out_path=ld_ok / "live_ok.json", annex_path=fb_u28["annex"],
+            manifest_path=man_u28_p, ctrl_env=ctrl_env, expected_bound_paths=fb_u28, require_root_0444_check=False,
+        )
+        rc_w_ok = _execute_live_with_terminal_ledger(
+            out_path=ld_ok / "live_ok.json", ctrl_env=ctrl_env, lc_state=lc_ok,
+            run_fn=lambda out_path, lc_state: execute_live_worker_pipeline(
+                manifest_obj=man_u28, manifest_sha256=man_u28_sha,
+                local_assets_obj=la_v10_ok, local_assets_sha256=_stdlib_sha256_file(la_u28_p),
+                h80_obj=h80_v10_ok, h80_sha256=_stdlib_sha256_file(h80_u28_p),
+                out_path=out_path, work_dir=u28_tmp / "w_ok", ctrl_env=ctrl_env,
+                transport_override=_mock_transport_ok, verify_disk_assets=False,
+                mmseqs_runner_override=_mock_mm, cmscan_runner_override=_mock_cm,
+                nodes_lines_override=["1\t|\t1\t|\tno rank\t|", "9606\t|\t1\t|\tspecies\t|"],
+                ccd_counts_override={},
+            ),
+        )
+        term_w_ok = json.loads(lc_ok["terminal_state_path"].read_text(encoding="utf-8"))
+
+        # Early SASBDB failure -> zero RCSB_SEARCH sent & clean COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE!
+        search_called_on_sas_fail = []
+        def _mock_transport_sas_fail(url: str, payload: Any) -> Any:
+            if url == cen.RCSB_SEARCH_URL:
+                search_called_on_sas_fail.append(url)
+            if url == cen.SASBDB_ALL_SUMMARY_URL:
+                return [{"code": "SASD001"}]  # Missing required pdb_ids -> fails closed BEFORE RCSB_SEARCH!
+            raise AssertionError(f"Should not reach {url} (not even BMRB!) after SASBDB failure!")
+
+        ld_sf = u28_tmp / "ld_sf"; ld_sf.mkdir()
+        lc_sf = verify_live_preconditions_and_acquire_lock(
+            lock_dir=ld_sf, out_path=ld_sf / "live_sf.json", annex_path=fb_u28["annex"],
+            manifest_path=man_u28_p, ctrl_env=ctrl_env, expected_bound_paths=fb_u28, require_root_0444_check=False,
+        )
+        rc_w_sf = _execute_live_with_terminal_ledger(
+            out_path=ld_sf / "live_sf.json", ctrl_env=ctrl_env, lc_state=lc_sf,
+            run_fn=lambda out_path, lc_state: execute_live_worker_pipeline(
+                manifest_obj=man_u28, manifest_sha256=man_u28_sha,
+                local_assets_obj=la_v10_ok, local_assets_sha256=_stdlib_sha256_file(la_u28_p),
+                h80_obj=h80_v10_ok, h80_sha256=_stdlib_sha256_file(h80_u28_p),
+                out_path=out_path, work_dir=u28_tmp / "w_sf", ctrl_env=ctrl_env,
+                transport_override=_mock_transport_sas_fail, verify_disk_assets=False,
+                mmseqs_runner_override=_mock_mm, cmscan_runner_override=_mock_cm,
+                nodes_lines_override=["1\t|\t1\t|\tno rank\t|", "9606\t|\t1\t|\tspecies\t|"],
+                ccd_counts_override={},
+            ),
+        )
+        term_w_sf = json.loads(lc_sf["terminal_state_path"].read_text(encoding="utf-8"))
+        sf_rec_obj = json.loads((ld_sf / "live_sf.json").read_text(encoding="utf-8"))["deterministic_payload"]
+
+        # Mandatory unique_keys_sha256 missing on RCSB_GRAPHQL -> FAILED_HALTED!
+        ld_baduk = u28_tmp / "ld_baduk"; ld_baduk.mkdir()
+        lc_baduk = verify_live_preconditions_and_acquire_lock(
+            lock_dir=ld_baduk, out_path=ld_baduk / "baduk.json", annex_path=fb_u28["annex"],
+            manifest_path=man_u28_p, ctrl_env=ctrl_env, expected_bound_paths=fb_u28, require_root_0444_check=False,
+        )
+        good_rec_copy = json.loads((ld_ok / "live_ok.json").read_text(encoding="utf-8"))
+        del good_rec_copy["deterministic_payload"]["source_fetch_receipts"]["RCSB_GRAPHQL"]["unique_keys_sha256"]
+        good_rec_copy["det_payload_sha256"] = hashlib.sha256(_stdlib_canonical_bytes(good_rec_copy["deterministic_payload"])).hexdigest()
+        rc_baduk = _execute_live_with_terminal_ledger(
+            out_path=ld_baduk / "baduk.json", ctrl_env=ctrl_env, lc_state=lc_baduk,
+            run_fn=lambda out_path, lc_state: (_write_immutable_excl_json(out_path, good_rec_copy) and 0),
+        )
+        term_baduk = json.loads(lc_baduk["terminal_state_path"].read_text(encoding="utf-8"))
+
+        u28_ok = (
+            cap_guard_ok and miss_rfidx_rej and bad_h80_dom_rej and ccd_ok and solvent_ba1_ok
+            and rc_w_ok == 0 and term_w_ok["state"] == "COMPLETED_ONCE_VERIFIED"
+            and rc_w_sf == 0 and term_w_sf["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and len(search_called_on_sas_fail) == 0
+            and sf_rec_obj["source_fetch_receipts"]["RCSB_SEARCH"]["status"] == "NOT_QUERIED"
+            and rc_baduk == 2 and term_baduk["state"] == "FAILED_HALTED"
+        )
+        tests["u28_v1_0_live_readiness_guards_h80_ccd_and_mock_worker"] = {
+            "cap_guard_ok": cap_guard_ok, "miss_rfidx_rej": miss_rfidx_rej, "bad_h80_dom_rej": bad_h80_dom_rej,
+            "ccd_ok": ccd_ok, "solvent_ba1_ok": solvent_ba1_ok,
+            "mock_live_ok_state": term_w_ok["state"], "mock_sas_fail_state": term_w_sf["state"],
+            "zero_search_on_sas_fail": (len(search_called_on_sas_fail) == 0),
+            "missing_gql_uk_sha_rej": term_baduk["state"], "pass": u28_ok,
+        }
+    finally:
+        shutil.rmtree(u28_tmp, ignore_errors=True)
+
+
+    # u29: Full offline closure of Codex #1 §405 & Codex #2 §243:
+    #   (1) Production `make_clash_metadata_transport` factory signature & real execution via offline opener/clock/proxy
+    #       (ok vs alt_aux raw_sha256 sensitivity, wall-clock deadline hit, request cap hit, proxy unreachable);
+    #   (2) True first-error early-stop (SASBDB fail -> BMRB NOT_QUERIED & RCSB_SEARCH NOT_QUERIED);
+    #   (3) Partial H80 batch-2 fail preserves batch-1 40 fetched & 2 attempts; forged COMPLETE_80 counts halted;
+    #   (4) Partial window fail (RCSB_SEARCH COMPLETE_HITS + RCSB_GRAPHQL FAILED) -> clean COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE;
+    #   (5) Codex #2 §243 II #1 EuropePMC epmc_abstracts delivery (dual-hit XL-MS+SAXS -> G_E1=[0,1], G_E2=[0,1], NOT EMPTY!;
+    #       cross-entry shared publication; TRUNCATED_PAGE_CAP -> localization/scattering_incomplete_sources preserved!);
+    #   (6) Codex #2 §243 II #2 H80 overlap preserves full H80 seeds (never falsely marks target R2 UNEXPOSED!);
+    #   (7) Codex #2 §243 II #3 H80 Rfam NOT_ASSESSED + BMRB 3-row distinct units (3 rows, 1 PDB, 2 pairs);
+    #   (8) Codex #1 §405.3 #5 repeated live call against sealed 0555 out_dir never mutates permissions!
+    u29_tmp = Path(tempfile.mkdtemp(prefix="c8_g0a_u29_"))
+    try:
+        # (1a) inspect.signature bind check matching execute_live_worker_pipeline's exact call
+        sig_tr = inspect.signature(cen.make_clash_metadata_transport)
+        sig_tr.bind(audit_log=[], max_total_requests=10, max_total_wall_s=60.0, proxy_check_fn=lambda probe_tcp=True: {}, sleep_fn=lambda dt: None, clock_fn=lambda: 0.0, opener_open_fn=None)
+
+        class _MockHTTPResp:
+            def __init__(self, body: bytes, status: int = 200, ctype: str = "application/json") -> None:
+                self._buf = io.BytesIO(body)
+                self.status = status
+                self.headers = {"Content-Type": ctype}
+            def read(self, n: int = -1) -> bytes:
+                return self._buf.read(n)
+            def __enter__(self) -> "_MockHTTPResp":
+                return self
+            def __exit__(self, *a: Any) -> None:
+                pass
+
+        # Prepare full V1.1 synthetic manifests
+        bdir29 = u29_tmp / "bound"; bdir29.mkdir()
+        fb29: Dict[str, Path] = {}
+        fshas29: Dict[str, str] = {}
+        for bk in REQUIRED_BOUND_FILE_KEYS:
+            fp = bdir29 / f"{bk}.txt"; fp.write_text(f"U29_{bk}\n", encoding="utf-8")
+            fb29[bk] = fp; fshas29[bk] = _stdlib_sha256_file(fp)
+        la29 = {
+            "schema": LOCAL_ASSETS_MANIFEST_SCHEMA,
+            "assets": {k: {"path": f"/s/{k}", "bytes": 128, "sha256": hashlib.sha256(f"U29_{k}".encode()).hexdigest(), "version": "1.1"} for k in REQUIRED_LOCAL_ASSET_KEYS},
+            "rfam_cm_index_files": {k: {"path": f"/s/{k}", "bytes": 64, "sha256": hashlib.sha256(f"U29_{k}".encode()).hexdigest(), "version": "14.9"} for k in REQUIRED_RFAM_INDEX_KEYS},
+            "rfam_provenance_ledger": {"path": "/s/led.json", "bytes": 64, "sha256": hashlib.sha256(b"U29_LED").hexdigest(), "version": "1.0"},
+        }
+        h80_ids29 = [f"H{i:03d}" for i in range(80)]
+        h80_ent29 = {h: ([f"{h}_1", f"{h}_2"] if h == "H000" else [f"{h}_1"]) for h in h80_ids29}
+        h80_seqs29 = {ek: ("MKTAYIAKQRQISFVK" if ek.endswith("_2") else "ACDEFGHIKLMNPQRSTVWY") for eks in h80_ent29.values() for ek in eks}
+        h80_29 = {
+            "schema": HISTORICAL_80_MANIFEST_SCHEMA,
+            "source_ledgers": {k: {"path": f"/s/{k}.json", "bytes": 64, "sha256": hashlib.sha256(f"U29L_{k}".encode()).hexdigest(), "version": "1.0"} for k in REQUIRED_H80_LEDGER_KEYS},
+            "historical_80_pdb_ids": h80_ids29,
+            "entry_to_protein_entities": h80_ent29,
+            "entity_to_prot_seq_sha256": {ek: hashlib.sha256(s.encode("utf-8")).hexdigest() for ek, s in h80_seqs29.items()},
+        }
+        la29_p = u29_tmp / "la29.json"; la29_p.write_bytes(_stdlib_canonical_bytes(la29))
+        h80_29_p = u29_tmp / "h80_29.json"; h80_29_p.write_bytes(_stdlib_canonical_bytes(h80_29))
+
+        def _mk_gql_entry(eid: str, prot_seq: str = "GGGGGGGGGGGGGG", extra_ent_id: str = "1") -> Dict[str, Any]:
+            return {
+                "rcsb_id": eid, "rcsb_accession_info": {"initial_release_date": "2026-08-01T00:00:00Z"},
+                "exptl": [{"method": "X-RAY DIFFRACTION"}], "rcsb_entry_info": {"polymer_entity_count": 2},
+                "rcsb_primary_citation": {"pdbx_database_id_DOI": f"10.1000/{eid.lower()}", "pdbx_database_id_PubMed": 1001, "title": f"RNP {eid}"},
+                "pdbx_database_related": [],
+                "assemblies": [{
+                    "rcsb_assembly_container_identifiers": {"assembly_id": "1"},
+                    "rcsb_assembly_info": {"polymer_entity_instance_count": 2},
+                    "pdbx_struct_assembly_gen": [{"asym_id_list": ["A", "B"], "oper_expression": "1"}],
+                    "polymer_entity_instances": [
+                        {"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": extra_ent_id, "asym_id": "A"}},
+                        {"rcsb_polymer_entity_instance_container_identifiers": {"entity_id": "9", "asym_id": "B"}},
+                    ],
+                    "nonpolymer_entity_instances": [], "branched_entity_instances": [],
+                }],
+                "polymer_entities": [
+                    {"rcsb_polymer_entity_container_identifiers": {"entity_id": extra_ent_id, "asym_ids": ["A"], "uniprot_ids": []},
+                     "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code": prot_seq, "pdbx_seq_one_letter_code_can": prot_seq},
+                     "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}], "rcsb_cluster_membership": [], "rcsb_polymer_entity_annotation": []},
+                    {"rcsb_polymer_entity_container_identifiers": {"entity_id": "9", "asym_ids": ["B"], "uniprot_ids": []},
+                     "entity_poly": {"type": "polyribonucleotide", "pdbx_seq_one_letter_code": "AUGCAUGCAUGCAUG", "pdbx_seq_one_letter_code_can": "AUGCAUGCAUGCAUG"},
+                     "rcsb_entity_source_organism": [{"ncbi_taxonomy_id": 9606}], "rcsb_cluster_membership": [], "rcsb_polymer_entity_annotation": []},
+                ],
+            }
+
+        def _mk_h80_gql_resp(ids_req: List[str]) -> Dict[str, Any]:
+            return {"data": {"entries": [
+                {"rcsb_id": hid, "pdbx_database_PDB_obs_spr": [], "polymer_entities": [
+                    {"rcsb_polymer_entity_container_identifiers": {"entity_id": ek.split("_", 1)[1], "uniprot_ids": []},
+                     "entity_poly": {"type": "polypeptide(L)", "pdbx_seq_one_letter_code_can": h80_seqs29[ek]},
+                     "rcsb_cluster_membership": [], "rcsb_polymer_entity_annotation": []}
+                    for ek in h80_ent29[hid]
+                ]} for hid in ids_req
+            ]}}
+
+        def _run_factory_case(
+            tag: str,
+            *,
+            opener_fn: Any,
+            budgets: Optional[Dict[str, Any]] = None,
+            clock_fn: Any = (lambda: 100.0),
+            proxy_fn: Any = (lambda probe_tcp=True: {"ok": "1"}),
+            mm_fn: Optional[Any] = None,
+            cm_fn: Optional[Any] = None,
+        ) -> Tuple[int, Dict[str, Any], Dict[str, Any]]:
+            buds_u = budgets or {"max_total_requests": 100, "max_wall_s": 60, "max_historical80_requests": 10}
+            man_u = {
+                "schema": LIVE_MANIFEST_SCHEMA, "run_id": f"RUN_U29_{tag}",
+                "snapshot_date_iso": "2026-12-31", "authorized_capture_date_iso": "2026-12-31",
+                "approval_ref": "SYNTH_U29", "budgets": buds_u,
+                "local_assets_manifest_path": str(la29_p), "local_assets_manifest_sha256": _stdlib_sha256_file(la29_p),
+                "historical_80_manifest_path": str(h80_29_p), "historical_80_manifest_sha256": _stdlib_sha256_file(h80_29_p),
+                "files_sha256": fshas29,
+            }
+            mp = u29_tmp / f"man_{tag}.json"; mp.write_bytes(_stdlib_canonical_bytes(man_u))
+            ld = u29_tmp / f"ld_{tag}"; ld.mkdir()
+            op = ld / "out.json"
+            lc = verify_live_preconditions_and_acquire_lock(
+                lock_dir=ld, out_path=op, annex_path=fb29["annex"], manifest_path=mp,
+                ctrl_env=ctrl_env, expected_bound_paths=fb29, require_root_0444_check=False,
+            )
+            mm_use = mm_fn or (lambda **kw: ([], [], True, {"status": "COMPLETED", "returncode": 0, "asset_sha256": kw["mmseqs_sha256"], "output_sha256": hashlib.sha256(b"MM29").hexdigest()}))
+            cm_use = cm_fn or (lambda **kw: ({k: [] for k in kw["in_frame_rnas"]}, {k: "RFAM_NO_HIT" for k in kw["in_frame_rnas"]}, [], {"status": "COMPLETED", "returncode": 0, "asset_sha256": kw["cmscan_sha256"], "output_sha256": hashlib.sha256(b"CM29").hexdigest()}))
+            rc = _execute_live_with_terminal_ledger(
+                out_path=op, ctrl_env=ctrl_env, lc_state=lc,
+                run_fn=lambda out_path, lc_state: execute_live_worker_pipeline(
+                    manifest_obj=man_u, manifest_sha256=_stdlib_sha256_file(mp),
+                    local_assets_obj=la29, local_assets_sha256=_stdlib_sha256_file(la29_p),
+                    h80_obj=h80_29, h80_sha256=_stdlib_sha256_file(h80_29_p),
+                    out_path=out_path, work_dir=u29_tmp / f"w_{tag}", ctrl_env=ctrl_env,
+                    verify_disk_assets=False, mmseqs_runner_override=mm_use, cmscan_runner_override=cm_use,
+                    nodes_lines_override=["1\t|\t1\t|\tno rank\t|", "9606\t|\t1\t|\tspecies\t|"],
+                    ccd_counts_override={}, clock_fn=clock_fn, sleep_fn=lambda dt: None,
+                    proxy_check_fn=proxy_fn, opener_open_fn=opener_fn,
+                ),
+            )
+            term = json.loads(lc["terminal_state_path"].read_text(encoding="utf-8"))
+            rec = json.loads(op.read_text(encoding="utf-8"))["deterministic_payload"] if op.is_file() else {}
+            return rc, term, rec
+
+        # Case A & B (`ok` vs `alt_aux`): REAL factory + Codex #2 §243 II #1 dual-hit XL-MS + SAXS -> G_E1=[0,1], G_E2=[0,1], NOT EMPTY!
+        # Also tests BMRB 3-row distinct units (A-x, A-y, A-x -> 3 rows, 1 PDB, 2 pairs) & H80 Rfam NOT_ASSESSED!
+        def _mk_opener_dual(sas_code: str, bmrb_tag: str) -> Any:
+            def _open(req: Any, timeout: float = 30.0) -> _MockHTTPResp:
+                u = req.full_url
+                if u == cen.SASBDB_ALL_SUMMARY_URL:
+                    return _MockHTTPResp(json.dumps([{"code": sas_code, "experiment_type": "SAXS", "pdb_ids": [], "uniprot_ids": [], "dois": [], "pmids": []}]).encode())
+                if u == cen.BMRB_PDB_MAP_URL:
+                    return _MockHTTPResp(json.dumps([
+                        {"pdb_id": "9BBB", "bmrb_ids": [f"{bmrb_tag}1"]},
+                        {"pdb_id": "9BBB", "bmrb_ids": [f"{bmrb_tag}2"]},
+                        {"pdb_id": "9BBB", "bmrb_ids": [f"{bmrb_tag}1"]},
+                    ]).encode())
+                if u == cen.RCSB_SEARCH_URL:
+                    return _MockHTTPResp(json.dumps({"total_count": 1, "result_set": [{"identifier": "8EPM"}]}).encode())
+                if u == cen.RCSB_GRAPHQL_URL:
+                    body = json.loads(req.data.decode("utf-8"))
+                    ids_q = body["variables"]["ids"]
+                    if ids_q == ["8EPM"]:
+                        return _MockHTTPResp(json.dumps({"data": {"entries": [_mk_gql_entry("8EPM")]}}).encode())
+                    return _MockHTTPResp(json.dumps(_mk_h80_gql_resp(ids_q)).encode())
+                if u.startswith(cen.EPMC_SEARCH_BASE_URL):
+                    return _MockHTTPResp(json.dumps({
+                        "hitCount": 1,
+                        "resultList": {"result": [{"id": "PUB_DUAL_1", "pmid": "999001", "doi": "10.1000/dual", "title": "XL-MS and SAXS study of 8EPM", "abstractText": "Measured by XL-MS and SAXS."}]},
+                    }).encode())
+                raise AssertionError(u)
+            return _open
+
+        rc_a, term_a, rec_a = _run_factory_case("ok", opener_fn=_mk_opener_dual("SASD001", "B"))
+        rc_b, term_b, rec_b = _run_factory_case("alt", opener_fn=_mk_opener_dual("SASD999", "C"))
+        r2_a = rec_a["census_payload"]["stratified_by_deexposure_rule_R1_to_R4"]["R2"]
+        raw_sha_diff_ok = (
+            rec_a["source_fetch_receipts"]["SASBDB"]["payload_sha256"] != rec_b["source_fetch_receipts"]["SASBDB"]["payload_sha256"]
+            and rec_a["source_fetch_receipts"]["BMRB"]["payload_sha256"] != rec_b["source_fetch_receipts"]["BMRB"]["payload_sha256"]
+        )
+        bmrb_units_ok = (
+            rec_a["source_fetch_receipts"]["BMRB"]["unit_counts"] == {"n_raw_rows": 3, "n_raw_pair_items": 3, "n_unique_pdb_ids": 1, "n_unique_pdb_bmrb_pairs": 2}
+            and rec_a["source_fetch_receipts"]["BMRB"]["raw_count"] == 3
+            and rec_a["source_fetch_receipts"]["BMRB"]["unique_count"] == 1
+        )
+        epmc_dual_ok = (
+            rc_a == 0 and term_a["state"] == "COMPLETED_ONCE_VERIFIED"
+            and r2_a["unexposed_E1_denominators"]["G_min"] == 0 and r2_a["unexposed_E1_denominators"]["G_max"] == 1
+            and r2_a["unexposed_E2_denominators"]["G_min"] == 0 and r2_a["unexposed_E2_denominators"]["G_max"] == 1
+            and r2_a["unexposed_E1_routing"]["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_G_LT_6"
+            and r2_a["unexposed_E2_routing"]["routing_decision"] == "STOP_CONFIRMATORY_PROVEN_G_LT_6"
+            and rec_a["census_payload"]["separate_rna_rfam_audit"]["historical_80_rfam_coverage_status"] == "NOT_ASSESSED"
+            and rec_a["census_payload"]["separate_rna_rfam_audit"]["epmc_delivery_to_extractor"]["entry_abstract_associations_delivered"] == 1
+        )
+
+        # Case C: Shared publication across 2 entries + EuropePMC TRUNCATED_PAGE_CAP preserves localization/scattering_incomplete_sources!
+        ep2_pg = {"n": 0}
+        def _open_shared_and_trunc(req: Any, timeout: float = 30.0) -> _MockHTTPResp:
+            u = req.full_url
+            if u == cen.SASBDB_ALL_SUMMARY_URL:
+                return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.BMRB_PDB_MAP_URL:
+                return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.RCSB_SEARCH_URL:
+                return _MockHTTPResp(json.dumps({"total_count": 2, "result_set": [{"identifier": "8EP1"}, {"identifier": "8EP2"}]}).encode())
+            if u == cen.RCSB_GRAPHQL_URL:
+                ids_q = json.loads(req.data.decode("utf-8"))["variables"]["ids"]
+                if ids_q == ["8EP1", "8EP2"]:
+                    return _MockHTTPResp(json.dumps({"data": {"entries": [_mk_gql_entry("8EP1"), _mk_gql_entry("8EP2")]}}).encode())
+                return _MockHTTPResp(json.dumps(_mk_h80_gql_resp(ids_q)).encode())
+            if u.startswith(cen.EPMC_SEARCH_BASE_URL):
+                if "8EP1" in u:
+                    return _MockHTTPResp(json.dumps({"hitCount": 1, "resultList": {"result": [{"id": "SHARED_PUB", "pmid": "1", "doi": "", "title": "XL-MS", "abstractText": "XL-MS"}]}}).encode())
+                # 8EP2 triggers cursor truncation (20 pages -> TRUNCATED_PAGE_CAP)
+                ep2_pg["n"] += 1
+                return _MockHTTPResp(json.dumps({"hitCount": 999, "nextCursorMark": f"CUR_{ep2_pg['n']}", "resultList": {"result": [{"id": "SHARED_PUB", "pmid": "1", "doi": "", "title": "XL-MS", "abstractText": "XL-MS"}]}}).encode())
+            raise AssertionError(u)
+
+        rc_tr, term_tr, rec_tr = _run_factory_case("trunc", opener_fn=_open_shared_and_trunc)
+        in_recs_tr = {r["entry_id"]: r for r in rec_tr["census_payload"]["cartesian_registry"]["in_frame_records"]}
+        pe_tr = in_recs_tr["8EP2"]
+        loc_ev_tr = pe_tr["localization_adjudication"]["resolved_evidence_items"]
+        scat_ev_tr = pe_tr["scattering_adjudication"]["resolved_evidence_items"]
+        trunc_src_ok = (
+            rc_tr == 0 and term_tr["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and any(it.get("record_id") == "RETRIEVAL_INCOMPLETE_LOCALIZATION" and it.get("source_db") == "EuropePMC" for it in loc_ev_tr)
+            and any(it.get("record_id") == "RETRIEVAL_INCOMPLETE_SCATTERING" and it.get("source_db") == "EuropePMC" for it in scat_ev_tr)
+            and rec_tr["source_fetch_receipts"]["EuropePMC"]["unique_count"] == 1
+            and rec_tr["source_fetch_receipts"]["EuropePMC"]["entry_abstract_associations_fetched"] == 2
+        )
+
+        # Case D: Partial window failure (RCSB_SEARCH succeeds 1 entry, RCSB_GRAPHQL fails) -> clean COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE (§405.3 #4)!
+        def _open_gql_fail(req: Any, timeout: float = 30.0) -> _MockHTTPResp:
+            u = req.full_url
+            if u == cen.SASBDB_ALL_SUMMARY_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.BMRB_PDB_MAP_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.RCSB_SEARCH_URL: return _MockHTTPResp(json.dumps({"total_count": 1, "result_set": [{"identifier": "8WIN"}]}).encode())
+            if u == cen.RCSB_GRAPHQL_URL: return _MockHTTPResp(json.dumps({"errors": [{"message": "boom"}]}).encode())
+            raise AssertionError(u)
+        rc_gf, term_gf, rec_gf = _run_factory_case("gqlfail", opener_fn=_open_gql_fail)
+        partial_win_ok = (
+            rc_gf == 0 and term_gf["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and rec_gf["source_fetch_receipts"]["RCSB_SEARCH"]["status"] == "COMPLETE_HITS"
+            and rec_gf["source_fetch_receipts"]["RCSB_SEARCH"]["unique_count"] == 1
+            and rec_gf["source_fetch_receipts"]["RCSB_GRAPHQL"]["status"] == "FAILED"
+        )
+
+        # Case E: Partial H80 batch-2 failure preserves batch-1 40 fetched & 2 attempts (§405.3 #3)!
+        h80_call_cnt = {"n": 0}
+        def _open_h80_b2_fail(req: Any, timeout: float = 30.0) -> _MockHTTPResp:
+            u = req.full_url
+            if u == cen.SASBDB_ALL_SUMMARY_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.BMRB_PDB_MAP_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.RCSB_SEARCH_URL: return _MockHTTPResp(json.dumps({"total_count": 1, "result_set": [{"identifier": "8H2F"}]}).encode())
+            if u == cen.RCSB_GRAPHQL_URL:
+                ids_q = json.loads(req.data.decode("utf-8"))["variables"]["ids"]
+                if ids_q == ["8H2F"]:
+                    return _MockHTTPResp(json.dumps({"data": {"entries": [_mk_gql_entry("8H2F")]}}).encode())
+                h80_call_cnt["n"] += 1
+                if h80_call_cnt["n"] == 1:
+                    return _MockHTTPResp(json.dumps(_mk_h80_gql_resp(ids_q)).encode())
+                raise OSError("simulated batch 2 disconnect")
+            if u.startswith(cen.EPMC_SEARCH_BASE_URL):
+                return _MockHTTPResp(json.dumps({"hitCount": 0, "resultList": {"result": []}}).encode())
+            raise AssertionError(u)
+        rc_hb, term_hb, rec_hb = _run_factory_case("h80b2", opener_fn=_open_h80_b2_fail)
+        h80_b2_r = rec_hb["historical_80_fetch_receipt"]
+        h80_partial_ok = (
+            rc_hb == 0 and term_hb["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and h80_b2_r["status"] == "FAILED" and h80_b2_r["n_fetched"] == 40
+            and h80_b2_r["n_batches_attempted"] == 2 and h80_b2_r["n_batches_succeeded"] == 1
+            and h80_b2_r["requests_used"] == 2
+        )
+
+        # Case F: Forged COMPLETE_80 (n_entities_expected=1, n_entities_verified=0, requests_used=0) rejected (`FAILED_HALTED`)!
+        forged_h80_halted = True
+        for ftag, mut in (("exp1", {"n_entities_expected": 1}), ("ver0", {"n_entities_verified": 0}), ("req0", {"requests_used": 0})):
+            ld_f = u29_tmp / f"ldf_{ftag}"; ld_f.mkdir()
+            mp_a = u29_tmp / "man_ok.json"
+            lc_f = verify_live_preconditions_and_acquire_lock(lock_dir=ld_f, out_path=ld_f / "o.json", annex_path=fb29["annex"], manifest_path=mp_a, ctrl_env=ctrl_env, expected_bound_paths=fb29, require_root_0444_check=False)
+            bad_rec = json.loads((u29_tmp / "ld_ok" / "out.json").read_text(encoding="utf-8"))
+            bad_rec["deterministic_payload"]["historical_80_fetch_receipt"].update(mut)
+            bad_rec["det_payload_sha256"] = hashlib.sha256(_stdlib_canonical_bytes(bad_rec["deterministic_payload"])).hexdigest()
+            rc_fx = _execute_live_with_terminal_ledger(out_path=ld_f / "o.json", ctrl_env=ctrl_env, lc_state=lc_f, run_fn=lambda out_path, lc_state, br=bad_rec: (_write_immutable_excl_json(out_path, br) and 0))
+            tfx = json.loads(lc_f["terminal_state_path"].read_text(encoding="utf-8"))
+            if rc_fx != 2 or tfx["state"] != "FAILED_HALTED":
+                forged_h80_halted = False
+
+        # Case G: Monotonic wall-clock deadline hit & Proxy unavailable immediate stop (§405.2 & §405.3 #1)!
+        clk_box = {"t": 0.0}
+        def _adv_clock() -> float:
+            clk_box["t"] += 100.0
+            return clk_box["t"]
+        rc_wt, term_wt, rec_wt = _run_factory_case("wall", opener_fn=_mk_opener_dual("SASD001", "B"), budgets={"max_total_requests": 100, "max_wall_s": 50, "max_historical80_requests": 10}, clock_fn=_adv_clock)
+        rc_px, term_px, rec_px = _run_factory_case("proxy", opener_fn=_mk_opener_dual("SASD001", "B"), proxy_fn=lambda probe_tcp=True: (_ for _ in ()).throw(cen.Gate0ATransportError("ERR_PROXY_DOWN")))
+        wall_and_proxy_ok = (
+            rc_wt == 0 and term_wt["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and rc_px == 0 and term_px["state"] == "COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE"
+            and rec_px["source_fetch_receipts"]["SASBDB"]["status"] == "NOT_QUERIED"
+            and rec_px["source_fetch_receipts"]["BMRB"]["status"] == "NOT_QUERIED"
+        )
+
+        # Case H: Codex #2 §243 II #2 H80 overlap preserves H000_2 seed (T1 linked to H000_2 NEVER becomes R2 UNEXPOSED!)
+        def _open_h80_overlap(req: Any, timeout: float = 30.0) -> _MockHTTPResp:
+            u = req.full_url
+            if u == cen.SASBDB_ALL_SUMMARY_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.BMRB_PDB_MAP_URL: return _MockHTTPResp(json.dumps([]).encode())
+            if u == cen.RCSB_SEARCH_URL: return _MockHTTPResp(json.dumps({"total_count": 2, "result_set": [{"identifier": "8TGT"}, {"identifier": "H000"}]}).encode())
+            if u == cen.RCSB_GRAPHQL_URL:
+                ids_q = json.loads(req.data.decode("utf-8"))["variables"]["ids"]
+                if ids_q == ["8TGT", "H000"]:
+                    # H000 BA1 only includes entity 1 (NOT H000_2!), while 8TGT has S-edge to H000_2!
+                    return _MockHTTPResp(json.dumps({"data": {"entries": [_mk_gql_entry("8TGT", prot_seq="MKTAYIAKQRQISFVK"), _mk_gql_entry("H000", prot_seq="ACDEFGHIKLMNPQRSTVWY")]}}).encode())
+                return _MockHTTPResp(json.dumps(_mk_h80_gql_resp(ids_q)).encode())
+            if u.startswith(cen.EPMC_SEARCH_BASE_URL): return _MockHTTPResp(json.dumps({"hitCount": 0, "resultList": {"result": []}}).encode())
+            raise AssertionError(u)
+        rc_ov, term_ov, rec_ov = _run_factory_case(
+            "ovlp", opener_fn=_open_h80_overlap,
+            mm_fn=lambda **kw: ([("8TGT_1", "H000_2")], [], True, {"status": "COMPLETED", "returncode": 0, "asset_sha256": kw["mmseqs_sha256"], "output_sha256": hashlib.sha256(b"MMOV").hexdigest()}),
+        )
+        in_recs_ov = {r["entry_id"]: r for r in rec_ov["census_payload"]["cartesian_registry"]["in_frame_records"]}
+        r2_ov_exp = in_recs_ov["8TGT"]["graph_exposure_by_rule"]["R2_status"]
+        h80_ov_ok = (
+            rc_ov == 0
+            and rec_ov["historical_80_overlap_audit"]["in_frame_vs_historical80_overlap_ids"] == ["H000"]
+            and len(rec_ov["historical_80_overlap_audit"]["overlap_entity_conflicts"]) == 1
+            and r2_ov_exp != "UNEXPOSED"
+        )
+
+        # Case I: Repeated live call against sealed 0555 out_dir + existing lock never mutates dir mode (§405.3 #5)!
+        sealed_dir = u29_tmp / "sealed_out"; sealed_dir.mkdir()
+        (sealed_dir / "existing.json").write_text("{}\n", encoding="utf-8")
+        os.chmod(sealed_dir, 0o555)
+        ld_rep = u29_tmp / "ld_rep"; ld_rep.mkdir()
+        (ld_rep / LIVE_START_LOCK_NAME).write_text("{}\n", encoding="utf-8")
+        rep_rejected_cleanly = False
+        try:
+            verify_live_preconditions_and_acquire_lock(lock_dir=ld_rep, out_path=sealed_dir / "existing.json", annex_path=fb29["annex"], manifest_path=u29_tmp / "man_ok.json", ctrl_env=ctrl_env, expected_bound_paths=fb29, require_root_0444_check=False)
+        except RuntimeError:
+            rep_rejected_cleanly = (stat.S_IMODE(sealed_dir.stat().st_mode) == 0o555)
+        os.chmod(sealed_dir, 0o755)
+
+        u29_ok = raw_sha_diff_ok and bmrb_units_ok and epmc_dual_ok and trunc_src_ok and partial_win_ok and h80_partial_ok and forged_h80_halted and wall_and_proxy_ok and h80_ov_ok and rep_rejected_cleanly
+        tests["u29_v1_1_codex1_405_and_codex2_243_closures"] = {
+            "raw_sha_diff_ok": raw_sha_diff_ok, "bmrb_units_ok": bmrb_units_ok, "epmc_dual_ok": epmc_dual_ok,
+            "trunc_src_ok": trunc_src_ok, "partial_win_ok": partial_win_ok, "h80_partial_ok": h80_partial_ok,
+            "forged_h80_halted": forged_h80_halted, "wall_and_proxy_ok": wall_and_proxy_ok,
+            "h80_ov_ok": h80_ov_ok, "rep_rejected_cleanly": rep_rejected_cleanly, "pass": u29_ok,
+        }
+    finally:
+        shutil.rmtree(u29_tmp, ignore_errors=True)
+
+    all_pass = all(bool(v["pass"]) for v in tests.values())
+    det_payload = {
+        "schema": "phase7_card8_gate0a_offline_ut_v1_1",
+        "mode": "offline_ut",
+        "annex_sha256": _stdlib_sha256_file(annex_md),
+        "n_tests": len(tests),
+        "all_pass": all_pass,
+        "tests": tests,
+        "synthetic_census_digest_sha256": hashlib.sha256(_stdlib_canonical_bytes(syn_census)).hexdigest(),
+    }
+    out_obj = {
+        "deterministic_payload": det_payload,
+        "det_payload_sha256": hashlib.sha256(_stdlib_canonical_bytes(det_payload)).hexdigest(),
+        "operational_metadata": {
+            "utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "controller_env": ctrl_env,
+            "seccomp": seccomp_info,
+            "u19_full_root_0444_checked": u19_full_root_0444_checked,
+        },
+    }
+    _write_immutable_excl_json(out_json, out_obj)
+    print(f"CARD8_GATE0A_V1_1_OFFLINE_UT_DONE n={len(tests)} all_pass={all_pass} det_sha={out_obj['det_payload_sha256']}")
+    return 0 if all_pass else 1
+
+
+
+
+def execute_live_worker_pipeline(
+    *,
+    manifest_obj: Dict[str, Any],
+    manifest_sha256: str,
+    local_assets_obj: Dict[str, Any],
+    local_assets_sha256: str,
+    h80_obj: Dict[str, Any],
+    h80_sha256: str,
+    out_path: Path,
+    work_dir: Path,
+    ctrl_env: Dict[str, Any],
+    transport_override: Optional[Any] = None,
+    transport_log_override: Optional[List[Dict[str, Any]]] = None,
+    verify_disk_assets: bool = True,
+    mmseqs_runner_override: Optional[Any] = None,
+    cmscan_runner_override: Optional[Any] = None,
+    nodes_lines_override: Optional[List[str]] = None,
+    ccd_counts_override: Optional[Dict[str, int]] = None,
+    clock_fn: Any = time.monotonic,
+    sleep_fn: Any = time.sleep,
+    proxy_check_fn: Optional[Any] = None,
+    opener_open_fn: Optional[Any] = None,
+) -> int:
+    """
+    Single-shot metadata-only Gate 0A V1.1 worker closing 100% of Codex #1 `§405` & Codex #2 `§243`:
+      1. Constructs transport via keyword-bound `cen.make_clash_metadata_transport(audit_log=..., max_total_requests=..., max_total_wall_s=...)`
+         with a SINGLE unified monotonic deadline governing ALL HTTP attempts, retries, and local subprocesses (`§405.2`);
+      2. First-error early-stop: `SASBDB` fails -> `BMRB` is NEVER called (`NOT_QUERIED`), `RCSB_SEARCH` is NEVER called (`NOT_QUERIED`);
+         proxy unavailable -> halts immediately with 0 HTTP calls (`§405.3 #1`, `§243 III`);
+      3. Binds actual HTTP response `raw_sha256` digests (`payload_sha256 = None` + `NO_RESPONSE_BODY_RECEIVED` when no bytes were read) (`§405.3 #2`);
+      4. Preserves partial H80 batch attempts/fetched/verified counts on failure (`§405.3 #3`, `§243 III`);
+      5. Uses exact `epmc_abstracts` and `localization_incomplete_sources`/`scattering_incomplete_sources` keys + verifies zero silent drops (`§243 II #1`);
+      6. Preserves all frozen H80 protein seeds on any window/in-frame overlap with explicit conflict audit (`§243 II #2`);
+      7. Reports distinct BMRB units (`n_raw_rows`, `n_unique_pdb_ids`, `n_unique_pdb_bmrb_pairs`) (`§243 III`).
+    """
+    if str(THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(THIS_DIR))
+    import card8_gate0a_census_v1_1 as cen
+
+    val_la = cen.validate_local_assets_manifest_v1_0_strict(local_assets_obj)
+    val_h80 = cen.validate_historical_80_manifest_v1_0_strict(h80_obj)
+    disk_audit = cen.verify_local_assets_on_disk_v1_0(val_la) if verify_disk_assets else {"skipped_synthetic_ut": True}
+
+    buds = manifest_obj["budgets"]
+    max_tot_req = int(buds["max_total_requests"])
+    max_wall_s = float(buds["max_wall_s"])
+    max_h80_req = int(buds.get("max_historical80_requests", 10))
+    max_mm_s = float(buds.get("max_mmseqs_wall_s", 1200.0))
+    max_cm_s = float(buds.get("max_cmscan_wall_s", 1200.0))
+    snap_iso = str(manifest_obj["snapshot_date_iso"])
+    cap_iso = str(manifest_obj["authorized_capture_date_iso"])
+    run_id = str(manifest_obj["run_id"])
+    retrieval_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    start_mono = float(clock_fn())
+    deadline_mono = start_mono + max_wall_s
+
+    def _rem_wall() -> float:
+        return deadline_mono - float(clock_fn())
+
+    t_log: List[Dict[str, Any]] = transport_log_override if transport_log_override is not None else []
+    transport: Optional[Any] = None
+    transport_init_error: Optional[str] = None
+    if transport_override is not None:
+        transport = transport_override
+    else:
+        try:
+            transport = cen.make_clash_metadata_transport(
+                audit_log=t_log,
+                max_total_requests=max_tot_req,
+                max_total_wall_s=max_wall_s,
+                proxy_check_fn=(proxy_check_fn if proxy_check_fn is not None else cen.verify_clash_proxy_env),
+                sleep_fn=sleep_fn,
+                clock_fn=clock_fn,
+                opener_open_fn=opener_open_fn,
+            )
+        except Exception as exc:
+            transport_init_error = f"{type(exc).__name__}:{exc}"
+
+    def _collect_raw_shas(log_start: int) -> List[str]:
+        return [
+            ev["raw_sha256"]
+            for ev in t_log[log_start:]
+            if isinstance(ev.get("raw_sha256"), str) and _is_sha256_hex(ev["raw_sha256"])
+        ]
+
+    def _payload_sha_from_shas(shas: List[str], fallback_obj: Optional[Any] = None) -> Tuple[Optional[str], str]:
+        if shas:
+            return hashlib.sha256(_stdlib_canonical_bytes({"response_body_sha256_list": shas})).hexdigest(), "HTTP_RESPONSE_RAW_BYTES_SHA256_LIST"
+        if fallback_obj is not None:
+            return hashlib.sha256(_stdlib_canonical_bytes(fallback_obj)).hexdigest(), "MOCK_PARSED_CONTENT_DIGEST_NO_HTTP_LOG"
+        return None, "NO_RESPONSE_BODY_RECEIVED"
+
+    # Local Step 1: taxonomy_nodes_dmp
+    nodes_rec = val_la["assets"]["nodes_dmp"]
+    try:
+        if nodes_lines_override is not None:
+            ncbi_parents = cen.parse_ncbi_nodes_lines(nodes_lines_override)
+        else:
+            with Path(nodes_rec["path"]).open("r", encoding="utf-8", errors="strict") as nf:
+                ncbi_parents = cen.parse_ncbi_nodes_lines(nf)
+        step_nodes = {
+            "status": "COMPLETED", "returncode": 0, "asset_sha256": nodes_rec["sha256"],
+            "output_sha256": hashlib.sha256(_stdlib_canonical_bytes({"n_taxids": len(ncbi_parents), "nodes_sha": nodes_rec["sha256"]})).hexdigest(),
+            "n_taxids": len(ncbi_parents),
+        }
+    except Exception as exc:
+        ncbi_parents = {}
+        step_nodes = {
+            "status": "FAILED", "returncode": 1, "asset_sha256": nodes_rec["sha256"],
+            "output_sha256": hashlib.sha256(str(exc).encode("utf-8")).hexdigest(),
+            "error": str(exc)[:300],
+        }
+
+    # Initialize receipts with truthful NO_RESPONSE_BODY_RECEIVED (`payload_sha256 = None`)!
+    src_receipts: Dict[str, Dict[str, Any]] = {
+        sn: {
+            "status": "NOT_QUERIED", "raw_count": 0, "unique_count": 0,
+            "response_body_sha256_list": [], "payload_sha256": None,
+            "payload_sha256_kind": "NO_RESPONSE_BODY_RECEIVED",
+        }
+        for sn in REQUIRED_FIVE_SOURCES
+    }
+    h80_fetch_receipt: Dict[str, Any] = {
+        "status": "NOT_QUERIED", "isolated_from_window_denominator_n_tot": True,
+        "n_requested": 80, "n_fetched": 0, "unique_keys_sha256": None,
+        "n_batches_planned": 2, "n_batches_attempted": 0, "n_batches_succeeded": 0,
+        "n_http_attempts": 0, "requests_used": 0, "max_requests": max_h80_req,
+        "n_entities_expected": val_h80["n_total_historical_protein_entities"],
+        "n_entities_verified": 0, "seq_sha_mismatches": [],
+        "response_body_sha256_list": [], "payload_sha256": None,
+        "payload_sha256_kind": "NO_RESPONSE_BODY_RECEIVED",
+    }
+    step_ccd = {
+        "status": "FAILED", "returncode": 1, "asset_sha256": val_la["assets"]["protenix_ccd"]["sha256"],
+        "output_sha256": hashlib.sha256(b"NOT_RUN:CCD").hexdigest(), "error": "NOT_RUN",
+    }
+    step_mm = {
+        "status": "FAILED", "returncode": 1, "asset_sha256": val_la["assets"]["mmseqs_bin"]["sha256"],
+        "output_sha256": hashlib.sha256(b"NOT_RUN:MMSEQS").hexdigest(), "error": "NOT_RUN",
+    }
+    step_cm = {
+        "status": "FAILED", "returncode": 1, "asset_sha256": val_la["assets"]["cmscan_bin"]["sha256"],
+        "output_sha256": hashlib.sha256(b"NOT_RUN:CMSCAN").hexdigest(), "error": "NOT_RUN",
+    }
+
+    sas_index: Optional[Dict[str, Any]] = None
+    bmrb_map: Optional[Dict[str, List[str]]] = None
+    raw_entries: List[Dict[str, Any]] = []
+    source_accounting: Dict[str, Dict[str, Any]] = {}
+    per_entry_mod_comp: Dict[str, Dict[str, Any]] = {}
+    nonstd_ccd_counts: Dict[str, int] = {}
+    entry_prot_entities: Dict[str, List[str]] = {k: list(v) for k, v in val_h80["entry_to_protein_entities"].items()}
+    s_edges: List[Tuple[str, str]] = []
+    p_edges: List[Tuple[str, str]] = []
+    prot_graph_complete: bool = False
+    entry_rfams: Dict[str, List[str]] = {}
+    rfam_status_by_entry: Dict[str, str] = {}
+    short_rna_entries: List[str] = []
+    h80_overlap_audit: Dict[str, Any] = {
+        "window_vs_historical80_overlap_ids": [],
+        "in_frame_vs_historical80_overlap_ids": [],
+        "overlap_entity_conflicts": [],
+        "historical80_seeds_preserved": True,
+    }
+
+    # Step 2: True first-error early-stop: SASBDB FIRST; if SASBDB fails -> BMRB is NEVER called (`NOT_QUERIED`)!
+    early_aux_ok = (step_nodes["status"] == "COMPLETED") and (transport is not None)
+    if early_aux_ok:
+        lb_sas = len(t_log)
+        try:
+            sas_index = cen.index_sasbdb_summaries_metadata(transport)
+            sas_shas = _collect_raw_shas(lb_sas)
+            psha_sas, pkind_sas = _payload_sha_from_shas(sas_shas, fallback_obj=sas_index if transport_override is not None else None)
+            n_sas = int(sas_index["n_sasbdb_entries"])
+            st_sas = "COMPLETE_ZERO" if n_sas == 0 else "COMPLETE_HITS"
+            src_receipts["SASBDB"] = {
+                "status": st_sas, "raw_count": n_sas, "unique_count": n_sas,
+                "response_body_sha256_list": sas_shas, "payload_sha256": psha_sas, "payload_sha256_kind": pkind_sas,
+            }
+            source_accounting["SASBDB"] = {"raw_count": n_sas, "unique_count": n_sas}
+        except Exception as exc:
+            early_aux_ok = False
+            sas_shas = _collect_raw_shas(lb_sas)
+            psha_sas, pkind_sas = _payload_sha_from_shas(sas_shas, fallback_obj=None)
+            src_receipts["SASBDB"] = {
+                "status": "FAILED", "raw_count": 0, "unique_count": 0,
+                "response_body_sha256_list": sas_shas, "payload_sha256": psha_sas, "payload_sha256_kind": pkind_sas,
+                "error": str(exc)[:300],
+            }
+            source_accounting["SASBDB"] = {"raw_count": 0, "unique_count": 0}
+
+    # Only call BMRB if SASBDB succeeded (`§405.3 #1` true first-error early-stop)!
+    if early_aux_ok:
+        lb_bmrb = len(t_log)
+        try:
+            bmrb_map, bmrb_units = cen.fetch_bmrb_pdb_mapping_with_counts(transport)
+            bmrb_shas = _collect_raw_shas(lb_bmrb)
+            psha_bmrb, pkind_bmrb = _payload_sha_from_shas(bmrb_shas, fallback_obj={"map": bmrb_map, "units": bmrb_units} if transport_override is not None else None)
+            n_bmrb_raw = int(bmrb_units["n_raw_rows"])
+            n_bmrb_uniq = int(bmrb_units["n_unique_pdb_ids"])
+            st_bmrb = "COMPLETE_ZERO" if n_bmrb_uniq == 0 else "COMPLETE_HITS"
+            src_receipts["BMRB"] = {
+                "status": st_bmrb, "raw_count": n_bmrb_raw, "unique_count": n_bmrb_uniq,
+                "unit_counts": bmrb_units,
+                "response_body_sha256_list": bmrb_shas, "payload_sha256": psha_bmrb, "payload_sha256_kind": pkind_bmrb,
+            }
+            source_accounting["BMRB"] = {"raw_count": n_bmrb_raw, "unique_count": n_bmrb_uniq}
+        except Exception as exc:
+            early_aux_ok = False
+            bmrb_shas = _collect_raw_shas(lb_bmrb)
+            psha_bmrb, pkind_bmrb = _payload_sha_from_shas(bmrb_shas, fallback_obj=None)
+            src_receipts["BMRB"] = {
+                "status": "FAILED", "raw_count": 0, "unique_count": 0,
+                "response_body_sha256_list": bmrb_shas, "payload_sha256": psha_bmrb, "payload_sha256_kind": pkind_bmrb,
+                "error": str(exc)[:300],
+            }
+            source_accounting["BMRB"] = {"raw_count": 0, "unique_count": 0}
+
+    # Step 3: Window RCSB_SEARCH & RCSB_GRAPHQL + isolated H80 (only if local nodes + SASBDB + BMRB succeeded!)
+    post_ids: List[str] = []
+    search_ok = False
+    gql_ok = False
+    if early_aux_ok:
+        lb_srch = len(t_log)
+        try:
+            post_ids, s_meta = cen.fetch_rcsb_post_cutoff_rnp_ids(
+                transport, snapshot_date_iso=snap_iso, authorized_capture_date_iso=cap_iso,
+            )
+            srch_shas = _collect_raw_shas(lb_srch)
+            psha_srch, pkind_srch = _payload_sha_from_shas(srch_shas, fallback_obj={"ids": post_ids, "meta": s_meta} if transport_override is not None else None)
+            n_post = len(post_ids)
+            uk_sha = s_meta["unique_keys_sha256"]
+            src_receipts["RCSB_SEARCH"] = {
+                "status": s_meta["status"], "raw_count": n_post, "unique_count": n_post,
+                "unique_keys_sha256": uk_sha, "pages": s_meta["pages"],
+                "response_body_sha256_list": srch_shas, "payload_sha256": psha_srch, "payload_sha256_kind": pkind_srch,
+            }
+            source_accounting["RCSB_SEARCH"] = {"raw_count": n_post, "unique_count": n_post, "unique_keys_sha256": uk_sha}
+            search_ok = True
+        except Exception as exc:
+            srch_shas = _collect_raw_shas(lb_srch)
+            psha_srch, pkind_srch = _payload_sha_from_shas(srch_shas, fallback_obj=None)
+            src_receipts["RCSB_SEARCH"] = {
+                "status": "FAILED", "raw_count": 0, "unique_count": 0,
+                "response_body_sha256_list": srch_shas, "payload_sha256": psha_srch, "payload_sha256_kind": pkind_srch,
+                "error": str(exc)[:300],
+            }
+            source_accounting["RCSB_SEARCH"] = {"raw_count": 0, "unique_count": 0}
+
+    if search_ok:
+        lb_gql = len(t_log)
+        try:
+            raw_entries = cen.fetch_rcsb_entries_metadata(transport, post_ids, batch_size=50)
+            gql_shas = _collect_raw_shas(lb_gql)
+            gql_ids = sorted({str(r["entry_id"]).upper() for r in raw_entries})
+            gql_uk_sha = cen.sha256_canonical(gql_ids)
+            psha_gql, pkind_gql = _payload_sha_from_shas(gql_shas, fallback_obj={"ids": gql_ids, "entries": raw_entries} if transport_override is not None else None)
+            st_gql = "COMPLETE_ZERO" if len(gql_ids) == 0 else "COMPLETE_HITS"
+            src_receipts["RCSB_GRAPHQL"] = {
+                "status": st_gql, "raw_count": len(raw_entries), "unique_count": len(gql_ids),
+                "unique_keys_sha256": gql_uk_sha,
+                "response_body_sha256_list": gql_shas, "payload_sha256": psha_gql, "payload_sha256_kind": pkind_gql,
+            }
+            source_accounting["RCSB_GRAPHQL"] = {"raw_count": len(raw_entries), "unique_count": len(gql_ids), "unique_keys_sha256": gql_uk_sha}
+            gql_ok = True
+        except Exception as exc:
+            raw_entries = []
+            gql_shas = _collect_raw_shas(lb_gql)
+            psha_gql, pkind_gql = _payload_sha_from_shas(gql_shas, fallback_obj=None)
+            src_receipts["RCSB_GRAPHQL"] = {
+                "status": "FAILED", "raw_count": 0, "unique_count": 0,
+                "response_body_sha256_list": gql_shas, "payload_sha256": psha_gql, "payload_sha256_kind": pkind_gql,
+                "error": str(exc)[:300],
+            }
+            source_accounting["RCSB_GRAPHQL"] = {"raw_count": 0, "unique_count": 0}
+
+    # Step 4: Isolated Historical-80 GraphQL fetch preserving partial batch attempts/fetched counts (`§405.3 #3`)
+    h80_data: Optional[Dict[str, Any]] = None
+    if gql_ok:
+        h80_data, h80_fetch_receipt = cen.fetch_rcsb_historical_80_metadata(
+            transport, historical_80_validated=val_h80, batch_size=40, max_requests=max_h80_req, audit_log=t_log,
+        )
+
+    # Step 5: Exact Protenix CCD non-standard monomer heavy-atom accounting (`ba1_ccd_accounting`)
+    if gql_ok:
+        try:
+            needed_ccd: Set[str] = set()
+            for r in raw_entries:
+                for ent in (r.get("ba1_polymer_entities") or []):
+                    pt = str(ent.get("polymer_type", "")).strip()
+                    canon_set = cen.CANONICAL_AA_20 if pt == "polypeptide(L)" else (cen.CANONICAL_RNA_4 if pt == "polyribonucleotide" else frozenset())
+                    toks = cen.tokenize_polymer_sequence_strict(ent.get("raw_sequence")) or []
+                    for tk in toks:
+                        if not (len(tk) == 1 and tk in canon_set):
+                            needed_ccd.add(tk)
+            if ccd_counts_override is not None:
+                nonstd_ccd_counts = dict(ccd_counts_override)
+            else:
+                nonstd_ccd_counts = cen.load_protenix_ccd_heavy_atom_counts(
+                    Path(val_la["assets"]["protenix_ccd"]["path"]), needed_ccd,
+                )
+            step_ccd = {
+                "status": "COMPLETED", "returncode": 0,
+                "asset_sha256": val_la["assets"]["protenix_ccd"]["sha256"],
+                "output_sha256": hashlib.sha256(_stdlib_canonical_bytes({"needed": sorted(needed_ccd), "resolved": nonstd_ccd_counts})).hexdigest(),
+                "n_nonstd_monomers_needed": len(needed_ccd),
+                "n_nonstd_monomers_resolved": len(nonstd_ccd_counts),
+            }
+        except Exception as exc:
+            step_ccd = {
+                "status": "FAILED", "returncode": 1,
+                "asset_sha256": val_la["assets"]["protenix_ccd"]["sha256"],
+                "output_sha256": hashlib.sha256(str(exc).encode("utf-8")).hexdigest(),
+                "error": str(exc)[:300],
+            }
+
+    # Step 6: Preliminary frame evaluation + explicit window/in-frame overlap audit against historical_80 (`§243 II #2`)
+    h80_id_set = set(val_h80["historical_ids"])
+    in_frame_entries: List[Dict[str, Any]] = []
+    if gql_ok and step_nodes["status"] == "COMPLETED" and step_ccd["status"] == "COMPLETED":
+        win_ids = {str(r["entry_id"]).upper() for r in raw_entries}
+        h80_overlap_audit["window_vs_historical80_overlap_ids"] = sorted(win_ids & h80_id_set)
+        for r in raw_entries:
+            el = cen.evaluate_entry_eligibility_frame(
+                r, snapshot_date_iso=snap_iso, ncbi_parents=ncbi_parents,
+                nonstd_ccd_heavy_atom_counts=nonstd_ccd_counts,
+                authorized_capture_date_iso=cap_iso,
+            )
+            if el["in_frame"]:
+                in_frame_entries.append(r)
+        h80_overlap_audit["in_frame_vs_historical80_overlap_ids"] = sorted(
+            {str(r["entry_id"]).upper() for r in in_frame_entries} & h80_id_set
+        )
+
+    # Step 7: Protein S/P graph (`mmseqs_protein_graph`) preserving 100% of verified H80 seeds on overlap (`§243 II #2`)
+    if gql_ok and h80_data is not None and h80_fetch_receipt["status"] == "COMPLETE_80":
+        all_prot_seqs: Dict[str, str] = dict(h80_data["entity_prot_seq_can"])
+        all_uniprots: Dict[str, List[str]] = {k: list(v) for k, v in h80_data["entity_uniprots"].items()}
+        all_c30s: Dict[str, List[str]] = {k: list(v) for k, v in h80_data["entity_cluster30s"].items()}
+        all_pfams: Dict[str, List[str]] = {k: list(v) for k, v in h80_data["entity_pfams"].items()}
+        h80_ek_set = set(all_prot_seqs.keys())
+        overlap_conflicts: List[Dict[str, Any]] = []
+
+        for r in in_frame_entries:
+            eid = str(r["entry_id"]).upper()
+            p_eks: List[str] = []
+            for ent in (r.get("ba1_polymer_entities") or []):
+                if str(ent.get("polymer_type", "")).strip() == "polypeptide(L)":
+                    ek = str(ent["entity_id"]).upper()
+                    p_eks.append(ek)
+                    seq_cand = (r.get("entity_prot_seq_can") or {}).get(ek) or (ent.get("raw_sequence").strip().upper() if isinstance(ent.get("raw_sequence"), str) else "")
+                    if ek in h80_ek_set:
+                        if seq_cand and seq_cand != all_prot_seqs[ek]:
+                            overlap_conflicts.append({"entry_id": eid, "entity_key": ek, "kind": "H80_SEQ_CONFLICT"})
+                    elif seq_cand:
+                        all_prot_seqs[ek] = seq_cand
+            p_eks_sorted = sorted(set(p_eks))
+            if eid in h80_id_set:
+                h80_eks = sorted(val_h80["entry_to_protein_entities"][eid])
+                if p_eks_sorted != h80_eks:
+                    overlap_conflicts.append({"entry_id": eid, "kind": "H80_BA1_ENTITY_SET_DIFF", "h80_entities": h80_eks, "window_ba1_entities": p_eks_sorted})
+                # NEVER overwrite H80 seeds: retain union of verified H80 entities and BA1 entities!
+                entry_prot_entities[eid] = sorted(set(h80_eks) | set(p_eks_sorted))
+            else:
+                entry_prot_entities[eid] = p_eks_sorted
+
+            for ek, v in (r.get("entity_uniprots") or {}).items():
+                eku = ek.upper()
+                all_uniprots[eku] = sorted(set(all_uniprots.get(eku, [])) | set(v))
+            for ek, v in (r.get("entity_cluster30s") or {}).items():
+                eku = ek.upper()
+                all_c30s[eku] = sorted(set(all_c30s.get(eku, [])) | set(v))
+            for ek, v in (r.get("entity_pfams") or {}).items():
+                eku = ek.upper()
+                all_pfams[eku] = sorted(set(all_pfams.get(eku, [])) | set(v))
+
+        h80_overlap_audit["overlap_entity_conflicts"] = overlap_conflicts
+        rem_mm = min(max_mm_s, _rem_wall())
+        if rem_mm <= 0.0:
+            s_edges, p_edges, prot_graph_complete = [], [], False
+            step_mm = {
+                "status": "FAILED", "returncode": 124,
+                "asset_sha256": val_la["assets"]["mmseqs_bin"]["sha256"],
+                "output_sha256": hashlib.sha256(b"ERR_WALL_TIME_BEFORE_MMSEQS").hexdigest(),
+                "error": "ERR_WALL_TIME_BUDGET_EXCEEDED_BEFORE_MMSEQS",
+            }
+        elif mmseqs_runner_override is not None:
+            s_edges, p_edges, prot_graph_complete, step_mm = mmseqs_runner_override(
+                all_prot_seqs=all_prot_seqs, all_uniprots=all_uniprots,
+                all_c30s=all_c30s, all_pfams=all_pfams,
+                mmseqs_sha256=val_la["assets"]["mmseqs_bin"]["sha256"],
+            )
+        else:
+            s_edges, p_edges, prot_graph_complete, step_mm = cen.build_protein_sp_edges_and_run_mmseqs(
+                all_entity_prot_seqs=all_prot_seqs,
+                all_entity_uniprots=all_uniprots,
+                all_entity_cluster30s=all_c30s,
+                all_entity_pfams=all_pfams,
+                mmseqs_bin=Path(val_la["assets"]["mmseqs_bin"]["path"]),
+                mmseqs_sha256=val_la["assets"]["mmseqs_bin"]["sha256"],
+                work_dir=work_dir,
+                timeout_s=rem_mm,
+                drop_to_nobody_if_root=False,
+            )
+        # Any unresolved conflict on an overlapping H80 entry conservatively degrades protein_graph_complete to False!
+        if overlap_conflicts:
+            prot_graph_complete = False
+
+    # Step 8: Separate RNA Rfam 14.9 (`cmscan_rfam_14_9`) over `in_frame` RNAs obeying remaining wall-time!
+    if gql_ok and step_nodes["status"] == "COMPLETED" and step_ccd["status"] == "COMPLETED":
+        in_frame_rnas: Dict[str, List[Tuple[str, str]]] = {}
+        for r in in_frame_entries:
+            eid = str(r["entry_id"]).upper()
+            rlist: List[Tuple[str, str]] = []
+            for ent in (r.get("ba1_polymer_entities") or []):
+                if str(ent.get("polymer_type", "")).strip() == "polyribonucleotide":
+                    ek = str(ent["entity_id"]).upper()
+                    seq_r = (r.get("entity_rna_seq_can") or {}).get(ek) or str(ent.get("raw_sequence") or "")
+                    rlist.append((ek, seq_r))
+            in_frame_rnas[eid] = rlist
+        rem_cm = min(max_cm_s, _rem_wall())
+        if rem_cm <= 0.0:
+            entry_rfams, rfam_status_by_entry, short_rna_entries = {}, {k: "RFAM_NOT_RUN_OR_FAILED" for k in in_frame_rnas}, []
+            step_cm = {
+                "status": "FAILED", "returncode": 124,
+                "asset_sha256": val_la["assets"]["cmscan_bin"]["sha256"],
+                "output_sha256": hashlib.sha256(b"ERR_WALL_TIME_BEFORE_CMSCAN").hexdigest(),
+                "error": "ERR_WALL_TIME_BUDGET_EXCEEDED_BEFORE_CMSCAN",
+            }
+        elif cmscan_runner_override is not None:
+            entry_rfams, rfam_status_by_entry, short_rna_entries, step_cm = cmscan_runner_override(
+                in_frame_rnas=in_frame_rnas, cmscan_sha256=val_la["assets"]["cmscan_bin"]["sha256"],
+            )
+        else:
+            entry_rfams, rfam_status_by_entry, short_rna_entries, step_cm = cen.run_cmscan_rfam_for_in_frame_rnas(
+                in_frame_entry_rna_seqs=in_frame_rnas,
+                cmscan_bin=Path(val_la["assets"]["cmscan_bin"]["path"]),
+                cmscan_sha256=val_la["assets"]["cmscan_bin"]["sha256"],
+                rfam_cm_path=Path(val_la["assets"]["rfam_cm_14_9"]["path"]),
+                work_dir=work_dir,
+                timeout_s=rem_cm,
+                drop_to_nobody_if_root=False,
+            )
+
+    # Step 9: Auxiliary matching (SASBDB + BMRB) & per-`in_frame` EuropePMC mentions using EXACT keys `epmc_abstracts` &
+    #         `localization_incomplete_sources`/`scattering_incomplete_sources` (`#2 §243 II #1`)!
+    if gql_ok and sas_index is not None and bmrb_map is not None:
+        lb_epmc = len(t_log)
+        epmc_total_raw = 0
+        epmc_entry_assoc_fetched = 0
+        epmc_unique_keys: Set[str] = set()
+        epmc_any_failed = False
+        epmc_any_trunc = False
+        for r in in_frame_entries:
+            eid = str(r["entry_id"]).upper()
+            r["sasbdb_matches"] = cen.match_sasbdb_for_entry(r, sas_index)
+            r["bmrb_ids"] = list(bmrb_map.get(eid, []))
+            try:
+                ep_rows, ep_meta = cen.fetch_epmc_mentions_for_pdb(transport, eid, primary_doi=r.get("primary_doi"))
+                r["epmc_abstracts"] = ep_rows
+                epmc_entry_assoc_fetched += len(ep_rows)
+                epmc_total_raw += int(ep_meta["raw_rows_seen"])
+                for er in ep_rows:
+                    epmc_unique_keys.add(str(er["stable_key"]))
+                if ep_meta["complete"]:
+                    per_entry_mod_comp[eid] = {
+                        "localization_complete": True, "scattering_complete": True,
+                        "localization_incomplete_sources": [], "scattering_incomplete_sources": [],
+                    }
+                else:
+                    epmc_any_trunc = True
+                    per_entry_mod_comp[eid] = {
+                        "localization_complete": False, "scattering_complete": False,
+                        "localization_incomplete_sources": ["EuropePMC"], "scattering_incomplete_sources": ["EuropePMC"],
+                    }
+            except Exception as exc:
+                epmc_any_failed = True
+                r["epmc_abstracts"] = []
+                per_entry_mod_comp[eid] = {
+                    "localization_complete": False, "scattering_complete": False,
+                    "localization_incomplete_sources": ["EuropePMC"], "scattering_incomplete_sources": ["EuropePMC"],
+                }
+
+        epmc_shas = _collect_raw_shas(lb_epmc)
+        if len(in_frame_entries) == 0:
+            st_epmc = "COMPLETE_ZERO"
+            psha_epmc, pkind_epmc = None, "ZERO_IN_FRAME_NO_REQUESTS"
+        else:
+            if epmc_any_failed:
+                st_epmc = "FAILED"
+            elif epmc_any_trunc:
+                st_epmc = "TRUNCATED_PAGE_CAP"
+            else:
+                st_epmc = "COMPLETE_ZERO" if len(epmc_unique_keys) == 0 else "COMPLETE_HITS"
+            psha_epmc, pkind_epmc = _payload_sha_from_shas(
+                epmc_shas, fallback_obj={"keys": sorted(epmc_unique_keys), "assoc": epmc_entry_assoc_fetched} if (transport_override is not None and not epmc_any_failed) else None,
+            )
+        rc_epmc = max(epmc_total_raw, len(epmc_unique_keys))
+        src_receipts["EuropePMC"] = {
+            "status": st_epmc, "raw_count": rc_epmc, "unique_count": len(epmc_unique_keys),
+            "entry_abstract_associations_fetched": epmc_entry_assoc_fetched,
+            "response_body_sha256_list": epmc_shas, "payload_sha256": psha_epmc, "payload_sha256_kind": pkind_epmc,
+        }
+        source_accounting["EuropePMC"] = {"raw_count": rc_epmc, "unique_count": len(epmc_unique_keys)}
+
+    # Step 10: Deterministic Gate 0A census core
+    retrieval_comp_input = {
+        "queried_sources": {sn: src_receipts[sn]["status"] for sn in REQUIRED_FIVE_SOURCES},
+        "source_accounting": source_accounting,
+        "per_entry_modality_complete": per_entry_mod_comp,
+    }
+    census_payload = cen.run_gate0a_census_core(
+        snapshot_date_iso=snap_iso,
+        retrieval_utc=retrieval_utc,
+        raw_entries=raw_entries,
+        retrieval_completeness=retrieval_comp_input,
+        ncbi_parents=ncbi_parents,
+        historical_entry_ids=val_h80["historical_ids"],
+        entry_prot_entities=entry_prot_entities,
+        s_entity_edges=s_edges,
+        p_entity_edges=p_edges,
+        protein_graph_complete=prot_graph_complete,
+        cmscan_step_completed=(step_cm["status"] == "COMPLETED"),
+        entry_rfam_families=entry_rfams,
+        rna_rfam_status_by_entry=rfam_status_by_entry,
+        unscreened_short_rna_entries=short_rna_entries,
+        nonstd_ccd_heavy_atom_counts=nonstd_ccd_counts,
+        authorized_capture_date_iso=cap_iso,
+    )
+
+    # Determine exact 4-way run_outcome matching `_verify_live_receipt_before_terminal_pass`
+    rcl = census_payload["retrieval_completeness_ledger"]
+    r2_b = census_payload["stratified_by_deexposure_rule_R1_to_R4"]["R2"]
+    r2_e1_dec = r2_b["unexposed_E1_routing"]["routing_decision"]
+    r2_e2_dec = r2_b["unexposed_E2_routing"]["routing_decision"]
+    r2_e1_cat = r2_b["unexposed_E1_routing"]["stop_category"]
+    r2_e2_cat = r2_b["unexposed_E2_routing"]["stop_category"]
+    local_steps = {
+        "taxonomy_nodes_dmp": step_nodes,
+        "mmseqs_protein_graph": step_mm,
+        "cmscan_rfam_14_9": step_cm,
+        "ba1_ccd_accounting": step_ccd,
+    }
+    any_src_fail = any(src_receipts[s]["status"] not in COMPLETE_SOURCE_STATUSES for s in REQUIRED_FIVE_SOURCES) or (h80_fetch_receipt["status"] != "COMPLETE_80") or (transport_init_error is not None)
+    any_stp_fail = any(local_steps[s]["status"] != "COMPLETED" or local_steps[s]["returncode"] != 0 for s in REQUIRED_LOCAL_STEPS)
+    has_contras = bool(
+        rcl.get("framework_reconciliation_contradictions")
+        or rcl.get("auxiliary_loc_reconciliation_contradictions")
+        or rcl.get("auxiliary_scat_reconciliation_contradictions")
+        or rcl.get("n_rfam_contradictions", 0) > 0
+    )
+    ret_or_step_failed = any_src_fail or any_stp_fail or (rcl.get("frame_complete") is not True) or has_contras
+    cov_or_graph_incomp = (
+        (rcl.get("all_in_frame_e1_aux_complete") is not True)
+        or (rcl.get("all_in_frame_e2_aux_complete") is not True)
+        or (rcl.get("conflict_graph_complete") is not True)
+        or len(rcl.get("missing_per_entry_completeness_ids") or []) > 0
+    )
+    any_r2_elig = (
+        r2_e1_dec == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+        or r2_e2_dec == "ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION"
+    )
+    proven_cats = frozenset({"PROVEN_EMPTY_WITHIN_QUERIED_SCOPE", "PROVEN_FAIL_EXACT_WITNESS"})
+    both_proven = (r2_e1_cat in proven_cats) and (r2_e2_cat in proven_cats)
+    if ret_or_step_failed:
+        run_outcome = "FAILED_RETRIEVAL_OR_LOCAL_STEP"
+    elif any_r2_elig and (not cov_or_graph_incomp):
+        run_outcome = "COMPLETED_ELIGIBLE_PRELOCK"
+    elif (not cov_or_graph_incomp) and both_proven:
+        run_outcome = "COMPLETED_PROVEN_SCIENTIFIC_STOP"
+    else:
+        run_outcome = "COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD"
+
+    det_payload = {
+        "schema": LIVE_RECEIPT_SCHEMA,
+        "run_id": run_id,
+        "manifest_sha256": manifest_sha256,
+        "local_assets_manifest_sha256": local_assets_sha256,
+        "historical_80_manifest_sha256": h80_sha256,
+        "snapshot_date_iso": snap_iso,
+        "authorized_capture_date_iso": cap_iso,
+        "run_outcome": run_outcome,
+        "transport_init_error": transport_init_error,
+        "primary_r2_e1_routing": r2_e1_dec,
+        "primary_r2_e2_routing": r2_e2_dec,
+        "source_fetch_receipts": src_receipts,
+        "historical_80_fetch_receipt": h80_fetch_receipt,
+        "historical_80_overlap_audit": h80_overlap_audit,
+        "local_step_receipts": local_steps,
+        "census_payload": census_payload,
+    }
+    out_obj = {
+        "deterministic_payload": det_payload,
+        "det_payload_sha256": hashlib.sha256(_stdlib_canonical_bytes(det_payload)).hexdigest(),
+        "operational_metadata": {
+            "utc": retrieval_utc,
+            "worker_env": ctrl_env,
+            "disk_assets_audit": disk_audit,
+            "transport_requests_total": len(t_log),
+            "transport_log": t_log,
+        },
+    }
+    _write_immutable_excl_json(out_path, out_obj)
+    return 0
+
+
+def _stdlib_verify_clash_env_and_tcp(*, probe_tcp: bool = True) -> None:
+    for pk in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"):
+        if os.environ.get(pk) != "http://127.0.0.1:7890":
+            raise RuntimeError(f"ERR_LIVE_GATE0A_CLASH_PROXY_REQUIRED:{pk}={os.environ.get(pk)!r}")
+    for sk in ("all_proxy", "ALL_PROXY"):
+        val = os.environ.get(sk)
+        if val is not None and val != "socks5h://127.0.0.1:7891":
+            raise RuntimeError(f"ERR_LIVE_GATE0A_BAD_SOCKS_PROXY:{sk}={val!r}")
+    allowed_np = frozenset({"localhost", "127.0.0.1", "::1"})
+    for nk in ("no_proxy", "NO_PROXY"):
+        nv = os.environ.get(nk)
+        if nv:
+            toks = {t.strip().lower() for t in nv.split(",") if t.strip()}
+            if not toks.issubset(allowed_np):
+                raise RuntimeError(f"ERR_LIVE_GATE0A_FORBIDDEN_NO_PROXY:{nk}={nv!r}")
+    if probe_tcp:
+        try:
+            with socket.create_connection(("127.0.0.1", 7890), timeout=3.0):
+                pass
+        except OSError as exc:
+            raise RuntimeError(f"ERR_LIVE_GATE0A_CLASH_UNREACHABLE:127.0.0.1:7890:{exc}") from exc
+
+
+def run_live_metadata_only_controller(
+    *,
+    manifest_path: Path,
+    lock_dir: Path,
+    out_path: Path,
+    annex_path: Path,
+    auth_record: str,
+    ctrl_env: Dict[str, Any],
+    probe_clash_tcp: bool = True,
+) -> int:
+    """
+    Hardened root-to-`nobody` single-shot live metadata-only controller (`#1 §403.3 & §405.3 #5`):
+      1. Verifies root `0:0`, non-empty `auth_record`, strict Clash env & local `127.0.0.1:7890` reachability,
+         AND checks pre-existing locks / sealed output BEFORE touching any directory permissions (`§405.3 #5`);
+      2. Verifies ALL 7 bound `0o444 0:0` files + 3 manifests `0o444 0:0` + dedicated `lock_dir`/`out_json` +
+         ALL 10 on-disk local assets BEFORE acquiring `O_CREAT|O_EXCL` `START_LOCK`;
+      3. Moves `out_dir` prep and `tmp_work` prep INSIDE `_execute_live_with_terminal_ledger` so even post-lock
+         prep errors ALWAYS record `LIVE_GATE0A_FAILURE_RECEIPT.json` + `LIVE_GATE0A_TERMINAL_STATE.json = FAILED_HALTED`!
+    """
+    if ctrl_env["role"] != "root_controller":
+        raise RuntimeError("ERR_LIVE_GATE0A_REQUIRES_ROOT_CONTROLLER")
+    if not isinstance(auth_record, str) or len(auth_record.strip()) < 8:
+        raise RuntimeError("ERR_LIVE_GATE0A_MISSING_EXPLICIT_AUTH_RECORD")
+    _stdlib_verify_clash_env_and_tcp(probe_tcp=probe_clash_tcp)
+
+    res_lock = lock_dir.resolve()
+    res_out = out_path.resolve()
+    # Check pre-existing locks / sealed out_path BEFORE touching out_dir permissions (`§405.3 #5`)!
+    if res_out.exists() or res_out.is_symlink():
+        raise RuntimeError(f"ERR_OUT_PATH_ALREADY_EXISTS:{res_out}")
+    for lname in (LIVE_START_LOCK_NAME, LIVE_TERMINAL_STATE_NAME, LIVE_FAILURE_RECEIPT_NAME):
+        lp = res_lock / lname
+        if lp.exists() or lp.is_symlink():
+            raise RuntimeError(f"ERR_ONCE_ONLY_LOCK_ALREADY_CONSUMED:{lp}")
+
+    res_lock.mkdir(parents=True, exist_ok=True)
+    lc_state = verify_live_preconditions_and_acquire_lock(
+        lock_dir=res_lock, out_path=res_out, annex_path=annex_path,
+        manifest_path=manifest_path, ctrl_env=ctrl_env,
+        require_root_0444_check=True, verify_disk_assets=True, auth_record=auth_record.strip(),
+    )
+
+    run_log_path = res_lock / "LIVE_GATE0A_WORKER_RUN.log"
+    out_dir = res_out.parent
+    tmp_holder: Dict[str, Optional[Path]] = {"tmp_work": None}
+
+    def _spawn_nobody_worker(*, out_path: Path, lc_state: Dict[str, Any]) -> int:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        os.chown(out_dir, 65534, 65534)
+        os.chmod(out_dir, 0o755)
+        tw = Path(tempfile.mkdtemp(prefix="card8_g0a_v1_1_live_"))
+        tmp_holder["tmp_work"] = tw
+        os.chown(tw, 65534, 65534)
+        os.chmod(tw, 0o700)
+        worker_env = {
+            "PATH": "/usr/bin:/bin",
+            "HOME": str(tw),
+            "TMPDIR": str(tw),
+            "LC_ALL": "C",
+            "PYTHONHASHSEED": "0",
+            "CUDA_VISIBLE_DEVICES": "",
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "HF_HUB_OFFLINE": "1",
+            "http_proxy": "http://127.0.0.1:7890",
+            "https_proxy": "http://127.0.0.1:7890",
+            "HTTP_PROXY": "http://127.0.0.1:7890",
+            "HTTPS_PROXY": "http://127.0.0.1:7890",
+            "all_proxy": "socks5h://127.0.0.1:7891",
+            "ALL_PROXY": "socks5h://127.0.0.1:7891",
+            "no_proxy": "localhost,127.0.0.1,::1",
+            "NO_PROXY": "localhost,127.0.0.1,::1",
+        }
+        cmd = [
+            "setpriv", "--reuid=65534", "--regid=65534", "--clear-groups", "--",
+            PROTENIX_PY, "-I", "-B", str(Path(__file__).resolve()),
+            "--mode", "live_worker",
+            "--manifest-json", str(manifest_path.resolve()),
+            "--out-json", str(out_path.resolve()),
+            "--work-dir", str(tw),
+        ]
+        timeout_s = float(lc_state["budgets"]["max_wall_s"]) + 300.0
+        try:
+            proc = subprocess.run(cmd, shell=False, env=worker_env, capture_output=True, timeout=timeout_s, close_fds=True, check=False)
+            log_bytes = b"=== STDOUT ===\n" + proc.stdout + b"\n=== STDERR ===\n" + proc.stderr + b"\n"
+            fd_l = os.open(str(run_log_path), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o444)
+            try:
+                os.write(fd_l, log_bytes)
+                os.fsync(fd_l)
+            finally:
+                os.close(fd_l)
+            os.chmod(run_log_path, 0o444)
+            return int(proc.returncode)
+        except subprocess.TimeoutExpired as exc:
+            out_b = exc.stdout if isinstance(exc.stdout, bytes) else (exc.stdout or "").encode("utf-8", errors="replace")
+            err_b = exc.stderr if isinstance(exc.stderr, bytes) else (exc.stderr or "").encode("utf-8", errors="replace")
+            log_bytes = b"=== TIMEOUT ===\n=== STDOUT ===\n" + out_b + b"\n=== STDERR ===\n" + err_b + b"\n"
+            fd_l = os.open(str(run_log_path), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o444)
+            try:
+                os.write(fd_l, log_bytes)
+                os.fsync(fd_l)
+            finally:
+                os.close(fd_l)
+            os.chmod(run_log_path, 0o444)
+            return 124
+
+    try:
+        rc = _execute_live_with_terminal_ledger(
+            out_path=res_out, ctrl_env=ctrl_env, lc_state=lc_state, run_fn=_spawn_nobody_worker,
+        )
+        return rc
+    finally:
+        if tmp_holder["tmp_work"] is not None:
+            shutil.rmtree(tmp_holder["tmp_work"], ignore_errors=True)
+        try:
+            if out_dir.is_dir():
+                os.chmod(out_dir, 0o555)
+        except OSError:
+            pass
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Trusted Outer Controller V1.1 for Phase 7 Card #8 Stage III Gate 0A")
+    ap.add_argument("--mode", choices=["offline_ut", "live_metadata_only", "live_worker"], required=True)
+    ap.add_argument("--out-json", required=True)
+    ap.add_argument("--annex-md", default=None)
+    ap.add_argument("--manifest-json", default=None)
+    ap.add_argument("--lock-dir", default=None)
+    ap.add_argument("--work-dir", default=None)
+    ap.add_argument("--auth-record", default=None)
+    args = ap.parse_args()
+
+    ctrl_env = _stdlib_verify_bootstrap_env(args.mode)
+    out_path = Path(args.out_json).resolve()
+    raw_annex_path = Path(args.annex_md) if args.annex_md is not None else OFFICIAL_ANNEX_PATH
+
+    if args.mode == "offline_ut":
+        seccomp_info = _stdlib_install_seccomp_deny()
+        return run_offline_ut_suite(out_path, raw_annex_path.resolve(), ctrl_env, seccomp_info)
+
+    if args.mode == "live_worker":
+        if ctrl_env["role"] != "unprivileged_nobody":
+            raise RuntimeError("ERR_LIVE_WORKER_REQUIRES_UNPRIVILEGED_NOBODY")
+        if not args.manifest_json or not args.work_dir:
+            raise RuntimeError("ERR_LIVE_WORKER_MISSING_ARGS")
+        man_p = Path(args.manifest_json).resolve()
+        man_obj = _stdlib_load_json_strict_no_dup(man_p.read_bytes())
+        la_p = Path(str(man_obj["local_assets_manifest_path"])).resolve()
+        h80_p = Path(str(man_obj["historical_80_manifest_path"])).resolve()
+        la_obj = _stdlib_load_json_strict_no_dup(la_p.read_bytes())
+        h80_obj = _stdlib_load_json_strict_no_dup(h80_p.read_bytes())
+        return execute_live_worker_pipeline(
+            manifest_obj=man_obj, manifest_sha256=_stdlib_sha256_file(man_p),
+            local_assets_obj=la_obj, local_assets_sha256=_stdlib_sha256_file(la_p),
+            h80_obj=h80_obj, h80_sha256=_stdlib_sha256_file(h80_p),
+            out_path=out_path, work_dir=Path(args.work_dir).resolve(),
+            ctrl_env=ctrl_env, verify_disk_assets=True,
+        )
+
+    if not args.manifest_json or not args.lock_dir or not args.auth_record:
+        raise RuntimeError("ERR_LIVE_GATE0A_MISSING_MANIFEST_LOCKDIR_OR_AUTH_RECORD")
+    return run_live_metadata_only_controller(
+        manifest_path=Path(args.manifest_json),
+        lock_dir=Path(args.lock_dir),
+        out_path=out_path,
+        annex_path=raw_annex_path,
+        auth_record=args.auth_record,
+        ctrl_env=ctrl_env,
+    )
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+
