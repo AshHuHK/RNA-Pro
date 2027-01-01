@@ -1,0 +1,15 @@
+stream	block	family	members	stage	pdb	ligands	unique_chain	sequence_sets	distinct_complex	multi_ccd_sets	multi_ccd_blocks	named	blocks	block_kish	largest	ccd	murcko	generic	acyclic_ccd	external_ccd	external_generic	short_only
+RNA	1NTA	streptomycin_apt	1NTA	train	1	1	2	1	1	0	0	1	1	1.0	1	1	1	1	0	0	0	0
+RNA	2GIS	SAM_clan	2GIS,2QWY,2YDH,2YGH,3GX2,3GX3,3GX5,3GX6,3GX7,3IQN,3IQR,4AOB,4B5R,4L81,5FK1,5FK2,5FK6,5FKD,5FKE,5FKF,5FKG,5FKH	train	22	30	19	19	21	1	1	1	1	1.0	22	3	1	1	0	1	22	0
+RNA	3D0U	lysine	3D0U,4ERJ	train	2	2	1	1	2	1	1	1	1	1.0	2	2	0	0	2	0	0	0
+RNA	3MIJ	telomeric_G4	3MIJ	internal_dev	1	2	1	1	1	0	0	1	1	1.0	1	1	1	1	0	0	0	1
+RNA	4LVW	THF	4LVW,4LVX,4LVZ,4LW0	internal_dev	4	6	1	1	4	1	1	1	1	1.0	4	4	3	3	0	0	1	0
+RNA	5BJP	Corn	5BJP	train	1	1	1	1	1	0	0	1	1	1.0	1	1	1	1	0	0	1	0
+RNA	5DDP	glutamine	6QN3	internal_dev	1	2	1	1	1	0	0	1	1	1.0	1	1	0	0	1	0	0	0
+RNA	6CK5	PRPP	6CK5	train	1	1	1	1	1	0	0	1	1	1.0	1	1	1	1	0	0	0	0
+RNA	6QIR	CAG_repeat	6QIR,6QIS,6QIV	train	3	6	1	1	2	1	1	1	1	1.0	3	2	2	2	0	0	0	3
+RNP	1EUY	tRNA	1TFW,2DRA,2DVI,2ZH6,3OV7,3OVA	train	6	8	6	4	6	2	1	1	1	1.0	6	3	2	2	0	0	5	1
+RNP	2GIS	SAM_clan	3V7E,6LAS,6LAX	train	3	3	3	3	3	0	0	1	1	1.0	3	1	1	1	0	0	3	0
+RNP	4M2Z	dsRNA	4M2Z,4M30	train	2	4	2	2	2	0	0	1	1	1.0	2	2	2	2	0	0	1	0
+RNP	5DDP	glutamine	5DDP,5DDQ,5DDR	internal_dev	3	3	1	1	1	0	0	1	1	1.0	3	1	0	0	1	0	0	0
+RNP	6DB8	DIR2s	6DB8	internal_dev	1	1	1	1	1	0	0	1	1	1.0	1	1	1	1	0	0	0	0

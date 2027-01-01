@@ -1,0 +1,17 @@
+first	second	stream	partition	block	generic_overlap	matched_size	matched_charge	matched_copies	matched	min_symmetric_diff	union_at_min	n_permutations
+2DRA	2DVI	RNP	train	1EUY	False	1	1	1	1	0	3	1
+3D0U	4ERJ	RNA	train	3D0U	False	1	0	1	0	1	9	1
+3GX2	3GX3	RNA	train	2GIS	True	1	1	1	1	3	15	1
+3GX2	3GX5	RNA	train	2GIS	True	1	1	1	1	1	15	1
+3GX2	3GX6	RNA	train	2GIS	True	1	1	1	1	2	15	1
+3GX3	3GX5	RNA	train	2GIS	True	1	1	1	1	2	15	1
+3GX3	3GX6	RNA	train	2GIS	True	1	1	1	1	1	14	1
+3OV7	3OVA	RNP	train	1EUY	True	1	1	1	1	0	6	2
+4LVW	4LVX	RNA	internal_dev	4LVW	False	0	1	1	0	1	15	1
+4LVW	4LVZ	RNA	internal_dev	4LVW	False	1	1	0	0	6	14	1
+4LVW	4LW0	RNA	internal_dev	4LVW	False	1	1	0	0	6	14	1
+4LVX	4LVZ	RNA	internal_dev	4LVW	False	0	1	0	0	7	15	1
+4LVX	4LW0	RNA	internal_dev	4LVW	False	0	1	0	0	7	15	1
+4LVZ	4LW0	RNA	internal_dev	4LVW	True	1	1	1	1	0	8	1
+6QIR	6QIV	RNA	train	6QIR	False	1	1	1	1	0	10	2
+6QIS	6QIV	RNA	train	6QIR	False	1	1	1	1	0	10	2

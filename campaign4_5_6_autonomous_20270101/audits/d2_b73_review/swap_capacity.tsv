@@ -1,0 +1,19 @@
+partition	scheme	n	any_partner	max_distinct	families_with_choice	no_choice
+train_pure	physical	30	3	2	3	"[""1NTA"", ""2GIS"", ""2QWY"", ""2YDH"", ""2YGH"", ""3D0U"", ""3GX2"", ""3GX5"", ""3GX6"", ""3GX7"", ""3IQN"", ""3IQR"", ""4AOB"", ""4B5R"", ""4ERJ"", ""4L81"", ""5FK1"", ""5FK2"", ""5FK6"", ""5FKD"", ""5FKE"", ""5FKF"", ""5FKG"", ""5FKH"", ""6QIR"", ""6QIS"", ""6QIV""]"
+train_pure	different_ring	30	3	2	3	"[""1NTA"", ""2GIS"", ""2QWY"", ""2YDH"", ""2YGH"", ""3D0U"", ""3GX2"", ""3GX5"", ""3GX6"", ""3GX7"", ""3IQN"", ""3IQR"", ""4AOB"", ""4B5R"", ""4ERJ"", ""4L81"", ""5FK1"", ""5FK2"", ""5FK6"", ""5FKD"", ""5FKE"", ""5FKF"", ""5FKG"", ""5FKH"", ""6QIR"", ""6QIS"", ""6QIV""]"
+dev_pure	physical	6	2	2	2	"[""3MIJ"", ""4LVX"", ""4LVZ"", ""4LW0""]"
+dev_pure	different_ring	6	2	2	2	"[""3MIJ"", ""4LVX"", ""4LVZ"", ""4LW0""]"
+train_all	physical	41	34	16	5	"[""1NTA"", ""3D0U"", ""4ERJ"", ""4M2Z"", ""6QIR"", ""6QIS"", ""6QIV""]"
+train_all	different_ring	41	20	4	4	"[""1NTA"", ""1TFW"", ""2DRA"", ""2YDH"", ""2YGH"", ""2ZH6"", ""3D0U"", ""3OV7"", ""3OVA"", ""4AOB"", ""4B5R"", ""4ERJ"", ""4M2Z"", ""4M30"", ""5FK6"", ""5FKD"", ""5FKE"", ""5FKF"", ""6QIR"", ""6QIS"", ""6QIV""]"
+dev_all	physical	10	7	6	2	"[""3MIJ"", ""4LVX"", ""6DB8""]"
+dev_all	different_ring	10	7	6	2	"[""3MIJ"", ""4LVX"", ""6DB8""]"
+W0	physical	8	6	6	6	"[""7TD7"", ""8U5J""]"
+W0	different_ring	8	4	4	4	"[""7TD7"", ""8D28"", ""8Q6N"", ""8U5J""]"
+C4	physical	4	4	4	4	[]
+C4	different_ring	4	4	4	4	[]
+X4	physical	4	0	0	0	"[""7EDL"", ""8HB8"", ""8K7W"", ""9BUN""]"
+X4	different_ring	4	0	0	0	"[""7EDL"", ""8HB8"", ""8K7W"", ""9BUN""]"
+R4	physical	4	0	0	0	"[""7V9E"", ""8HZD"", ""8RUJ"", ""9FN2""]"
+R4	different_ring	4	0	0	0	"[""7V9E"", ""8HZD"", ""8RUJ"", ""9FN2""]"
+post16	physical	16	10	10	10	"[""7EDL"", ""7TD7"", ""8HB8"", ""8K7W"", ""8U5J"", ""9BUN""]"
+post16	different_ring	16	8	8	8	"[""7EDL"", ""7TD7"", ""8D28"", ""8HB8"", ""8K7W"", ""8Q6N"", ""8U5J"", ""9BUN""]"

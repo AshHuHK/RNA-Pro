@@ -64,7 +64,7 @@ class CifStructure:
     _baseline: np.ndarray = field(repr=False)
     _ranges: np.ndarray = field(repr=False)
 
-    def render(self, xyz: np.ndarray) -> bytes:
+    def render(self, xyz: np.ndarray, *, sidechain=None) -> bytes:
         """Patch only changed scalar coordinates, preserving untouched bytes."""
         _check(isinstance(xyz, np.ndarray) and xyz.dtype == np.float32
                and xyz.shape == self._baseline.shape, "OUTPUT_SHAPE",
@@ -76,7 +76,14 @@ class CifStructure:
         if not changed.any():
             return self.raw
         stop = len(xyz) - self.n_protein - self.n_ions
-        _check(not changed[stop:].any(), "FROZEN_COORDINATES", "protein and ions must stay fixed")
+        frozen = changed.copy()
+        if sidechain is not None:
+            allowed = np.asarray(sidechain, dtype=np.int64)
+            _check(bool(((allowed >= stop) & (allowed < stop+self.n_protein)).all()) and
+                   not np.isin(self.atom_name[allowed], ["N","CA","C","O","OXT","CB"]).any(),
+                   "FROZEN_COORDINATES", "invalid movable side chain selection")
+            frozen[allowed] = False
+        _check(not frozen[stop:].any(), "FROZEN_COORDINATES", "frozen protein and ions must stay fixed")
         # Nine significant digits round-trip every finite IEEE binary32 value.
         patches = sorted((int(start), int(end), format(v, ".9g").encode("ascii"))
                          for (start, end), v in zip(self._ranges[changed], xyz[changed]))

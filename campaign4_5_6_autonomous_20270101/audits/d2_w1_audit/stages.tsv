@@ -1,0 +1,5 @@
+phase	entries	n_eligible	blocks	no_pairs	n	hard	near	mid	pairs	n_tapes	n_slices	n_anchors	delta_fields
+dev	6	6	3	[]	36864	23864	11578	1282	1200716	9	198	6	0
+w0_ref	8	7	7	[]	57344	37983	17919	1412	1406046	14	392	16	0
+w0_pred	8	5	5	"[""7EOI"", ""8D28"", ""8KHH""]"	57344	48988	7410	929	479962	14	392	32	0
+train	27	14	4	"[""2GIS""]"	208896	156638	51430	828	586117	51	1563	27	0

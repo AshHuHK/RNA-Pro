@@ -1,0 +1,16 @@
+id	name	family	declared	train	dev	train20	dev20	id_tier	title_screen	joint_primary	meta_lens	mmcif_L	line_sha
+8UPT	fb01	tRNAPyl	F02484	[]	[]	0	0	declared_clean	overlap	False	[71]	71	9efc8dc3173a1c5e5cbde8bb3956d309ff26171dd0a908fa1358213d6c985ba9
+9BUN	fb02	RhoBAST	F02484	[]	[]	0	0	declared_clean	overlap	False	[48, 48, 48, 48]	48	8f62cf81d29584353721c237ddd1ed38cbd201ab5b623197754e7a16b221fc5b
+8FB3	fb03	preQ1	F02898	[]	[]	0	0	declared_clean	overlap	False	[34, 30, 33]	34	1add80954dd27375653ed97e56a89a9fd780fca41e981e4ea1874ac9e79c94e1
+8V1I		mascRNA	F01681	[]	[]	0	0	omit	excluded	False	[56, 57]	57	6a0716ea7f8c9d00392625f3c046f81aab6ef814a91c3b26cfbac19e5cdd81d8
+8V1H		mascRNA	F01681	[]	[]	0	0	omit	excluded	False	[72]	75	b8db9d280f5a51e2243f648f60aa28eac5df59e5cae1a272d4c40ee7822888cd
+8ITS	fb04	DUF3268	F01972	[]	[]	0	0	declared_clean	overlap	False	[46]	46	c78c1324bf20d916b59ba423a4634e3482d996d33c2ca8175364d1297ca837d6
+8HB8	fb05	NAD-II	F02484	[]	[]	0	0	declared_clean	overlap	False	[55]	55	e9c54fcce50c0452463d01511522039468531901cd4ccee3ca3c767de876bfda
+8FZA		preQ1	F03052	[]	[]	0	0	omit	excluded	False	[30, 28]	30	420460555fdde4527a2ce3916d8261db2f9e6e4cd1c465e6eb7e33dee2884455
+7WII	fb06	THF-II	F01908	[]	[]	0	0	normalized	overlap	False	[50]	50	e687dcca6c21ba973dc9e3cad00099c065c7b2bd2b28e64e41cfd432c0fd1f59
+7WIA	fb07	THF-II	F01908	[]	[]	0	0	normalized	overlap	False	[50]	50	ff0247ad233ee824f2691a8c34ef6675c3e414658b2bcf8fe5f22b5524ca4c9f
+8XZR	fb08	folE	F02089	[]	[]	0	0	normalized	standardized	False	[53]	53	1fd8d6a4174ea03b16b65b9c583849b0dec47dfee6442a27e75d7d1478a449a6
+7SXP		NRAS	F02897	[]	[]	0	0	omit	excluded	False	[21]	22	72ca33faf56665f608514b8e3c6774fe0af66a8d7946dfd07c2bad38fd8195d1
+9G7C	fb09	raiA	F02484	[]	[]	0	0	declared_clean	proxy_primary	True	[224]	224	50dafc73577cabc625836d965faf6e58652a7ca2ef75eea5a95abd002026310a
+7ZJ4		FRET_tile	F02484	[]	[]	0	0	omit	excluded	False	[374]	374	639f5a73ac9de839964e0c7eba1f59c97a0cc810dde9003fcea264118aa965a6
+8UTG		excluded	F02555	[]	[]	0	0	omit	excluded	False	[21, 21]	21	c78c5bc6f212874271e96365f05a138685634d413ebe91aacc7acfedd6c2439b

@@ -1,0 +1,17 @@
+id	target	domain	near	mid	matched_pairs	score_upper	can_pass
+w01	7E9I	pred	99	41	947	1.0	True
+w01	7E9I	ref	339	46	4064	1.0	True
+w02	7EOI	pred	0	0	0	0.5	False
+w02	7EOI	ref	342	32	3262	1.0	True
+w03	7TD7	pred	296	41	5269	1.0	True
+w03	7TD7	ref	367	58	8600	1.0	True
+w04	8D28	pred	0	8	0	0.5	False
+w04	8D28	ref	263	20	5260	1.0	True
+w05	8KHH	pred	0	0	0	0.5	False
+w05	8KHH	ref	238	0	0	0.5	False
+w06	8Q6N	pred	230	5	1150	0.5	False
+w06	8Q6N	ref	213	10	2130	0.5	False
+w07	8U5J	pred	133	7	0	0.5	False
+w07	8U5J	ref	172	4	0	0.5	False
+w08	9BZC	pred	103	11	320	0.5	False
+w08	9BZC	ref	330	18	2112	1.0	True

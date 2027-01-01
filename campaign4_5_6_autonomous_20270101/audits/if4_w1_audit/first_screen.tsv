@@ -1,0 +1,3236 @@
+id	date	source	size	status	resolution	ccd	mod	asm	lengths	title	sha	exception	add
+5BKL	2021-12-15	mmcif	8537225	protein_prefix									
+5BKN	2021-12-15	mmcif	8573120	protein_prefix									
+6NBJ	2023-04-26	mmcif	707369	protein_prefix									
+6RLP	2022-11-23	mmcif	3373686	protein_prefix									
+6WW6	2021-11-24	mmcif	601499	protein_prefix									
+6WXQ	2021-11-17	mmcif	761827	protein_prefix									
+6XJQ	2022-01-19	mmcif	2008715	protein_prefix									
+6XJW	2022-01-19	mmcif	2069343	protein_prefix									
+6XJY	2022-01-19	mmcif	1072169	protein_prefix									
+6XJZ	2022-01-19	mmcif	1894939	protein_prefix									
+6XKN	2021-12-29	mmcif	580934	assess	2.73	"[""PRF""]"	"[""GTP""]"	monomeric	[101]	Class III PreQ1 riboswitch mutant A52G	fb17d9e3da8fa77d7f4a07ab9310f3a9188cae53210e996a082671dad1d39394		
+6XKO	2021-12-29	mmcif	565151	assess	2.7500	"[""PRF""]"	"[""GTP""]"	monomeric	[101]	Class III PreQ1 riboswitch mutant A84G	f4da03b635ae48a9bedf0f94d57b5af483e1cd3a13b963af18f3d34ff53cf3ce		
+6XN3	2022-01-12	mmcif	2281763	protein_prefix									
+6XN4	2022-01-12	mmcif	2001666	protein_prefix									
+6XN5	2022-01-12	mmcif	1814051	protein_prefix									
+6XN7	2022-01-12	mmcif	2297333	protein_prefix									
+6YMC	2022-04-20	mmcif	303154	no_ligand									
+7A18	2021-10-06	mmcif	17672939	protein_prefix									
+7AOH	2021-10-06			no_file									
+7AOZ	2021-10-06			no_file									
+7AP8	2021-10-06			no_file									
+7AP9	2021-10-06			no_file									
+7ASM	2021-11-17	mmcif	9840312	protein_prefix									
+7ASN	2021-11-17	mmcif	8803650	protein_prefix									
+7ASO	2021-11-17	mmcif	13608580	protein_prefix									
+7ASP	2021-11-17	mmcif	14177636	protein_prefix									
+7AZO	2022-06-01	mmcif	41927537	protein_prefix									
+7AZS	2022-06-08	mmcif	42191569	protein_prefix									
+7BAH	2022-01-12	mmcif	649235	protein_prefix									
+7BAI	2022-01-12	mmcif	824711	protein_prefix									
+7BGD	2021-12-08	mmcif	4002517	protein_prefix									
+7BGE	2021-12-08	mmcif	2016506	protein_prefix									
+7BKP	2021-11-17	mmcif	1491104	protein_prefix									
+7BKQ	2021-11-17	mmcif	1358015	protein_prefix									
+7BOE	2021-12-08	mmcif	6016460	protein_prefix									
+7BOH	2021-12-08	mmcif	6042334	protein_prefix									
+7CPJ	2021-12-08	mmcif	18069107	protein_prefix									
+7CPU	2022-02-02	mmcif	23894739	protein_prefix									
+7CPV	2022-02-02	mmcif	23624130	protein_prefix									
+7D4I	2021-10-06	mmcif	30073114	protein_prefix									
+7D5S	2021-10-06	mmcif	21242412	protein_prefix									
+7D5T	2021-10-06	mmcif	19731099	protein_prefix									
+7D63	2021-10-06	mmcif	27127222	protein_prefix									
+7D8O	2022-01-05	mmcif	2652539	protein_prefix									
+7DA7	2021-10-20	mmcif	1281123	protein_prefix									
+7DAS	2021-10-20	mmcif	1251435	protein_prefix									
+7DFG	2021-11-17	mmcif	1176759	protein_prefix									
+7DFH	2021-11-17	mmcif	1132991	protein_prefix									
+7DLZ	2021-10-27	mmcif	1035528	protein_prefix									
+7DOI	2021-12-15	mmcif	1169238	protein_prefix									
+7DOK	2021-12-15	mmcif	1306374	protein_prefix									
+7DTE	2021-10-20	mmcif	1360776	protein_prefix									
+7DUG	2022-01-12	mmcif	10977789	protein_prefix									
+7DUH	2022-01-26	mmcif	10963527	protein_prefix									
+7DUI	2022-01-12	mmcif	10990610	protein_prefix									
+7DUJ	2022-01-12	mmcif	11000820	protein_prefix									
+7DUK	2022-01-12	mmcif	10993855	protein_prefix									
+7DUL	2022-01-26	mmcif	10991395	protein_prefix									
+7DWH	2021-10-27	mmcif	1051730	protein_prefix									
+7E8O	2022-03-02	mmcif	1577015	protein_prefix									
+7E9E	2021-11-17	mmcif	213664	assess	1.57	"[""J0C""]"	"[""N""]"	monomeric	[33]	Crystal structure of a class I PreQ1 riboswitch aptamer (ab13-14) complexed with a cognate ligand-derived photoaffinity probe	0948b72a9e9e475b4a854af98c83f09fa09d2fe450bbde69cf2baa77d94b5f27		
+7E9I	2021-11-17	mmcif	175889	assess	2.80	"[""J0C""]"	[]	monomeric	[33]	Crystal structure of a class I PreQ1 riboswitch aptamer (wild-type) complexed with a cognate ligand-derived photoaffinity probe	a9a49ce48d7de07959ecb8c791ccd9516a1d79f65de1a031f50e9a3ec3f79c90		
+7ECJ	2022-03-16	mmcif	127500	no_ligand									
+7ECK	2022-03-16	mmcif	397128	no_ligand									
+7ECL	2022-03-16	mmcif	403960	no_ligand									
+7ECM	2022-03-16	mmcif	212757	no_ligand									
+7ECN	2022-03-16	mmcif	183574	no_ligand									
+7ECO	2022-03-16	mmcif	236709	no_ligand									
+7ECP	2022-03-16	mmcif	160568	no_ligand									
+7ECV	2021-11-17	mmcif	2551136	protein_prefix									
+7ECW	2021-11-17	mmcif	2455317	protein_prefix									
+7ED5	2022-02-16	mmcif	1304838	protein_prefix									
+7EDL	2022-03-16	mmcif	162964	assess	2.6000	"[""GET""]"	[]	dimeric	[23]	Crystal structure of the bacterial ribosomal decoding site in complex with G418 and Hg(II)	bcfd9a0eab04ea26f372aaf11854ba3b169221956dc5eeb6c64460a6f0a56510		
+7EDM	2022-03-16	mmcif	162733	assess	2.8100	"[""GET""]"	[]	dimeric	[23]	Crystal structure of the eukaryotic ribosomal decoding site in complex with G418 and Hg(II)	940a312372b2b3497fc17e0beb42c2750e00a42a333936a9bc7fe1983f17dd95		
+7EDN	2022-03-16	mmcif	105451	no_ligand									
+7EDT	2022-03-23	mmcif	176528	assess	1.2000	"[""SPM""]"	"[""5BU""]"	dimeric	[12]	RNA duplex containing CC mispairs	e4f499d778f62e8307bac72694fe3af7d4f5e0ada23493ca26bc02be31531491		
+7EDU	2022-03-23	mmcif	161648	assess	2.3000	"[""AU""]"	[]	dimeric	[12]	RNA duplex containing C-Au-C base pair	5cef8f6f700fb6763b031893875bffa3e400ee0a4137df3b68d0f2051ef96e71		
+7EEM	2022-03-23	mmcif	108925	no_ligand									
+7EEN	2022-03-23	mmcif	477568	other_polymer									
+7EEO	2022-03-23	mmcif	183255	other_polymer									
+7EFG	2022-04-13	mmcif	95148	no_ligand									
+7EFH	2022-03-23	mmcif	93468	no_ligand									
+7EFI	2022-03-30	mmcif	106594	other_polymer									
+7EI5	2022-03-30			no_file									
+7EI6	2022-03-30			no_file									
+7EI7	2022-03-30	mmcif	144085	no_ligand									
+7EI8	2022-03-30	mmcif	231713	no_ligand									
+7EI9	2022-03-30	mmcif	142673	no_ligand									
+7EIA	2022-03-30	mmcif	405995	no_ligand									
+7EIU	2022-04-06	mmcif	594080	protein_prefix									
+7ELH	2021-10-20	mmcif	12479488	protein_prefix									
+7ELM	2022-04-20	mmcif	4945909	protein_prefix									
+7ELN	2022-04-20	mmcif	5108195	protein_prefix									
+7ENI	2022-04-20	mmcif	1310627	protein_prefix									
+7ENR	2022-04-20	mmcif	1212247	protein_prefix									
+7EOG	2021-11-24	mmcif	217646	assess	1.5000	"[""GTP"", ""J8F""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC, iridium hexammine soak	327654bec860bd73390f5038407b19e747f0086d5cb8247bae1869efe0e06556		
+7EOH	2021-11-24	mmcif	208279	assess	1.6370	"[""J8F""]"	"[""GDP""]"	monomeric	[49]	Crystal structure of the Pepper aptamer in complex with HBC	a8f784091ebbdce67b136cc8d5e3c8305277b31866d018f922d98b35198787d8		
+7EOI	2021-11-24	mmcif	205343	assess	1.9200	"[""J8F""]"	[]	monomeric	[49]	Crystal structure of the Pepper aptamer in complex with HBC, manganese soak	5af46d1ac3e331864dff55dd46a1ae8bcb569459e470b91f7de747d1b5cb888d		
+7EOJ	2021-11-24	mmcif	229885	assess	1.7700	"[""J8F""]"	"[""GDP""]"	monomeric	[49]	Crystal structure of the Pepper aptamer in complex with HBC, cesium soak	7df556efe20a6ec55fc718517c8a4dc7b6e6d0b292834215910e85dc672fa525		
+7EOK	2021-11-24	mmcif	192421	assess	2.7000	"[""GTP"", ""J8L""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC485	e0807efe3ac5e04eaa1daab7e9f07ed02a4939ab7fd9528806bd1e3d619b80e3		
+7EOL	2021-11-24	mmcif	195341	assess	2.3090	"[""GTP"", ""J8O""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC497	fc92bb66ad89ef4366f9aa31a95d8c92c7b77e63a9d0fe209ada482f8cf60382		
+7EOM	2021-11-24	mmcif	186725	assess	2.7030	"[""GTP"", ""J8R""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC508	535fff707a55da66ba9e97c1809883b940f4c5204c38881d7232e6353e51cd6c		
+7EON	2021-11-24	mmcif	194662	assess	2.3000	"[""GTP"", ""J8U""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC514	e7a863393c75da2ae3cd19b98dae2cfd4abdd9317d278d6d898059c1a642666c		
+7EOO	2021-11-24	mmcif	196158	assess	2.2300	"[""GTP"", ""J8X""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC525	ba7f42343c7a02560ea1094a26833b3e2f63c018443d2c5d4cd9f6fa0e79935a		
+7EOP	2021-11-24	mmcif	208448	assess	1.8000	"[""GTP"", ""J93""]"	[]	monomeric	[48]	Crystal structure of the Pepper aptamer in complex with HBC620	efc9fcc444018d979d4e06ef150972617737ef07409dc2b6c9549f937877b39e		
+7EQG	2022-03-09	mmcif	2774871	protein_prefix									
+7EQJ	2022-01-19	mmcif	438790	no_ligand									
+7EU0	2021-12-29	mmcif	3797187	protein_prefix									
+7EVO	2022-08-03	mmcif	4439419	protein_prefix									
+7EXA	2024-08-21	mmcif	377509	protein_prefix									
+7EXY	2022-03-02	mmcif	512266	not_Xray									
+7F0D	2022-06-29	mmcif	10744523	protein_prefix									
+7F1M	2022-03-09	mmcif	692284	protein_prefix									
+7F36	2021-12-22	mmcif	1337650	protein_prefix									
+7F3I	2022-06-22	mmcif	350489	protein_prefix									
+7F3J	2022-06-22	mmcif	471472	protein_prefix									
+7F3K	2022-06-22	mmcif	185229	protein_prefix									
+7F3L	2022-06-22	mmcif	155910	protein_prefix									
+7F5S	2022-06-22	mmcif	16204334	protein_prefix									
+7F8Z	2022-07-06	mmcif	485953	no_ligand									
+7FGI	2022-07-27	mmcif	4544731	protein_prefix									
+7FHI	2021-12-01	mmcif	752854	not_Xray									
+7FJ0	2021-12-01	mmcif	762999	not_Xray									
+7FJI	2021-10-27	mmcif	4510622	protein_prefix									
+7FJJ	2021-10-27	mmcif	4505787	protein_prefix									
+7KGB	2022-01-19	mmcif	16887913	protein_prefix									
+7KI3	2021-10-06	mmcif	1593023	protein_prefix									
+7KQM	2022-03-23	mmcif	1344526	protein_prefix									
+7KQN	2022-03-23	mmcif	2758899	protein_prefix									
+7KUB	2022-06-01	mmcif	1703828	not_Xray									
+7KUC	2022-06-01	mmcif	473707	not_Xray									
+7KUD	2022-06-01	mmcif	381258	not_Xray									
+7KVT	2022-01-19	mmcif	259607	assess	2.73	"[""2ZY""]"	"[""GTP""]"	monomeric	[83]	Crystal structure of Squash RNA aptamer in complex with DFHBI-1T with iridium (III) ions	b5defdfd4778830c008844d54907f8824ac0bfa7951645f21da8e055b6a6bcd9		
+7KVU	2022-01-19	mmcif	261600	assess	2.68	"[""2ZY""]"	"[""GTP""]"	monomeric	[83]	Crystal structure of Squash RNA aptamer in complex with DFHBI-1T	f0967e28fba6e9d1be75e293b912edcc8133669e84f4d154ec91705582e624af		
+7KVV	2022-01-19	mmcif	280987	assess	2.85	"[""747""]"	"[""GTP""]"	monomeric	[83]	Crystal structure of Squash RNA aptamer in complex with DFHBI-1T	27597118bb4afa79a5e2ff023902c2db31b690cfd65b2df45642e8853dd8a428		
+7LHD	2022-01-26	mmcif	31923543	protein_prefix									
+7LIU	2022-08-24	mmcif	874917	protein_prefix									
+7LJ3	2021-11-17	mmcif	2626515	protein_prefix									
+7LO9	2021-12-22	mmcif	324668	no_ligand									
+7LS1	2021-11-03	mmcif	28370704	protein_prefix									
+7LS2	2021-11-03	mmcif	28523992	protein_prefix									
+7LVK	2021-12-15	mmcif	17218664	protein_prefix									
+7M2T	2021-12-15	mmcif	10174234	protein_prefix									
+7M2V	2021-12-15	mmcif	8530978	protein_prefix									
+7M3T	2021-12-15	mmcif	5882882	protein_prefix									
+7M3V	2022-03-23	mmcif	113169	no_ligand									
+7M50	2021-12-15	mmcif	6760033	protein_prefix									
+7M57	2021-12-15	mmcif	10719897	protein_prefix									
+7M5D	2022-10-19	mmcif	17645793	protein_prefix									
+7MDL	2022-11-09	mmcif	2137435	protein_prefix									
+7MEI	2022-03-02			no_file									
+7MK9	2022-04-27			no_file									
+7MKA	2022-04-27			no_file									
+7MKT	2022-11-02	mmcif	156080	assess	1.97	"[""MMP""]"	[]	monomeric	[23]	Crystal structure of r(GU)11G-NMM complex	1195900d86158bd95ee136ca2cd1f0bc43491423b2af74311a5332e6348d1f1d		
+7ML4	2022-02-02	mmcif	7438315	protein_prefix									
+7MLB	2022-02-02			no_file									
+7MLI	2022-02-02			no_file									
+7MLJ	2022-02-02	mmcif	3454139	protein_prefix									
+7MLW	2022-01-12	mmcif	663829	assess	2.70	"[""GAI""]"	[]	monomeric	[128]	Burkholderia sp. TJI49 Guanidine-I riboswitch	f8f2afa692349f8ca35e329c6697e8fcb4752d049b53a0d06e47c198bb4fd563		
+7MPI	2022-05-11	mmcif	0	calendar_or_cif								IndexError	
+7MPJ	2022-05-11	mmcif	23140733	protein_prefix									
+7MSC	2022-02-02	mmcif	17576515	protein_prefix									
+7MSH	2022-02-02	mmcif	17430426	protein_prefix									
+7MSM	2022-02-02	mmcif	17580001	protein_prefix									
+7MSZ	2022-02-02	mmcif	17542321	protein_prefix									
+7MT2	2022-02-02	mmcif	17085731	protein_prefix									
+7MT3	2022-02-02	mmcif	17055025	protein_prefix									
+7MT7	2022-02-02	mmcif	17306386	protein_prefix									
+7MW8	2022-05-18	mmcif	2000099	protein_prefix									
+7N2M	2022-04-20			no_file									
+7N4E	2022-06-15			no_file									
+7N8B	2022-05-11	mmcif	22980095	protein_prefix									
+7NAC	2022-11-09	mmcif	19523644	protein_prefix									
+7NAD	2022-11-09	mmcif	5508749	protein_prefix									
+7NAF	2022-11-09	mmcif	2309866	protein_prefix									
+7NAR	2021-12-08	mmcif	6297105	protein_prefix									
+7NAT	2021-12-08	mmcif	5891657	protein_prefix									
+7NAU	2021-12-08	mmcif	6043235	protein_prefix									
+7NAV	2021-12-08	mmcif	6100373	protein_prefix									
+7NAX	2021-12-08	mmcif	5943304	protein_prefix									
+7NBU	2022-03-02	mmcif	18194597	protein_prefix									
+7NGA	2021-11-17	mmcif	1377432	protein_prefix									
+7NHA	2021-12-01	mmcif	3168491	protein_prefix									
+7NHC	2021-12-01	mmcif	3137575	protein_prefix									
+7NHX	2021-12-01	mmcif	3847656	protein_prefix									
+7NI0	2021-12-01	mmcif	3301975	protein_prefix									
+7NIC	2021-11-17	mmcif	1497117	protein_prefix									
+7NIK	2021-12-01	mmcif	2927283	protein_prefix									
+7NIL	2021-12-01	mmcif	2902384	protein_prefix									
+7NIQ	2021-11-17	mmcif	811778	protein_prefix									
+7NIR	2021-12-01	mmcif	3231261	protein_prefix									
+7NIS	2021-12-01	mmcif	2892051	protein_prefix									
+7NJ3	2021-12-01	mmcif	3228647	protein_prefix									
+7NJ4	2021-12-01	mmcif	3261797	protein_prefix									
+7NJ5	2021-12-01	mmcif	3259144	protein_prefix									
+7NJ7	2021-12-01	mmcif	3262997	protein_prefix									
+7NK1	2021-12-01	mmcif	3226157	protein_prefix									
+7NK2	2021-12-01	mmcif	3229738	protein_prefix									
+7NK4	2021-12-01	mmcif	3222166	protein_prefix									
+7NK6	2021-12-01	mmcif	3225095	protein_prefix									
+7NK8	2021-12-01	mmcif	3333742	protein_prefix									
+7NKA	2021-12-01	mmcif	3225516	protein_prefix									
+7NKC	2021-12-01	mmcif	3227932	protein_prefix									
+7NKI	2021-12-01	mmcif	3226416	protein_prefix									
+7NKR	2021-12-01	mmcif	3226776	protein_prefix									
+7NRP	2022-06-22	mmcif	106783	other_polymer									
+7NWT	2021-12-15	mmcif	19347063	protein_prefix									
+7NWW	2022-01-19	mmcif	16812962	protein_prefix									
+7O5B	2022-02-02	mmcif	17054366	protein_prefix									
+7OB9	2021-12-08	mmcif	4462461	protein_prefix									
+7ODE	2022-06-01	mmcif	11107819	protein_prefix									
+7OEA	2021-12-01	mmcif	1386197	protein_prefix									
+7OEB	2021-12-01	mmcif	1381009	protein_prefix									
+7OF1	2021-11-03	mmcif	22007281	protein_prefix									
+7OFW	2021-10-27	mmcif	553850	protein_prefix									
+7OFZ	2021-10-27	mmcif	567017	protein_prefix									
+7OG0	2021-10-27	mmcif	1784663	protein_prefix									
+7OH3	2021-11-03	mmcif	26479169	protein_prefix									
+7OHP	2021-11-03	mmcif	16155676	protein_prefix									
+7OHQ	2021-11-03	mmcif	29106785	protein_prefix									
+7OHR	2021-11-10	mmcif	26140223	protein_prefix									
+7OHS	2021-11-03	mmcif	19588528	protein_prefix									
+7OHT	2021-11-03	mmcif	15022698	protein_prefix									
+7OHU	2021-11-03	mmcif	14247728	protein_prefix									
+7OHV	2021-11-03	mmcif	22793872	protein_prefix									
+7OHW	2021-11-03	mmcif	19175610	protein_prefix									
+7OHX	2021-11-03	mmcif	17606098	protein_prefix									
+7OHY	2021-11-03	mmcif	13981618	protein_prefix									
+7OI6	2021-10-13	mmcif	10230948	protein_prefix									
+7OIF	2022-01-19	mmcif	16840524	protein_prefix									
+7OIG	2022-01-19	mmcif	16819559	protein_prefix									
+7OII	2022-01-19	mmcif	16809969	protein_prefix									
+7OJK	2021-12-01	mmcif	1727386	protein_prefix									
+7OJL	2021-12-01	mmcif	1501099	protein_prefix									
+7OJN	2021-12-01	mmcif	1906026	protein_prefix									
+7OLC	2022-01-26	mmcif	26459742	protein_prefix									
+7OLD	2022-01-26	mmcif	26582188	protein_prefix									
+7OO3	2021-10-06			no_file									
+7OOB	2021-10-13			no_file									
+7OOC	2022-05-25	mmcif	5795093	protein_prefix									
+7OOD	2022-05-25	mmcif	10270650	protein_prefix									
+7OOO	2022-08-03	mmcif	156183	other_polymer									
+7OOP	2021-10-06			no_file									
+7OOS	2022-08-03	mmcif	110743	other_polymer									
+7OPC	2021-10-13			no_file									
+7OPD	2021-10-06			no_file									
+7ORI	2022-02-16	mmcif	1934811	protein_prefix									
+7ORJ	2022-02-16	mmcif	2019273	protein_prefix									
+7ORK	2022-02-16	mmcif	2073526	protein_prefix									
+7ORL	2022-02-16	mmcif	2080860	protein_prefix									
+7ORM	2022-02-16	mmcif	2030240	protein_prefix									
+7ORN	2022-02-16	mmcif	1688014	protein_prefix									
+7ORO	2022-02-16	mmcif	1940550	protein_prefix									
+7OS0	2022-01-19	mmcif	3988079	protein_prefix									
+7OSA	2021-12-08	mmcif	27118856	protein_prefix									
+7OSM	2021-12-08	mmcif	26961615	protein_prefix									
+7OT5	2022-01-19	mmcif	16831197	protein_prefix									
+7OTC	2022-05-11	mmcif	16966031	protein_prefix									
+7OUO	2022-03-30	mmcif	126759	no_ligand									
+7OW7	2022-10-05	mmcif	17655946	protein_prefix									
+7OYA	2022-07-13	mmcif	23183995	protein_prefix									
+7OYB	2022-07-13	mmcif	22464871	protein_prefix									
+7OYC	2022-07-20	mmcif	23051248	protein_prefix									
+7OYD	2022-07-20	mmcif	24800904	protein_prefix									
+7OZQ	2021-10-27	mmcif	2160170	protein_prefix									
+7OZR	2023-03-01	mmcif	404632	protein_prefix									
+7OZS	2022-10-12	mmcif	1412311	protein_prefix									
+7OZZ	2022-08-03	mmcif	108285	other_polymer									
+7P0V	2022-04-20	mmcif	355901	protein_prefix									
+7P2E	2022-07-27	mmcif	14605647	protein_prefix									
+7P3K	2021-10-27	mmcif	17625071	protein_prefix									
+7P48	2022-02-02	mmcif	16321790	protein_prefix									
+7P6Z	2022-05-25	mmcif	16442189	protein_prefix									
+7P7Q	2022-02-23	mmcif	18132941	protein_prefix									
+7P7R	2022-03-23	mmcif	17094211	protein_prefix									
+7P7S	2022-02-23	mmcif	17113565	protein_prefix									
+7P7T	2022-02-23	mmcif	17325871	protein_prefix									
+7P7U	2022-02-23	mmcif	16254830	protein_prefix									
+7P8Q	2022-06-01	mmcif	539991	protein_prefix									
+7P9I	2022-06-01	mmcif	1062695	protein_prefix									
+7PAH	2022-05-25	mmcif	16233099	protein_prefix									
+7PAI	2022-05-25	mmcif	16016338	protein_prefix									
+7PAJ	2022-05-25	mmcif	16726436	protein_prefix									
+7PAK	2022-05-25	mmcif	16451174	protein_prefix									
+7PAL	2022-05-25	mmcif	16180743	protein_prefix									
+7PAM	2022-05-25	mmcif	16233208	protein_prefix									
+7PAN	2022-05-25	mmcif	16214290	protein_prefix									
+7PAO	2022-05-25	mmcif	16854433	protein_prefix									
+7PAQ	2022-05-25	mmcif	16855772	protein_prefix									
+7PAR	2022-05-25	mmcif	16859431	protein_prefix									
+7PAS	2022-05-25	mmcif	15960171	protein_prefix									
+7PAT	2022-05-25	mmcif	10060302	protein_prefix									
+7PAU	2022-05-25	mmcif	10238500	protein_prefix									
+7PD3	2021-11-17	mmcif	12380564	protein_prefix									
+7PDU	2021-12-15			no_file									
+7PDV	2022-08-24	mmcif	755207	protein_prefix									
+7PH9	2022-05-25	mmcif	16093305	protein_prefix									
+7PHA	2022-05-25	mmcif	16587790	protein_prefix									
+7PHB	2022-05-25	mmcif	16612121	protein_prefix									
+7PHC	2022-05-25	mmcif	16189268	protein_prefix									
+7PI8	2022-05-25	mmcif	16020244	protein_prefix									
+7PI9	2022-05-25	mmcif	16523529	protein_prefix									
+7PIA	2022-05-25	mmcif	16158675	protein_prefix									
+7PIB	2022-05-25	mmcif	17090401	protein_prefix									
+7PIC	2022-05-25	mmcif	15974862	protein_prefix									
+7PIO	2022-05-25	mmcif	16018262	protein_prefix									
+7PIP	2022-05-25	mmcif	16540436	protein_prefix									
+7PIQ	2022-05-25	mmcif	16217831	protein_prefix									
+7PIR	2022-05-25	mmcif	16187642	protein_prefix									
+7PIS	2022-05-25	mmcif	16812731	protein_prefix									
+7PIT	2022-05-25	mmcif	16811483	protein_prefix									
+7PJS	2021-10-20	mmcif	18672859	protein_prefix									
+7PJT	2021-10-20	mmcif	16978100	protein_prefix									
+7PJU	2021-11-17	mmcif	16969372	protein_prefix									
+7PJV	2021-10-20	mmcif	17735247	protein_prefix									
+7PJW	2021-10-20	mmcif	16073247	protein_prefix									
+7PJX	2021-10-20	mmcif	17273218	protein_prefix									
+7PJY	2021-10-20	mmcif	17713093	protein_prefix									
+7PJZ	2021-10-20	mmcif	17852986	protein_prefix									
+7PKQ	2023-06-14	mmcif	7946921	protein_prefix									
+7PKS	2021-12-08			no_file									
+7PKT	2022-06-15	mmcif	11579272	protein_prefix									
+7PLA	2021-12-01	mmcif	1013403	protein_prefix									
+7PLI	2022-09-07	mmcif	5067669	protein_prefix									
+7PMM	2022-09-14	mmcif	1902080	protein_prefix									
+7PMQ	2022-09-14	mmcif	3790763	protein_prefix									
+7PNT	2022-06-15	mmcif	13791216	protein_prefix									
+7PNU	2022-06-15	mmcif	13530246	protein_prefix									
+7PNV	2022-06-15	mmcif	14226083	protein_prefix									
+7PNW	2022-06-15	mmcif	13532062	protein_prefix									
+7PNX	2022-06-15	mmcif	14729176	protein_prefix									
+7PNY	2022-06-15	mmcif	14323116	protein_prefix									
+7PNZ	2022-06-15	mmcif	14321230	protein_prefix									
+7PO0	2022-06-15	mmcif	14159866	protein_prefix									
+7PO1	2022-06-15	mmcif	14168275	protein_prefix									
+7PO2	2022-06-15	mmcif	15077849	protein_prefix									
+7PO3	2022-06-15	mmcif	13879899	protein_prefix									
+7PO4	2022-06-15	mmcif	20816799	protein_prefix									
+7PO6	2022-03-16	mmcif	1048192	protein_prefix									
+7POF	2022-03-16	mmcif	456001	not_Xray									
+7PS8	2023-04-05	mmcif	735080	not_Xray									
+7PTK	2022-10-05	mmcif	2370685	not_Xray									
+7PTL	2022-10-05	mmcif	2366459	not_Xray									
+7PTQ	2022-10-05	mmcif	1971364	not_Xray									
+7PTS	2022-10-05	mmcif	1845840	not_Xray									
+7PU7	2022-02-23	mmcif	1005115	protein_prefix									
+7PUA	2022-03-02	mmcif	23440507	protein_prefix									
+7PUB	2022-05-04	mmcif	24239604	protein_prefix									
+7PVK	2022-12-14	mmcif	5270762	protein_prefix									
+7PWF	2022-05-25	mmcif	7614594	protein_prefix									
+7PWG	2022-04-20	mmcif	14077238	protein_prefix									
+7PWO	2022-04-20	mmcif	20793567	protein_prefix									
+7PY0	2022-03-23			no_file									
+7PY1	2022-03-23			no_file									
+7PY3	2022-03-23			no_file									
+7PY5	2022-03-23			no_file									
+7PY6	2022-03-23			no_file									
+7PY7	2022-03-23			no_file									
+7PY8	2022-03-23			no_file									
+7PYJ	2022-03-23			no_file									
+7PYK	2022-03-23			no_file									
+7PZY	2022-05-18	mmcif	23295171	protein_prefix									
+7Q08	2022-05-25	mmcif	22789135	protein_prefix									
+7Q0F	2022-05-18	mmcif	22784128	protein_prefix									
+7Q0J	2022-03-23			no_file									
+7Q0K	2022-03-23			no_file									
+7Q0P	2022-05-18	mmcif	22837225	protein_prefix									
+7Q0R	2022-05-25	mmcif	22846081	protein_prefix									
+7Q22	2022-09-21	mmcif	182876	protein_prefix									
+7Q23	2022-09-21	mmcif	182006	protein_prefix									
+7Q2Q	2022-09-21	mmcif	181946	protein_prefix									
+7Q2R	2022-09-21	mmcif	174975	protein_prefix									
+7Q2S	2022-09-21	mmcif	182773	protein_prefix									
+7Q33	2023-02-08	mmcif	3143918	protein_prefix									
+7Q3L	2022-03-30	mmcif	2641673	protein_prefix									
+7Q48	2022-11-16	mmcif	1267406	not_Xray									
+7Q4K	2022-11-16	mmcif	18647319	protein_prefix									
+7Q4L	2022-05-04	mmcif	7160957	protein_prefix									
+7Q4O	2022-03-30	mmcif	2621449	protein_prefix									
+7Q4P	2022-03-30	mmcif	1856953	protein_prefix									
+7Q6L	2022-11-16	mmcif	1288176	not_Xray									
+7Q7X	2022-03-23	mmcif	348725	assess	2.80	"[""GUN""]"	"[""1MA""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1 (with 1-methyl-adenosine)	b721da33eab4da913f193f0f340c69de1a31988741038814b44a80ff10587ca6		
+7Q7Y	2022-03-23	mmcif	327949	assess	2.90	"[""GUN""]"	"[""9SY""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1 (1-benzyl-adenosine derivative)	81cd1ef77928a962c27035823a717201b7d5addfb51c4cac692253684f687bdb		
+7Q7Z	2022-03-23	mmcif	582673	assess	3.26	"[""GUN""]"	"[""9SI""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1 (with 1-benzylamine-adenosine)	8ffed5d3e954ff4b7a2eb14cfee96145b6f42358c40565cd6f4bc7bfd589311f		
+7Q80	2022-03-23	mmcif	623622	assess	3.14	"[""GUN""]"	"[""1MA""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1, no Magnesium condition (with 1-methyl-adenosine)	4cf5275cf5fad0576ece7d3ec84abcad73005b77e711204b066cbacd706bbdd5		
+7Q81	2022-03-23	mmcif	338625	assess	2.85	"[""GUN""]"	"[""1MA"", ""UMS""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1, 2'-Selenomethyl-Uridine modified (with 1-methyl-adenosine)	65798f192cafecc8d1e30ae933643e32f36e39cc4f5841134528168bd66a2cc3		
+7Q82	2022-03-23	mmcif	351088	assess	2.95	"[""GUN""]"	"[""1MA""]"	trimeric	[14, 24, 24]	Crystal structure of the methyltransferase-ribozyme 1, Thallium derivative (with 1-methyl-adenosine)	8e0512583fa4bb342e080f27897e659da6c1b64afff9dc8e62222b50bdc6a2ee		
+7QA2	2022-11-23	mmcif	1282843	not_Xray									
+7QCA	2022-11-30	mmcif	20248749	protein_prefix									
+7QDD	2022-10-26	mmcif	1520342	protein_prefix									
+7QDE	2022-12-21	mmcif	2870738	protein_prefix									
+7QDU	2022-12-14	mmcif	1895273	not_Xray									
+7QDY	2022-02-09	mmcif	2461370	protein_prefix									
+7QDZ	2022-02-09	mmcif	2448266	protein_prefix									
+7QE0	2022-02-09	mmcif	865868	protein_prefix									
+7QEP	2022-02-09	mmcif	19190208	protein_prefix									
+7QG8	2022-03-16	mmcif	17070601	protein_prefix									
+7QGG	2022-10-26	mmcif	25204721	protein_prefix									
+7QGH	2022-03-16	mmcif	17281917	protein_prefix									
+7QGN	2022-04-27	mmcif	17115008	protein_prefix									
+7QGR	2022-06-22	mmcif	17494492	protein_prefix									
+7QGU	2022-03-16	mmcif	16511149	protein_prefix									
+7QH4	2022-03-16	mmcif	16455154	protein_prefix									
+7QH6	2022-03-02	mmcif	9461208	protein_prefix									
+7QH7	2022-05-18	mmcif	9345380	protein_prefix									
+7QI4	2022-07-13	mmcif	38892129	protein_prefix									
+7QI5	2023-07-05	mmcif	39215070	protein_prefix									
+7QI6	2023-05-17	mmcif	38009965	protein_prefix									
+7QIW	2022-07-13	mmcif	24777036	protein_prefix									
+7QIX	2022-06-15	mmcif	9374617	protein_prefix									
+7QIY	2022-06-15	mmcif	5090033	protein_prefix									
+7QIZ	2022-08-03	mmcif	39477035	protein_prefix									
+7QP2	2022-07-20	mmcif	284316	buffer_only									"[""GOL""]"
+7QP6	2022-05-11	mmcif	13111675	protein_prefix									
+7QP7	2022-05-11	mmcif	12918745	protein_prefix									
+7QQ3	2023-01-18	mmcif	10085125	protein_prefix									
+7QQK	2022-06-15	mmcif	1387697	protein_prefix									
+7QQO	2022-10-26	mmcif	3019697	protein_prefix									
+7QQP	2022-10-26	mmcif	3068180	protein_prefix									
+7QQQ	2022-10-26	mmcif	3053863	protein_prefix									
+7QQR	2022-10-26	mmcif	3073338	protein_prefix									
+7QQS	2022-10-26	mmcif	3107243	protein_prefix									
+7QQT	2022-10-26	mmcif	3111636	protein_prefix									
+7QQU	2022-10-26	mmcif	3106465	protein_prefix									
+7QQV	2022-10-26	mmcif	3115006	protein_prefix									
+7QQW	2022-10-26	mmcif	2988173	protein_prefix									
+7QQX	2022-10-26	mmcif	3107993	protein_prefix									
+7QQZ	2022-10-26	mmcif	3100803	protein_prefix									
+7QR0	2022-10-26	mmcif	3141345	protein_prefix									
+7QR1	2022-10-26	mmcif	3057409	protein_prefix									
+7QR3	2022-10-26	mmcif	1014668	protein_prefix									
+7QR4	2022-10-26	mmcif	535457	protein_prefix									
+7QR5	2022-10-26	mmcif	3020989	protein_prefix									
+7QR7	2022-10-26	mmcif	3022361	protein_prefix									
+7QR8	2022-10-26	mmcif	3043622	protein_prefix									
+7QSH	2023-01-25	mmcif	317101	assess	0.86	"[""HYJ"", ""URI""]"	"[""XAN""]"	monomeric	[27]	23S ribosomal RNA Sarcin Ricin Loop 27-nt fragment containing a Xanthosine residue at position 2648	c5a608df6f9e1d0c2c1928f2bba930d2277801dc1362ceea4c420eb7098ad996		
+7QTL	2022-12-28	mmcif	2021462	protein_prefix									
+7QTN	2023-01-25	mmcif	250551	no_ligand									
+7QTT	2023-05-10	mmcif	9948303	protein_prefix									
+7QUA	2023-01-25	mmcif	174781	no_ligand									
+7QV1	2022-03-09	mmcif	15653650	protein_prefix									
+7QV2	2022-03-09	mmcif	15876540	protein_prefix									
+7QV3	2022-03-09	mmcif	16637342	protein_prefix									
+7QVP	2022-10-12	mmcif	47042520	protein_prefix									
+7QWQ	2022-03-16	mmcif	16437292	protein_prefix									
+7QWR	2022-03-09	mmcif	15632829	protein_prefix									
+7QWS	2022-03-09	mmcif	16001114	protein_prefix									
+7QXA	2022-03-02	mmcif	1797999	protein_prefix									
+7QXB	2022-03-02	mmcif	2022582	protein_prefix									
+7QXS	2022-03-02	mmcif	2060014	protein_prefix									
+7R0E	2022-12-28	mmcif	2017020	protein_prefix									
+7R1F	2022-12-28	mmcif	2008124	protein_prefix									
+7R21	2023-08-16	mmcif	3522259	protein_prefix									
+7R2K	2023-08-16	mmcif	4639894	protein_prefix									
+7R4X	2023-02-22	mmcif	9263978	protein_prefix									
+7R6K	2022-11-09	mmcif	2725704	protein_prefix									
+7R6L	2022-05-04	mmcif	895952	other_polymer									
+7R6M	2022-05-04	mmcif	874769	other_polymer									
+7R6N	2022-05-04	mmcif	852444	not_Xray									
+7R6Q	2022-11-09	mmcif	3533818	protein_prefix									
+7R72	2022-11-09	mmcif	5073919	protein_prefix									
+7R7A	2022-11-09	mmcif	18943547	protein_prefix									
+7R7C	2022-11-09	mmcif	1831533	protein_prefix									
+7R81	2021-12-01	mmcif	23275199	protein_prefix									
+7R8J	2022-07-06			no_file									
+7R97	2022-07-20	mmcif	676895	protein_prefix									
+7R9F	2021-12-15	mmcif	427012	protein_prefix									
+7R9G	2021-12-15	mmcif	452533	protein_prefix									
+7RDQ	2022-02-02	mmcif	3419822	protein_prefix									
+7RDX	2021-11-24	mmcif	4544581	protein_prefix									
+7RDY	2021-12-01	mmcif	2432790	protein_prefix									
+7RDZ	2021-11-24	mmcif	4385918	protein_prefix									
+7RE0	2021-12-01	mmcif	2378110	protein_prefix									
+7RE1	2021-12-01	mmcif	2436440	protein_prefix									
+7RE2	2021-12-01	mmcif	1914510	protein_prefix									
+7RE3	2021-11-24	mmcif	4703115	protein_prefix									
+7REX	2021-12-29	mmcif	580674	assess	2.6000	"[""PRF""]"	[]	monomeric	[34]	PreQ1-1 (type-1) riboswitch in complex with tandem stacked metabolites	3cf1c6022efcaacba92286eac92a06a798277a7cbd107a9f80643bb77c520a3c		
+7RGU	2022-11-09	mmcif	3396988	protein_prefix									
+7RIM	2022-01-12			no_file									
+7RIP	2022-01-12			no_file									
+7RIQ	2022-01-12			no_file									
+7RIW	2022-01-12			no_file									
+7RIX	2022-01-12			no_file									
+7RIY	2022-01-12			no_file									
+7RQ5	2022-01-19	mmcif	1313624	other_polymer									
+7RQ8	2021-10-13	mmcif	37963264	protein_prefix									
+7RQ9	2021-10-13	mmcif	37819708	protein_prefix									
+7RQA	2022-01-26	mmcif	38708339	protein_prefix									
+7RQB	2022-01-26	mmcif	38208143	protein_prefix									
+7RQC	2022-01-26	mmcif	38217655	protein_prefix									
+7RQD	2022-01-26	mmcif	38167648	protein_prefix									
+7RQE	2022-01-26	mmcif	38294582	protein_prefix									
+7RR5	2021-11-10	mmcif	27026057	protein_prefix									
+7RWR	2022-07-20	mmcif	1222692	not_Xray									
+7RYF	2022-02-02	mmcif	15791317	protein_prefix									
+7RYG	2022-02-02	mmcif	15796127	protein_prefix									
+7RYH	2022-02-02	mmcif	15594709	protein_prefix									
+7RZZ	2022-04-13	mmcif	808728	protein_prefix									
+7S02	2021-12-29	mmcif	752893	protein_prefix									
+7S0S	2022-03-30	mmcif	11670580	protein_prefix									
+7S1G	2021-11-17	mmcif	26760218	protein_prefix									
+7S1H	2021-11-17	mmcif	26479011	protein_prefix									
+7S1I	2022-03-02	mmcif	26773435	protein_prefix									
+7S1J	2022-03-02	mmcif	26460676	protein_prefix									
+7S1K	2022-01-19	mmcif	26791025	protein_prefix									
+7S36	2022-04-20	mmcif	1541348	protein_prefix									
+7S37	2022-04-20	mmcif	1060012	protein_prefix									
+7S38	2022-04-20	mmcif	1560429	protein_prefix									
+7S3A	2022-05-25	mmcif	606316	protein_prefix									
+7S3B	2022-05-25	mmcif	428672	protein_prefix									
+7S3C	2022-05-25	mmcif	593979	protein_prefix									
+7S3H	2022-04-20	mmcif	1165774	protein_prefix									
+7S4U	2022-03-02	mmcif	1338428	protein_prefix									
+7S4V	2022-03-02	mmcif	1363526	protein_prefix									
+7S4X	2022-03-02	mmcif	1634471	protein_prefix									
+7S7B	2022-06-15	mmcif	2458786	protein_prefix									
+7S7C	2022-06-15	mmcif	1678649	protein_prefix									
+7S9U	2022-03-02	mmcif	7491199	protein_prefix									
+7SA4	2022-08-03	mmcif	18857253	protein_prefix									
+7SAE	2022-03-02	mmcif	7560747	protein_prefix									
+7SAM	2021-12-01	mmcif	619186	not_Xray									
+7SBA	2022-06-08	mmcif	3138494	protein_prefix									
+7SBB	2022-06-08	mmcif	2977240	protein_prefix									
+7SC6	2021-12-01	mmcif	1734623	protein_prefix									
+7SCQ	2021-12-01	mmcif	1739599	protein_prefix									
+7SFR	2022-10-12	mmcif	16693524	protein_prefix									
+7SHX	2022-10-19	mmcif	316690	not_Xray									
+7SLP	2022-03-30	mmcif	638368	protein_prefix									
+7SLQ	2022-03-30	mmcif	664104	protein_prefix									
+7SOP	2022-08-03	mmcif	252783	protein_prefix									
+7SOQ	2022-08-03	mmcif	264864	protein_prefix									
+7SOR	2022-08-03	mmcif	438520	protein_prefix									
+7SOS	2022-08-03	mmcif	257229	protein_prefix									
+7SOT	2022-08-03	mmcif	256150	protein_prefix									
+7SOU	2022-08-03	mmcif	259166	protein_prefix									
+7SOV	2022-08-03	mmcif	249992	protein_prefix									
+7SOW	2022-11-09	mmcif	268538	protein_prefix									
+7SP1	2022-03-30	mmcif	990612	protein_prefix									
+7SS9	2022-02-23	mmcif	16504485	protein_prefix									
+7SSD	2022-02-23	mmcif	17231434	protein_prefix									
+7SSL	2022-02-23	mmcif	17216972	protein_prefix									
+7SSN	2022-02-23	mmcif	16119034	protein_prefix									
+7SSO	2022-02-23	mmcif	16839108	protein_prefix									
+7SSW	2022-02-23	mmcif	16260693	protein_prefix									
+7ST2	2022-02-23	mmcif	16565462	protein_prefix									
+7ST6	2022-02-23	mmcif	16695619	protein_prefix									
+7ST7	2022-02-23	mmcif	17283263	protein_prefix									
+7SUK	2022-07-06	mmcif	24747672	protein_prefix									
+7SVA	2022-11-23	mmcif	760490	protein_prefix									
+7SWF	2022-08-03	mmcif	814240	protein_prefix									
+7SWQ	2022-11-23	mmcif	813014	protein_prefix									
+7SXP	2023-05-31	mmcif	119381	assess	2.90	"[""CAD""]"	[]	monomeric	[22]	G-quadruplex structure formed in the NRAS mRNA with a G8U substitution	d5ebecb821d0b64c70cfd701906f65cd83bcce15844cbde59b81363484bdc1c6		
+7SYG	2022-07-13	mmcif	8934796	protein_prefix									
+7SYH	2022-07-13	mmcif	8912199	protein_prefix									
+7SYI	2022-07-13	mmcif	8936010	protein_prefix									
+7SYJ	2022-07-13	mmcif	8922715	protein_prefix									
+7SYK	2022-07-13	mmcif	8933561	protein_prefix									
+7SYL	2022-07-13	mmcif	8925866	protein_prefix									
+7SYM	2022-07-13	mmcif	8920142	protein_prefix									
+7SYN	2022-07-13	mmcif	8919646	protein_prefix									
+7SYO	2022-07-27	mmcif	8915662	protein_prefix									
+7SYP	2022-07-27	mmcif	9124600	protein_prefix									
+7SYQ	2022-07-27	mmcif	9217046	protein_prefix									
+7SYR	2022-07-27	mmcif	9510996	protein_prefix									
+7SYS	2022-07-27	mmcif	9431952	protein_prefix									
+7SYT	2022-07-13	mmcif	9173781	protein_prefix									
+7SYU	2022-07-13	mmcif	9170514	protein_prefix									
+7SYV	2022-07-20	mmcif	10024942	protein_prefix									
+7SYW	2022-07-13	mmcif	9899125	protein_prefix									
+7SYX	2022-07-13	mmcif	9800775	protein_prefix									
+7SZU	2022-07-06	mmcif	1167223	protein_prefix									
+7T1N	2022-09-14	mmcif	1994276	protein_prefix									
+7T1O	2022-09-14	mmcif	1955908	protein_prefix									
+7T1P	2022-09-14	mmcif	1969163	protein_prefix									
+7T3J	2022-09-21	mmcif	2793066	protein_prefix									
+7T3K	2022-09-21	mmcif	5143076	protein_prefix									
+7T3L	2022-09-21	mmcif	5391314	protein_prefix									
+7TAW	2022-09-21	mmcif	5278063	protein_prefix									
+7TAX	2022-09-21	mmcif	2929924	protein_prefix									
+7TD7	2022-02-16	mmcif	405410	assess	2.95	"[""VIB""]"	[]	monomeric	[83]	Crystal structure of an E. coli thiM riboswitch bound to thiamine, manganese ions	8eeb07e5cfc24e6da964af9c4d2ec9858c5ecfbf5da669169770bf24ec09ca3e		
+7TDA	2022-02-16	mmcif	268472	assess	2.25	"[""TPP""]"	"[""A23""]"	monomeric	[83]	Crystal structure of the E. coli thiM riboswitch in complex with thiamine pyrophosphate, manganese ions	0eeb02e5ce11d21ed86b1280c7dc61512b5db87779125202aa19cdb20572a992		
+7TDB	2022-02-16	mmcif	264883	assess	2.56	"[""GMI""]"	"[""A23""]"	monomeric	[83]	Crystal structure of the E. coli thiM riboswitch in complex with thiamine bisphosphonate, manganese ions	3a1e37d9f5d8d264e4f83fa485a5b8a30d961265ba499aedbe8988b9577c03fb		
+7TDC	2022-02-16	mmcif	266740	assess	2.46	"[""GMI""]"	"[""A23""]"	monomeric	[83]	Crystal structure of the E. coli thiM riboswitch in complex with thiamine bisphosphonate, calcium ions	7bc7d10edd3abc7324b6acc3cca22c61da8c8c4ac85e5c5dc28feaac74affdea		
+7THB	2022-04-27			no_file									
+7TJ2	2022-03-23	mmcif	1793515	protein_prefix									
+7TM3	2022-10-19	mmcif	31455385	protein_prefix									
+7TNX	2022-11-02	mmcif	710483	protein_prefix									
+7TNY	2022-11-02	mmcif	720163	protein_prefix									
+7TNZ	2022-11-02	mmcif	728330	protein_prefix									
+7TO0	2022-11-02	mmcif	724117	protein_prefix									
+7TO1	2022-11-02	mmcif	695524	protein_prefix									
+7TO2	2022-11-02	mmcif	740483	protein_prefix									
+7TOO	2022-05-25	mmcif	16025475	protein_prefix									
+7TOP	2022-05-25	mmcif	16007996	protein_prefix									
+7TOQ	2022-05-25	mmcif	26995178	protein_prefix									
+7TOR	2022-05-25	mmcif	26965820	protein_prefix									
+7TOS	2022-05-25	mmcif	17964675	protein_prefix									
+7TQB	2022-03-30	mmcif	839022	protein_prefix									
+7TQL	2022-04-27	mmcif	9098488	protein_prefix									
+7TQV	2022-03-23	mmcif	2047193	protein_prefix									
+7TR6	2022-08-10	mmcif	2809134	protein_prefix									
+7TR8	2022-08-10	mmcif	3521132	protein_prefix									
+7TR9	2022-08-10	mmcif	3632041	protein_prefix									
+7TRA	2022-08-10	mmcif	3717739	protein_prefix									
+7TRC	2022-04-20	mmcif	1647704	protein_prefix									
+7TRD	2022-04-20	mmcif	1394494	protein_prefix									
+7TRE	2022-04-20	mmcif	1518438	protein_prefix									
+7TRF	2022-04-20	mmcif	1542948	protein_prefix									
+7TTU	2022-07-06	mmcif	8835302	protein_prefix									
+7TTW	2022-07-06	mmcif	8783644	protein_prefix									
+7TUT	2022-10-19	mmcif	32109118	protein_prefix									
+7TUV	2023-01-11	mmcif	1141334	protein_prefix									
+7TZR	2022-05-25	mmcif	478072	assess	2.70	"[""KWU""]"	"[""CCC"", ""GTP""]"	dimeric	[80]	Crystal structure of the E. coli thiM riboswitch bound to N-methyl-1-(quinoxalin-6-yl)methanamine (compound 16)	8aad06c7b20115f5b2a050845dc7e63c1892bba1277c0bc261f31a4b1890bb00		
+7TZS	2022-05-25	mmcif	817013	assess	2.21	"[""KX3""]"	"[""CCC"", ""GTP""]"	dimeric	[80]	Crystal structure of the E. coli thiM riboswitch in complex with quinoxalin-6-ylmethanamine (compound 17)	c455f39507be3dfa75bc0f3c8de17c9b26e08d3449613e9156c71656b2a677fc		
+7TZT	2022-05-25	mmcif	416706	assess	2.96	"[""KXC""]"	[]	monomeric	[83]	Crystal structure of the E. coli thiM riboswitch in complex with N1,N1-dimethyl-N2-(quinoxalin-6-ylmethyl)ethane-1,2-diamine (linked compound 37)	554a097f297538962366cb0599ffb4d916e2434682a2b2f700e6f4acb5d2dae4		
+7TZU	2022-05-25	mmcif	428961	assess	2.87	"[""KWL""]"	[]	monomeric	[83]	Crystal structure of the E. coli thiM riboswitch bound to 1-(4-(piperazin-1-yl)pyridin-3-yl)-N-(quinoxalin-6-ylmethyl)methanamine (linked compound 38)	ddd3b5b2adfbbea53db6766c21633d1c7fd4296bc0c03138e403d0f42c0d7a50		
+7U0H	2022-12-14	mmcif	15641605	protein_prefix									
+7U0Y	2022-08-31	mmcif	1110576	protein_prefix									
+7U2A	2022-09-14	mmcif	781635	protein_prefix									
+7U2B	2022-09-14	mmcif	826813	protein_prefix									
+7U2H	2022-07-13	mmcif	37972722	protein_prefix									
+7U2I	2022-07-13	mmcif	38098884	protein_prefix									
+7U2J	2022-07-13	mmcif	37946738	protein_prefix									
+7U4A	2023-09-06	mmcif	320266	no_ligand									
+7U5D	2023-06-21	mmcif	3244994	protein_prefix									
+7U5E	2023-06-14	mmcif	3064306	protein_prefix									
+7U87	2023-03-15	mmcif	167311	assess	1.701	"[""LXI""]"	"[""G46"", ""LCC"", ""LCG""]"	dimeric	[15]	Product of 13mer primer with activated G monomer diastereomer 1	d712707f3bda2f23ae3acc641928adde3b9e38af9624a5d61d02e2e281528ccf		
+7U88	2023-03-15	mmcif	151418	assess	2.140	"[""LXI""]"	"[""G46"", ""LCC"", ""LCG"", ""LKC""]"	dimeric	[15]	Product of 13mer primer with activated G monomer diastereomer 2	93f6ffbf65c36f32ae2e8540dd933dee1df9615af6cef881867cb4a7f8d7236f		
+7U89	2023-03-15	mmcif	157019	assess	1.650	"[""LXI""]"	"[""G46"", ""LCC"", ""LCG"", ""LKC""]"	dimeric	[15]	Product of 14mer primer with activated G monomer diastereomer 1	5c29e5b887435ad7e7b3cf61da25fe09b9ded0391fdfeed384590ce13f743c23		
+7U8A	2023-03-15	mmcif	161909	assess	2.100	"[""LXI""]"	"[""G46"", ""LCC"", ""LCG"", ""LKC""]"	dimeric	[15]	Product of 14mer primer with activated G monomer diastereomer 2	da1678c9100305bc536e52d474b71c72bd4b599629fc9186d398529b082baa71		
+7U8B	2023-03-15	mmcif	151517	assess	1.73	"[""LXR""]"	"[""G46"", ""LCC"", ""LCG"", ""TLN""]"	dimeric	[15]	Product of 14mer primer with activated asymmetric GA dimer diastereomer 1	49c4b2684578ed5f39fcff42a1161dea7929d1196051ba2688e7fb6249064168		
+7UBM	2022-09-28			no_file									
+7UBN	2022-09-28			no_file									
+7UCJ	2022-06-01	mmcif	25311052	protein_prefix									
+7UCK	2022-06-01	mmcif	26287541	protein_prefix									
+7UCR	2022-07-20	mmcif	259634	not_Xray									
+7UG6	2022-12-21	mmcif	16061462	protein_prefix									
+7UG7	2022-05-18	mmcif	19663896	protein_prefix									
+7UGA	2022-04-13	mmcif	2498600	not_Xray									
+7UIM	2022-11-23	mmcif	1683644	protein_prefix									
+7UIN	2022-11-23	mmcif	1805082	protein_prefix									
+7UJ1	2022-09-28	mmcif	576069	protein_prefix									
+7UMC	2022-07-06	mmcif	2010143	not_Xray									
+7UMD	2022-07-06	mmcif	1166315	not_Xray									
+7UME	2022-07-06	mmcif	807784	not_Xray									
+7UMK	2022-04-20	mmcif	1447136	protein_prefix									
+7UML	2022-04-20	mmcif	1563031	protein_prefix									
+7UNC	2022-10-19			no_file									
+7UND	2022-10-19			no_file									
+7UNR	2022-06-22	mmcif	17377638	protein_prefix									
+7UNU	2022-06-22	mmcif	17376299	protein_prefix									
+7UNV	2022-06-22	mmcif	17422057	protein_prefix									
+7UNW	2022-06-22	mmcif	17687456	protein_prefix									
+7UO0	2022-09-28	mmcif	1227745	protein_prefix									
+7UO1	2022-09-28	mmcif	1829841	protein_prefix									
+7UO2	2022-09-28	mmcif	800406	protein_prefix									
+7UO4	2022-11-30	mmcif	1423219	protein_prefix									
+7UO5	2022-09-28	mmcif	1583272	protein_prefix									
+7UO7	2022-11-30	mmcif	1396084	protein_prefix									
+7UO9	2022-11-30	mmcif	2556316	protein_prefix									
+7UOB	2022-11-30	mmcif	1466989	protein_prefix									
+7UOE	2022-11-30	mmcif	1462854	protein_prefix									
+7UOO	2023-03-15	mmcif	19676619	protein_prefix									
+7UPH	2022-08-17	mmcif	16310354	protein_prefix									
+7UQ6	2022-06-15	mmcif	349623	no_ligand									
+7UQB	2023-03-15	mmcif	19618822	protein_prefix									
+7UQZ	2023-03-15	mmcif	0	calendar_or_cif								IndexError	
+7UR5	2022-08-10	mmcif	601998	not_Xray									
+7URI	2022-08-10	mmcif	219323	not_Xray									
+7URM	2022-08-10	mmcif	222875	not_Xray									
+7UTN	2022-06-15	mmcif	917655	protein_prefix									
+7UU3	2023-01-11	mmcif	1362754	protein_prefix									
+7UU4	2023-01-11	mmcif	728106	protein_prefix									
+7UU5	2023-01-11	mmcif	1390301	protein_prefix									
+7UVT	2022-08-31	mmcif	1265601	not_Xray									
+7UVV	2023-04-19	mmcif	16043744	protein_prefix									
+7UVW	2023-04-19	mmcif	16031670	protein_prefix									
+7UVX	2023-04-19	mmcif	15825313	protein_prefix									
+7UVY	2023-04-19	mmcif	16125387	protein_prefix									
+7UVZ	2023-04-19	mmcif	16124476	protein_prefix									
+7UW1	2023-04-19	mmcif	15923988	protein_prefix									
+7UWE	2023-05-31			no_file									
+7UWH	2023-05-31			no_file									
+7UWS	2022-09-28	mmcif	4020358	protein_prefix									
+7UXA	2023-02-08	mmcif	998585	protein_prefix									
+7UY5	2022-07-13	mmcif	3178324	protein_prefix									
+7UY6	2022-07-13	mmcif	2210806	protein_prefix									
+7UZ0	2022-06-08	mmcif	284948	no_ligand									
+7UZW	2022-07-06	mmcif	1557227	protein_prefix									
+7UZX	2022-07-06	mmcif	1582658	protein_prefix									
+7UZY	2022-07-06	mmcif	1642787	protein_prefix									
+7UZZ	2022-07-06	mmcif	2074959	protein_prefix									
+7V00	2022-07-06	mmcif	2177619	protein_prefix									
+7V01	2022-07-06	mmcif	1992964	protein_prefix									
+7V02	2022-07-06	mmcif	1839983	protein_prefix									
+7V06	2022-06-29	mmcif	1285020	not_Xray									
+7V08	2023-03-15	mmcif	19801147	protein_prefix									
+7V2L	2022-04-06	mmcif	6012029	protein_prefix									
+7V2M	2022-04-06	mmcif	6203563	protein_prefix									
+7V2N	2022-04-06	mmcif	5733092	protein_prefix									
+7V2O	2022-04-06	mmcif	5965317	protein_prefix									
+7V2P	2022-04-06	mmcif	5778328	protein_prefix									
+7V2Q	2022-04-06	mmcif	5961482	protein_prefix									
+7V2Z	2022-08-17	mmcif	539342	protein_prefix									
+7V4G	2022-03-30	mmcif	1143650	protein_prefix									
+7V59	2022-08-17	mmcif	2995820	protein_prefix									
+7V6C	2022-03-23	mmcif	1720940	protein_prefix									
+7V93	2022-04-13	mmcif	1013944	protein_prefix									
+7V94	2022-04-13	mmcif	1241375	protein_prefix									
+7V99	2022-03-30	mmcif	1621370	protein_prefix									
+7V9A	2022-03-30	mmcif	1829936	protein_prefix									
+7V9E	2022-03-23	mmcif	458268	assess	2.30	"[""GUN""]"	"[""1MA""]"	monomeric	[68]	Crystal structure of a methyl transferase ribozyme	495ec1fc9f95497bbfd92fb2d00d9ae6cfea7ee3237cfda4f6556a913249023a		
+7V9U	2022-08-31	mmcif	1034459	protein_prefix									
+7V9X	2022-08-31	mmcif	1177764	protein_prefix									
+7VA3	2022-09-07	mmcif	755582	protein_prefix									
+7VA6	2022-09-07	mmcif	728855	protein_prefix									
+7VBA	2022-02-16			no_file									
+7VBB	2022-03-02			no_file									
+7VBC	2022-02-16	mmcif	3801159	protein_prefix									
+7VFT	2022-06-15	mmcif	187638	no_ligand									
+7VG2	2021-10-27	mmcif	1009766	protein_prefix									
+7VG3	2021-10-27	mmcif	1001641	protein_prefix									
+7VKI	2022-10-05	mmcif	199362	protein_prefix									
+7VKL	2022-10-05	mmcif	385427	protein_prefix									
+7VNV	2022-05-04	mmcif	759731	no_ligand									
+7VNW	2022-05-04	mmcif	742335	no_ligand									
+7VPX	2023-05-03	mmcif	5844193	protein_prefix									
+7VPZ	2022-08-03	mmcif	3467626	protein_prefix									
+7VRL	2022-10-26	mmcif	3540996	protein_prefix									
+7VSJ	2022-11-02	mmcif	356854	protein_prefix									
+7VTI	2022-08-24	mmcif	891411	protein_prefix									
+7VTN	2022-09-07	mmcif	820084	protein_prefix									
+7VW3	2023-03-15	mmcif	1414718	protein_prefix									
+7VYX	2022-11-02	mmcif	2776042	protein_prefix									
+7W0A	2022-04-27	mmcif	3193588	protein_prefix									
+7W0C	2022-04-27	mmcif	1585266	protein_prefix									
+7W0D	2022-04-27	mmcif	2386210	protein_prefix									
+7W0E	2022-04-27	mmcif	1711064	protein_prefix									
+7W0F	2022-04-27	mmcif	1589861	protein_prefix									
+7W59	2022-06-22	mmcif	12015668	protein_prefix									
+7W5A	2022-06-22	mmcif	12626745	protein_prefix									
+7W5B	2022-06-22	mmcif	14171558	protein_prefix									
+7W9S	2022-11-16	mmcif	525866	protein_prefix									
+7WAH	2022-06-15	mmcif	1496094	protein_prefix									
+7WAY	2022-03-16	mmcif	1247343	protein_prefix									
+7WAZ	2022-03-16	mmcif	1219045	protein_prefix									
+7WB0	2022-03-16	mmcif	1126606	protein_prefix									
+7WB1	2022-03-16	mmcif	1252879	protein_prefix									
+7WBV	2023-07-05			no_file									
+7WBW	2023-07-05			no_file									
+7WBX	2023-07-05			no_file									
+7WE6	2022-04-20	mmcif	5059996	protein_prefix									
+7WI9	2023-01-18	mmcif	188430	assess	2.98	"[""SEY"", ""THG""]"	"[""GTP""]"	monomeric	[50]	The THF-II riboswitch bound to THF and soaking with SeUrea	1136f64c6f06f5cd3e013c4467c3279451f49cbc450fc08f967ef24cd9aeaf15		
+7WIA	2023-01-18	mmcif	171074	no_ligand									
+7WIB	2023-01-18	mmcif	189167	assess	2.83	"[""THG""]"	"[""GTP""]"	monomeric	[50]	The THF-II riboswitch bound to THF	85a47b2b3cb620abd9c8bc40f208082378b63663b80c04e40215eafa21f0da67		
+7WIE	2023-01-18	mmcif	184905	assess	2.90	"[""7DG""]"	"[""GTP""]"	monomeric	[50]	The THF-II riboswitch bound to 7DG	b05043b7ffb86e4f7373ad9af436b0f0e192b7a066ca94ecd978d47f682a0c86		
+7WIF	2023-01-18	mmcif	186260	assess	2.86	"[""H4B""]"	"[""GTP""]"	monomeric	[50]	The THF-II riboswitch bound to H4B	c2dfb3be117c2bae7a4ce629fd3cd53288e4e27c95df0cc7642b3401b8ae8d45		
+7WII	2023-01-18	mmcif	189958	assess	2.75	"[""NPR""]"	"[""GTP""]"	monomeric	[50]	The THF-II riboswitch bound to NPR	dd8fdf752f46f3ab5dbcaac4179ccd0fa5680b250db0ffcfefab2f06888837a7		
+7WJU	2023-01-18	mmcif	940749	protein_prefix									
+7WKP	2023-04-26	mmcif	308774	protein_prefix									
+7WKV	2022-03-30	mmcif	1145933	protein_prefix									
+7WL0	2022-03-30	mmcif	1895610	protein_prefix									
+7WM4	2023-01-25	mmcif	2747723	protein_prefix									
+7WNU	2023-01-25	mmcif	1038136	protein_prefix									
+7WTL	2022-10-19	mmcif	6325186	protein_prefix									
+7WTM	2022-10-19	mmcif	5591833	protein_prefix									
+7WTN	2022-10-19	mmcif	5830195	protein_prefix									
+7WTO	2022-10-19	mmcif	5571309	protein_prefix									
+7WTP	2022-10-19	mmcif	6625310	protein_prefix									
+7WTQ	2022-10-19	mmcif	6421056	protein_prefix									
+7WTR	2022-10-19	mmcif	6706040	protein_prefix									
+7WTS	2022-10-19	mmcif	7606139	protein_prefix									
+7WTT	2022-10-19	mmcif	10289450	protein_prefix									
+7WTU	2022-10-19	mmcif	9997253	protein_prefix									
+7WTV	2022-10-19	mmcif	10412648	protein_prefix									
+7WTW	2022-10-19	mmcif	10718480	protein_prefix									
+7WTX	2022-10-19	mmcif	10444086	protein_prefix									
+7WTZ	2022-10-19	mmcif	10538894	protein_prefix									
+7WU0	2022-10-19	mmcif	10773916	protein_prefix									
+7WV3	2022-11-16	mmcif	2783918	protein_prefix									
+7WV4	2022-11-16	mmcif	2526381	protein_prefix									
+7WV5	2022-11-16	mmcif	1412617	protein_prefix									
+7WVE	2022-11-16	mmcif	1325123	protein_prefix									
+7WVF	2022-11-16	mmcif	1506544	protein_prefix									
+7WVJ	2022-11-16	mmcif	1325744	protein_prefix									
+7WWU	2023-04-26	mmcif	2355805	protein_prefix									
+7WWV	2023-04-26	mmcif	2326505	protein_prefix									
+7X34	2022-06-29	mmcif	366565	protein_prefix									
+7X74	2022-08-03			no_file									
+7X7A	2022-11-16	mmcif	1232888	protein_prefix									
+7X7R	2022-11-16	mmcif	1272909	protein_prefix									
+7X8A	2022-11-16	mmcif	1835104	protein_prefix									
+7XAM	2023-05-03	mmcif	11223957	protein_prefix									
+7XC7	2022-11-16	mmcif	1765038	protein_prefix									
+7XD3	2023-03-29	mmcif	1023990	not_Xray									
+7XD4	2023-03-29	mmcif	1024469	not_Xray									
+7XD5	2023-04-05	mmcif	1012342	not_Xray									
+7XD6	2023-04-05	mmcif	1132801	not_Xray									
+7XD7	2023-03-29	mmcif	1004444	not_Xray									
+7XD8	2022-12-21	mmcif	3526060	protein_prefix									
+7XD9	2022-12-21	mmcif	3687327	protein_prefix									
+7XFZ	2023-08-09	mmcif	1443226	protein_prefix									
+7XG0	2023-08-09	mmcif	2349704	protein_prefix									
+7XG1	2023-08-02	mmcif	1865922	protein_prefix									
+7XG2	2023-08-09	mmcif	2352488	protein_prefix									
+7XG3	2023-08-09	mmcif	3286225	protein_prefix									
+7XG4	2023-08-09	mmcif	3332070	protein_prefix									
+7XHT	2022-12-14	mmcif	923834	protein_prefix									
+7XJG	2022-09-14	mmcif	1484589	protein_prefix									
+7XJZ	2023-05-03	mmcif	1055163	protein_prefix									
+7XK0	2023-05-03	mmcif	1043250	protein_prefix									
+7XK1	2023-05-03	mmcif	2221327	protein_prefix									
+7XLT	2022-05-25			no_file									
+7XN7	2022-09-07			no_file									
+7XNX	2023-04-05	mmcif	25861665	protein_prefix									
+7XNY	2023-04-05	mmcif	25610012	protein_prefix									
+7XPG	2023-02-08	mmcif	1169689	protein_prefix									
+7XPL	2022-10-05	mmcif	1283300	protein_prefix									
+7XS4	2022-09-21	mmcif	626229	protein_prefix									
+7XSE	2022-09-07			no_file									
+7XSK	2022-08-03	mmcif	1277366	not_Xray									
+7XSL	2022-08-03	mmcif	1279051	not_Xray									
+7XSM	2022-08-03	mmcif	1277725	not_Xray									
+7XSN	2022-08-03	mmcif	888110	not_Xray									
+7XSO	2023-03-22	mmcif	1280237	protein_prefix									
+7XSP	2022-11-09	mmcif	1318277	protein_prefix									
+7XSQ	2022-11-09	mmcif	1875359	protein_prefix									
+7XSR	2022-11-09	mmcif	1903689	protein_prefix									
+7XSS	2022-11-09	mmcif	1912825	protein_prefix									
+7XSX	2022-09-07			no_file									
+7XSZ	2022-09-07			no_file									
+7XT4	2022-11-09	mmcif	1895174	protein_prefix									
+7XT7	2022-10-12			no_file									
+7XTD	2022-09-07			no_file									
+7XTI	2022-10-12			no_file									
+7XUE	2022-08-10	mmcif	3121456	protein_prefix									
+7XUG	2022-08-10			no_file									
+7XUI	2022-08-10	mmcif	3320166	protein_prefix									
+7XW2	2023-03-08	mmcif	920489	protein_prefix									
+7XWZ	2023-02-08	mmcif	356478	protein_prefix									
+7XYA	2022-07-20			no_file									
+7XYB	2022-07-20			no_file									
+7Y2B	2023-05-31	mmcif	91076	no_ligand									
+7Y2P	2023-05-31	mmcif	124343	no_ligand									
+7Y38	2022-12-14	mmcif	6269365	protein_prefix									
+7Y41	2023-05-03	mmcif	11295259	protein_prefix									
+7Y7C	2023-10-25	mmcif	17896135	protein_prefix									
+7Y7D	2023-10-25	mmcif	17886839	protein_prefix									
+7Y7E	2023-10-25	mmcif	17894603	protein_prefix									
+7Y7F	2023-10-25	mmcif	17901347	protein_prefix									
+7Y7G	2023-10-25	mmcif	17914465	protein_prefix									
+7Y7H	2023-10-25	mmcif	17915933	protein_prefix									
+7Y7P	2022-09-28	mmcif	3127405	protein_prefix									
+7Y7Q	2022-09-28	mmcif	3335393	protein_prefix									
+7Y7R	2022-09-28			no_file									
+7Y7S	2022-09-28			no_file									
+7Y7T	2022-09-28			no_file									
+7Y80	2022-12-14	mmcif	1241734	protein_prefix									
+7Y81	2022-12-14	mmcif	1304333	protein_prefix									
+7Y82	2022-12-14	mmcif	1424702	protein_prefix									
+7Y83	2022-12-14	mmcif	1870799	protein_prefix									
+7Y84	2022-12-14	mmcif	1831587	protein_prefix									
+7Y85	2022-12-14	mmcif	1889462	protein_prefix									
+7Y8P	2023-05-03	mmcif	130071	assess	1.5000	"[""NCO""]"	"[""IKS"", ""ILK""]"	dimeric	[12]	Crystal structure of 4'-selenoRNA duplex	c93576a0a7ccc705aa4e8eb1d900c3274b0781d58b8539cbd5e499528ffe9071		
+7Y8T	2023-06-28	mmcif	1881713	protein_prefix									
+7Y8Y	2023-06-28	mmcif	1916048	protein_prefix									
+7Y9X	2022-11-09	mmcif	2060294	protein_prefix									
+7Y9Y	2022-11-09	mmcif	1615460	protein_prefix									
+7YC8	2023-07-05	mmcif	938254	not_Xray									
+7YCG	2023-07-05	mmcif	986769	not_Xray									
+7YCH	2023-07-05	mmcif	990649	not_Xray									
+7YCI	2023-07-05	mmcif	970188	not_Xray									
+7YCX	2023-03-15			no_file									
+7YED	2023-04-05	mmcif	18029997	protein_prefix									
+7YEW	2023-07-12	mmcif	643445	protein_prefix									
+7YEX	2023-07-12	mmcif	230262	protein_prefix									
+7YEY	2023-07-12	mmcif	242679	protein_prefix									
+7YFE	2023-03-29	mmcif	17255564	protein_prefix									
+7YFQ	2024-02-14	mmcif	786291	protein_prefix									
+7YFX	2024-01-24	mmcif	755363	protein_prefix									
+7YFY	2024-01-24	mmcif	780564	protein_prefix									
+7YG6	2024-01-24	mmcif	700525	protein_prefix									
+7YG7	2023-03-15	mmcif	3741953	protein_prefix									
+7YG8	2023-03-29	mmcif	943110	not_Xray									
+7YG9	2023-03-29	mmcif	999633	not_Xray									
+7YGA	2023-03-29	mmcif	1011088	not_Xray									
+7YGB	2023-03-29	mmcif	1027333	not_Xray									
+7YGC	2023-03-29	mmcif	1001451	not_Xray									
+7YGD	2023-03-29	mmcif	930025	not_Xray									
+7YGH	2023-02-15	mmcif	378292	protein_prefix									
+7YGL	2023-02-15	mmcif	381407	protein_prefix									
+7YGN	2024-01-24	mmcif	704285	protein_prefix									
+7YHS	2023-03-29	mmcif	2577380	protein_prefix									
+7YLA	2023-01-04	mmcif	14331790	protein_prefix									
+7YN9	2023-02-01	mmcif	1541968	protein_prefix									
+7YNA	2023-02-01	mmcif	1632969	protein_prefix									
+7YNB	2023-02-01	mmcif	1640012	protein_prefix									
+7YNC	2023-02-01	mmcif	1639452	protein_prefix									
+7YND	2023-02-01	mmcif	2123567	protein_prefix									
+7YOJ	2023-02-15	mmcif	1267522	protein_prefix									
+7YP9	2022-11-16			no_file									
+7YPA	2022-11-16			no_file									
+7YPB	2022-11-16	mmcif	2864087	protein_prefix									
+7YPW	2023-04-19	mmcif	412163	protein_prefix									
+7YR6	2023-05-17	mmcif	492311	protein_prefix									
+7YR7	2023-05-17	mmcif	577861	protein_prefix									
+7YR8	2023-04-19	mmcif	384257	protein_prefix									
+7YSE	2023-02-01	mmcif	3468504	protein_prefix									
+7YYM	2022-11-16	mmcif	2401367	protein_prefix									
+7YYN	2022-11-16	mmcif	1503356	protein_prefix									
+7Z1L	2022-08-31			no_file									
+7Z1M	2022-08-31			no_file									
+7Z1N	2022-08-31			no_file									
+7Z1O	2022-08-31			no_file									
+7Z20	2022-08-10	mmcif	10080031	protein_prefix									
+7Z26	2022-03-16	mmcif	391188	protein_prefix									
+7Z2Z	2023-04-05	mmcif	4793451	protein_prefix									
+7Z34	2022-09-21	mmcif	22071082	protein_prefix									
+7Z3N	2023-04-12	mmcif	26627685	protein_prefix									
+7Z3O	2023-04-12	mmcif	26681377	protein_prefix									
+7Z42	2022-05-18	mmcif	3951605	protein_prefix									
+7Z43	2022-05-11	mmcif	2157155	protein_prefix									
+7Z4C	2022-08-31	mmcif	1875803	protein_prefix									
+7Z4D	2022-08-31	mmcif	5514402	protein_prefix									
+7Z4E	2022-08-31	mmcif	1865796	protein_prefix									
+7Z4G	2022-08-31	mmcif	1414565	protein_prefix									
+7Z4H	2022-08-31	mmcif	1741481	protein_prefix									
+7Z4I	2022-08-31	mmcif	1546083	protein_prefix									
+7Z4J	2022-08-31	mmcif	1583590	protein_prefix									
+7Z4K	2022-08-31	mmcif	1529158	protein_prefix									
+7Z4L	2022-08-31	mmcif	1568443	protein_prefix									
+7Z4O	2022-05-11	mmcif	2308194	protein_prefix									
+7Z52	2022-06-22	mmcif	781702	protein_prefix									
+7Z55	2022-11-23	mmcif	697690	protein_prefix									
+7ZAG	2022-08-03	mmcif	7722962	protein_prefix									
+7ZAH	2022-08-03	mmcif	8085027	protein_prefix									
+7ZAI	2022-07-13	mmcif	7554296	protein_prefix									
+7ZAP	2023-03-29	mmcif	4499359	protein_prefix									
+7ZEW	2022-04-13	mmcif	3802027	protein_prefix									
+7ZEX	2022-05-04	mmcif	3119648	protein_prefix									
+7ZFW	2022-11-23	mmcif	1884450	not_Xray									
+7ZGP	2022-05-25	mmcif	1645774	protein_prefix									
+7ZGR	2022-05-25	mmcif	1754817	protein_prefix									
+7ZGV	2022-10-26	mmcif	747295	protein_prefix									
+7ZHG	2022-06-29	mmcif	7551645	protein_prefix									
+7ZHH	2022-12-07	mmcif	295625	protein_prefix									
+7ZJ4	2023-04-19	mmcif	1464510	not_Xray									
+7ZJ5	2023-04-19	mmcif	1414620	not_Xray									
+7ZJW	2022-10-19	mmcif	27454803	protein_prefix									
+7ZJX	2022-09-07	mmcif	26299477	protein_prefix									
+7ZKI	2022-07-20	mmcif	843161	protein_prefix									
+7ZLQ	2023-10-25	mmcif	509927	protein_prefix									
+7ZNJ	2023-04-12	mmcif	3869674	protein_prefix									
+7ZNK	2023-05-03	mmcif	9868036	protein_prefix									
+7ZO1	2022-10-26	mmcif	2790047	protein_prefix									
+7ZOD	2022-08-10	mmcif	10016041	protein_prefix									
+7ZOL	2022-11-30	mmcif	1730139	protein_prefix									
+7ZOQ	2022-11-30	mmcif	2305410	protein_prefix									
+7ZP8	2022-08-10	mmcif	10070062	protein_prefix									
+7ZPI	2022-11-16	mmcif	1527478	protein_prefix									
+7ZPJ	2022-12-28	mmcif	2542382	protein_prefix									
+7ZPK	2022-11-16	mmcif	2770955	protein_prefix									
+7ZPL	2022-12-28	mmcif	2279056	protein_prefix									
+7ZPQ	2023-02-22	mmcif	0	calendar_or_cif								IndexError	
+7ZQ5	2022-08-10	mmcif	9852804	protein_prefix									
+7ZQ6	2022-08-10	mmcif	10007890	protein_prefix									
+7ZRS	2023-02-22	mmcif	27119977	protein_prefix									
+7ZRZ	2023-05-17	mmcif	857039	protein_prefix									
+7ZS5	2023-02-22	mmcif	15386558	protein_prefix									
+7ZTA	2023-04-12	mmcif	19875469	protein_prefix									
+7ZUW	2023-02-22	mmcif	27094760	protein_prefix									
+7ZUX	2023-02-22	mmcif	25148336	protein_prefix									
+7ZW0	2022-10-05	mmcif	24687367	protein_prefix									
+8A22	2022-11-16	mmcif	22644448	protein_prefix									
+8A3D	2023-03-08	mmcif	18118426	protein_prefix									
+8A3L	2023-05-10	mmcif	18560136	protein_prefix									
+8A3W	2023-12-20	mmcif	21674504	protein_prefix									
+8A3Y	2024-07-31			no_file									
+8A40	2023-08-23			no_file									
+8A57	2022-11-02	mmcif	10699933	protein_prefix									
+8A5I	2022-11-02	mmcif	10492369	protein_prefix									
+8A63	2022-11-02	mmcif	10393237	protein_prefix									
+8A98	2023-10-11	mmcif	23456239	protein_prefix									
+8AAF	2023-03-08	mmcif	17292085	protein_prefix									
+8AAG	2022-12-14			no_file									
+8ABY	2022-10-19	mmcif	3118867	protein_prefix									
+8ABZ	2022-10-19			no_file									
+8AC0	2022-10-19	mmcif	3426995	protein_prefix									
+8AC1	2022-10-26			no_file									
+8ACB	2023-05-17	mmcif	245316	protein_prefix									
+8ACC	2023-05-17	mmcif	272253	protein_prefix									
+8ACP	2022-10-19	mmcif	3284813	protein_prefix									
+8AD1	2022-10-19			no_file									
+8AF0	2022-09-14	mmcif	693941	protein_prefix									
+8AGT	2023-03-08	mmcif	17291244	protein_prefix									
+8AGU	2023-03-08	mmcif	17098272	protein_prefix									
+8AGV	2023-03-08	mmcif	17284556	protein_prefix									
+8AGW	2023-03-08	mmcif	17156465	protein_prefix									
+8AGX	2023-03-08	mmcif	17103734	protein_prefix									
+8AGZ	2023-03-08	mmcif	17283266	protein_prefix									
+8AKN	2023-03-08	mmcif	17304228	protein_prefix									
+8AM9	2023-03-08	mmcif	16389690	protein_prefix									
+8AMG	2022-11-23	mmcif	399568	no_ligand									
+8AMI	2022-11-23	mmcif	120971	no_ligand									
+8AMJ	2022-11-23	mmcif	140530	buffer_only									"[""ACT""]"
+8AMK	2022-11-23	mmcif	662931	no_ligand									
+8AML	2022-11-23	mmcif	669393	no_ligand									
+8AMM	2022-11-23	mmcif	699111	no_ligand									
+8AMN	2022-11-23	mmcif	1219643	no_ligand									
+8ANA	2023-03-08	mmcif	10047519	protein_prefix									
+8ANE	2022-11-09	mmcif	3640766	protein_prefix									
+8ANY	2023-08-16	mmcif	40456267	protein_prefix									
+8AP4	2022-11-16	mmcif	10091373	protein_prefix									
+8APN	2022-11-16	mmcif	22853544	protein_prefix									
+8APO	2023-06-21	mmcif	22774968	protein_prefix									
+8AS6	2023-01-18	mmcif	1435398	protein_prefix									
+8AS7	2023-01-18	mmcif	1560482	protein_prefix									
+8ASB	2023-01-18	mmcif	1731247	protein_prefix									
+8ASD	2023-01-18	mmcif	1827954	protein_prefix									
+8ASG	2023-01-18	mmcif	1473904	protein_prefix									
+8ASW	2022-12-07	mmcif	2789076	protein_prefix									
+8ATT	2023-08-30			no_file									
+8ATV	2023-08-30			no_file									
+8ATW	2023-08-30			no_file									
+8AUV	2023-06-07	mmcif	14897060	protein_prefix									
+8AW3	2022-11-16	mmcif	619037	protein_prefix									
+8AXA	2024-04-10	mmcif	1060300	protein_prefix									
+8AXB	2024-04-10	mmcif	965208	protein_prefix									
+8AXF	2023-04-05	mmcif	1890618	protein_prefix									
+8AYE	2023-03-01	mmcif	16263999	protein_prefix									
+8AZW	2023-06-07	mmcif	24941486	protein_prefix									
+8B0I	2022-10-05	mmcif	1850960	protein_prefix									
+8B0J	2022-10-05	mmcif	3039192	protein_prefix									
+8B0R	2022-11-16	mmcif	570953	protein_prefix									
+8B0X	2022-11-30	mmcif	19124698	protein_prefix									
+8B2L	2023-08-23	mmcif	41170418	protein_prefix									
+8B3D	2023-09-27			no_file									
+8B3F	2023-09-27			no_file									
+8B5L	2023-03-01	mmcif	16639286	protein_prefix									
+8B6C	2023-02-22	mmcif	16052982	protein_prefix									
+8B6Z	2022-12-07	mmcif	915816	protein_prefix									
+8B7Y	2023-01-25	mmcif	16120325	protein_prefix									
+8B9G	2023-10-18	mmcif	1576631	protein_prefix									
+8B9I	2023-10-18	mmcif	1645240	protein_prefix									
+8B9K	2023-10-18	mmcif	1627094	protein_prefix									
+8BAO	2022-11-30	mmcif	1387327	protein_prefix									
+8BD5	2022-12-28	mmcif	3140116	protein_prefix									
+8BD6	2022-12-28	mmcif	3260721	protein_prefix									
+8BDR	2022-12-28	mmcif	3779533	protein_prefix									
+8BE0	2022-12-28	mmcif	3791762	protein_prefix									
+8BEK	2022-12-28	mmcif	2024579	protein_prefix									
+8BF5	2022-12-28	mmcif	3723560	protein_prefix									
+8BF7	2023-08-16	mmcif	26186928	protein_prefix									
+8BF8	2023-04-12	mmcif	623776	protein_prefix									
+8BF9	2023-11-01	mmcif	6343439	protein_prefix									
+8BGE	2023-08-16	mmcif	25790840	protein_prefix									
+8BGH	2023-08-16	mmcif	25841489	protein_prefix									
+8BGU	2023-06-14	mmcif	689288	protein_prefix									
+8BH4	2023-08-16	mmcif	26076896	protein_prefix									
+8BH6	2023-09-20	mmcif	6148655	protein_prefix									
+8BH7	2023-09-20	mmcif	6262911	protein_prefix									
+8BH8	2023-11-08	mmcif	1056081	protein_prefix									
+8BH9	2023-11-15	mmcif	1063604	protein_prefix									
+8BHF	2023-09-06	mmcif	25268038	protein_prefix									
+8BHJ	2023-08-16	mmcif	26057670	protein_prefix									
+8BHL	2023-08-16	mmcif	25779356	protein_prefix									
+8BHN	2023-08-16	mmcif	26173085	protein_prefix									
+8BHP	2023-08-16	mmcif	25888039	protein_prefix									
+8BIL	2023-08-16	mmcif	25893657	protein_prefix									
+8BIM	2023-08-16	mmcif	25894898	protein_prefix									
+8BIP	2023-02-08	mmcif	16796210	protein_prefix									
+8BJQ	2023-02-08	mmcif	17630650	protein_prefix									
+8BMW	2023-03-01	mmcif	2920519	protein_prefix									
+8BN3	2024-01-10	mmcif	23860440	protein_prefix									
+8BPO	2023-07-05	mmcif	16751781	protein_prefix									
+8BQD	2023-03-22	mmcif	25618941	protein_prefix									
+8BQX	2023-03-22	mmcif	25640717	protein_prefix									
+8BR8	2023-03-15	mmcif	21087871	protein_prefix									
+8BRM	2023-03-15	mmcif	20973520	protein_prefix									
+8BSI	2023-03-15	mmcif	22181782	protein_prefix									
+8BSJ	2023-03-22	mmcif	21541094	protein_prefix									
+8BTD	2023-03-22	mmcif	21512122	protein_prefix									
+8BTK	2023-05-24	mmcif	30020834	protein_prefix									
+8BTR	2023-03-22	mmcif	21408087	protein_prefix									
+8BTZ	2022-12-28	mmcif	793716	not_Xray									
+8BU8	2024-01-24	mmcif	796142	not_Xray									
+8BUU	2023-04-05	mmcif	17498234	protein_prefix									
+8BVH	2023-06-07	mmcif	3815290	protein_prefix									
+8BVJ	2023-01-25	mmcif	3823665	protein_prefix									
+8BVM	2023-01-25	mmcif	1493927	protein_prefix									
+8BWS	2023-04-05			no_file									
+8BWT	2023-08-30	mmcif	748125	not_Xray									
+8BYV	2023-12-27	mmcif	6191661	protein_prefix									
+8C00	2022-12-28	mmcif	6975803	protein_prefix									
+8C01	2022-12-28	mmcif	8334414	protein_prefix									
+8C3A	2024-01-10	mmcif	48222454	protein_prefix									
+8C4H	2024-06-26	mmcif	9083681	protein_prefix									
+8C4T	2023-06-07	mmcif	1264809	protein_prefix									
+8C4U	2023-06-07	mmcif	1318843	protein_prefix									
+8C4V	2023-06-07	mmcif	1403242	protein_prefix									
+8C5S	2023-08-30			no_file									
+8C5U	2023-08-30			no_file									
+8C6J	2023-07-12	mmcif	15648186	protein_prefix									
+8C83	2023-05-24	mmcif	5090232	protein_prefix									
+8C8H	2024-01-31	mmcif	5111048	protein_prefix									
+8C8J	2023-12-20	mmcif	812488	protein_prefix									
+8C8X	2023-04-05	mmcif	9149292	protein_prefix									
+8C8Y	2023-04-05	mmcif	8503926	protein_prefix									
+8C8Z	2023-04-05	mmcif	7513260	protein_prefix									
+8C90	2023-04-05	mmcif	7168020	protein_prefix									
+8C91	2023-04-05	mmcif	6563570	protein_prefix									
+8C92	2023-04-05	mmcif	5966600	protein_prefix									
+8C93	2023-04-05	mmcif	5635596	protein_prefix									
+8C94	2023-04-05	mmcif	6091282	protein_prefix									
+8C95	2023-04-05	mmcif	4583382	protein_prefix									
+8C96	2023-04-05	mmcif	4991766	protein_prefix									
+8C97	2023-04-05	mmcif	4142704	protein_prefix									
+8C98	2023-04-05	mmcif	3535656	protein_prefix									
+8C99	2023-04-05	mmcif	3300012	protein_prefix									
+8C9A	2023-04-05	mmcif	2214182	protein_prefix									
+8C9B	2023-04-05	mmcif	1946260	protein_prefix									
+8C9C	2023-04-05	mmcif	1657159	protein_prefix									
+8CA7	2023-08-02	mmcif	2337984	protein_prefix									
+8CAH	2023-05-24	mmcif	11316578	protein_prefix									
+8CAI	2023-07-26	mmcif	4627900	protein_prefix									
+8CAM	2023-07-26	mmcif	10926125	protein_prefix									
+8CAS	2023-05-24	mmcif	11291322	protein_prefix									
+8CAZ	2023-07-26	mmcif	2453800	protein_prefix									
+8CBJ	2023-05-24	mmcif	10124255	protein_prefix									
+8CBK	2024-06-12	mmcif	1769352	protein_prefix									
+8CBL	2024-06-12	mmcif	1887573	protein_prefix									
+8CBM	2024-06-12	mmcif	1576072	protein_prefix									
+8CBO	2024-06-12	mmcif	1150763	protein_prefix									
+8CBW	2024-06-26	mmcif	383313	protein_prefix									
+8CCS	2023-09-20	mmcif	24051035	protein_prefix									
+8CD1	2024-01-24	mmcif	18197967	protein_prefix									
+8CDL	2023-09-20	mmcif	23940777	protein_prefix									
+8CDR	2023-09-20	mmcif	24660194	protein_prefix									
+8CDU	2023-12-20	mmcif	5719707	protein_prefix									
+8CDV	2023-12-20	mmcif	4838726	protein_prefix									
+8CEC	2023-12-20	mmcif	5722160	protein_prefix									
+8CED	2023-12-20	mmcif	5722098	protein_prefix									
+8CEE	2023-12-20	mmcif	5723020	protein_prefix									
+8CEH	2023-09-20	mmcif	24541362	protein_prefix									
+8CEP	2023-07-19	mmcif	4722622	protein_prefix									
+8CEU	2023-07-26	mmcif	11648389	protein_prefix									
+8CF1	2023-07-26	mmcif	2470996	protein_prefix									
+8CF2	2024-02-21	mmcif	1082893	not_Xray									
+8CF5	2023-09-20	mmcif	0	calendar_or_cif								IndexError	
+8CF8	2023-08-02	mmcif	2477113	protein_prefix									
+8CG8	2023-09-20	mmcif	0	calendar_or_cif								IndexError	
+8CGD	2023-07-26	mmcif	12065197	protein_prefix									
+8CGI	2023-07-26	mmcif	2301497	protein_prefix									
+8CGJ	2023-07-26	mmcif	5089085	protein_prefix									
+8CGK	2023-07-19	mmcif	11238031	protein_prefix									
+8CGN	2023-09-20	mmcif	23970349	protein_prefix									
+8CGR	2023-07-26	mmcif	4731828	protein_prefix									
+8CGU	2023-07-26	mmcif	4689292	protein_prefix									
+8CGV	2023-08-02	mmcif	11094985	protein_prefix									
+8CH6	2023-05-10	mmcif	16080815	protein_prefix									
+8CI5	2023-07-19	mmcif	1328240	protein_prefix									
+8CIV	2023-09-20	mmcif	24531595	protein_prefix									
+8CKU	2023-09-20	mmcif	24149236	protein_prefix									
+8CLM	2023-03-01	mmcif	243360	no_ligand									
+8CLR	2023-07-19	mmcif	4586258	not_Xray									
+8CMJ	2023-09-20	mmcif	23489811	protein_prefix									
+8COO	2024-02-07	mmcif	6134714	protein_prefix									
+8CQ1	2023-09-20	mmcif	1302949	not_Xray									
+8CQ7	2024-09-11	mmcif	48161275	protein_prefix									
+8CQW	2024-09-18	mmcif	47942139	protein_prefix									
+8CRE	2024-09-18	mmcif	48138501	protein_prefix									
+8CRO	2024-04-17			no_file									
+8CRX	2023-03-22	mmcif	18220967	protein_prefix									
+8CSP	2022-12-14	mmcif	7909870	protein_prefix									
+8CSQ	2022-12-14	mmcif	7725171	protein_prefix									
+8CSR	2022-12-14	mmcif	7862709	protein_prefix									
+8CSS	2022-12-14	mmcif	7699361	protein_prefix									
+8CST	2022-12-14	mmcif	7509545	protein_prefix									
+8CSU	2022-12-14	mmcif	7759248	protein_prefix									
+8CSZ	2022-06-15	mmcif	1041086	protein_prefix									
+8CTH	2022-12-07	mmcif	747646	protein_prefix									
+8CTI	2022-12-07	mmcif	683735	protein_prefix									
+8CTL	2022-06-15	mmcif	923425	protein_prefix									
+8CVJ	2022-10-19	mmcif	37925699	protein_prefix									
+8CVK	2022-10-19	mmcif	37984378	protein_prefix									
+8CVL	2022-10-19	mmcif	37958751	protein_prefix									
+8CVM	2023-03-15	mmcif	10754567	protein_prefix									
+8CVO	2023-03-15	mmcif	2144499	protein_prefix									
+8CWO	2023-03-15	mmcif	4029447	protein_prefix									
+8CX0	2023-02-15	mmcif	848089	protein_prefix									
+8CX1	2023-02-15	mmcif	1636427	protein_prefix									
+8CX2	2023-02-15	mmcif	1623958	protein_prefix									
+8D1V	2022-11-02	mmcif	1278963	protein_prefix									
+8D28	2022-11-30	mmcif	344401	assess	1.4200	"[""TEP""]"	[]	monomeric	[33]	Crystal structure of theophylline aptamer in complex with theophylline	b31ba48be80bc63aeb875df762a53fb8d9031f16447e28bf39e3ac9d6245fa21		
+8D29	2022-11-30	mmcif	3545930	protein_prefix									
+8D2A	2022-11-30	mmcif	432749	assess	2.1700	"[""QB3""]"	[]	monomeric	[33]	Crystal structure of theophylline aptamer in complex with TAL3	d1eaa2071a0412e215d7dded0ba8a590e32c2413d1fc54e43165b6b00399fa7c		
+8D2B	2022-11-30	mmcif	351126	assess	1.4400	"[""QAX""]"	[]	monomeric	[33]	Crystal structure of theophylline aptamer in complex with TAL2	1e582f29afa435850cdc7bdeb441af874fc170344277cc0dd99c98d74e7b43c1		
+8D2K	2023-12-20	mmcif	1561384	protein_prefix									
+8D2L	2023-12-20	mmcif	1557574	protein_prefix									
+8D2N	2023-12-20	mmcif	1420457	protein_prefix									
+8D2O	2023-12-20	mmcif	1118452	protein_prefix									
+8D2P	2023-12-20	mmcif	1440117	protein_prefix									
+8D2Q	2023-12-20	mmcif	1254508	protein_prefix									
+8D49	2023-01-18	mmcif	1032189	protein_prefix									
+8D4A	2023-01-18	mmcif	1328361	protein_prefix									
+8D4B	2023-01-18	mmcif	1214173	protein_prefix									
+8D5L	2022-11-30	mmcif	849972	assess	1.6400	"[""QIJ""]"	[]	monomeric	[33]	Crystal structure of theophylline aptamer in complex with TAL1	c367a4bd14cc4fd9b76634b88e7b91b30f330aa23cd217beb62a2de7a203951b		
+8D5O	2022-11-30	mmcif	412340	assess	2.7000	"[""QEU""]"	[]	monomeric	[33]	Crystal structure of theophylline aptamer in complex with TAL4	0d7b6f592b399954032c74aa6c293af968936aa78a9b12d16ea66d19a976fefe		
+8D6J	2023-05-03	mmcif	1464597	protein_prefix									
+8D71	2023-05-03	mmcif	1464906	protein_prefix									
+8D8J	2022-12-21	mmcif	6069544	protein_prefix									
+8D8K	2022-12-21	mmcif	10216131	protein_prefix									
+8D8L	2022-12-14	mmcif	9900557	protein_prefix									
+8D8N	2022-08-31	mmcif	1319642	protein_prefix									
+8D96	2023-04-19			no_file									
+8D97	2023-06-14	mmcif	1540050	protein_prefix									
+8D9D	2023-04-19			no_file									
+8D9E	2023-06-14	mmcif	1280632	protein_prefix									
+8D9F	2023-06-14	mmcif	1793159	protein_prefix									
+8D9G	2023-06-14	mmcif	1898408	protein_prefix									
+8D9H	2023-06-14	mmcif	1863819	protein_prefix									
+8D9I	2023-06-14	mmcif	1281790	protein_prefix									
+8D9K	2023-01-11	mmcif	717311	protein_prefix									
+8D9L	2023-01-11	mmcif	740310	protein_prefix									
+8DC2	2022-12-14	mmcif	833546	protein_prefix									
+8DEJ	2023-02-22			no_file									
+8DEX	2023-02-15	mmcif	4604124	protein_prefix									
+8DFA	2023-02-22	mmcif	4714071	protein_prefix									
+8DFO	2023-02-15	mmcif	2459866	protein_prefix									
+8DFS	2023-02-22	mmcif	4935723	protein_prefix									
+8DFV	2022-11-16	mmcif	2093155	protein_prefix									
+8DG5	2022-11-16	mmcif	2046615	protein_prefix									
+8DG7	2022-11-16	mmcif	1978834	protein_prefix									
+8DGA	2022-11-16	mmcif	1940231	protein_prefix									
+8DH0	2023-02-01			no_file									
+8DH1	2023-02-01			no_file									
+8DH2	2023-02-01			no_file									
+8DH3	2023-02-01			no_file									
+8DH4	2023-02-01			no_file									
+8DH5	2023-02-01			no_file									
+8DK7	2022-11-30	mmcif	1779246	protein_prefix									
+8DMB	2022-10-19	mmcif	1627720	protein_prefix									
+8DO6	2023-06-21	mmcif	1512967	protein_prefix									
+8DP3	2023-04-19	mmcif	1165471	protein_prefix									
+8DVR	2022-11-02	mmcif	683110	protein_prefix									
+8DVS	2022-11-16	mmcif	725324	protein_prefix									
+8DVU	2022-11-16	mmcif	738808	protein_prefix									
+8DWJ	2023-06-14			no_file									
+8DZJ	2023-07-12	mmcif	1060473	protein_prefix									
+8DZK	2022-08-24	mmcif	3297960	protein_prefix									
+8E0F	2022-10-26	mmcif	1664460	protein_prefix									
+8E28	2023-03-01	mmcif	652172	protein_prefix									
+8E29	2023-03-01	mmcif	700290	protein_prefix									
+8E2A	2023-03-01	mmcif	658780	protein_prefix									
+8E30	2023-06-28	mmcif	12916974	protein_prefix									
+8E32	2023-06-28	mmcif	12925227	protein_prefix									
+8E33	2023-06-28	mmcif	12923799	protein_prefix									
+8E35	2023-06-28	mmcif	12887361	protein_prefix									
+8E36	2023-06-28	mmcif	12908691	protein_prefix									
+8E3F	2022-09-07			no_file									
+8E3H	2022-09-07	mmcif	2156662	protein_prefix									
+8E3I	2023-01-18	mmcif	1552637	protein_prefix									
+8E3L	2023-06-28	mmcif	12911379	protein_prefix									
+8E3M	2023-06-28	mmcif	12911277	protein_prefix									
+8E3O	2023-06-28	mmcif	12911944	protein_prefix									
+8E40	2023-01-11	mmcif	1044766	protein_prefix									
+8E41	2023-06-28	mmcif	12921589	protein_prefix									
+8E42	2023-06-28	mmcif	12919084	protein_prefix									
+8E43	2023-06-28	mmcif	12927278	protein_prefix									
+8E44	2023-06-28	mmcif	13027461	protein_prefix									
+8E45	2023-06-28	mmcif	12900421	protein_prefix									
+8E46	2023-06-28	mmcif	12902031	protein_prefix									
+8E47	2023-06-28	mmcif	12890324	protein_prefix									
+8E48	2023-06-28	mmcif	12896730	protein_prefix									
+8E49	2023-06-28	mmcif	12914847	protein_prefix									
+8E4X	2022-10-26	mmcif	1661676	protein_prefix									
+8E5K	2022-09-07			no_file									
+8E5L	2022-09-07	mmcif	2156990	protein_prefix									
+8E5O	2022-09-07			no_file									
+8E5P	2022-09-07	mmcif	2155233	protein_prefix									
+8E5T	2023-04-12	mmcif	7172021	protein_prefix									
+8E6W	2022-09-07	mmcif	2264466	protein_prefix									
+8E6X	2022-09-07			no_file									
+8E6Z	2022-09-07			no_file									
+8E74	2023-03-22	mmcif	2916406	protein_prefix									
+8E79	2023-03-22	mmcif	2896685	protein_prefix									
+8E82	2023-03-22			no_file									
+8E85	2023-02-01			no_file									
+8E86	2023-02-01			no_file									
+8E87	2023-02-01			no_file									
+8E88	2023-02-01			no_file									
+8E89	2023-02-01			no_file									
+8E8B	2023-02-01			no_file									
+8E8C	2023-02-01			no_file									
+8E8D	2023-02-01			no_file									
+8E8E	2023-02-01			no_file									
+8E8F	2023-02-01			no_file									
+8E8G	2023-02-01			no_file									
+8E8H	2023-02-01			no_file									
+8E8J	2023-02-01			no_file									
+8E8K	2023-02-01			no_file									
+8E8M	2023-03-22	mmcif	2745592	protein_prefix									
+8E95	2023-03-22			no_file									
+8EA3	2022-11-30	mmcif	6271928	protein_prefix									
+8EA4	2022-11-30	mmcif	6501903	protein_prefix									
+8EDJ	2023-01-11	mmcif	746284	protein_prefix									
+8EEX	2022-11-16	mmcif	1904082	protein_prefix									
+8EEY	2022-11-16	mmcif	2332213	protein_prefix									
+8EG0	2023-01-11	mmcif	768002	protein_prefix									
+8EG7	2023-03-01			no_file									
+8EG8	2023-03-01			no_file									
+8EGB	2023-03-01			no_file									
+8EH8	2023-03-01			no_file									
+8EH9	2023-03-01			no_file									
+8EHA	2023-03-01			no_file									
+8EHF	2023-03-01			no_file									
+8EHI	2023-03-01			no_file									
+8EHQ	2023-02-01	mmcif	3163555	protein_prefix									
+8EIU	2023-02-01	mmcif	18117271	protein_prefix									
+8EJ3	2023-02-01			no_file									
+8EKB	2022-12-21	mmcif	36993917	protein_prefix									
+8EKC	2022-12-07	mmcif	17017186	protein_prefix									
+8EMM	2023-05-31	mmcif	17393942	protein_prefix									
+8ENK	2023-08-16	mmcif	1515091	protein_prefix									
+8EOE	2023-02-01			no_file									
+8EOF	2023-02-01	mmcif	3146730	protein_prefix									
+8EOS	2023-02-01			no_file									
+8EOT	2023-02-01			no_file									
+8EPK	2024-07-03	mmcif	1242820	protein_prefix									
+8ESQ	2022-11-30	mmcif	15353755	protein_prefix									
+8ESR	2022-11-30	mmcif	14221196	protein_prefix									
+8ETC	2022-11-30	mmcif	11188422	protein_prefix									
+8ETG	2022-11-30	mmcif	11897046	protein_prefix									
+8ETH	2022-11-30	mmcif	9525135	protein_prefix									
+8ETI	2022-11-30	mmcif	11108770	protein_prefix									
+8ETJ	2022-11-30	mmcif	9489828	protein_prefix									
+8EUB	2023-09-06	mmcif	0	calendar_or_cif								IndexError	
+8EUG	2022-11-30	mmcif	14059469	protein_prefix									
+8EUI	2022-11-30	mmcif	14037674	protein_prefix									
+8EUP	2022-11-30	mmcif	9576653	protein_prefix									
+8EUY	2022-11-30	mmcif	9631652	protein_prefix									
+8EV3	2022-11-30	mmcif	10149522	protein_prefix									
+8EV6	2023-08-09	mmcif	36783112	protein_prefix									
+8EV7	2023-08-09	mmcif	36638401	protein_prefix									
+8EVP	2023-09-06	mmcif	25799970	protein_prefix									
+8EVQ	2023-09-06	mmcif	26802604	protein_prefix									
+8EVR	2023-09-06	mmcif	26781151	protein_prefix									
+8EVS	2023-09-06	mmcif	26793364	protein_prefix									
+8EVT	2023-09-06	mmcif	25447686	protein_prefix									
+8EWB	2023-09-06	mmcif	26690064	protein_prefix									
+8EWC	2023-09-06	mmcif	25806620	protein_prefix									
+8EWG	2023-08-30	mmcif	1061448	protein_prefix									
+8EX9	2023-04-05	mmcif	600215	protein_prefix									
+8EXA	2023-04-05	mmcif	737609	protein_prefix									
+8EXY	2023-02-01	mmcif	3157069	protein_prefix									
+8EY6	2023-11-01	mmcif	253426	protein_prefix									
+8EY7	2023-11-01	mmcif	276747	protein_prefix									
+8EY8	2023-11-01	mmcif	259466	protein_prefix									
+8EYQ	2023-09-06	mmcif	6714388	protein_prefix									
+8EYT	2023-09-06	mmcif	10031880	protein_prefix									
+8EYU	2023-05-31	mmcif	553264	assess	1.95	"[""X5R""]"	[]	dimeric	[49]	Structure of Beetroot dimer bound to DFAME	48d4ee9c2ac6f6e9157d968a0427292ec0a36926e2de0102ac178479fd5bcb36		
+8EYV	2023-05-31	mmcif	511364	assess	2.55	"[""747""]"	[]	dimeric	[49]	Structure of Beetroot dimer bound to DFHO	35040c4c0d6d493e09448eba73a90fd88feb02ecfa5dcdc43cd80454b0ed2732		
+8EYW	2023-05-31	mmcif	556847	assess	2.10	"[""TFX""]"	[]	dimeric	[49]	Beetroot dimer bound to ThT	addd4186569346053bd38bbde4c977f59261e6016cd2cecf1e0302e11e9c8349		
+8F0N	2023-05-31	mmcif	535825	assess	2.85	"[""747""]"	[]	dimeric	[49]	Wobble Beetroot (A16U-U38G) dimer bound to DFHO	a1f01ee642746e78e05a08369db91e5988d47a000ffd18fbd38b3fd8bd9b1bb0		
+8F24	2023-04-12	mmcif	181532	no_ligand									
+8F3C	2023-06-21	mmcif	2975831	protein_prefix									
+8F4O	2023-05-17	mmcif	948520	buffer_only									"[""PG4"", ""PGE""]"
+8F5G	2023-11-22	mmcif	735249	protein_prefix									
+8FB3	2023-02-22	mmcif	446195	assess	3.00	"[""PRF""]"	[]	monomeric	[34]	PreQ1-1 (type-1) riboswitch with stacked metabolites and a C10-G34 base pair in the expression platform	10bd2552773636e833c647206271a15b60b6ebcc61fd4003bc506583299806e0		
+8FC1	2023-07-12	mmcif	38177718	protein_prefix									
+8FC2	2023-07-12	mmcif	37906007	protein_prefix									
+8FC3	2023-07-12	mmcif	37982872	protein_prefix									
+8FC4	2023-07-26	mmcif	38110399	protein_prefix									
+8FC5	2023-07-26	mmcif	38151443	protein_prefix									
+8FC6	2023-07-26	mmcif	38639255	protein_prefix									
+8FCJ	2023-08-09	mmcif	2842211	protein_prefix									
+8FCS	2023-02-22	mmcif	4031864	not_Xray									
+8FCU	2023-08-09	mmcif	3592838	protein_prefix									
+8FD2	2023-08-09	mmcif	2683665	protein_prefix									
+8FD3	2023-08-09	mmcif	2744138	protein_prefix									
+8FEO	2024-01-24	mmcif	117348	no_ligand									
+8FEP	2024-01-24	mmcif	108001	no_ligand									
+8FEQ	2024-01-24	mmcif	117183	no_ligand									
+8FER	2024-01-24	mmcif	149500	no_ligand									
+8FF4	2023-08-09	mmcif	5526125	protein_prefix									
+8FF5	2023-08-09	mmcif	2878379	protein_prefix									
+8FFI	2023-08-23			no_file									
+8FFR	2023-01-11	mmcif	16136939	protein_prefix									
+8FFY	2023-08-23	mmcif	841728	protein_prefix									
+8FIX	2023-03-29			no_file									
+8FIY	2023-03-29			no_file									
+8FIZ	2023-03-29	mmcif	27636973	protein_prefix									
+8FJK	2023-03-22	mmcif	21244993	protein_prefix									
+8FJL	2023-03-08	mmcif	22007516	protein_prefix									
+8FKP	2023-07-12	mmcif	12701011	protein_prefix									
+8FKQ	2023-07-12	mmcif	11615808	protein_prefix									
+8FKR	2023-07-12	mmcif	14285880	protein_prefix									
+8FKS	2023-07-12	mmcif	13348844	protein_prefix									
+8FKT	2023-07-12	mmcif	16441760	protein_prefix									
+8FKU	2023-07-12	mmcif	15393291	protein_prefix									
+8FKV	2023-07-12	mmcif	18000125	protein_prefix									
+8FKW	2023-07-12	mmcif	16976608	protein_prefix									
+8FKX	2023-07-12	mmcif	16823082	protein_prefix									
+8FKY	2023-07-12	mmcif	19020181	protein_prefix									
+8FKZ	2023-07-12	mmcif	15679510	protein_prefix									
+8FL0	2023-07-12	mmcif	10092865	protein_prefix									
+8FL2	2023-07-12	mmcif	22489206	protein_prefix									
+8FL3	2023-07-12	mmcif	21866383	protein_prefix									
+8FL4	2023-07-12	mmcif	21428129	protein_prefix									
+8FL6	2023-07-12	mmcif	18303019	protein_prefix									
+8FL7	2023-07-12	mmcif	17680235	protein_prefix									
+8FL9	2023-07-12	mmcif	16554452	protein_prefix									
+8FLA	2023-07-12	mmcif	18193444	protein_prefix									
+8FLB	2023-07-12	mmcif	17596311	protein_prefix									
+8FLC	2023-07-12	mmcif	16464112	protein_prefix									
+8FLD	2023-07-12	mmcif	17723588	protein_prefix									
+8FLE	2023-07-12	mmcif	17097492	protein_prefix									
+8FLF	2023-07-12	mmcif	15985574	protein_prefix									
+8FLI	2023-12-13	mmcif	2615392	protein_prefix									
+8FMW	2023-11-08	mmcif	17150448	protein_prefix									
+8FN2	2023-11-08	mmcif	10198129	protein_prefix									
+8FN6	2023-07-19	mmcif	2486904	protein_prefix									
+8FNC	2023-07-19	mmcif	1806326	protein_prefix									
+8FNF	2023-07-19	mmcif	1815189	protein_prefix									
+8FNI	2023-07-19	mmcif	3114769	protein_prefix									
+8FNK	2023-07-19	mmcif	3318572	protein_prefix									
+8FOH	2023-05-31			no_file									
+8FOJ	2023-05-31			no_file									
+8FOK	2023-05-31			no_file									
+8FOM	2023-03-29	mmcif	63058303	protein_prefix									
+8FON	2023-03-29	mmcif	63202959	protein_prefix									
+8FR8	2023-05-17	mmcif	17027611	protein_prefix									
+8FRU	2024-01-31	mmcif	16328184	protein_prefix									
+8FTI	2023-09-27	mmcif	883294	protein_prefix									
+8FTM	2023-10-25	mmcif	2583683	protein_prefix									
+8FTO	2023-08-02	mmcif	17663687	protein_prefix									
+8FUK	2024-01-24	mmcif	2716603	protein_prefix									
+8FVI	2023-09-06	mmcif	802348	protein_prefix									
+8FVR	2023-04-05			no_file									
+8FVW	2023-04-05			no_file									
+8FVY	2024-01-24	mmcif	13313445	protein_prefix									
+8FW4	2023-07-26	mmcif	1100985	no_ligand									
+8FYH	2023-10-04	mmcif	3602748	protein_prefix									
+8FZA	2023-08-30	mmcif	329363	assess	2.30	"[""PRF""]"	[]	monomeric	[30]	Class I type III preQ1 riboswitch from E. coli	d442f666a652dea1f527ae469de0672f5d63ae359cb0566da3201d107719912d		
+8FZD	2024-07-17	mmcif	17818160	protein_prefix									
+8FZE	2024-07-17	mmcif	17391639	protein_prefix									
+8FZF	2024-06-26	mmcif	17188314	protein_prefix									
+8FZG	2024-07-17	mmcif	17776856	protein_prefix									
+8FZH	2024-07-17	mmcif	17446347	protein_prefix									
+8FZI	2024-07-17	mmcif	17483721	protein_prefix									
+8FZJ	2024-07-17	mmcif	17527196	protein_prefix									
+8FZR	2023-04-26	mmcif	644125	protein_prefix									
+8FZT	2023-05-31	mmcif	1677675	protein_prefix									
+8G00	2023-06-21	mmcif	2959419	protein_prefix									
+8G1I	2023-05-17	mmcif	1494516	protein_prefix									
+8G1S	2023-06-21	mmcif	2935828	protein_prefix									
+8G29	2023-12-27	mmcif	37919935	protein_prefix									
+8G2A	2023-12-27	mmcif	38448179	protein_prefix									
+8G2B	2023-12-27	mmcif	38025658	protein_prefix									
+8G2C	2023-12-27	mmcif	38100827	protein_prefix									
+8G2D	2023-12-27	mmcif	37828564	protein_prefix									
+8G2U	2023-12-06	mmcif	15340369	protein_prefix									
+8G2W	2023-06-21	mmcif	2943677	protein_prefix									
+8G31	2023-12-06	mmcif	15949878	protein_prefix									
+8G34	2023-12-06	mmcif	15974178	protein_prefix									
+8G38	2023-12-06	mmcif	16285315	protein_prefix									
+8G4I	2024-10-30	mmcif	13160258	protein_prefix									
+8G4S	2024-01-31	mmcif	13786367	protein_prefix									
+8G4W	2023-06-21	mmcif	2966414	protein_prefix									
+8G5M	2024-01-10			no_file									
+8G5N	2024-01-10			no_file									
+8G5O	2024-01-10			no_file									
+8G5P	2024-01-10			no_file									
+8G5Y	2023-04-19	mmcif	26361296	protein_prefix									
+8G5Z	2023-04-19	mmcif	26516923	protein_prefix									
+8G60	2023-04-19	mmcif	26344309	protein_prefix									
+8G61	2023-04-19	mmcif	25715640	protein_prefix									
+8G6J	2023-04-19	mmcif	26477407	protein_prefix									
+8G6R	2023-03-29	mmcif	1054160	protein_prefix									
+8G6W	2023-04-05	mmcif	17285505	protein_prefix									
+8G6X	2023-03-22	mmcif	11336154	protein_prefix									
+8G6Y	2023-04-05	mmcif	11216676	protein_prefix									
+8G7E	2023-06-21	mmcif	2973455	protein_prefix									
+8G7P	2024-03-06	mmcif	17857154	protein_prefix									
+8G7Q	2024-03-06	mmcif	17744748	protein_prefix									
+8G7R	2024-03-06	mmcif	17330497	protein_prefix									
+8G7S	2024-03-06	mmcif	16844742	protein_prefix									
+8G7T	2023-11-15	mmcif	1632233	protein_prefix									
+8G7U	2023-11-15	mmcif	1644675	protein_prefix									
+8G7V	2023-11-15	mmcif	1628197	protein_prefix									
+8G8Z	2023-06-21	mmcif	2966182	protein_prefix									
+8G90	2024-04-17	mmcif	268670	protein_prefix									
+8G91	2024-04-17	mmcif	268208	protein_prefix									
+8G9L	2023-04-12			no_file									
+8G9O	2023-04-12			no_file									
+8G9S	2024-03-06	mmcif	2611909	protein_prefix									
+8G9T	2024-03-06	mmcif	2730506	protein_prefix									
+8G9U	2024-03-06			no_file									
+8G9Z	2023-04-05	mmcif	3935146	protein_prefix									
+8GAF	2024-03-06	mmcif	2536637	protein_prefix									
+8GAM	2024-03-06	mmcif	2635255	protein_prefix									
+8GAN	2024-03-06			no_file									
+8GAO	2023-06-07			no_file									
+8GAP	2023-06-28	mmcif	2367477	protein_prefix									
+8GH6	2023-04-05	mmcif	1439757	protein_prefix									
+8GHU	2023-04-12	mmcif	5236074	protein_prefix									
+8GKH	2023-07-05	mmcif	939769	protein_prefix									
+8GLP	2023-04-19	mmcif	27813980	protein_prefix									
+8GNA	2023-01-18	mmcif	1231374	protein_prefix									
+8GS2	2022-11-09	mmcif	1924117	protein_prefix									
+8GU6	2023-01-18	mmcif	1794781	protein_prefix									
+8GW1	2023-10-25	mmcif	2435648	protein_prefix									
+8GWB	2022-12-07	mmcif	2430747	protein_prefix									
+8GWE	2023-01-11	mmcif	2437136	protein_prefix									
+8GWF	2023-01-11	mmcif	2414436	protein_prefix									
+8GWG	2022-12-14	mmcif	2430528	protein_prefix									
+8GWI	2022-12-14	mmcif	2422418	protein_prefix									
+8GWK	2024-02-28	mmcif	2419139	protein_prefix									
+8GWM	2024-02-28	mmcif	2411161	protein_prefix									
+8GWN	2022-12-14	mmcif	2395997	protein_prefix									
+8GWO	2022-11-30	mmcif	2421845	protein_prefix									
+8GXB	2023-01-18	mmcif	841643	protein_prefix									
+8GXC	2023-01-18	mmcif	814296	protein_prefix									
+8GZG	2023-04-19			no_file									
+8GZH	2023-04-19			no_file									
+8GZP	2023-08-02	mmcif	955666	protein_prefix									
+8GZQ	2023-08-02	mmcif	1269573	protein_prefix									
+8GZR	2023-08-02	mmcif	1296195	protein_prefix									
+8H0I	2023-07-19	mmcif	1623656	protein_prefix									
+8H0S	2023-01-25	mmcif	764684	protein_prefix									
+8H0V	2022-12-07			no_file									
+8H0W	2022-12-07			no_file									
+8H1B	2023-01-25	mmcif	893914	protein_prefix									
+8H1C	2023-04-26	mmcif	2029313	protein_prefix									
+8H1J	2023-04-12	mmcif	725544	protein_prefix									
+8H2H	2022-11-23	mmcif	2381273	protein_prefix									
+8H67	2024-05-01	mmcif	2630214	protein_prefix									
+8H69	2023-06-28	mmcif	1872489	protein_prefix									
+8H6E	2024-05-01	mmcif	13349507	protein_prefix									
+8H6J	2024-05-01	mmcif	13449022	protein_prefix									
+8H6K	2024-05-01	mmcif	13306036	protein_prefix									
+8H6L	2024-05-01	mmcif	12812559	protein_prefix									
+8H7Q	2023-10-25	mmcif	2348872	protein_prefix									
+8H8E	2024-05-01	mmcif	1653970	protein_prefix									
+8H9D	2023-02-08	mmcif	1951388	protein_prefix									
+8HB1	2023-03-22	mmcif	378322	assess	2.23	"[""NMN""]"	"[""CBV""]"	dimeric	[24, 30]	Crystal structure of NAD-II riboswitch (two strands) with NMN	a9bc2d807ab1c0411a2c7cf577b6d0a7834574f945ddce999ef36cee3237e797		
+8HB3	2023-03-22	mmcif	386810	assess	2.87	"[""NNR""]"	"[""CBV""]"	dimeric	[24, 31]	Crystal structure of NAD-II riboswitch (two strands) with NR	3fee851be7cd8ed6b0599124d5e8bd6c58e3b8b7e5e3d0263b5c95b03995dd94		
+8HB8	2023-03-22	mmcif	378308	assess	2.30	"[""NMN""]"	[]	monomeric	[55]	Crystal structure of NAD-II riboswitch (single strand) with NMN	ba779d2f81e74c7db6e010ba641063cc3af2b8295dad5eae6071772b19a1fe12		
+8HBA	2023-03-22	mmcif	479271	assess	2.64	"[""NAD"", ""NMN""]"	[]	dimeric	[56]	Crystal structure of NAD-II riboswitch (single strand) with NAD	0919e65763e24525e22c03562e3403880062e7c57a0af83aee8cbfea0e5719f2		
+8HD6	2023-03-29	mmcif	1022330	not_Xray									
+8HD7	2023-03-29	mmcif	1033782	not_Xray									
+8HE5	2023-07-05			no_file									
+8HF0	2023-09-06	mmcif	3168674	protein_prefix									
+8HF1	2023-09-06	mmcif	4399589	protein_prefix									
+8HFR	2023-04-12	mmcif	19627846	protein_prefix									
+8HHL	2023-04-12	mmcif	810696	protein_prefix									
+8HHM	2023-04-12	mmcif	678289	protein_prefix									
+8HIM	2023-03-22			no_file									
+8HIO	2023-04-12	mmcif	788081	protein_prefix									
+8HJ4	2023-01-25	mmcif	1293197	protein_prefix									
+8HK1	2023-03-08	mmcif	4136882	protein_prefix									
+8HKE	2023-11-29	mmcif	1328774	protein_prefix									
+8HKU	2023-08-16	mmcif	13312462	protein_prefix									
+8HKV	2023-08-16	mmcif	12776316	protein_prefix									
+8HKX	2023-08-16	mmcif	7370655	protein_prefix									
+8HKY	2023-08-30	mmcif	21477795	protein_prefix									
+8HKZ	2023-08-30	mmcif	21256615	protein_prefix									
+8HL1	2024-01-17	mmcif	21926734	protein_prefix									
+8HL2	2023-09-20	mmcif	21967640	protein_prefix									
+8HL3	2023-09-20	mmcif	21970920	protein_prefix									
+8HL4	2023-11-29	mmcif	21592458	protein_prefix									
+8HL5	2023-10-04	mmcif	21253900	protein_prefix									
+8HMY	2023-04-19	mmcif	1420613	protein_prefix									
+8HMZ	2023-04-19	mmcif	1415122	protein_prefix									
+8HNT	2023-07-19	mmcif	1321728	protein_prefix									
+8HNV	2023-07-19	mmcif	1164070	protein_prefix									
+8HNW	2023-07-19	mmcif	1197395	protein_prefix									
+8HR5	2023-09-06	mmcif	914112	protein_prefix									
+8HRA	2023-02-01	mmcif	5040853	protein_prefix									
+8HRB	2023-02-01	mmcif	10197503	protein_prefix									
+8HSG	2023-05-03			no_file									
+8HSP	2024-04-03	mmcif	17931894	protein_prefix									
+8HSR	2023-05-03			no_file									
+8HTZ	2024-04-03	mmcif	17658413	protein_prefix									
+8HU1	2024-04-03	mmcif	17931942	protein_prefix									
+8HUD	2023-12-27	mmcif	1115148	protein_prefix									
+8HUJ	2023-08-02	mmcif	825452	protein_prefix									
+8HYJ	2023-06-21			no_file									
+8HZD	2024-06-19	mmcif	255133	assess	1.87	"[""O2I""]"	"[""GDP""]"	dimeric	[36, 36]	A new fluorescent RNA aptamer bound with N618	cab025c82c0a82d70f6eab8bb8fcca4eca5e967f6e93f5604bb75b9d8cb1694b		
+8HZE	2024-06-19	mmcif	282861	assess	1.59	"[""GTP"", ""NI4""]"	[]	dimeric	[35]	A new fluorescent RNA aptamer bound with N	7824621576a5c9ab95b9d61b427d24fc3908f4097cc09d6fa4dc7da16c506d19		
+8HZF	2024-06-19	mmcif	239005	assess	2.70	"[""GTP"", ""NJL""]"	[]	dimeric	[35]	A new fluorescent RNA aptamer bound with N565	af199d4b9fd52358f9417534e4eca6f54b19e0ecc8c433414d736c9e64ec584d		
+8HZJ	2024-06-19	mmcif	244628	assess	2.60	"[""GTP"", ""O00""]"	[]	dimeric	[35]	A new fluorescent RNA aptamer bound with N571	ac2f5a7d84ac18733e9e0239eb879b20fefd612684d82c60dabccca62587c561		
+8HZK	2024-06-19	mmcif	264909	assess	2.00	"[""NI4""]"	[]	dimeric	[36]	A new fluorescent RNA aptamer bound with N, iridium hexammine soak	2770d942e17dfe3f15e7bc0197b0c4102f16b80db5ae8afb566055b28fad29c7		
+8HZL	2024-06-19	mmcif	498972	assess	2.60	"[""NI4""]"	[]	tetrameric	[84]	A new fluorescent RNA aptamer_III bound with N	0981f6cbd4063707110f1ed665eb24e113947cee836e7dcd693aed40fd24666f		
+8HZM	2024-06-19	mmcif	252765	assess	2.50	"[""GTP"", ""NI4""]"	[]	dimeric	[35]	A new fluorescent RNA aptamer bound with N, manganese soak	f149f2f862cfd0548a1638b6283ffda2faf694d1ea6cb2a38cdca8fed46c18d2		
+8I0P	2024-07-31	mmcif	14291781	protein_prefix									
+8I0R	2024-07-31	mmcif	16008699	protein_prefix									
+8I0S	2024-07-31	mmcif	14853863	protein_prefix									
+8I0T	2024-07-31	mmcif	16000734	protein_prefix									
+8I0U	2024-07-31	mmcif	14017169	protein_prefix									
+8I0V	2024-07-31	mmcif	13713975	protein_prefix									
+8I0W	2024-07-31	mmcif	14436497	protein_prefix									
+8I3Q	2023-09-06	mmcif	812787	protein_prefix									
+8I3Z	2023-03-22	mmcif	410030	assess	1.67	"[""NMN""]"	"[""CBV""]"	dimeric	[24, 31]	Crystal structure of NAD-II riboswitch (two strands) with NMN at 1.67 angstrom	42377d52be389052e396174044940e73af2c97d2b77b6a886fc94221940b2c33		
+8I43	2023-03-29	mmcif	724199	not_Xray									
+8I44	2023-03-29	mmcif	723523	not_Xray									
+8I45	2023-03-29	mmcif	729086	not_Xray									
+8I46	2023-03-29	mmcif	726737	not_Xray									
+8I54	2023-02-22	mmcif	2114926	protein_prefix									
+8I7J	2024-02-07	mmcif	8532872	protein_prefix									
+8I7N	2023-03-29	mmcif	1041444	not_Xray									
+8I87	2023-07-19			no_file									
+8I88	2023-07-05	mmcif	790944	protein_prefix									
+8I9P	2023-05-17	mmcif	10456625	protein_prefix									
+8I9R	2023-05-17	mmcif	15525897	protein_prefix									
+8I9T	2023-05-17	mmcif	17310714	protein_prefix									
+8I9V	2023-05-17	mmcif	17994456	protein_prefix									
+8I9W	2023-05-17	mmcif	17591165	protein_prefix									
+8I9X	2023-05-17	mmcif	20963312	protein_prefix									
+8I9Y	2023-05-17	mmcif	20203631	protein_prefix									
+8I9Z	2023-05-17	mmcif	21485003	protein_prefix									
+8IA0	2023-05-17	mmcif	22800253	protein_prefix									
+8IAZ	2024-04-17	mmcif	861347	protein_prefix									
+8IBW	2023-09-20	mmcif	1159053	protein_prefix									
+8IBX	2023-09-20	mmcif	1121862	protein_prefix									
+8IBY	2023-09-20	mmcif	1231867	protein_prefix									
+8IBZ	2023-09-20	mmcif	1203726	protein_prefix									
+8ID2	2023-05-17	mmcif	629189	protein_prefix									
+8IDF	2023-08-09	mmcif	1029655	protein_prefix									
+8IDT	2023-08-09	mmcif	16936840	protein_prefix									
+8IDY	2023-08-09	mmcif	18017269	protein_prefix									
+8IE3	2023-08-09	mmcif	16649109	protein_prefix									
+8IEW	2024-02-28	mmcif	681704	protein_prefix									
+8IFB	2024-02-14	mmcif	18064382	protein_prefix									
+8IFC	2024-02-14	mmcif	18029063	protein_prefix									
+8IFD	2024-02-14	mmcif	27447909	protein_prefix									
+8IFE	2024-02-14	mmcif	27477970	protein_prefix									
+8IFK	2024-01-17			no_file									
+8IFL	2024-01-17			no_file									
+8IFM	2024-01-17			no_file									
+8IN8	2023-07-05	mmcif	804381	protein_prefix									
+8INB	2024-03-13	mmcif	646687	protein_prefix									
+8INE	2023-08-09	mmcif	18466615	protein_prefix									
+8INF	2023-08-09	mmcif	19627168	protein_prefix									
+8INK	2023-08-09	mmcif	17724312	protein_prefix									
+8IP0	2024-03-20	mmcif	2984163	protein_prefix									
+8IP8	2024-02-21	mmcif	25313078	protein_prefix									
+8IP9	2024-02-21	mmcif	9133645	protein_prefix									
+8IPA	2024-02-21	mmcif	25311123	protein_prefix									
+8IPB	2024-02-21	mmcif	24896997	protein_prefix									
+8IPD	2023-08-09	mmcif	17377396	protein_prefix									
+8IPM	2024-01-03	mmcif	590177	protein_prefix									
+8IPX	2023-08-09	mmcif	18647012	protein_prefix									
+8IPY	2023-08-09	mmcif	19010104	protein_prefix									
+8IR1	2023-08-09	mmcif	17474101	protein_prefix									
+8IR3	2023-08-09	mmcif	19273212	protein_prefix									
+8ISS	2023-10-18	mmcif	1037981	protein_prefix									
+8ISZ	2023-10-18			no_file									
+8IT0	2023-10-18	mmcif	1741996	protein_prefix									
+8IT1	2023-11-08			no_file									
+8ITS	2024-03-27	mmcif	287427	no_ligand									
+8IUO	2023-09-06	mmcif	1526359	protein_prefix									
+8IYQ	2024-06-05	mmcif	1480686	protein_prefix									
+8J12	2023-09-27	mmcif	1240039	protein_prefix									
+8J1J	2023-09-27	mmcif	1108105	protein_prefix									
+8J1Z	2024-04-24	mmcif	10005832	protein_prefix									
+8J3R	2023-09-27	mmcif	1078381	protein_prefix									
+8J62	2023-07-19	mmcif	1209765	protein_prefix									
+8J72	2024-03-06	mmcif	992901	protein_prefix									
+8J7R	2023-08-02	mmcif	512179	protein_prefix									
+8J7S	2024-03-06			no_file									
+8J8H	2024-03-06			no_file									
+8J9G	2024-03-06			no_file									
+8J9P	2024-03-06			no_file									
+8JA0	2023-08-09	mmcif	1437509	protein_prefix									
+8JAY	2024-03-20			no_file									
+8JBB	2023-12-13	mmcif	953778	protein_prefix									
+8JCH	2024-01-31			no_file									
+8JDJ	2023-12-06	mmcif	26471475	protein_prefix									
+8JDK	2023-12-06	mmcif	26482838	protein_prefix									
+8JDL	2023-12-06	mmcif	26477885	protein_prefix									
+8JDM	2023-12-06	mmcif	26659693	protein_prefix									
+8JFT	2024-02-28	mmcif	1235099	protein_prefix									
+8JG9	2024-02-28	mmcif	2607090	protein_prefix									
+8JH1	2023-12-13	mmcif	802621	protein_prefix									
+8JH2	2023-11-29			no_file									
+8JH3	2023-11-29			no_file									
+8JH4	2023-11-29			no_file									
+8JHP	2024-05-29	mmcif	852766	not_Xray									
+8JIV	2024-03-27	mmcif	14929611	protein_prefix									
+8JIW	2024-03-27	mmcif	8632703	protein_prefix									
+8JL0	2024-01-24	mmcif	1027892	protein_prefix									
+8JOZ	2023-08-30	mmcif	595577	protein_prefix									
+8JR8	2024-09-11			no_file									
+8JSG	2024-02-21	mmcif	6256734	protein_prefix									
+8JSH	2024-01-24	mmcif	4198696	protein_prefix									
+8JSL	2023-09-27	mmcif	1714703	protein_prefix									
+8JSM	2023-09-27	mmcif	1787815	protein_prefix									
+8JSN	2023-09-27	mmcif	1787956	protein_prefix									
+8JTJ	2024-06-05	mmcif	1295116	protein_prefix									
+8JTR	2024-06-05	mmcif	1202221	protein_prefix									
+8JY0	2024-05-29	mmcif	817685	protein_prefix									
+8K0K	2024-07-10	mmcif	2082500	protein_prefix									
+8K0P	2024-05-15	mmcif	2579905	not_Xray									
+8K0Q	2024-05-15	mmcif	2630554	other_polymer									
+8K0R	2024-05-15	mmcif	2610493	other_polymer									
+8K0S	2024-05-01	mmcif	2586012	not_Xray									
+8K0Y	2025-01-15	mmcif	512935	no_ligand									
+8K15	2024-05-15	mmcif	1151137	not_Xray									
+8K1E	2025-01-15	mmcif	580441	no_ligand									
+8K22	2024-07-17	mmcif	4315633	protein_prefix									
+8K23	2024-07-17	mmcif	7303327	protein_prefix									
+8K24	2024-07-17	mmcif	7231149	protein_prefix									
+8K27	2024-07-17	mmcif	2199330	protein_prefix									
+8K28	2024-07-17	mmcif	2158410	protein_prefix									
+8K29	2024-07-17	mmcif	2185090	protein_prefix									
+8K2A	2024-07-10	mmcif	20663050	protein_prefix									
+8K2B	2024-07-10	mmcif	12802073	protein_prefix									
+8K2C	2024-07-10	mmcif	28322972	protein_prefix									
+8K2D	2024-07-10	mmcif	0	calendar_or_cif								IndexError	
+8K2Z	2025-01-15	mmcif	554149	no_ligand									
+8K30	2025-01-15	mmcif	525413	no_ligand									
+8K34	2024-01-17	mmcif	810792	protein_prefix									
+8K3O	2024-07-24	mmcif	5403117	protein_prefix									
+8K4E	2024-07-24	mmcif	5900160	protein_prefix									
+8K58	2024-07-24			no_file									
+8K59	2024-11-13			no_file									
+8K5A	2024-07-24			no_file									
+8K5P	2024-01-31			no_file									
+8K7W	2025-01-29	mmcif	285079	assess	2.24	"[""2ZY""]"	[]	dimeric	[49]	Crystal structure of Broccoli aptamer with DFHBI-1T	5ebee597d5838c2c3f2f2f3f9ffbba4112ad25554faba034e3033bd0c889ca1e		
+8K82	2024-07-10	mmcif	0	calendar_or_cif								IndexError	
+8K85	2025-02-12	mmcif	607961	assess	2.95	"[""A1EBI""]"	[]	dimeric	[56]	Crystal structure of Red Broccoli aptamer with OBI	b1b9025f6dc50ef92799ac94c125492fda2abee544375b362d6c3537fb6cb2e8		
+8K87	2024-07-03			no_file									
+8K88	2024-07-03			no_file									
+8K8B	2024-06-05	mmcif	609166	not_Xray									
+8K9G	2023-10-18	mmcif	1729230	protein_prefix									
+8KAB	2024-07-31	mmcif	11535605	protein_prefix									
+8KAG	2024-06-05	mmcif	1626269	protein_prefix									
+8KAH	2024-06-05	mmcif	3200669	protein_prefix									
+8KAI	2024-06-05	mmcif	3224847	protein_prefix									
+8KAJ	2024-06-05	mmcif	3153217	protein_prefix									
+8KAK	2024-06-05	mmcif	3275374	protein_prefix									
+8KAL	2024-06-05	mmcif	3262840	protein_prefix									
+8KAM	2024-06-05	mmcif	1662957	protein_prefix									
+8KBC	2024-08-21	mmcif	1392002	protein_prefix									
+8KBD	2024-08-07	mmcif	1397460	protein_prefix									
+8KBF	2024-08-07	mmcif	316850	protein_prefix									
+8KBH	2024-08-21	mmcif	1268536	protein_prefix									
+8KD9	2024-08-14	mmcif	2580767	protein_prefix									
+8KDA	2024-08-14	mmcif	2813165	protein_prefix									
+8KEB	2025-02-19	mmcif	390358	assess	2.20	"[""GNG"", ""GTP""]"	[]	monomeric	[72]	Crystal structure of 2'-dG-III riboswitch with 2'-dG	83f92aeb50c28cd7fa322fcc948dd59a33241d8497aea7fdd6a95acf0bb74876		
+8KED	2025-02-19	mmcif	384444	assess	2.11	"[""GTP"", ""GUN""]"	[]	monomeric	[72]	Crystal structure of 2'-dG-III riboswitch with guanine	b0049d386f2a280efd451656a994eecf887166cb86b2f502d0ce7e3ee8d909f2		
+8KGF	2024-09-04	mmcif	1247794	protein_prefix									
+8KHH	2025-02-26	mmcif	881448	assess	2.30	"[""GMP""]"	[]	monomeric	[71]	Crystal structure of 2'-dG-III riboswitch with guanosine	e3c8f3775ed5fb11c5ca0ceb97a1f963a8d59553589003144de9e9a0fbc2bd57		
+8KI7	2024-09-25	mmcif	1805247	protein_prefix									
+8KI8	2024-09-25	mmcif	1446059	protein_prefix									
+8KIE	2024-08-28	mmcif	1693586	protein_prefix									
+8OEQ	2024-09-25	mmcif	47685502	protein_prefix									
+8OEU	2023-10-18			no_file									
+8OEV	2023-10-18			no_file									
+8OEW	2023-10-18			no_file									
+8OF0	2023-10-18			no_file									
+8OGJ	2024-10-02	mmcif	22623530	protein_prefix									
+8OH6	2024-10-02	mmcif	47021595	protein_prefix									
+8OHD	2024-02-21	mmcif	17070108	protein_prefix									
+8OI5	2024-10-09	mmcif	47018759	protein_prefix									
+8OIN	2023-06-14	mmcif	21276097	protein_prefix									
+8OIP	2023-05-24	mmcif	8360609	protein_prefix									
+8OIQ	2023-06-14	mmcif	13222688	protein_prefix									
+8OIR	2023-06-14	mmcif	21139181	protein_prefix									
+8OIS	2023-06-14	mmcif	8345884	protein_prefix									
+8OIT	2023-06-14	mmcif	13238800	protein_prefix									
+8OIV	2023-08-23	mmcif	606678	protein_prefix									
+8OJ0	2024-02-21	mmcif	17453684	protein_prefix									
+8OJ3	2024-10-09	mmcif	46991083	protein_prefix									
+8OJ5	2024-02-21	mmcif	16874013	protein_prefix									
+8OJ8	2024-02-21	mmcif	16839438	protein_prefix									
+8OKD	2024-07-10	mmcif	880521	protein_prefix									
+8OKI	2024-04-24			no_file									
+8OLS	2024-06-19	mmcif	1032800	assess	3.00	"[""SPM"", ""VTE""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+ and intronistat B	abaa7bca16b4a35836a1bfd51cab7a52a65f2f24142f54625689816e77a83e47		
+8OLV	2024-06-19	mmcif	1032916	assess	2.81	"[""SPM"", ""VTR""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+ and ARN25850	0a8902c0b2b7b3afa56d67a028aa281ea77aaca5c96e3e2c892745182fc25dc0		
+8OLW	2024-06-19	mmcif	1746531	no_ligand									
+8OLY	2024-06-19	mmcif	1056966	assess	3.11	"[""SPM""]"	[]	dimeric	[391, 5]	Structure of Oceanobacillus iheyensis group II intron post first step of splicing in the presence of K+, Mg2+ and intronistat B	56252782dc76b45e87e7d39b342db3c52a44bcb130a1f044a86c75f768f7632e		
+8OLZ	2024-06-19	mmcif	1055002	assess	3.31	"[""SPM"", ""VTE""]"	[]	dimeric	[391, 6]	Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and intronistat B after 2h30 soaking	8d33c09990b00f750ef1d2255b403c10bb808f24a34d0351e039715ccaaa6a6e		
+8OM0	2024-06-19	mmcif	1733453	assess	3.61	"[""GDE""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of Na+, Mg2+ and intronistat B	5f8f37fa7b7a6a2f1ec82a6690bba786451d8b8bda56867080798681f9b2bbc6		
+8OM2	2024-01-10	mmcif	19213428	protein_prefix									
+8OM3	2024-01-10	mmcif	18434959	protein_prefix									
+8OM4	2024-01-10	mmcif	18654156	protein_prefix									
+8OMR	2023-12-20	mmcif	1564340	protein_prefix									
+8ONY	2024-02-21	mmcif	1927713	protein_prefix									
+8ONZ	2024-02-21	mmcif	2493458	protein_prefix									
+8OO0	2024-02-21	mmcif	26011197	protein_prefix									
+8OOU	2023-09-27	mmcif	6192376	protein_prefix									
+8OOY	2023-08-09			no_file									
+8OP1	2023-09-27	mmcif	1588468	protein_prefix									
+8OP2	2023-09-27	mmcif	6037630	protein_prefix									
+8OPC	2024-01-24	mmcif	5445420	protein_prefix									
+8OPE	2024-01-24	mmcif	3425131	protein_prefix									
+8OPL	2024-01-24	mmcif	5148403	protein_prefix									
+8OPP	2024-07-24	mmcif	1566176	protein_prefix									
+8OPS	2024-07-24	mmcif	1126501	protein_prefix									
+8OPT	2024-07-24	mmcif	1711764	protein_prefix									
+8OST	2024-07-17	mmcif	1116922	protein_prefix									
+8OUE	2024-01-31	mmcif	1715699	protein_prefix									
+8OUF	2024-01-31	mmcif	1703973	protein_prefix									
+8OVA	2023-11-29	mmcif	24326070	protein_prefix									
+8OVE	2023-11-29	mmcif	23661307	protein_prefix									
+8OVJ	2024-05-08	mmcif	25585746	protein_prefix									
+8OZ0	2024-02-07	mmcif	14812644	protein_prefix									
+8OZ6	2023-08-16	mmcif	3347189	protein_prefix									
+8OZD	2023-08-16	mmcif	1715805	protein_prefix									
+8OZE	2023-08-16	mmcif	1479532	protein_prefix									
+8OZF	2023-08-16	mmcif	3427471	protein_prefix									
+8OZG	2023-08-16	mmcif	3462398	protein_prefix									
+8OZI	2023-08-16	mmcif	3434265	protein_prefix									
+8P03	2024-03-20	mmcif	9817308	protein_prefix									
+8P09	2024-03-20	mmcif	9830213	protein_prefix									
+8P0B	2024-05-22	mmcif	1225722	protein_prefix									
+8P0G	2024-05-22	mmcif	1312669	protein_prefix									
+8P0U	2024-05-22	mmcif	1274259	protein_prefix									
+8P16	2024-05-22	mmcif	18790333	protein_prefix									
+8P17	2024-05-22	mmcif	18787339	protein_prefix									
+8P18	2024-05-22	mmcif	18799531	protein_prefix									
+8P1M	2024-05-22	mmcif	2566152	protein_prefix									
+8P1N	2024-05-22	mmcif	2421265	protein_prefix									
+8P2F	2024-05-01	mmcif	18865589	protein_prefix									
+8P2G	2024-05-01	mmcif	19104304	protein_prefix									
+8P2H	2024-05-01	mmcif	18371078	protein_prefix									
+8P2K	2023-07-19	mmcif	31056136	protein_prefix									
+8P4A	2023-08-16			no_file									
+8P4B	2023-08-16			no_file									
+8P4C	2023-08-16			no_file									
+8P4D	2023-08-16			no_file									
+8P4E	2023-07-19			no_file									
+8P4F	2023-07-19			no_file									
+8P4V	2024-10-16	mmcif	0	calendar_or_cif								IndexError	
+8P5D	2023-06-21	mmcif	19672476	protein_prefix									
+8P60	2023-06-21	mmcif	36916511	protein_prefix									
+8P6P	2024-11-20	mmcif	6634837	protein_prefix									
+8P7B	2024-06-12	mmcif	1438624	protein_prefix									
+8P7C	2024-06-12	mmcif	1642600	protein_prefix									
+8P7D	2024-06-12	mmcif	1145992	protein_prefix									
+8P7X	2024-11-20	mmcif	17494726	protein_prefix									
+8P7Y	2024-11-20	mmcif	17676532	protein_prefix									
+8P85	2025-06-25	mmcif	0	calendar_or_cif								IndexError	
+8P8B	2024-11-20	mmcif	11352143	protein_prefix									
+8P8M	2024-06-12	mmcif	0	calendar_or_cif								IndexError	
+8P8N	2024-06-12	mmcif	14287121	protein_prefix									
+8P8U	2024-06-12	mmcif	14271626	protein_prefix									
+8P8V	2024-11-20	mmcif	17721377	protein_prefix									
+8P8W	2024-11-20	mmcif	17470145	protein_prefix									
+8P9A	2024-11-27	mmcif	87059264	protein_prefix									
+8PBL	2023-10-25			no_file									
+8PDL	2023-12-06	mmcif	347582	protein_prefix									
+8PDM	2023-12-06	mmcif	347610	protein_prefix									
+8PDN	2023-12-06	mmcif	3344324	protein_prefix									
+8PDO	2023-12-06	mmcif	619724	protein_prefix									
+8PDP	2023-12-06	mmcif	359836	protein_prefix									
+8PDQ	2023-12-06	mmcif	360461	protein_prefix									
+8PDR	2023-12-06	mmcif	3265201	protein_prefix									
+8PDS	2023-12-06	mmcif	650859	protein_prefix									
+8PDY	2024-04-24			no_file									
+8PE3	2023-10-04	mmcif	750223	protein_prefix									
+8PEG	2024-03-06	mmcif	17760521	protein_prefix									
+8PEN	2024-04-24			no_file									
+8PFG	2024-04-24			no_file									
+8PFJ	2024-04-24			no_file									
+8PFK	2024-01-31	mmcif	151174	no_ligand									
+8PFQ	2024-01-31	mmcif	225041	no_ligand									
+8PFR	2024-06-26	mmcif	14311761	protein_prefix									
+8PH9	2024-04-24			no_file									
+8PHJ	2023-12-13	mmcif	19130635	protein_prefix									
+8PHK	2024-04-24			no_file									
+8PIB	2024-04-24			no_file									
+8PID	2024-04-24			no_file									
+8PIL	2024-04-24			no_file									
+8PIM	2024-04-24			no_file									
+8PJ1	2024-08-14	mmcif	14196063	protein_prefix									
+8PJ2	2024-08-14	mmcif	14178772	protein_prefix									
+8PJ3	2024-08-14	mmcif	14823771	protein_prefix									
+8PJ4	2024-08-14	mmcif	14587937	protein_prefix									
+8PJ5	2024-08-14	mmcif	13658125	protein_prefix									
+8PJ6	2024-08-14	mmcif	12926167	protein_prefix									
+8PJ9	2024-07-10	mmcif	1453240	protein_prefix									
+8PJB	2023-11-01	mmcif	1615252	protein_prefix									
+8PJJ	2023-11-22	mmcif	1609762	protein_prefix									
+8PK0	2023-12-13	mmcif	12616215	protein_prefix									
+8PKL	2024-03-06	mmcif	17552594	protein_prefix									
+8PM0	2024-02-21	mmcif	1843835	protein_prefix									
+8PM4	2024-02-07	mmcif	832807	protein_prefix									
+8PNF	2024-11-20	mmcif	725008	protein_prefix									
+8PNN	2025-05-28	mmcif	0	calendar_or_cif								IndexError	
+8PNP	2024-02-21	mmcif	1617003	protein_prefix									
+8PNQ	2024-02-21	mmcif	1682720	protein_prefix									
+8POH	2024-02-21	mmcif	2377080	protein_prefix									
+8POT	2024-06-12	mmcif	1013093	protein_prefix									
+8PPK	2023-10-18	mmcif	9140384	protein_prefix									
+8PPL	2023-10-18	mmcif	13896506	protein_prefix									
+8PSN	2023-12-27	mmcif	2343729	protein_prefix									
+8PSO	2023-12-27	mmcif	1766482	protein_prefix									
+8PSQ	2023-12-27	mmcif	1743251	protein_prefix									
+8PSS	2023-12-27	mmcif	1899646	protein_prefix									
+8PSU	2023-12-27	mmcif	1750777	protein_prefix									
+8PSX	2023-12-27	mmcif	2361393	protein_prefix									
+8PSZ	2024-01-10	mmcif	2440929	protein_prefix									
+8PT2	2023-12-27	mmcif	2319465	protein_prefix									
+8PT6	2023-12-27	mmcif	2168922	protein_prefix									
+8PT7	2023-12-27	mmcif	1900148	protein_prefix									
+8PTG	2024-04-17	mmcif	2173167	protein_prefix									
+8PTH	2023-12-27	mmcif	1948444	protein_prefix									
+8PTJ	2023-12-27	mmcif	1912132	protein_prefix									
+8PTX	2024-04-17	mmcif	2766381	protein_prefix									
+8PTZ	2024-04-17	mmcif	1951841	protein_prefix									
+8PU0	2024-04-17	mmcif	2588375	protein_prefix									
+8PV1	2023-11-15	mmcif	20152716	protein_prefix									
+8PV2	2023-11-15	mmcif	20016912	protein_prefix									
+8PV3	2023-11-15	mmcif	19946928	protein_prefix									
+8PV4	2023-11-15	mmcif	22893649	protein_prefix									
+8PV5	2023-11-15	mmcif	18500810	protein_prefix									
+8PV6	2023-11-15	mmcif	22016382	protein_prefix									
+8PV7	2023-11-15	mmcif	20151660	protein_prefix									
+8PV8	2024-01-10	mmcif	20889084	protein_prefix									
+8PVA	2023-11-29	mmcif	17612472	protein_prefix									
+8PVK	2023-12-06	mmcif	20557236	protein_prefix									
+8PVL	2023-12-06	mmcif	19626563	protein_prefix									
+8PVV	2024-01-24			no_file									
+8PXS	2023-10-18	mmcif	1347179	protein_prefix									
+8PZP	2023-12-27	mmcif	465971	protein_prefix									
+8PZQ	2023-12-27	mmcif	1202296	protein_prefix									
+8Q3Z	2023-11-22	mmcif	1560930	protein_prefix									
+8Q40	2023-11-22	mmcif	1657672	protein_prefix									
+8Q41	2023-11-22	mmcif	1627405	protein_prefix									
+8Q42	2023-11-22	mmcif	1638206	protein_prefix									
+8Q43	2023-11-22	mmcif	1602201	protein_prefix									
+8Q44	2023-11-22	mmcif	1627803	protein_prefix									
+8Q4F	2024-08-14	mmcif	15509361	protein_prefix									
+8Q4O	2024-03-06	mmcif	693012	not_Xray									
+8Q5I	2023-09-13	mmcif	22005502	protein_prefix									
+8Q63	2023-08-30			no_file									
+8Q6N	2024-08-28	mmcif	254798	assess	2.63	"[""141""]"	[]	monomeric	[46]	Xanthin riboswitch in complex with oxypurinol	b1912cdbcc7611475a2e7c83b325af2a01fe4f817fedd7f1ca1b89e59ced2fd7		
+8Q7N	2024-01-24	mmcif	6499624	protein_prefix									
+8Q7Q	2024-04-17	mmcif	6318315	protein_prefix									
+8Q7V	2024-04-17	mmcif	6212316	protein_prefix									
+8Q7W	2024-04-17	mmcif	6831989	protein_prefix									
+8Q7X	2024-04-17	mmcif	8562295	protein_prefix									
+8Q7Z	2024-08-28	mmcif	25739468	protein_prefix									
+8Q87	2024-08-28	mmcif	27129609	protein_prefix									
+8Q91	2024-03-27	mmcif	3567328	protein_prefix									
+8Q9T	2023-11-29	mmcif	2359633	protein_prefix									
+8QBK	2024-06-05			no_file									
+8QBL	2024-06-05			no_file									
+8QBM	2024-06-05			no_file									
+8QBT	2024-03-20	mmcif	17044338	protein_prefix									
+8QCA	2023-11-15	mmcif	2062534	protein_prefix									
+8QCF	2024-01-10	mmcif	3814839	protein_prefix									
+8QCQ	2024-03-20	mmcif	16388043	protein_prefix									
+8QEQ	2024-12-11	mmcif	3592775	protein_prefix									
+8QFD	2024-02-21	mmcif	14759599	protein_prefix									
+8QFS	2023-10-11	mmcif	1774194	protein_prefix									
+8QG0	2024-01-24			no_file									
+8QGT	2024-03-27	mmcif	1235925	protein_prefix									
+8QH3	2024-03-27	mmcif	1283937	protein_prefix									
+8QHC	2023-10-11	mmcif	1951124	protein_prefix									
+8QHU	2025-02-12	mmcif	24478704	protein_prefix									
+8QIE	2025-01-01	mmcif	24257197	protein_prefix									
+8QJK	2024-08-07	mmcif	161779	protein_prefix									
+8QK7	2024-09-25	mmcif	18799128	protein_prefix									
+8QLP	2024-01-31			no_file									
+8QMH	2024-05-01	mmcif	238844	assess	1.10	"[""W53""]"	[]	tetrameric	[6]	Crystal structure of RNA G2C4 repeats in complex with small synthetic molecule ANP77	27e0a09e185082ccfd3e4d12b42517fe4bb01cc70c9278bc2d0bed3dd4c28065		
+8QMI	2024-05-01	mmcif	134856	no_ligand									
+8QO2	2024-03-06	mmcif	4211997	not_Xray									
+8QO3	2024-03-06	mmcif	2238049	not_Xray									
+8QO4	2024-03-06	mmcif	2956346	not_Xray									
+8QO5	2024-03-06	mmcif	2781080	not_Xray									
+8QO9	2024-01-24	mmcif	13415455	protein_prefix									
+8QOA	2024-03-20	mmcif	18215692	protein_prefix									
+8QOI	2024-06-12	mmcif	28766705	protein_prefix									
+8QOZ	2024-05-22	mmcif	5241952	protein_prefix									
+8QP8	2024-05-22	mmcif	4359007	protein_prefix									
+8QP9	2024-05-22	mmcif	4178463	protein_prefix									
+8QPA	2024-05-22	mmcif	5367586	protein_prefix									
+8QPB	2024-05-22	mmcif	5384530	protein_prefix									
+8QPE	2024-05-22	mmcif	6341771	protein_prefix									
+8QPK	2024-05-22	mmcif	4285348	protein_prefix									
+8QPP	2023-12-27	mmcif	25553771	protein_prefix									
+8QQ2	2025-04-16			no_file									
+8QRK	2024-06-26	mmcif	7440424	protein_prefix									
+8QRL	2024-06-26	mmcif	8141059	protein_prefix									
+8QRM	2024-06-26	mmcif	7719142	protein_prefix									
+8QRN	2024-06-26	mmcif	8221841	protein_prefix									
+8QSJ	2023-12-13	mmcif	12333947	protein_prefix									
+8QSZ	2024-10-23			no_file									
+8QU1	2024-06-26	mmcif	6400900	protein_prefix									
+8QU5	2024-06-26	mmcif	10247943	protein_prefix									
+8QUE	2024-07-31			no_file									
+8QW8	2025-04-30			no_file									
+8QW9	2025-04-30			no_file									
+8QWE	2024-10-02	mmcif	1337736	protein_prefix									
+8QWF	2024-10-02	mmcif	1303519	protein_prefix									
+8QXD	2024-05-22	mmcif	12285521	protein_prefix									
+8QYX	2024-12-11	mmcif	18636990	protein_prefix									
+8QZ8	2023-12-27	mmcif	2377003	protein_prefix									
+8QZS	2024-05-22	mmcif	12877107	protein_prefix									
+8R08	2024-05-22	mmcif	13264712	protein_prefix									
+8R09	2024-05-22	mmcif	11909788	protein_prefix									
+8R0A	2024-05-22	mmcif	12084187	protein_prefix									
+8R0B	2024-05-22	mmcif	11714907	protein_prefix									
+8R0S	2024-07-24	mmcif	619801	protein_prefix									
+8R3K	2024-02-21	mmcif	1662758	protein_prefix									
+8R3L	2024-02-21	mmcif	3644684	protein_prefix									
+8R3V	2024-03-06	mmcif	22455183	protein_prefix									
+8R3Z	2024-06-19	mmcif	739451	protein_prefix									
+8R55	2024-01-17	mmcif	16165065	protein_prefix									
+8R57	2023-12-27	mmcif	3075176	protein_prefix									
+8R60	2024-03-27	mmcif	3221977	protein_prefix									
+8R62	2024-03-06	mmcif	1078936	not_Xray									
+8R63	2024-03-06	mmcif	1131585	not_Xray									
+8R65	2024-03-27	mmcif	3660450	protein_prefix									
+8R6C	2024-07-24	mmcif	17350228	protein_prefix									
+8R6F	2023-12-27	mmcif	5790114	protein_prefix									
+8R6U	2024-04-24	mmcif	1548754	protein_prefix									
+8R6W	2024-04-24	mmcif	1824725	protein_prefix									
+8R6Y	2024-04-24	mmcif	1859173	protein_prefix									
+8R7N	2025-02-05	mmcif	1501679	protein_prefix									
+8R8M	2024-07-24	mmcif	16572878	protein_prefix									
+8R8P	2024-03-06	mmcif	1113295	not_Xray									
+8R8R	2024-04-10	mmcif	1529192	protein_prefix									
+8RAM	2024-10-30			no_file									
+8RAN	2024-10-30	mmcif	803627	protein_prefix									
+8RAO	2024-10-30	mmcif	829033	protein_prefix									
+8RAP	2024-10-30			no_file									
+8RAS	2024-03-06			no_file									
+8RBJ	2025-06-18	mmcif	829486	protein_prefix									
+8RBX	2024-02-07			no_file									
+8RC0	2024-03-27	mmcif	5425513	protein_prefix									
+8RC2	2024-11-06	mmcif	2144255	protein_prefix									
+8RC3	2024-11-06	mmcif	2149489	protein_prefix									
+8RCL	2024-03-13	mmcif	22463229	protein_prefix									
+8RCM	2024-03-06	mmcif	22618162	protein_prefix									
+8RCS	2024-03-06	mmcif	22304337	protein_prefix									
+8RCT	2024-03-06	mmcif	22226169	protein_prefix									
+8RD8	2024-02-21	mmcif	16237526	protein_prefix									
+8RDJ	2024-03-13			no_file									
+8RDU	2024-06-19	mmcif	6916646	protein_prefix									
+8RDV	2024-02-21	mmcif	16046707	protein_prefix									
+8RDW	2024-02-21	mmcif	16378459	protein_prefix									
+8RE4	2024-01-17			no_file									
+8REA	2024-01-17			no_file									
+8REB	2024-01-17			no_file									
+8REC	2024-01-17			no_file									
+8RED	2024-01-17			no_file									
+8REE	2024-01-17			no_file									
+8RFJ	2024-11-06	mmcif	2654550	protein_prefix									
+8RG0	2024-08-14	mmcif	4094440	protein_prefix									
+8RJB	2024-01-24	mmcif	26986672	protein_prefix									
+8RJC	2024-01-24	mmcif	28235688	protein_prefix									
+8RJD	2024-01-24	mmcif	28252992	protein_prefix									
+8RKT	2024-06-19	mmcif	1586505	protein_prefix									
+8RL2	2025-01-15	mmcif	18820578	protein_prefix									
+8RM5	2024-05-22	mmcif	11828116	protein_prefix									
+8RN1	2024-09-11	mmcif	3314057	protein_prefix									
+8RO0	2024-08-07	mmcif	13935499	protein_prefix									
+8RO1	2024-08-07	mmcif	13821066	protein_prefix									
+8RO2	2024-09-18	mmcif	10897911	protein_prefix									
+8RPY	2024-05-22	mmcif	10008839	protein_prefix									
+8RPZ	2024-05-22	mmcif	10192943	protein_prefix									
+8RQ0	2024-05-22	mmcif	10192993	protein_prefix									
+8RQ2	2024-05-22	mmcif	10191480	protein_prefix									
+8RQK	2025-01-29	mmcif	12358918	protein_prefix									
+8RR1	2025-01-08	mmcif	1778548	protein_prefix									
+8RR3	2025-01-08	mmcif	1785886	protein_prefix									
+8RR4	2025-01-08	mmcif	1804990	protein_prefix									
+8RRI	2025-03-12	mmcif	35593530	protein_prefix									
+8RUH	2024-06-19	mmcif	1030345	buffer_only									"[""EPE""]"
+8RUI	2024-06-19	mmcif	1027968	assess	3.31	"[""VTE""]"	[]	monomeric	[391]	Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and intronistat B after 1h soaking	fa1c0d324c5470b4486efac4ece9171bec4a3b8cc52ee8780c46a76a04934c89		
+8RUJ	2024-06-19	mmcif	1793905	assess	3.12	"[""VTR""]"	[]	monomeric	[391]	Structure of Oceanobacillus iheyensis group II intron in the presence of K+, Mg2+, 5'-exon, and ARN25850 after 1h soaking	aca6cf08f320c64d067e2603af5baad4dfabbd17f423b3da6d56d1d7617b430d		
+8RUK	2024-06-19	mmcif	1723868	assess	4.81	"[""VTR""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of Na+, Mg2+, and ARN25850	cb2006a9b95edf12ad4ab880402186cfa804ca3bd6d5d80a16a6a89ac8f93ee7		
+8RUL	2024-06-19	mmcif	1026473	buffer_only									"[""EPE""]"
+8RUM	2024-06-19	mmcif	1782426	assess	3.62	"[""VTE""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of Li+, Mg2+, and intronistat B	4b41cf869bb391b4ae9ce2b638836a8226a51830c489377fffac41e90ab78feb		
+8RUN	2024-06-19	mmcif	1795955	assess	3.73	"[""VTR""]"	[]	monomeric	[394]	Structure of Oceanobacillus iheyensis group II intron in the presence of Li+, Mg2+, and ARN25850	92419fbbaac0a4ff7dc2cb96f2169e6650dc95bf5bfefb14a130a5cab7f40796		
+8RW1	2024-09-11	mmcif	9769973	protein_prefix									
+8RWG	2025-02-12	mmcif	16329491	protein_prefix									
+8RXH	2024-05-15	mmcif	26088479	protein_prefix									
+8RXX	2024-05-15	mmcif	24882649	protein_prefix									
+8RZA	2024-11-06	mmcif	541644	protein_prefix									
+8S1P	2024-06-12	mmcif	10871231	protein_prefix									
+8S1U	2024-06-12	mmcif	10514851	protein_prefix									
+8S35	2024-11-06	mmcif	5025342	protein_prefix									
+8S36	2024-11-06	mmcif	4902611	protein_prefix									
+8S37	2024-11-06	mmcif	5058199	protein_prefix									
+8S51	2024-04-17			no_file									
+8S52	2024-04-17			no_file									
+8S54	2024-04-17			no_file									
+8S55	2024-04-17			no_file									
+8S5N	2024-04-10			no_file									
+8S6W	2025-01-29	mmcif	500625	not_Xray									
+8S8D	2024-09-11	mmcif	9778589	protein_prefix									
+8S8E	2024-09-11	mmcif	10739929	protein_prefix									
+8S8F	2024-09-11	mmcif	9753109	protein_prefix									
+8S8G	2024-09-11	mmcif	9874488	protein_prefix									
+8S8H	2024-09-11	mmcif	9863450	protein_prefix									
+8S8I	2024-09-11	mmcif	9934395	protein_prefix									
+8S8J	2024-09-11	mmcif	9941947	protein_prefix									
+8S8K	2024-11-06	mmcif	10026660	protein_prefix									
+8S8W	2024-03-20	mmcif	885704	protein_prefix									
+8S8X	2024-03-20	mmcif	874478	protein_prefix									
+8S95	2023-08-09	mmcif	683158	no_ligand									
+8S9T	2024-04-24	mmcif	2482232	protein_prefix									
+8S9U	2024-04-24	mmcif	2571920	protein_prefix									
+8S9V	2024-04-24	mmcif	2661527	protein_prefix									
+8S9X	2024-04-24	mmcif	2566989	protein_prefix									
+8SA2	2023-07-26	mmcif	1041594	not_Xray									
+8SA3	2023-07-26	mmcif	1037647	not_Xray									
+8SA4	2023-07-26	mmcif	619566	not_Xray									
+8SA5	2023-07-26	mmcif	873106	not_Xray									
+8SA6	2023-07-26	mmcif	818528	not_Xray									
+8SCB	2023-12-27	mmcif	26258065	protein_prefix									
+8SCF	2023-07-12	mmcif	859833	not_Xray									
+8SCH	2023-07-12	mmcif	1938667	not_Xray									
+8SCZ	2024-03-13	mmcif	775883	protein_prefix									
+8SD0	2024-03-13	mmcif	706423	protein_prefix									
+8SFH	2024-07-03	mmcif	1363575	protein_prefix									
+8SFI	2024-07-03	mmcif	1284246	protein_prefix									
+8SFJ	2024-07-03	mmcif	1177098	protein_prefix									
+8SFL	2024-07-03	mmcif	1449155	protein_prefix									
+8SFN	2024-07-03	mmcif	1413113	protein_prefix									
+8SFO	2024-07-03	mmcif	1445133	protein_prefix									
+8SFP	2024-07-03	mmcif	1339764	protein_prefix									
+8SFQ	2024-07-03	mmcif	1345194	protein_prefix									
+8SFR	2024-07-03	mmcif	1344701	protein_prefix									
+8SH5	2023-08-16	mmcif	1189134	protein_prefix									
+8SJ7	2023-09-27	mmcif	816857	protein_prefix									
+8SKQ	2024-02-14			no_file									
+8SNX	2023-12-20	mmcif	1608838	protein_prefix									
+8SNY	2023-12-20	mmcif	1594748	protein_prefix									
+8SP0	2023-08-23			no_file									
+8SP3	2023-08-23			no_file									
+8SP9	2023-08-09	mmcif	647832	no_ligand									
+8SPO	2023-08-23			no_file									
+8SPQ	2024-05-01	mmcif	1602638	protein_prefix									
+8SQ9	2023-11-22	mmcif	2736865	protein_prefix									
+8SQH	2024-05-01	mmcif	1596686	protein_prefix									
+8SQJ	2023-11-22	mmcif	2792502	protein_prefix									
+8SQK	2023-11-22	mmcif	2749226	protein_prefix									
+8SQU	2023-08-23			no_file									
+8SRS	2024-05-01	mmcif	1598764	protein_prefix									
+8SSW	2024-05-22	mmcif	946551	protein_prefix									
+8SVF	2023-08-30			no_file									
+8SWB	2024-05-22	mmcif	470222	protein_prefix									
+8SWC	2024-06-19	mmcif	468402	protein_prefix									
+8SWG	2023-05-31	mmcif	143487	assess	1.50	"[""G3A""]"	"[""LCC"", ""LCG""]"	dimeric	[14]	RNA duplex bound with GpppA dinucleotide ligand	68f8d74828eba9d041c58fac4544ba4fc5a405426883bc5cafa400f4b84a292c		
+8SWO	2023-05-31	mmcif	147219	assess	1.64	"[""G3A""]"	"[""LCC"", ""LCG"", ""TLN""]"	dimeric	[14]	GpppA dinucleotide ligand binding to RNA UC template	2347680caf524500595297c384ce4a931e3e5a7ae888dc930cac4bf1fbfedb9c		
+8SX5	2023-05-31	mmcif	139377	assess	1.95	"[""G3A""]"	"[""LCC"", ""LCG"", ""TLN""]"	dimeric	[14]	GpppA dinucleotide binding to RNA CU template	f57b9e260b553ce8614f24560b11a06d7b3b2b5c148fa1dddbc300e4d2e187a4		
+8SX6	2023-05-31	mmcif	154506	assess	1.45	"[""5GP"", ""AMP""]"	"[""LCC"", ""LCG"", ""TLN""]"	dimeric	[14]	RNA duplex bound with GMP and AMP monomers	cb305414957bd488583642f84bc86281c6abe5a609b0407e8767f801110e9de1		
+8SXL	2023-05-31	mmcif	136688	assess	1.90	"[""AMP""]"	"[""LCA"", ""LCG"", ""TLN""]"	dimeric	[14]	RNA UU template binding to AMP monomer	521b2af0b8d6f80505ad8d2a11b04e5d24d1616c8de9a226d568df191c357766		
+8SXT	2024-01-10	mmcif	807912	protein_prefix									
+8SXU	2024-01-10	mmcif	743999	protein_prefix									
+8SY1	2023-05-31	mmcif	216446	assess	1.76	"[""WZW""]"	"[""LCC"", ""LCG"", ""TLN""]"	dimeric	[14]	RNA duplex bound with imidazolium bridged GA dinucleotide	d58ce82a4c54f620f8e3fc1b963ba47172d0854cd28db22efb3bb38de594e45e		
+8SY5	2023-12-27			no_file									
+8SY6	2023-12-27			no_file									
+8SY7	2023-12-27			no_file									
+8SYI	2023-07-05			no_file									
+8SYK	2025-02-19	mmcif	1952492	assess	3.06	"[""GTP"", ""TAC""]"	[]	monomeric	[107]	Crystal structure of RNA device 43 truncation mutant 3 (U100C), holo state	9fb2445bce3d3ff5684eef0d8546511092be1f708c0d7821b4f9e13e9476e266		
+8SYL	2023-08-09	mmcif	16865591	protein_prefix									
+8T29	2024-01-10	mmcif	1189162	protein_prefix									
+8T2A	2024-01-10	mmcif	1190617	protein_prefix									
+8T2B	2024-01-10	mmcif	1192474	protein_prefix									
+8T2O	2024-01-10	mmcif	1195103	protein_prefix									
+8T2P	2024-01-24	mmcif	945234	not_Xray									
+8T2R	2023-11-22	mmcif	1716661	protein_prefix									
+8T2S	2023-11-22	mmcif	1713847	protein_prefix									
+8T2T	2023-11-22	mmcif	1693600	protein_prefix									
+8T2X	2024-12-11	mmcif	23881882	protein_prefix									
+8T2Y	2024-12-11	mmcif	23392293	protein_prefix									
+8T2Z	2024-12-11	mmcif	23220180	protein_prefix									
+8T30	2024-12-11	mmcif	0	calendar_or_cif								IndexError	
+8T3A	2024-12-11	mmcif	0	calendar_or_cif								IndexError	
+8T3B	2024-12-11	mmcif	24334012	protein_prefix									
+8T3C	2024-12-11	mmcif	24332595	protein_prefix									
+8T3D	2024-12-11	mmcif	0	calendar_or_cif								IndexError	
+8T3E	2024-12-11	mmcif	24171446	protein_prefix									
+8T3F	2024-12-11	mmcif	24183627	protein_prefix									
+8T4S	2023-10-04	mmcif	8498807	protein_prefix									
+8T5D	2024-08-28	mmcif	15851542	protein_prefix									
+8T5H	2024-08-28	mmcif	15646981	protein_prefix									
+8T5O	2025-02-19	mmcif	477120	not_Xray									
+8T5S	2024-05-15	mmcif	827554	protein_prefix									
+8T65	2024-01-10	mmcif	327623	protein_prefix									
+8T66	2024-01-10	mmcif	333339	protein_prefix									
+8T6O	2024-05-01	mmcif	1492490	protein_prefix									
+8T6P	2024-05-01	mmcif	1718018	protein_prefix									
+8T6S	2024-05-01	mmcif	1195429	protein_prefix									
+8T6T	2024-05-01	mmcif	1381265	protein_prefix									
+8T6X	2024-05-01	mmcif	1531310	protein_prefix									
+8T6Y	2024-05-01	mmcif	1296457	protein_prefix									
+8T76	2024-05-01	mmcif	1659884	protein_prefix									
+8T77	2024-05-01	mmcif	1227812	protein_prefix									
+8T78	2024-05-01	mmcif	1107675	protein_prefix									
+8T79	2024-05-08	mmcif	1334232	protein_prefix									
+8T7S	2024-05-01	mmcif	3590112	protein_prefix									
+8T8B	2023-07-19	mmcif	37435722	protein_prefix									
+8T8C	2023-07-19	mmcif	37650677	protein_prefix									
+8TDV	2023-12-20	mmcif	1419273	protein_prefix									
+8TDW	2023-11-22	mmcif	1457906	protein_prefix									
+8TDY	2024-06-12	mmcif	117654	no_ligand									
+8TDZ	2024-06-12	mmcif	113675	assess	1.64	"[""NCO""]"	"[""N6G""]"	dimeric	[16]	16mer self-complementary duplex RNA with D:U pair sequence 2	8b1e975a0dbe22538da6b7658b0d1b34da966beac6c69f9446f9479ae18e889b		
+8TE0	2024-06-12	mmcif	114831	no_ligand									
+8TE2	2024-06-12	mmcif	118070	no_ligand									
+8TG4	2023-11-08	mmcif	445303	protein_prefix									
+8THQ	2024-10-16	mmcif	320302	protein_prefix									
+8THV	2023-08-02	mmcif	1656399	not_Xray									
+8TJQ	2023-11-01	mmcif	1060938	not_Xray									
+8TJU	2023-11-01	mmcif	1084714	other_polymer									
+8TJV	2023-11-01	mmcif	1087349	not_Xray									
+8TJX	2023-11-01	mmcif	902881	not_Xray									
+8TKJ	2025-02-19	mmcif	452768	not_Xray									
+8TKK	2025-02-19	mmcif	297324	not_Xray									
+8TL0	2024-03-06	mmcif	2377964	protein_prefix									
+8TNS	2023-11-15	mmcif	1371084	not_Xray									
+8TOC	2024-03-06	mmcif	29114880	protein_prefix									
+8TOZ	2024-08-07	mmcif	558643	assess	3.00	"[""PRF""]"	"[""GTP""]"	monomeric	[101]	Class III PreQ1 riboswitch double mutant U8C/A85G	9dee8ca61e1bb5267ffaabc44d026d9a2f311fd0e0174e3ec5d65ec4c8003ab0		
+8TPU	2024-08-14	mmcif	21927498	protein_prefix									
+8TQX	2024-03-06	mmcif	148716	buffer_only									"[""GOL""]"
+8TSV	2024-03-06	mmcif	561986	buffer_only									"[""GOL""]"
+8TUG	2024-01-24			no_file									
+8TUX	2024-03-13	mmcif	19356153	protein_prefix									
+8TVP	2024-01-24			no_file									
+8TVQ	2024-01-24			no_file									
+8TVS	2024-01-24			no_file									
+8TVV	2024-01-24			no_file									
+8TVW	2024-01-24			no_file									
+8TVX	2024-01-24			no_file									
+8TVY	2024-01-24			no_file									
+8TVZ	2024-04-03	mmcif	903169	not_Xray									
+8TXO	2024-01-24			no_file									
+8TZZ	2024-05-01	mmcif	1586738	protein_prefix									
+8U3B	2024-01-17			no_file									
+8U3M	2023-10-04	mmcif	992552	not_Xray									
+8U3Y	2024-05-01	mmcif	1584245	protein_prefix									
+8U5J	2024-03-27	mmcif	279677	assess	1.70	"[""W6F""]"	[]	monomeric	[36]	Structure of Mango III variant aptamer bound to T01-07M-B	1516b915fd6bf3e6a1e9148411cc1e4e465374cd14aa624cd07578419a3d0a5d		
+8U5K	2024-03-27	mmcif	599754	assess	2.80	"[""VK0""]"	[]	monomeric	[36]	Structure of Mango II aptamer bound to T01-6A	e3a1d603114eda7f37819c7a83aeb1a2d157ebc57c53886fe59df34dd6730cf5		
+8U5P	2024-03-27	mmcif	592915	assess	2.90	"[""VKI""]"	[]	monomeric	[36]	Structure of Mango II aptamer bound to T01-6A-B	caf2e24685439c89a1813de90cd20b01ecf7ebafa178f4490507f98d2228134e		
+8U5R	2024-03-27	mmcif	617301	no_ligand									
+8U5T	2024-03-27	mmcif	647130	assess	2.20	"[""VLR""]"	[]	monomeric	[36]	Structure of Mango II variant aptamer bound to T01-6A-B	7fc2bd40bf7f3fa1946b141a4ee76c293fc55a5e6ef2e79336b1fe005fe5b53b		
+8U5Z	2024-03-27	mmcif	646473	assess	2.50	"[""W6F""]"	[]	monomeric	[36]	Structure of Mango II variant aptamer bound to T01-7M-B	8e355548236f291876b2191501342b8cdc007d2d51ccfb8b4d6689df77e701ce		
+8U60	2024-03-27	mmcif	609252	assess	3.30	"[""VK0""]"	[]	monomeric	[36]	Structure of Mango II variant2 aptamer bound to T01-6A	3cc273c6b1724333a713c4bdf11b919a04e26f91f6a883e15cc1f1b5158faf9f		
+8U72	2024-06-12			no_file									
+8U8U	2024-09-04			no_file									
+8U8V	2024-09-04			no_file									
+8U9R	2024-09-18			no_file									
+8U9X	2024-09-18			no_file									
+8UAU	2024-08-14	mmcif	545994	protein_prefix									
+8UB7	2024-10-23	mmcif	1225217	protein_prefix									
+8UB8	2024-10-23	mmcif	1177490	protein_prefix									
+8UB9	2024-10-23	mmcif	1196016	protein_prefix									
+8UBA	2024-10-23	mmcif	1190753	protein_prefix									
+8UBB	2024-10-23	mmcif	1180741	protein_prefix									
+8UBC	2024-10-23	mmcif	1043589	protein_prefix									
+8UBD	2024-10-23	mmcif	1197114	protein_prefix									
+8UBE	2024-10-23	mmcif	1221521	protein_prefix									
+8UBF	2024-10-23	mmcif	1063972	protein_prefix									
+8UCV	2023-10-11			no_file									
+8UCW	2023-10-11			no_file									
+8UD3	2024-04-24	mmcif	1789890	protein_prefix									
+8UD4	2024-04-24	mmcif	1815165	protein_prefix									
+8UD5	2024-04-24	mmcif	1831656	protein_prefix									
+8UD6	2024-02-21	mmcif	37484360	protein_prefix									
+8UD7	2024-02-21	mmcif	37806830	protein_prefix									
+8UD8	2024-02-21	mmcif	37793433	protein_prefix									
+8UHA	2024-03-20	mmcif	10404456	protein_prefix									
+8UHD	2024-03-20			no_file									
+8UHG	2024-03-20			no_file									
+8UI0	2024-03-20			no_file									
+8UIK	2025-04-30	mmcif	27257639	protein_prefix									
+8UIS	2024-03-20			no_file									
+8UIW	2024-04-10	mmcif	2694696	protein_prefix									
+8UIY	2025-04-09			no_file									
+8UIZ	2025-04-09			no_file									
+8UJ9	2025-04-16			no_file									
+8UJB	2025-04-30			no_file									
+8UJC	2025-04-16			no_file									
+8UJD	2025-04-16			no_file									
+8UJJ	2025-04-16			no_file									
+8UJK	2025-04-16			no_file									
+8UKB	2024-11-20	mmcif	28254053	protein_prefix									
+8UKQ	2024-04-24			no_file									
+8UKR	2024-04-24			no_file									
+8UKS	2024-04-24			no_file									
+8UKT	2024-04-24			no_file									
+8UKU	2024-04-24			no_file									
+8UMF	2024-10-02	mmcif	1693650	protein_prefix									
+8UO6	2024-06-05	mmcif	1219798	no_ligand									
+8UP5	2024-12-18	mmcif	1461693	protein_prefix									
+8UPO	2024-05-29			no_file									
+8UPR	2024-05-29			no_file									
+8UPT	2024-01-10	mmcif	187839	not_Xray									
+8UPY	2024-09-04	mmcif	198775	not_Xray									
+8UQL	2024-05-29	mmcif	31264827	protein_prefix									
+8UQM	2024-05-29	mmcif	31758392	protein_prefix									
+8UQP	2024-05-29	mmcif	31274804	protein_prefix									
+8UR0	2024-05-29	mmcif	31773804	protein_prefix									
+8URB	2023-11-15	mmcif	2407967	protein_prefix									
+8URH	2024-05-29	mmcif	31275417	protein_prefix									
+8URI	2024-05-29	mmcif	31771663	protein_prefix									
+8URJ	2025-04-30	mmcif	4207741	protein_prefix									
+8URW	2023-12-27			no_file									
+8URX	2024-05-29	mmcif	31267407	protein_prefix									
+8URY	2024-06-12	mmcif	31802248	protein_prefix									
+8USN	2024-10-02	mmcif	1223562	protein_prefix									
+8UST	2024-10-02	mmcif	1220464	protein_prefix									
+8UT0	2024-11-06	mmcif	25336598	protein_prefix									
+8UTA	2024-04-10	mmcif	2691578	protein_prefix									
+8UTG	2024-06-19	mmcif	321101	no_ligand									
+8UTI	2024-11-06	mmcif	24249444	protein_prefix									
+8UU4	2024-02-28	mmcif	16122141	protein_prefix									
+8UU5	2024-02-28	mmcif	16335757	protein_prefix									
+8UU6	2024-02-28	mmcif	15954348	protein_prefix									
+8UU7	2024-02-28	mmcif	16703880	protein_prefix									
+8UU8	2024-02-28	mmcif	16635290	protein_prefix									
+8UU9	2024-02-28	mmcif	16569255	protein_prefix									
+8UUA	2024-02-28	mmcif	10441314	protein_prefix									
+8UVR	2024-08-07	mmcif	38362707	protein_prefix									
+8UVS	2024-08-07	mmcif	38373629	protein_prefix									
+8UW3	2023-12-20	mmcif	1341412	protein_prefix									
+8UYE	2023-12-06	mmcif	11897677	not_Xray									
+8UYG	2023-12-06	mmcif	11895508	not_Xray									
+8UYJ	2023-12-06	mmcif	7870546	not_Xray									
+8UYK	2023-12-06	mmcif	11882441	not_Xray									
+8UYL	2023-12-06	mmcif	11882996	not_Xray									
+8UYM	2023-12-06	mmcif	11884136	not_Xray									
+8UYP	2023-12-20	mmcif	8310302	not_Xray									
+8UYS	2023-12-06	mmcif	10897047	not_Xray									
+8UZA	2024-05-29	mmcif	1258478	protein_prefix									
+8UZB	2024-05-29	mmcif	1243112	protein_prefix									
+8V1H	2024-07-10	mmcif	363426	no_ligand									
+8V1I	2024-07-10	mmcif	561424	buffer_only									"[""ACT"", ""EDO""]"
+8V6G	2023-12-20			no_file									
+8V6H	2023-12-20			no_file									
+8V6I	2023-12-20			no_file									
+8V6J	2023-12-20			no_file									
+8V83	2024-05-01	mmcif	15066371	protein_prefix									
+8V84	2024-05-01	mmcif	15366303	protein_prefix									
+8V87	2024-05-01	mmcif	18803850	protein_prefix									
+8V9J	2024-02-07	mmcif	17581306	protein_prefix									
+8V9K	2024-02-07	mmcif	17599639	protein_prefix									
+8V9L	2024-02-07	mmcif	17849153	protein_prefix									
+8VAH	2024-11-20	mmcif	1735237	protein_prefix									
+8VAJ	2024-10-16	mmcif	1555262	protein_prefix									
+8VAK	2024-11-20	mmcif	1716756	protein_prefix									
+8VAT	2024-03-27			no_file									
+8VAW	2024-04-17	mmcif	174480	assess	1.250	"[""DGP""]"	"[""G46"", ""LCC"", ""LCG""]"	dimeric	[15]	Magnesium catalyzed primer extension product with 14mer primer and mixed phosphorothioate activated G monomer	7d4c019f52c63a4241f8436063679bdbab238e8c6eab328acfe9b36a814788db		
+8VAX	2024-04-17	mmcif	183506	assess	1.417	"[""DGP""]"	"[""G46"", ""LCC"", ""LCG""]"	dimeric	[15]	Cadmium catalyzed primer extension product with 14mer primer and mixed phosphorothioate activated G monomer	fd1d511476b6f28e9782e6b30ed3e89a1b78238177f89de185dd8cbc07f6df14		
+8VCI	2024-01-17	mmcif	3061317	not_Xray									
+8VDS	2024-05-22			no_file									
+8VDT	2024-05-22			no_file									
+8VES	2024-09-04	mmcif	1500699	protein_prefix									
+8VFS	2024-12-25	mmcif	299327	no_ligand									
+8VFT	2024-12-25	mmcif	25716432	protein_prefix									
+8VIO	2025-02-19	mmcif	16968794	protein_prefix									
+8VIV	2024-11-27	mmcif	797395	protein_prefix									
+8VJT	2024-10-16	mmcif	246341	no_ligand									
+8VK0	2025-02-19	mmcif	11469362	protein_prefix									
+8VK7	2025-02-19	mmcif	10911882	protein_prefix									
+8VKI	2025-02-19	mmcif	10890969	protein_prefix									
+8VKW	2025-02-19	mmcif	10792738	protein_prefix									
+8VM8	2024-07-24	mmcif	1318426	protein_prefix									
+8VM9	2024-07-24	mmcif	2317448	protein_prefix									
+8VMA	2024-07-24	mmcif	2311792	protein_prefix									
+8VMB	2024-07-24	mmcif	1158988	protein_prefix									
+8VPK	2025-04-30	mmcif	10885781	protein_prefix									
+8VPV	2024-10-02	mmcif	581820	assess	3.04	"[""PRF""]"	"[""GTP""]"	monomeric	[100]	Class III PreQ1 riboswitch mutant delta84	ebe50690ed76a7779a64d03f3ca0789d73173c3f8897107236d7747772c492e8		
+8VQV	2025-06-11	mmcif	332056	assess	2.43	"[""UG4""]"	[]	dimeric	[64]	Structure of S. odontolytica ZTP riboswitch bound to m-1-pyridinyl-AICA	2902d8606c0484071cce72e31e35c1c3604a79ecb6742b5252d9b59aa7d5da3e		
+8VR4	2025-02-19	mmcif	11174457	protein_prefix									
+8VR8	2025-02-19	mmcif	10584067	protein_prefix									
+8VRL	2025-02-19	mmcif	11006520	protein_prefix									
+8VS9	2024-05-01	mmcif	19643753	protein_prefix									
+8VSA	2024-05-01	mmcif	19422844	protein_prefix									
+8VT5	2024-07-24	mmcif	312434	no_ligand									
+8VTU	2024-08-07	mmcif	39615278	protein_prefix									
+8VTV	2024-08-07	mmcif	39350559	protein_prefix									
+8VTW	2024-08-07	mmcif	39446948	protein_prefix									
+8VTX	2024-08-07	mmcif	39559213	protein_prefix									
+8VTY	2024-08-07	mmcif	38321762	protein_prefix									
+8VU0	2024-08-07	mmcif	1151071	protein_prefix									
+8VUO	2025-02-05	mmcif	1635276	protein_prefix									
+8VVJ	2025-06-11	mmcif	347818	assess	2.15	"[""A1AD3""]"	[]	dimeric	[64]	Structure of S. odontolytica ZTP riboswitch bound to m-1-pyridinyl-AICA	44294a9ffe01f9c1864c33830f751fb98dba181c40a7ad03f5f22e1eeb635e37		
+8VXX	2025-02-19	mmcif	625729	assess	3.10	"[""A1AEC""]"	[]	trimeric	[36]	Mango II bound to 365A-061	e0d55194d289a290285fa357cb1d33e51ef8dad8f380ec0628a4a54c756be446		
+8VXZ	2025-02-19	mmcif	626919	assess	3.00	"[""A1AED""]"	[]	dimeric	[36]	Mango II bound to 365A-084	aa78bfd8c8ea30fba6d85e113118b0a53d660c014959d710137ac6f98fe84bf8		
+8VY0	2025-02-19	mmcif	628975	assess	3.10	"[""A1AEE""]"	[]	trimeric	[36]	Mango II bound to 365A-087	b054671909abfb4d9052c5ca0c1286a384ae57ed08f631740e1bec0c1e9e55c2		
+8VY1	2025-02-19	mmcif	617186	assess	3.10	"[""A1AEF""]"	[]	trimeric	[36]	Mango II bound to 365A-088	47ea79bb4398274b0956e49230255ec3550de28741b9710aac3ee3f06120c976		
+8VZ6	2025-02-12	mmcif	753229	protein_prefix									
+8VZL	2024-05-22			no_file									
+8VZM	2024-05-22			no_file									
+8W1O	2024-04-24	mmcif	9112279	protein_prefix									
+8W1P	2024-08-07	mmcif	4637858	protein_prefix									
+8W2O	2024-05-15	mmcif	3209021	protein_prefix									
+8W2S	2025-01-15	mmcif	706126	protein_prefix									
+8W2Z	2025-01-15	mmcif	899015	protein_prefix									
+8W35	2024-07-24	mmcif	317885	protein_prefix									
+8W51	2024-08-28	mmcif	11668248	protein_prefix									
+8W8E	2024-04-10			no_file									
+8W8F	2024-04-10			no_file									
+8W8N	2024-07-24			no_file									
+8W8O	2024-07-24			no_file									
+8W8P	2024-07-24			no_file									
+8WA0	2024-03-13			no_file									
+8WA1	2024-03-13	mmcif	7368228	protein_prefix									
+8WAK	2023-12-06			no_file									
+8WAL	2023-12-06	mmcif	12874779	protein_prefix									
+8WAN	2023-12-06	mmcif	12863886	protein_prefix									
+8WAO	2023-12-06			no_file									
+8WAP	2023-12-06			no_file									
+8WAQ	2023-12-06			no_file									
+8WAR	2023-12-06	mmcif	12874593	protein_prefix									
+8WAS	2023-12-06			no_file									
+8WAT	2023-12-06			no_file									
+8WAU	2023-12-06			no_file									
+8WAV	2023-12-06			no_file									
+8WAW	2023-12-06			no_file									
+8WAX	2023-12-06			no_file									
+8WAY	2023-12-06			no_file									
+8WAZ	2023-12-06			no_file									
+8WB0	2023-12-06			no_file									
+8WCE	2024-05-22	mmcif	1177189	protein_prefix									
+8WCS	2024-05-22	mmcif	1134568	protein_prefix									
+8WF8	2025-03-19	mmcif	1114622	protein_prefix									
+8WF9	2025-03-19	mmcif	1116894	protein_prefix									
+8WFA	2025-03-19	mmcif	1108206	protein_prefix									
+8WFB	2025-03-19	mmcif	1224499	protein_prefix									
+8WFX	2024-07-31	mmcif	3037678	protein_prefix									
+8WHX	2024-02-28	mmcif	15907687	protein_prefix									
+8WHY	2024-02-28	mmcif	9976228	protein_prefix									
+8WI7	2024-02-28	mmcif	16191780	protein_prefix									
+8WI8	2024-02-28	mmcif	9992725	protein_prefix									
+8WI9	2024-02-28	mmcif	6010846	protein_prefix									
+8WIB	2024-02-28	mmcif	15900976	protein_prefix									
+8WIC	2024-02-28	mmcif	10159594	protein_prefix									
+8WID	2024-02-28	mmcif	5659390	protein_prefix									
+8WIF	2024-02-28	mmcif	5815663	protein_prefix									
+8WKP	2024-04-10	mmcif	7152336	protein_prefix									
+8WM4	2024-05-29	mmcif	1321669	protein_prefix									
+8WMC	2024-05-29	mmcif	1889511	protein_prefix									
+8WMH	2024-06-05	mmcif	1446321	protein_prefix									
+8WMI	2024-05-29	mmcif	1240130	protein_prefix									
+8WML	2024-05-29	mmcif	1482023	protein_prefix									
+8WMM	2024-06-05	mmcif	3190415	protein_prefix									
+8WMN	2024-06-05	mmcif	3217395	protein_prefix									
+8WND	2024-10-09	mmcif	2096695	protein_prefix									
+8WO8	2024-02-14	mmcif	462094	protein_prefix									
+8WP2	2024-12-11			no_file									
+8WQ2	2024-04-10	mmcif	7141927	protein_prefix									
+8WQ4	2024-04-10	mmcif	7123069	protein_prefix									
+8WR4	2024-06-05	mmcif	3334170	protein_prefix									
+8WRC	2025-04-16	mmcif	11212136	protein_prefix									
+8WRP	2025-04-16	mmcif	721283	protein_prefix									
+8WRQ	2025-04-16	mmcif	661872	protein_prefix									
+8WRR	2025-04-16	mmcif	664458	protein_prefix									
+8WRS	2025-04-16	mmcif	684230	protein_prefix									
+8WRT	2025-04-16	mmcif	560810	protein_prefix									
+8WRU	2025-04-16	mmcif	954986	protein_prefix									
+8WRV	2025-04-16	mmcif	543979	protein_prefix									
+8WRW	2025-04-16	mmcif	450304	protein_prefix									
+8WS5	2025-04-16	mmcif	456616	protein_prefix									
+8WS6	2025-04-16	mmcif	477417	protein_prefix									
+8WS7	2025-04-16	mmcif	457418	protein_prefix									
+8WS8	2025-04-16	mmcif	509984	protein_prefix									
+8WS9	2025-04-16	mmcif	419470	protein_prefix									
+8WT6	2024-06-26	mmcif	1655047	protein_prefix									
+8WT7	2024-06-26	mmcif	1666224	protein_prefix									
+8WT8	2024-06-26	mmcif	1667121	protein_prefix									
+8WT9	2024-06-26	mmcif	1676129	protein_prefix									
+8WUS	2024-06-05	mmcif	2458002	protein_prefix									
+8WUT	2024-06-05	mmcif	2454986	protein_prefix									
+8WUU	2024-06-05	mmcif	1746263	protein_prefix									
+8WUV	2024-06-05	mmcif	2519438	protein_prefix									
+8WV1	2024-11-06	mmcif	46499878	protein_prefix									
+8WX0	2024-07-03	mmcif	1472394	protein_prefix									
+8WZC	2024-09-11	mmcif	428589	protein_prefix									
+8X0N	2024-11-06	mmcif	399132	protein_prefix									
+8X0S	2024-06-19	mmcif	135408	no_ligand									
+8X5D	2024-03-06	mmcif	1915594	protein_prefix									
+8X5V	2024-07-10	mmcif	1279722	protein_prefix									
+8X9K	2025-03-12	mmcif	1972554	not_Xray									
+8X9L	2025-03-12	mmcif	1846772	not_Xray									
+8X9M	2025-03-12	mmcif	1963638	not_Xray									
+8X9N	2025-03-12	mmcif	1834031	not_Xray									
+8X9O	2025-03-12	mmcif	1886090	not_Xray									
+8X9Q	2025-03-12	mmcif	1820780	not_Xray									
+8XAY	2024-06-05			no_file									
+8XC1	2024-06-05	mmcif	1529019	protein_prefix									
+8XCA	2024-12-11	mmcif	819680	protein_prefix									
+8XCC	2024-12-11	mmcif	672700	protein_prefix									
+8XCH	2025-06-11	mmcif	9388879	protein_prefix									
+8XI2	2024-10-09	mmcif	9264389	protein_prefix									
+8XJW	2024-12-18	mmcif	1208765	protein_prefix									
+8XKO	2024-12-04	mmcif	1258378	protein_prefix									
+8XMB	2024-07-24			no_file									
+8XMC	2024-07-24			no_file									
+8XMD	2024-07-24			no_file									
+8XME	2024-07-24			no_file									
+8XP2	2024-11-20	mmcif	9586692	protein_prefix									
+8XP3	2024-11-20	mmcif	10061448	protein_prefix									
+8XPO	2024-12-04	mmcif	1691148	protein_prefix									
+8XPP	2024-12-04	mmcif	568876	protein_prefix									
+8XRJ	2025-05-07			no_file									
+8XRM	2025-05-07			no_file									
+8XSO	2025-05-07			no_file									
+8XSX	2024-07-10	mmcif	28636321	protein_prefix									
+8XSY	2024-07-10	mmcif	28292771	protein_prefix									
+8XSZ	2024-07-10	mmcif	28093823	protein_prefix									
+8XT0	2024-07-10	mmcif	20500969	protein_prefix									
+8XT1	2024-07-10	mmcif	12530091	protein_prefix									
+8XT2	2024-07-10	mmcif	20663667	protein_prefix									
+8XT3	2024-07-10	mmcif	12531440	protein_prefix									
+8XTP	2025-02-12	mmcif	1802122	not_Xray									
+8XTQ	2025-02-12	mmcif	1785732	not_Xray									
+8XTR	2025-02-12	mmcif	1797433	not_Xray									
+8XTS	2025-02-12	mmcif	1791006	not_Xray									
+8XU8	2024-12-11	mmcif	23142011	protein_prefix									
+8XVS	2025-05-07			no_file									
+8XX4	2025-01-22			no_file									
+8XXL	2024-05-01	mmcif	9427635	protein_prefix									
+8XXM	2024-05-01	mmcif	9608217	protein_prefix									
+8XXN	2024-05-01	mmcif	14653321	protein_prefix									
+8XYC	2024-10-23	mmcif	1043911	protein_prefix									
+8XZ3	2024-07-31	mmcif	10969416	protein_prefix									
+8XZE	2024-07-24	mmcif	195848	assess	2.34	"[""SPM"", ""THG""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of THF-II riboswitch with THF and soaked with Ir	c2d90df66f246792ed7d63bcb8554d464de62abce9ada170162ad2d48b898b1e		
+8XZK	2024-07-24	mmcif	178630	no_ligand									
+8XZL	2024-07-24	mmcif	195338	assess	2.13	"[""DHF"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with DHF	e9bdf8dc28d54f51331c316206d9719e7a75f7aa46f09a750310a8f50acfdedb		
+8XZM	2024-07-24	mmcif	197771	assess	1.98	"[""NPR"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with DHN	e08c0b8790461471b3ee2ee626ddf89fa5a33125c0150e7eea87cd56f4c73de2		
+8XZN	2024-07-24	mmcif	194880	assess	1.82	"[""H4B"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with BH4	a2ef1248d04759e9318c7b6cbb2ec4b27f21e8c80f2fb4fc5275316a40ad93f8		
+8XZO	2024-07-24	mmcif	194421	assess	1.97	"[""GUN"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with Guanine	9ac547249ee7216554869594ada822666357cb224d7b2ff6658668601a78ae60		
+8XZP	2024-07-24	mmcif	201055	assess	2.18	"[""A1LXN"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with 8-CH3 Guanine	1b2e215cd674a2122683133d0d6d6807be8d3a21231ea2b3d64c250083a1b901		
+8XZQ	2024-07-24	mmcif	196712	assess	1.83	"[""AZG"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with 8-N Guanine	a654defd74f0fc147c99363c72a18c36471766596f51d3315dd552a497fc716a		
+8XZR	2024-07-24	mmcif	197663	assess	1.83	"[""ANG"", ""SPM""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of folE riboswitch with 8-NH2 Guanine	fd2a47573e15b28097b5018036c700de477c482e2b9c7193b7f0f8ff0e872d3a		
+8XZW	2024-07-24	mmcif	196297	assess	1.91	"[""SPM"", ""THG""]"	"[""GTP""]"	monomeric	[53]	Crystal structure of THF-II riboswitch with THF and soaked with Ir	74a5c1ca02484aa07c896a495047ff4a01b93119192199a0d7f081f8ac913564		
+8Y03	2025-01-01	mmcif	1334383	protein_prefix									
+8Y04	2025-01-01	mmcif	1386656	protein_prefix									
+8Y05	2025-01-01	mmcif	1403897	protein_prefix									
+8Y06	2025-01-01	mmcif	1416238	protein_prefix									
+8Y07	2025-01-01	mmcif	2775950	protein_prefix									
+8Y08	2025-01-01	mmcif	2767328	protein_prefix									
+8Y09	2025-01-01	mmcif	2743844	protein_prefix									
+8Y0A	2025-01-01	mmcif	2808109	protein_prefix									
+8Y0B	2025-01-01	mmcif	1612117	protein_prefix									
+8Y0C	2025-01-01	mmcif	1510952	protein_prefix									
+8Y0D	2025-01-01	mmcif	1271109	protein_prefix									
+8Y0U	2024-02-07	mmcif	24612476	protein_prefix									
+8Y0W	2024-02-07	mmcif	27720286	protein_prefix									
+8Y0X	2024-02-07	mmcif	27560218	protein_prefix									
+8Y2I	2024-10-23	mmcif	984598	protein_prefix									
+8Y2O	2025-06-18	mmcif	2129699	protein_prefix									
+8Y36	2024-07-24	mmcif	10416675	protein_prefix									
+8Y37	2024-07-24	mmcif	10399642	protein_prefix									
+8Y38	2024-07-24	mmcif	16409831	protein_prefix									
+8Y39	2024-07-24	mmcif	16401968	protein_prefix									
+8Y6O	2024-03-20	mmcif	11680948	protein_prefix									
+8Y7E	2024-03-13	mmcif	3287200	protein_prefix									
+8Y7G	2024-07-17	mmcif	1772262	protein_prefix									
+8Y7Z	2024-10-16			no_file									
+8Y80	2024-10-16			no_file									
+8Y82	2024-10-16			no_file									
+8Y9J	2025-01-29	mmcif	1083395	protein_prefix									
+8Y9L	2025-02-12	mmcif	795579	protein_prefix									
+8Y9M	2025-02-12	mmcif	998302	protein_prefix									
+8Y9N	2025-02-12	mmcif	1017818	protein_prefix									
+8YAM	2024-09-11	mmcif	199912	assess	2.15	"[""A1LYK""]"	"[""N""]"	monomeric	[33]	Crystal structure of a class I PreQ1 riboswitch complexed with a synthetic compound	2bb6239663ccae9de55c18c85b233cda9d5ed0be00aaf10898a1a5cd75d699ed		
+8YAN	2024-09-11	mmcif	198130	assess	2.25	"[""A1LYL""]"	"[""N""]"	monomeric	[33]	Crystal structure of a class I PreQ1 riboswitch complexed with a synthetic compound	0414ef79ad5c96b8872a0b028a25f02251a31ae52c198c679bba3155da792a2e		
+8YB6	2024-07-31	mmcif	2927561	protein_prefix									
+8YDB	2024-07-31	mmcif	2452025	protein_prefix									
+8YDC	2024-08-21	mmcif	223679	other_polymer									
+8YE6	2024-09-11	mmcif	1477071	protein_prefix									
+8YE9	2024-09-11	mmcif	1480692	protein_prefix									
+8YEO	2024-07-31	mmcif	2488981	protein_prefix									
+8YFQ	2024-09-25			no_file									
+8YGJ	2024-06-05	mmcif	2574285	protein_prefix									
+8YH9	2024-07-31	mmcif	2178762	protein_prefix									
+8YHA	2024-07-31	mmcif	3028703	protein_prefix									
+8YHD	2024-08-21	mmcif	2686444	protein_prefix									
+8YHE	2024-08-21	mmcif	2422090	protein_prefix									
+8YIG	2025-03-05	mmcif	3040718	protein_prefix									
+8YIH	2025-03-05	mmcif	1687466	protein_prefix									
+8YII	2025-03-05	mmcif	1714365	protein_prefix									
+8YLD	2024-12-11	mmcif	23879859	protein_prefix									
+8YLR	2024-12-11	mmcif	23948764	protein_prefix									
+8YNO	2024-11-20	mmcif	135609	assess	1.3000	"[""SPM""]"	"[""5BU"", ""HHU""]"	dimeric	[12]	RNA duplex containing Formamide	b973179deed52d421b7f4481dfb7017a60738266b216fbe8fc07b129b4db3898		
+8YNP	2025-01-22	mmcif	131412	no_ligand									
+8YNY	2025-01-22	mmcif	2403231	protein_prefix									
+8YOO	2024-07-10	mmcif	27006502	protein_prefix									
+8YOP	2024-07-10	mmcif	27565178	protein_prefix									
+8YP6	2025-03-19	mmcif	5700748	protein_prefix									
+8YUO	2024-11-06	mmcif	18372027	protein_prefix									
+8YUP	2024-11-06	mmcif	18370304	protein_prefix									
+8YUQ	2024-11-06	mmcif	18377561	protein_prefix									
+8YUR	2024-11-06	mmcif	18365962	protein_prefix									
+8YUS	2024-11-06	mmcif	18371194	protein_prefix									
+8YWH	2025-04-02	mmcif	1089185	protein_prefix									
+8YZL	2025-03-12	mmcif	601057	not_Xray									
+8Z0K	2024-10-02	mmcif	2418463	protein_prefix									
+8Z0L	2024-10-02	mmcif	2399329	protein_prefix									
+8Z1F	2024-12-18	mmcif	1371040	protein_prefix									
+8Z1G	2024-12-18	mmcif	1410438	protein_prefix									
+8Z1P	2024-12-18	mmcif	1084320	protein_prefix									
+8Z3K	2024-12-11	mmcif	2756039	protein_prefix									
+8Z3P	2024-12-25	mmcif	3138370	protein_prefix									
+8Z4J	2024-08-21	mmcif	2355980	protein_prefix									
+8Z4L	2024-08-21	mmcif	2562480	protein_prefix									
+8Z70	2024-12-11	mmcif	22797659	protein_prefix									
+8Z71	2024-12-11	mmcif	23615083	protein_prefix									
+8Z85	2024-05-29	mmcif	1293855	protein_prefix									
+8Z8J	2024-05-29	mmcif	1609465	protein_prefix									
+8Z8N	2024-05-29	mmcif	1496606	protein_prefix									
+8Z8Q	2025-03-19	mmcif	664139	assess	3.01	"[""GNG""]"	[]	monomeric	[71]	Crystal structure of 2'-dG riboswitch	443c9927264d8d03ff21f64c6dbc0084b6ecfad377b6688bbee5905c0043d480		
+8Z8U	2025-03-19	mmcif	430563	no_ligand									
+8Z8X	2024-05-29	mmcif	1740894	protein_prefix									
+8Z90	2024-05-29	mmcif	1618627	protein_prefix									
+8Z97	2024-05-29	mmcif	1996299	protein_prefix									
+8Z98	2024-05-29	mmcif	1646499	protein_prefix									
+8Z99	2024-08-21	mmcif	2842245	protein_prefix									
+8Z9C	2024-08-21	mmcif	2597850	protein_prefix									
+8Z9E	2024-08-21	mmcif	2363627	protein_prefix									
+8Z9H	2024-05-29	mmcif	2863321	protein_prefix									
+8Z9K	2025-03-19	mmcif	434432	no_ligand									
+8Z9Q	2024-05-29	mmcif	1510979	protein_prefix									
+8Z9R	2024-05-29	mmcif	3000506	protein_prefix									
+8ZA0	2025-03-19	mmcif	501207	no_ligand									
+8ZA4	2025-03-19	mmcif	333418	no_ligand									
+8ZAU	2025-03-19	mmcif	425533	assess	2.43	"[""GUN""]"	"[""1MA""]"	monomeric	[69]	Crystal structure of a methyl transferase ribozyme mutant - C29U and A59G	13926b411d40de1251eaecd580e63b2bcd2224ff0d52bc1a058c4517473e7c07		
+8ZDB	2025-02-12	mmcif	9506575	protein_prefix									
+8ZDC	2025-02-12	mmcif	10487445	protein_prefix									
+8ZDD	2025-02-12	mmcif	10157936	protein_prefix									
+8ZDR	2025-02-19	mmcif	913044	protein_prefix									
+8ZDY	2024-10-02	mmcif	2274970	protein_prefix									
+8ZEJ	2025-06-18	mmcif	18326525	protein_prefix									
+8ZFI	2025-06-18	mmcif	18419962	protein_prefix									
+8ZGR	2025-05-21	mmcif	22159903	protein_prefix									
+8ZGY	2025-05-21	mmcif	0	calendar_or_cif								IndexError	
+8ZH3	2025-05-21	mmcif	22720828	protein_prefix									
+8ZHB	2025-05-21	mmcif	22653489	protein_prefix									
+8ZHC	2025-05-21	mmcif	22805582	protein_prefix									
+8ZLU	2024-12-04	mmcif	2928084	protein_prefix									
+8ZM3	2024-12-11	mmcif	2916408	protein_prefix									
+8ZMH	2025-03-12	mmcif	415311	not_Xray									
+8ZMI	2025-03-12	mmcif	1017138	protein_prefix									
+8ZMJ	2025-03-12	mmcif	991116	protein_prefix									
+8ZMK	2025-03-12	mmcif	985067	protein_prefix									
+8ZNJ	2025-02-19			no_file									
+8ZNQ	2025-06-04	mmcif	1002088	not_Xray									
+8ZNR	2024-10-02	mmcif	2367871	protein_prefix									
+8ZOL	2024-12-11	mmcif	2102392	protein_prefix									
+8ZP7	2024-12-04	mmcif	2988615	protein_prefix									
+8ZP9	2024-12-11	mmcif	2068918	protein_prefix									
+8ZQ9	2025-02-05	mmcif	750541	protein_prefix									
+8ZQB	2025-06-04	mmcif	797838	protein_prefix									
+8ZQC	2025-06-04	mmcif	1046601	protein_prefix									
+8ZQH	2025-06-11	mmcif	1779600	protein_prefix									
+8ZQS	2025-06-11	mmcif	723323	protein_prefix									
+8ZTU	2025-03-19	mmcif	16340800	protein_prefix									
+8ZTV	2025-03-19	mmcif	16645110	protein_prefix									
+8ZTY	2025-04-23	mmcif	987978	protein_prefix									
+8ZWJ	2024-07-03	mmcif	342729	protein_prefix									
+8ZWK	2024-07-03	mmcif	343854	protein_prefix									
+8ZYC	2024-08-21	mmcif	831980	protein_prefix									
+8ZYD	2024-08-21	mmcif	832206	protein_prefix									
+9AR4	2025-02-26	mmcif	1555458	protein_prefix									
+9AR5	2025-02-26	mmcif	1415449	protein_prefix									
+9AR6	2025-02-26	mmcif	1524890	protein_prefix									
+9AR7	2025-02-26	mmcif	1459930	protein_prefix									
+9ASH	2024-08-14	mmcif	2407566	protein_prefix									
+9ASI	2024-08-14	mmcif	2649459	protein_prefix									
+9ASM	2024-09-04	mmcif	1470973	protein_prefix									
+9ASN	2024-09-04	mmcif	1475226	protein_prefix									
+9ASO	2024-09-04	mmcif	1248344	protein_prefix									
+9ASP	2024-09-04	mmcif	1519450	protein_prefix									
+9ASQ	2024-09-04	mmcif	1549986	protein_prefix									
+9AUF	2025-01-15	mmcif	867287	protein_prefix									
+9AUR	2024-09-04	mmcif	610373	protein_prefix									
+9AUS	2024-09-04	mmcif	1005058	protein_prefix									
+9AVR	2024-10-23	mmcif	831234	protein_prefix									
+9AX7	2024-09-18	mmcif	16248668	protein_prefix									
+9AX8	2024-09-18	mmcif	16588978	protein_prefix									
+9AXT	2024-10-16	mmcif	24209433	protein_prefix									
+9AXU	2024-10-16	mmcif	15303057	protein_prefix									
+9AXV	2024-10-16	mmcif	24945865	protein_prefix									
+9AZC	2025-04-30	mmcif	25765869	protein_prefix									
+9AZM	2025-04-30	mmcif	2951570	protein_prefix									
+9AZN	2025-04-30			no_file									
+9AZS	2025-04-30			no_file									
+9B00	2024-08-07	mmcif	39173231	protein_prefix									
+9B0F	2025-03-19			no_file									
+9B0G	2025-03-19			no_file									
+9B0H	2025-03-19			no_file									
+9B0J	2025-04-30			no_file									
+9B0L	2024-10-09	mmcif	862402	protein_prefix									
+9B0N	2025-04-30			no_file									
+9B0O	2025-04-30			no_file									
+9B0P	2025-03-19	mmcif	26403687	protein_prefix									
+9B0Q	2025-03-19	mmcif	52213170	protein_prefix									
+9B0R	2025-03-19			no_file									
+9B0S	2025-03-19	mmcif	51998290	protein_prefix									
+9B0W	2025-04-30			no_file									
+9B11	2025-04-30			no_file									
+9B1W	2025-03-26	mmcif	29747347	protein_prefix									
+9B1X	2025-03-26	mmcif	27087699	protein_prefix									
+9B1Y	2025-03-26	mmcif	18655143	protein_prefix									
+9B24	2025-03-26	mmcif	17103755	protein_prefix									
+9B2K	2025-03-26	mmcif	1161268	protein_prefix									
+9B83	2025-03-26	mmcif	962157	protein_prefix									
+9B84	2025-03-26	mmcif	1028315	protein_prefix									
+9B89	2025-03-26	mmcif	1067795	protein_prefix									
+9BCI	2024-11-27	mmcif	1524189	not_Xray									
+9BCT	2024-07-31	mmcif	4803361	protein_prefix									
+9BCU	2024-07-31	mmcif	4805489	protein_prefix									
+9BDC	2024-09-04			no_file									
+9BDD	2024-09-04			no_file									
+9BDL	2024-07-24	mmcif	26330458	protein_prefix									
+9BDN	2024-07-24	mmcif	26818439	protein_prefix									
+9BDP	2024-07-24	mmcif	27223481	protein_prefix									
+9BH5	2024-09-04	mmcif	36634069	protein_prefix									
+9BIH	2024-12-18	mmcif	1815881	protein_prefix									
+9BKD	2024-09-04	mmcif	8532438	protein_prefix									
+9BLF	2025-05-14	mmcif	1526246	protein_prefix									
+9BLM	2024-11-27	mmcif	2069075	not_Xray									
+9BLN	2024-09-04	mmcif	12687220	protein_prefix									
+9BS0	2024-12-25	mmcif	9214331	protein_prefix									
+9BS3	2024-09-25			no_file									
+9BS4	2024-09-25			no_file									
+9BS6	2025-05-28	mmcif	1522502	protein_prefix									
+9BSL	2024-12-25	mmcif	8430847	protein_prefix									
+9BSS	2024-12-25	mmcif	9184568	protein_prefix									
+9BUN	2024-06-05	mmcif	622863	assess	2.100	"[""FH8""]"	[]	monomeric	[48]	RhoBAST aptamer RNA in complex with 5(6)-carboxytetramethylrhodamine	152b989f6c14f544ec283ba2b0654c140cd8a78d34920d50025572104060bd1b		
+9BUP	2025-05-28	mmcif	22105727	protein_prefix									
+9BUQ	2025-05-28	mmcif	23857680	protein_prefix									
+9BUS	2025-05-28	mmcif	23636026	protein_prefix									
+9BUT	2025-05-28	mmcif	23852266	protein_prefix									
+9BUU	2025-05-28	mmcif	23615936	protein_prefix									
+9BVT	2024-10-02			no_file									
+9BW0	2024-10-02			no_file									
+9BWV	2025-05-14	mmcif	1746574	protein_prefix									
+9BWZ	2025-05-14	mmcif	1253217	protein_prefix									
+9BX0	2025-05-14	mmcif	1253347	protein_prefix									
+9BX1	2025-05-14	mmcif	1253178	protein_prefix									
+9BX4	2025-05-14	mmcif	1253070	protein_prefix									
+9BXE	2025-04-02	mmcif	1927586	not_Xray									
+9BZ0	2024-12-25			no_file									
+9BZ1	2024-11-27	mmcif	765878	assess	2.80	"[""5AC""]"	[]	dimeric	[89]	Cocrystal structure of Clostridium beijerinckii ZTP riboswitch with AICA	e9470af34fe673182b6a573d658e73728126b0e87af8eadedd68644a3445412b		
+9BZC	2024-11-27	mmcif	428535	assess	2.52	"[""AMZ""]"	[]	monomeric	[89]	Cocrystal structure of Clostridium beijerinckii ZTP riboswitch with ZMP and Cs	64081fd77fbb058b6df1df027ba3e62d86d6f32d98231c0ee397676a323e9ea6		
+9C0I	2024-09-04	mmcif	902888	protein_prefix									
+9C0J	2024-09-04	mmcif	836426	protein_prefix									
+9C2K	2025-05-28	mmcif	2254432	protein_prefix									
+9C3H	2024-12-04	mmcif	27749985	protein_prefix									
+9C3I	2024-12-04	mmcif	493738	protein_prefix									
+9C4G	2024-08-21	mmcif	10520924	protein_prefix									
+9C4H	2025-05-14	mmcif	6857506	protein_prefix									
+9C68	2024-10-30	mmcif	356141	protein_prefix									
+9C69	2024-10-30	mmcif	347074	protein_prefix									
+9C6I	2024-12-04	mmcif	957567	not_Xray									
+9C6J	2024-12-04	mmcif	955174	not_Xray									
+9C6K	2024-12-04	mmcif	272656	not_Xray									
+9C75	2025-05-28	mmcif	1104457	protein_prefix									
+9C77	2024-10-30	mmcif	3017676	protein_prefix									
+9C7A	2024-10-02	mmcif	611895	protein_prefix									
+9C7B	2024-10-02	mmcif	593002	protein_prefix									
+9C8K	2025-02-19	mmcif	16104545	protein_prefix									
+9C9P	2024-12-04	mmcif	1584815	protein_prefix									
+9CA4	2025-02-05	mmcif	711167	protein_prefix									
+9CAG	2025-02-05	mmcif	703601	protein_prefix									
+9CAI	2024-09-11	mmcif	39656386	protein_prefix									
+9CBU	2024-11-20	mmcif	1022973	not_Xray									
+9CBW	2024-11-20	mmcif	1021955	not_Xray									
+9CBX	2024-11-20	mmcif	1053384	not_Xray									
+9CBY	2024-11-20	mmcif	1059853	not_Xray									
+9CDB	2024-10-30	mmcif	3003084	protein_prefix									
+9CER	2024-09-11	mmcif	1642029	protein_prefix									
+9CES	2024-09-11	mmcif	1784847	protein_prefix									
+9CET	2024-09-11	mmcif	1814493	protein_prefix									
+9CEU	2024-09-11	mmcif	1664138	protein_prefix									
+9CEV	2024-09-11	mmcif	1753416	protein_prefix									
+9CEW	2024-09-11	mmcif	1889006	protein_prefix									
+9CEX	2024-09-11	mmcif	1676219	protein_prefix									
+9CEY	2024-09-11	mmcif	1009054	protein_prefix									
+9CEZ	2024-09-11	mmcif	1665467	protein_prefix									
+9CF0	2024-09-11	mmcif	2068337	protein_prefix									
+9CF1	2024-09-11	mmcif	2084174	protein_prefix									
+9CF2	2024-09-11	mmcif	2233422	protein_prefix									
+9CF3	2024-09-11	mmcif	2158412	protein_prefix									
+9CG5	2024-09-18	mmcif	16248011	protein_prefix									
+9CG6	2024-09-18	mmcif	16249151	protein_prefix									
+9CG7	2024-09-18	mmcif	16252554	protein_prefix									
+9CGU	2024-12-04	mmcif	1457688	protein_prefix									
+9CGV	2025-03-12	mmcif	2449286	protein_prefix									
+9CJH	2025-01-08	mmcif	2107264	protein_prefix									
+9CJI	2025-01-08	mmcif	2141769	protein_prefix									
+9CJJ	2025-01-08	mmcif	2117309	protein_prefix									
+9CL9	2024-07-24	mmcif	6464358	protein_prefix									
+9CMP	2024-12-11	mmcif	781251	protein_prefix									
+9CN3	2025-04-23	mmcif	12245206	protein_prefix									
+9CPD	2024-08-07	mmcif	1610218	not_Xray									
+9CPG	2024-08-07	mmcif	1670122	not_Xray									
+9CPI	2024-08-07	mmcif	1707110	not_Xray									
+9CPJ	2024-08-07	mmcif	1403174	not_Xray									
+9CPO	2024-07-31	mmcif	2541966	protein_prefix									
+9CSO	2025-05-14	mmcif	117747	no_ligand									
+9CSP	2025-05-14	mmcif	122069	no_ligand									
+9CSQ	2025-05-14	mmcif	114653	no_ligand									
+9CSR	2025-05-14	mmcif	117311	no_ligand									
+9CXF	2025-01-29	mmcif	532384	not_Xray									
+9D0J	2024-11-20	mmcif	39040663	protein_prefix									
+9D5J	2024-11-06	mmcif	1779236	protein_prefix									
+9D5K	2024-11-06	mmcif	1845582	protein_prefix									
+9D7R	2024-11-13	mmcif	37387386	protein_prefix									
+9D7S	2024-11-13	mmcif	37299550	protein_prefix									
+9D7T	2024-11-13	mmcif	37412792	protein_prefix									
+9D85	2024-12-18	mmcif	809921	protein_prefix									
+9D89	2025-01-22	mmcif	11204318	protein_prefix									
+9DCF	2025-03-26	mmcif	932913	protein_prefix									
+9DCH	2025-03-12	mmcif	3036045	protein_prefix									
+9DE5	2025-03-12	mmcif	644302	protein_prefix									
+9DE6	2025-03-12	mmcif	537395	no_ligand									
+9DE7	2025-03-12	mmcif	307350	no_ligand									
+9DE8	2025-03-12	mmcif	195814	no_ligand									
+9DFC	2024-11-20	mmcif	38280801	protein_prefix									
+9DFD	2024-11-20	mmcif	38255963	protein_prefix									
+9DFE	2024-11-20	mmcif	38969102	protein_prefix									
+9DIB	2025-04-09	mmcif	907811	no_ligand									
+9DID	2025-04-09	mmcif	882576	outside_scope									
+9DIG	2025-04-09	mmcif	728736	not_Xray									
+9DII	2025-04-09	mmcif	689646	not_Xray									
+9DLL	2024-09-25	mmcif	1796259	not_Xray									
+9DN4	2024-09-25	mmcif	1624669	protein_prefix									
+9DOU	2025-05-21	mmcif	1325633	protein_prefix									
+9DOW	2025-03-12	mmcif	1868852	protein_prefix									
+9DP9	2025-05-28	mmcif	1097510	not_Xray									
+9DPA	2025-03-12	mmcif	1713246	protein_prefix									
+9DPB	2025-03-12	mmcif	1886836	protein_prefix									
+9DPL	2025-03-12	mmcif	1921401	protein_prefix									
+9DR1	2024-10-09			no_file									
+9DRS	2025-02-12	mmcif	4389513	protein_prefix									
+9DRT	2025-06-04	mmcif	4871685	protein_prefix									
+9DRV	2025-02-12	mmcif	4410322	protein_prefix									
+9DSX	2025-06-04	mmcif	4909912	protein_prefix									
+9DTF	2025-06-04	mmcif	4451600	protein_prefix									
+9DTR	2024-12-25	mmcif	10764799	protein_prefix									
+9DTS	2025-03-12	mmcif	3238664	protein_prefix									
+9DTT	2024-10-23	mmcif	938639	protein_prefix									
+9DUK	2025-02-05	mmcif	5741276	protein_prefix									
+9DUL	2025-02-05	mmcif	5794610	protein_prefix									
+9DXL	2024-10-23	mmcif	445184	assess	2.80	"[""A1BC9""]"	[]	monomeric	[48]	RhoBAST RNA aptamer in complex with the SpyRho555 analogue, MaP555	0c17f919611d2fa940009f48c6f00d06f633673e028926aa47270afce041fc81		
+9DYG	2024-11-13	mmcif	4935795	protein_prefix									
+9E6Q	2024-11-20	mmcif	14012372	protein_prefix									
+9E71	2024-11-20	mmcif	20569672	protein_prefix									
+9E7D	2025-05-28	mmcif	2132744	protein_prefix									
+9E7E	2025-05-28	mmcif	4282923	protein_prefix									
+9E7F	2024-11-20	mmcif	20597986	protein_prefix									
+9E7G	2025-05-28	mmcif	1102614	protein_prefix									
+9EAK	2025-06-18	mmcif	1532491	protein_prefix									
+9ECQ	2025-04-16	mmcif	755750	not_Xray									
+9ECR	2025-04-16	mmcif	1119917	not_Xray									
+9ED9	2025-06-18	mmcif	1525341	protein_prefix									
+9EDA	2025-06-18	mmcif	1396912	protein_prefix									
+9EDB	2025-06-18	mmcif	1437092	protein_prefix									
+9EGX	2024-12-18			no_file									
+9EGY	2024-12-18			no_file									
+9EGZ	2024-12-18			no_file									
+9EH0	2024-12-18			no_file									
+9EH1	2024-12-18			no_file									
+9EH2	2024-12-18			no_file									
+9EHZ	2025-03-05			no_file									
+9EI1	2025-03-05			no_file									
+9EI3	2025-03-05			no_file									
+9EI4	2025-03-05			no_file									
+9ELY	2025-04-23	mmcif	473546	not_Xray									
+9EN6	2024-05-01	mmcif	217090	no_ligand									
+9ENB	2024-07-10	mmcif	954675	protein_prefix									
+9ENC	2024-07-10	mmcif	722682	protein_prefix									
+9ENE	2024-07-10	mmcif	940775	protein_prefix									
+9ENF	2024-07-10	mmcif	925567	protein_prefix									
+9EOW	2024-06-19	mmcif	847795	not_Xray									
+9ER2	2024-12-04			no_file									
+9ERE	2024-12-11	mmcif	1607814	protein_prefix									
+9ERF	2024-12-11	mmcif	1596205	protein_prefix									
+9ESH	2024-12-25	mmcif	10541931	protein_prefix									
+9ESI	2024-12-25	mmcif	11354413	protein_prefix									
+9EWW	2025-04-16	mmcif	397875	not_Xray									
+9EY0	2024-11-13	mmcif	1819444	protein_prefix									
+9EY1	2024-11-13	mmcif	1853227	protein_prefix									
+9EY2	2024-11-27	mmcif	1814820	protein_prefix									
+9EYI	2024-10-02	mmcif	1087682	protein_prefix									
+9EYJ	2024-10-02	mmcif	556901	protein_prefix									
+9EYK	2024-10-02	mmcif	832710	protein_prefix									
+9F0J	2025-02-26	mmcif	1295114	protein_prefix									
+9F1B	2024-08-21	mmcif	29079751	protein_prefix									
+9F1C	2024-08-21	mmcif	29596748	protein_prefix									
+9F1D	2024-08-21	mmcif	29443201	protein_prefix									
+9F1U	2025-02-26	mmcif	1342085	protein_prefix									
+9F20	2025-02-26	mmcif	1365047	protein_prefix									
+9F2L	2025-02-26	mmcif	1372552	protein_prefix									
+9F2R	2024-09-18	mmcif	2244336	protein_prefix									
+9F2W	2025-02-26	mmcif	1338390	protein_prefix									
+9F37	2024-09-18	mmcif	2223553	protein_prefix									
+9F3P	2025-02-26	mmcif	1353927	protein_prefix									
+9F58	2025-03-26	mmcif	16252542	protein_prefix									
+9F67	2024-12-25	mmcif	984274	protein_prefix									
+9F7M	2024-12-04	mmcif	2503343	protein_prefix									
+9F9S	2024-12-04	mmcif	50652238	protein_prefix									
+9FBV	2024-06-26	mmcif	16263821	protein_prefix									
+9FCO	2025-03-19	mmcif	4355713	protein_prefix									
+9FCV	2025-02-12	mmcif	2204351	protein_prefix									
+9FD2	2024-11-13			no_file									
+9FDA	2025-03-19	mmcif	4428443	protein_prefix									
+9FHL	2025-01-15	mmcif	7441553	protein_prefix									
+9FI8	2024-12-11	mmcif	4412466	protein_prefix									
+9FIA	2024-12-11	mmcif	9555310	protein_prefix									
+9FIB	2025-03-19	mmcif	4555201	protein_prefix									
+9FM4	2025-05-07	mmcif	1490112	not_Xray									
+9FMD	2024-07-10	mmcif	15944808	protein_prefix									
+9FN2	2025-01-22	mmcif	801587	assess	2.90	"[""SAH""]"	"[""A1IEA"", ""GDP""]"	monomeric	[58]	Crystal structure of the alkyltransferase ribozyme SAMURI co-crystallized with SAM	f24744bec6075289093f1ae73e4d769aeeb0a4732958dc0494aed93f5416c7a0		
+9FN3	2025-02-05	mmcif	654818	assess	2.90	"[""A1IY6""]"	"[""A1ID5"", ""GDP""]"	monomeric	[58]	Crystal structure of the alkyltransferase ribozyme SAMURI co-crystalized with ProSeDMA	02b071af9da034da5aa5134b7489406d249af0f3a29847d5f58709bb94d8474b		
+9FNY	2025-01-15	mmcif	14465564	protein_prefix									
+9FNZ	2025-01-15	mmcif	14464922	protein_prefix									
+9FO0	2025-01-15	mmcif	6750471	protein_prefix									
+9FO8	2024-11-06	mmcif	842156	not_Xray									
+9FO9	2024-11-06	mmcif	970767	not_Xray									
+9FPY	2025-06-25	mmcif	9551739	protein_prefix									
+9FPZ	2024-07-03	mmcif	3796398	protein_prefix									
+9FQ0	2024-07-03	mmcif	4026108	protein_prefix									
+9FQ6	2025-06-25	mmcif	11181753	protein_prefix									
+9FRA	2025-01-15	mmcif	7706912	protein_prefix									
+9FRK	2025-01-15	mmcif	7667652	protein_prefix									
+9FRL	2025-01-15	mmcif	7545689	protein_prefix									
+9FS6	2025-01-15	mmcif	7593944	protein_prefix									
+9FS8	2025-01-15	mmcif	7645921	protein_prefix									
+9FSF	2025-01-15	mmcif	7635288	protein_prefix									
+9FVD	2024-10-09	mmcif	1285693	protein_prefix									
+9FY0	2025-01-15	mmcif	7735448	protein_prefix									
+9G06	2025-03-19	mmcif	6612150	protein_prefix									
+9G1V	2025-06-18			no_file									
+9G1X	2025-06-18			no_file									
+9G1Z	2025-04-23	mmcif	22292273	protein_prefix									
+9G23	2025-06-18			no_file									
+9G24	2025-06-18			no_file									
+9G25	2025-06-18	mmcif	3731554	protein_prefix									
+9G26	2025-06-18			no_file									
+9G27	2025-06-18			no_file									
+9G28	2025-06-18	mmcif	3313447	protein_prefix									
+9G29	2025-06-18			no_file									
+9G2B	2025-06-18			no_file									
+9G2C	2025-06-18			no_file									
+9G30	2025-04-23	mmcif	22675662	protein_prefix									
+9G33	2025-06-18	mmcif	24563258	protein_prefix									
+9G5B	2025-04-23	mmcif	7656416	protein_prefix									
+9G5C	2025-04-23	mmcif	7577415	protein_prefix									
+9G5D	2025-04-23	mmcif	7699622	protein_prefix									
+9G5E	2025-04-23	mmcif	7720498	protein_prefix									
+9G6J	2025-04-23	mmcif	22677064	protein_prefix									
+9G6K	2024-12-11	mmcif	19601339	protein_prefix									
+9G7C	2024-10-30	mmcif	2210551	not_Xray									
+9G8M	2024-10-23	mmcif	31320322	protein_prefix									
+9G8N	2024-10-16	mmcif	3731131	protein_prefix									
+9G8O	2024-10-16	mmcif	13907438	protein_prefix									
+9G8P	2024-10-16	mmcif	3729726	protein_prefix									
+9G9A	2025-01-29	mmcif	1859741	protein_prefix									
+9G9B	2025-01-29	mmcif	2374719	protein_prefix									
+9G9C	2025-02-05	mmcif	2125883	protein_prefix									
+9G9D	2025-02-05	mmcif	2438432	protein_prefix									
+9G9E	2025-01-29	mmcif	2101973	protein_prefix									
+9G9F	2025-01-29	mmcif	2181529	protein_prefix									
+9G9G	2025-01-29	mmcif	2504770	protein_prefix									
+9G9H	2025-01-29	mmcif	2334061	protein_prefix									
+9G9I	2025-01-29	mmcif	2234073	protein_prefix									
+9G9J	2025-01-29	mmcif	2192128	protein_prefix									
+9G9K	2025-01-29	mmcif	2487639	protein_prefix									
+9GAN	2025-01-15	mmcif	519807	protein_prefix									
+9GAP	2025-01-15	mmcif	520439	protein_prefix									
+9GAQ	2025-01-15	mmcif	485404	protein_prefix									
+9GAS	2025-01-15	mmcif	532131	protein_prefix									
+9GAT	2025-01-15	mmcif	2722248	protein_prefix									
+9GAV	2025-01-15	mmcif	956909	protein_prefix									
+9GBW	2025-02-05	mmcif	1687432	protein_prefix									
+9GBZ	2025-02-05	mmcif	561235	protein_prefix									
+9GC0	2025-02-05	mmcif	1090068	protein_prefix									
+9GCH	2024-11-20	mmcif	1253603	protein_prefix									
+9GCL	2025-02-05	mmcif	950320	protein_prefix									
+9GCM	2025-02-05	mmcif	564074	protein_prefix									
+9GFT	2025-02-12	mmcif	34334048	protein_prefix									
+9GGR	2025-02-12	mmcif	34628880	protein_prefix									
+9GHA	2025-03-26	mmcif	16695909	protein_prefix									
+9GHB	2025-03-26	mmcif	16721006	protein_prefix									
+9GHC	2025-03-26	mmcif	16869136	protein_prefix									
+9GHD	2025-03-26	mmcif	16549027	protein_prefix									
+9GHE	2025-03-26	mmcif	17816871	protein_prefix									
+9GHF	2025-03-26	mmcif	16602877	protein_prefix									
+9GHG	2025-03-26	mmcif	17856687	protein_prefix									
+9GHH	2025-03-26	mmcif	16703698	protein_prefix									
+9GJU	2025-03-05	mmcif	2494321	protein_prefix									
+9GMO	2024-10-02	mmcif	16980508	protein_prefix									
+9GMS	2025-06-25	mmcif	3165669	protein_prefix									
+9GMT	2025-06-25	mmcif	1657287	protein_prefix									
+9GMW	2024-12-11	mmcif	1608326	protein_prefix									
+9GMX	2024-12-11	mmcif	1606053	protein_prefix									
+9GR1	2024-11-20	mmcif	18008660	protein_prefix									
+9GS9	2024-10-16	mmcif	3319606	protein_prefix									
+9GU5	2025-02-05	mmcif	1359071	protein_prefix									
+9GUP	2024-11-20	mmcif	6214050	protein_prefix									
+9GUQ	2024-11-20	mmcif	6428219	protein_prefix									
+9GUR	2024-11-20			no_file									
+9GUS	2024-11-20	mmcif	6421165	protein_prefix									
+9GUT	2024-11-20	mmcif	6837878	protein_prefix									
+9GUU	2024-11-20	mmcif	6362234	protein_prefix									
+9GUV	2024-11-20	mmcif	6511595	protein_prefix									
+9GUW	2024-11-20	mmcif	9192028	protein_prefix									
+9GUX	2024-11-20	mmcif	9266251	protein_prefix									
+9GXX	2025-05-28	mmcif	18024098	protein_prefix									
+9GY4	2025-05-14	mmcif	19663794	protein_prefix									
+9H0L	2025-05-28	mmcif	17768779	protein_prefix									
+9H1K	2025-04-23	mmcif	696179	protein_prefix									
+9H3K	2025-01-22	mmcif	4310945	protein_prefix									
+9H3L	2025-01-22	mmcif	5965581	protein_prefix									
+9H3M	2025-01-22	mmcif	5920155	protein_prefix									
+9H3N	2025-01-22	mmcif	5836804	protein_prefix									
+9H3O	2025-01-22	mmcif	6631383	protein_prefix									
+9H3P	2025-01-22	mmcif	7822307	protein_prefix									
+9H3Q	2025-01-22	mmcif	8303876	protein_prefix									
+9H3R	2025-01-22	mmcif	8521252	protein_prefix									
+9H3S	2025-01-22	mmcif	9116520	protein_prefix									
+9H3T	2025-01-22	mmcif	7280184	protein_prefix									
+9H3U	2025-01-22	mmcif	7937622	protein_prefix									
+9H3V	2025-01-22	mmcif	8356283	protein_prefix									
+9H3W	2025-01-22	mmcif	8728231	protein_prefix									
+9H3X	2025-01-29	mmcif	8877038	protein_prefix									
+9H3Y	2025-01-22	mmcif	9735752	protein_prefix									
+9H3Z	2025-01-22	mmcif	9903111	protein_prefix									
+9H45	2025-02-05	mmcif	455098	protein_prefix									
+9H82	2024-12-04	mmcif	252209	not_Xray									
+9H83	2024-12-04	mmcif	429866	not_Xray									
+9H86	2024-12-04	mmcif	1058429	not_Xray									
+9H8A	2024-12-04	mmcif	1067859	not_Xray									
+9H90	2025-05-21	mmcif	5336951	protein_prefix									
+9H91	2025-05-21	mmcif	9605976	protein_prefix									
+9HA1	2025-01-22	mmcif	5694820	protein_prefix									
+9HA2	2025-01-22	mmcif	5694657	protein_prefix									
+9HA3	2025-01-22	mmcif	5856554	protein_prefix									
+9HA4	2025-01-29	mmcif	6688772	protein_prefix									
+9HA5	2025-01-22	mmcif	6705710	protein_prefix									
+9HA6	2025-01-22	mmcif	9950964	protein_prefix									
+9HA7	2025-01-22	mmcif	6603212	protein_prefix									
+9HAI	2025-01-22	mmcif	6012059	protein_prefix									
+9HAL	2025-01-22	mmcif	4158161	protein_prefix									
+9HAM	2025-01-22	mmcif	5789886	protein_prefix									
+9HBR	2025-03-12			no_file									
+9HBS	2025-03-12			no_file									
+9HBT	2025-03-12			no_file									
+9HBU	2025-03-12			no_file									
+9HBV	2025-03-12	mmcif	638825	protein_prefix									
+9HBW	2025-03-12	mmcif	1154736	protein_prefix									
+9HBX	2025-03-12			no_file									
+9HBY	2025-03-12			no_file									
+9HBZ	2025-03-12	mmcif	1665786	protein_prefix									
+9HC4	2025-03-26	mmcif	15260228	protein_prefix									
+9HCC	2025-06-18	mmcif	19177964	protein_prefix									
+9HCD	2025-06-11	mmcif	19495626	protein_prefix									
+9HCE	2025-06-18	mmcif	17539065	protein_prefix									
+9HCG	2025-06-18	mmcif	21373469	protein_prefix									
+9HCH	2025-06-18	mmcif	21593687	protein_prefix									
+9HDO	2025-03-12			no_file									
+9HDP	2025-03-12			no_file									
+9HDQ	2025-03-12			no_file									
+9HDR	2025-03-12			no_file									
+9HFM	2025-04-23	mmcif	7420517	protein_prefix									
+9HFN	2025-04-23	mmcif	7812434	protein_prefix									
+9HFO	2025-04-23	mmcif	7992846	protein_prefix									
+9HNY	2025-03-26	mmcif	50365475	protein_prefix									
+9HQV	2025-06-11	mmcif	27703240	protein_prefix									
+9I05	2025-06-11	mmcif	36862810	protein_prefix									
+9I8B	2025-03-12	mmcif	1141925	not_Xray									
+9II7	2025-06-11			no_file									
+9IIY	2024-11-13	mmcif	692804	protein_prefix									
+9IIZ	2024-11-13	mmcif	536931	protein_prefix									
+9IJ0	2024-11-13	mmcif	786183	protein_prefix									
+9IJ1	2024-11-13	mmcif	834861	protein_prefix									
+9IJ2	2024-11-13	mmcif	500585	protein_prefix									
+9IJ3	2024-11-13	mmcif	826103	protein_prefix									
+9IJ4	2025-01-22	mmcif	835642	protein_prefix									
+9IJ5	2024-11-13	mmcif	838569	protein_prefix									
+9IKZ	2025-06-18	mmcif	2409314	protein_prefix									
+9IMB	2025-01-08	mmcif	1603302	protein_prefix									
+9IO0	2025-04-02	mmcif	728572	not_Xray									
+9IO1	2025-04-02	mmcif	717001	not_Xray									
+9IOA	2025-05-14	mmcif	5517193	protein_prefix									
+9IOB	2025-05-14	mmcif	8237460	protein_prefix									
+9IOR	2025-04-02	mmcif	727177	not_Xray									
+9IOS	2025-04-02	mmcif	727530	not_Xray									
+9IOU	2025-04-02	mmcif	722769	not_Xray									
+9IS7	2025-02-12	mmcif	1691885	not_Xray									
+9ISV	2025-03-19	mmcif	808076	not_Xray									
+9IWF	2025-06-04	mmcif	401010	assess	2.06	"[""GTP"", ""XAN""]"	[]	monomeric	[69]	crystal structure of P. beijingensis xanthine-II riboswitch in complex with xanthine	37a10a50c98ae3d1ea345e25de462fc2189c7b12dd1e3b7246304c9c88ec12aa		
+9IWG	2025-06-04	mmcif	433541	assess	2.48	"[""GTP"", ""XAN""]"	[]	monomeric	[69]	crystal structure of xanthine-II ML2/3 in complex with xanthine	fa65fe5242edc66fa710356ae0d4d584b2ed89a82ff1d8c8bd9bccfc8ef401ac		
+9IZM	2025-06-11	mmcif	804022	protein_prefix									
+9IZP	2025-06-11	mmcif	845618	protein_prefix									
+9IZQ	2025-06-11	mmcif	934366	protein_prefix									
+9IZR	2025-06-11	mmcif	942901	protein_prefix									
+9IZS	2025-06-11	mmcif	947534	protein_prefix									
+9J09	2025-06-04	mmcif	665658	protein_prefix									
+9J0N	2025-02-05			no_file									
+9J0O	2025-02-05			no_file									
+9J0P	2025-02-05			no_file									
+9J1M	2025-03-19	mmcif	18209042	protein_prefix									
+9J3R	2025-03-19	mmcif	3984636	not_Xray									
+9J3T	2025-03-19	mmcif	9070551	not_Xray									
+9J6P	2025-01-15	mmcif	166964	assess	2.49	"[""A1L3Y""]"	[]	dimeric	[22]	pre-mir-125a internal loop in complex with G-clamp	491f711df5796f6db7acdc3f15b39a31d1658e431524a50d1aafa8de2be29f07		
+9J6Y	2025-03-19	mmcif	6844770	not_Xray									
+9J89	2025-06-25	mmcif	613818	protein_prefix									
+9J8G	2025-06-25			no_file									
+9J8P	2025-01-01	mmcif	907916	protein_prefix									
+9J9H	2025-06-04	mmcif	23249973	protein_prefix									
+9J9I	2025-06-04	mmcif	22981083	protein_prefix									
+9JA1	2024-09-04			no_file									
+9JGM	2025-06-04	mmcif	1987419	no_ligand									
+9JKD	2025-03-26	mmcif	720890	protein_prefix									
+9JM0	2024-12-18			no_file									
+9JSB	2025-04-02	mmcif	1255293	protein_prefix									
+9JSP	2025-04-02	mmcif	699340	protein_prefix									
+9JSZ	2025-04-02			no_file									
+9JT2	2025-04-02			no_file									
+9JVN	2024-11-06			no_file									
+9JXS	2024-12-11	mmcif	3041470	protein_prefix									
+9K2G	2025-04-16			no_file									
+9K36	2025-04-16			no_file									
+9K38	2025-04-16			no_file									
+9K39	2025-04-16			no_file									
+9K3B	2025-04-16			no_file									
+9K3U	2025-04-16			no_file									
+9K3V	2025-04-16	mmcif	6758709	protein_prefix									
+9K6P	2025-06-25	mmcif	727676	protein_prefix									
+9K6Q	2025-06-25	mmcif	725731	protein_prefix									
+9K6R	2025-06-25	mmcif	551788	protein_prefix									
+9K6S	2025-06-25	mmcif	535130	protein_prefix									
+9K6T	2025-06-25	mmcif	537191	protein_prefix									
+9K7R	2025-02-19	mmcif	105319	other_polymer									
+9K8Z	2025-02-19	mmcif	107339	other_polymer									
+9KAD	2025-01-22	mmcif	822130	not_Xray									
+9KKZ	2025-02-19	mmcif	104498	other_polymer									
+9KL1	2025-02-19	mmcif	102713	other_polymer									
+9KPH	2025-03-19	mmcif	1108993	not_Xray									
+9KPO	2025-03-19	mmcif	1104380	not_Xray									
+9KZP	2024-12-25			no_file									
+9L09	2025-03-19	mmcif	1243114	protein_prefix									
+9L0R	2025-03-19	mmcif	16895393	not_Xray									
+9L12	2025-06-11	mmcif	3189219	protein_prefix									
+9L5R	2025-03-12	mmcif	13606476	protein_prefix									
+9L5S	2025-03-12	mmcif	10871711	protein_prefix									
+9L5T	2025-03-12	mmcif	11566824	protein_prefix									
+9L6X	2025-04-02	mmcif	785878	protein_prefix									
+9L6Y	2025-04-02	mmcif	411651	protein_prefix									
+9LCR	2025-03-19	mmcif	1749933	not_Xray									
+9LKT	2025-04-16			no_file									
+9LMF	2025-03-19	mmcif	7061095	not_Xray									
+9LPC	2025-05-07	mmcif	1551668	protein_prefix									
+9LXN	2025-04-16			no_file									
+9LXO	2025-04-16			no_file									
+9MCW	2025-04-23	mmcif	1461667	not_Xray									
+9MDS	2025-04-30	mmcif	10497440	not_Xray									
+9MDW	2025-05-14	mmcif	119357	no_ligand									
+9MDX	2025-05-14	mmcif	111355	no_ligand									
+9MDY	2025-05-14	mmcif	124808	no_ligand									
+9MEE	2025-04-30	mmcif	24218213	not_Xray									
+9MJ5	2025-02-19			no_file									
+9MM6	2025-06-04	mmcif	9301208	not_Xray									
+9MME	2025-06-04	mmcif	9831246	not_Xray									
+9MMG	2025-06-04	mmcif	1052600	not_Xray									
+9MOR	2025-02-05	mmcif	17223216	protein_prefix									
+9MQ4	2025-02-05	mmcif	17389361	protein_prefix									
+9MQS	2025-04-30	mmcif	620478	not_Xray									
+9MQT	2025-04-30	mmcif	670099	not_Xray									
+9MQU	2025-04-30	mmcif	670570	not_Xray									
+9MTP	2025-06-18	mmcif	37791815	protein_prefix									
+9MTQ	2025-06-18	mmcif	37837706	protein_prefix									
+9MTR	2025-06-18	mmcif	37379240	protein_prefix									
+9MTS	2025-06-18	mmcif	37203594	protein_prefix									
+9MTT	2025-06-18	mmcif	37517094	protein_prefix									
+9MTY	2025-03-05	mmcif	827907	protein_prefix									
+9MU8	2025-05-14			no_file									
+9MU9	2025-02-19			no_file									
+9MUD	2025-04-16	mmcif	6241839	protein_prefix									
+9MUE	2025-04-16	mmcif	908023	protein_prefix									
+9MUJ	2025-04-23	mmcif	644690	protein_prefix									
+9MUO	2025-04-16	mmcif	903620	protein_prefix									
+9MW6	2025-03-12	mmcif	631691	protein_prefix									
+9MW7	2025-03-12	mmcif	654258	protein_prefix									
+9MW8	2025-03-12	mmcif	736262	protein_prefix									
+9MW9	2025-04-16	mmcif	4595758	protein_prefix									
+9MX3	2025-03-12	mmcif	676200	protein_prefix									
+9MX5	2025-03-12	mmcif	743122	protein_prefix									
+9N2B	2025-03-19	mmcif	16833564	protein_prefix									
+9N2C	2025-03-19	mmcif	16796095	protein_prefix									
+9N69	2025-04-23			no_file									
+9N6B	2025-04-23			no_file									
+9N6C	2025-04-23			no_file									
+9NJF	2025-04-02	mmcif	19073089	protein_prefix									
+9NJV	2025-04-02	mmcif	18034668	protein_prefix									
+9NKL	2025-04-02	mmcif	18070286	protein_prefix									
+9NL2	2025-06-18	mmcif	1436631	protein_prefix									
+9NL3	2025-06-18	mmcif	1422086	protein_prefix									
+9NL4	2025-06-18	PDB_RNA	1272596	protein_prefix									
+9NL5	2025-04-02	mmcif	18767509	protein_prefix									
+9NL6	2025-04-02	mmcif	18870863	protein_prefix									
+9NL7	2025-04-02	mmcif	18874438	protein_prefix									
+9NLB	2025-04-02	mmcif	18919722	protein_prefix									
+9NLE	2025-04-02	mmcif	18928673	protein_prefix									
+9NLF	2025-04-02	mmcif	18910988	protein_prefix									
+9NLH	2025-04-02	mmcif	18833000	protein_prefix									
+9NLJ	2025-04-02	mmcif	18843651	protein_prefix									
+9NLQ	2025-04-02	mmcif	18899456	protein_prefix									
+9NLS	2025-04-02	mmcif	18900012	protein_prefix									
+9NLV	2025-05-14	mmcif	4306876	protein_prefix									
+9NLX	2025-05-14	mmcif	2154042	protein_prefix									
+9NO7	2025-06-18	mmcif	18872620	protein_prefix									
+9NPX	2025-06-11	mmcif	5890705	protein_prefix									
+9NPY	2025-06-11	mmcif	3199954	protein_prefix									
+9NVU	2025-05-21	mmcif	1867011	protein_prefix									
+9O3H	2025-06-25	mmcif	39290069	protein_prefix									
+9O3I	2025-06-25	mmcif	39004785	protein_prefix									
+9O3J	2025-06-25	mmcif	39352474	protein_prefix									
+9O3K	2025-06-25	mmcif	38864419	protein_prefix									
+9O3L	2025-06-25	mmcif	37636324	protein_prefix									
+9OFV	2025-06-11	mmcif	21195734	protein_prefix									
+9Q87	2025-05-14	mmcif	23885573	protein_prefix									
+9QEG	2025-06-04	mmcif	17177874	protein_prefix									
+9QEH	2025-06-04	mmcif	10975347	protein_prefix									
+9QIW	2025-04-30	mmcif	16663733	protein_prefix									
+9QRP	2025-05-14	mmcif	2013193	protein_prefix									
+9QT5	2025-05-14	mmcif	9888487	protein_prefix									
+9UDI	2025-06-04	mmcif	639664	protein_prefix									
+9UHT	2025-06-11	mmcif	2427089	protein_prefix									
+9VD9	2025-06-25	PDB_RNA	14243743	protein_prefix									

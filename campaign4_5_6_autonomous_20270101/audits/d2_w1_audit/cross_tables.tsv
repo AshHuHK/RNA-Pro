@@ -1,0 +1,5 @@
+file	n	fields	ndiff	sample
+rank/targets.tsv	64	2240	0	[]
+direction_target.tsv	544	6528	0	[]
+rank/effects.tsv	144	1572	0	[]
+direction.tsv	102	1020	0	[]

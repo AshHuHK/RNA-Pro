@@ -1,0 +1,16 @@
+idx	pdb	ordinal1	assembly1	L	missing	mods	links	alt	context	family	scope	name	cif
+1	8UPT	2024-01-10	"[[""A"", ""1""]]"	71	[]	[]	[]	0	[]	tRNAPyl	standard	fb01	1db45fe20277060a67da673400fc7453cad84de99ab61e3ccd606b4c728aa1e5
+2	9BUN	2024-06-05	"[[""A"", ""1""]]"	48	[]	[]	[]	0	"[""FH8"", ""IRI""]"	RhoBAST	standard	fb02	152b989f6c14f544ec283ba2b0654c140cd8a78d34920d50025572104060bd1b
+3	8FB3	2023-02-22	"[[""A"", ""1""]]"	34	[]	[]	[]	0	"[""MG"", ""PRF""]"	preQ1	standard	fb03	10bd2552773636e833c647206271a15b60b6ebcc61fd4003bc506583299806e0
+4	8V1I	2024-07-10	"[[""A"", ""1""]]"	57	[13]	"[[1, ""GTP""]]"	"[[12, ""missing""], [13, ""missing""]]"	0	"[""ACT"", ""CA"", ""EDO""]"	mascRNA	incomplete		2bc85517c626306f9b0a12c977f2ca96fa6c92234bd8fab7957207689b84be02
+5	8V1H	2024-07-10	"[[""A"", ""1""]]"	75	[34, 35, 36]	"[[1, ""GTP""]]"	"[[33, ""missing""], [34, ""missing""], [35, ""missing""], [36, ""missing""]]"	0	"[""NA""]"	mascRNA	incomplete		268f4ebc729c8f34ee50f7aea4837db18e7c80a6e6fcab8099ff10d6c23746ca
+6	8ITS	2024-03-27	"[[""A"", ""1""]]"	46	[]	[]	[]	0	"[""MG""]"	DUF3268	standard	fb04	de6e292f713c23c0e3af8e5081ef2821af469d4ef1de85f36af8d25e9b82c951
+7	8HB8	2023-03-22	"[[""A"", ""1""]]"	55	[]	[]	[]	0	"[""BA"", ""NMN""]"	NAD-II	standard	fb05	ba779d2f81e74c7db6e010ba641063cc3af2b8295dad5eae6071772b19a1fe12
+8	8FZA	2023-08-30	"[[""A"", ""1""]]"	30	[1]	[]	[]	0	"[""MN"", ""PRF""]"	preQ1	incomplete		d442f666a652dea1f527ae469de0672f5d63ae359cb0566da3201d107719912d
+9	7WII	2023-01-18	"[[""A"", ""1""]]"	50	[]	"[[1, ""GTP""]]"	[]	0	"[""NPR""]"	THF-II	terminal_GTP	fb06	dd8fdf752f46f3ab5dbcaac4179ccd0fa5680b250db0ffcfefab2f06888837a7
+10	7WIA	2023-01-18	"[[""A"", ""1""]]"	50	[]	"[[1, ""GTP""]]"	[]	0	[]	THF-II	terminal_GTP	fb07	5755988c4439e6cf91b578c5f118870bad1927697c8ca5e597985f0aad225c62
+11	8XZR	2024-07-24	"[[""A"", ""1""]]"	53	[]	"[[1, ""GTP""]]"	[]	0	"[""ANG"", ""MG"", ""SPM""]"	folE	terminal_GTP	fb08	fd2a47573e15b28097b5018036c700de477c482e2b9c7193b7f0f8ff0e872d3a
+12	7SXP	2023-05-31	"[[""A"", ""1""]]"	22	[1, 7, 8]	[]	"[[7, ""missing""], [8, ""missing""]]"	0	"[""CAD"", ""K""]"	NRAS	incomplete		d5ebecb821d0b64c70cfd701906f65cd83bcce15844cbde59b81363484bdc1c6
+13	9G7C	2024-10-30	"[[""A"", ""1""]]"	224	[]	[]	[]	0	[]	raiA	standard	fb09	a3ec3eb1771dc883afe6ead5fd18973f941132fbe28487922aab34c124ac3c66
+14	7ZJ4	2023-04-19	"[[""A"", ""1""]]"	374	[1]	[]	"[[1, ""missing""]]"	0	"[""1TU"", ""J93"", ""K""]"	FRET_tile	incomplete		7ad7ab097656a91f239d8208d5d98ba7e2d33f2e42804da3461f5347130b3207
+15	8UTG	2024-06-19	"[[""A"", ""1""]]"	21	[]	[]	[]	0	"[""K"", ""NH4""]"	excluded	exclude		8924750d38695eeff000d727a5e9bd505d41747efb4a92df3d13563a5f74920f

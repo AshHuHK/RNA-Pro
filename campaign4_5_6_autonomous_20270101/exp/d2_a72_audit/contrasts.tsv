@@ -1,0 +1,17 @@
+partition	stream	block	id1	id2	ccd1	ccd2	matched_size	matched_charge	matched_copies	matched	n_permutations	min_symmetric_diff	union_at_min
+train	RNP	1EUY	2DRA	2DVI	ATP	CTP	1	1	1	1	1	0	3
+train	RNA	3D0U	3D0U	4ERJ	LYS	ACA	1	0	1	0	1	1	9
+train	RNA	2GIS	3GX2	3GX3	SFG	SAH	1	1	1	1	1	3	15
+train	RNA	2GIS	3GX2	3GX5	SFG	SAM	1	1	1	1	1	1	15
+train	RNA	2GIS	3GX2	3GX6	SFG	SAM	1	1	1	1	1	2	15
+train	RNA	2GIS	3GX3	3GX5	SAH	SAM	1	1	1	1	1	2	15
+train	RNA	2GIS	3GX3	3GX6	SAH	SAM	1	1	1	1	1	1	14
+train	RNP	1EUY	3OV7	3OVA	ATP	APC	1	1	1	1	2	0	6
+train	RNA	6QIR	6QIR	6QIV	J48	J4H	1	1	1	1	2	0	10
+train	RNA	6QIR	6QIS	6QIV	J48	J4H	1	1	1	1	2	0	10
+internal_dev	RNA	4LVW	4LVW	4LVX	7DG	H4B	0	1	1	0	1	1	15
+internal_dev	RNA	4LVW	4LVW	4LVZ	7DG	6AP	1	1	0	0	1	6	14
+internal_dev	RNA	4LVW	4LVW	4LW0	7DG	ADE	1	1	0	0	1	6	14
+internal_dev	RNA	4LVW	4LVX	4LVZ	H4B	6AP	0	1	0	0	1	7	15
+internal_dev	RNA	4LVW	4LVX	4LW0	H4B	ADE	0	1	0	0	1	7	15
+internal_dev	RNA	4LVW	4LVZ	4LW0	6AP	ADE	1	1	1	1	1	0	8

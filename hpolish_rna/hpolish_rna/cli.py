@@ -20,7 +20,9 @@ def parser():
     a.add_argument('--cif',required=True,type=Path)
     a.add_argument('--ref',type=Path,help='Optional separate CIF for matched C1-prime comparison only')
     for cmd in (p,b):
-        cmd.add_argument('--mode',choices=tuple(MODES),default='v31')
+        cmd.add_argument('--mode',choices=tuple(MODES),default=None)
+        cmd.add_argument('--rnp-sidechain',choices=['off','on'],default=None,
+                         help='Permit bounded CB-distal motions in V4.2 (default off)')
         cmd.add_argument('--device',choices=['cpu','cuda'],default='cpu')
         cmd.add_argument('--force',action='store_true',help='Replace existing output files')
     for cmd in (a,p):
@@ -83,7 +85,12 @@ def main(argv=None):
             if a.audit_json:atomic_write(a.audit_json,encode_json(result))
             code=2 if result.get('error') else int(not result['checks']['safe'])
         else:
-            options.update(mode=a.mode,device=a.device)
+            mode=a.mode or 'v42_allh'
+            if a.rnp_sidechain is not None:
+                if not mode.startswith('v42_') or (mode=='v42_rnp' and a.rnp_sidechain=='off'):
+                    raise ValueError('Incompatible --mode and --rnp-sidechain settings')
+                mode='v42_rnp' if a.rnp_sidechain=='on' else 'v42_allh'
+            options.update(mode=mode,device=a.device)
             if a.command=='batch':
                 result,code=_batch(a,options)
             else:

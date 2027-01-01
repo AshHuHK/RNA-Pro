@@ -108,7 +108,7 @@ class Geometry:
         nonbond=torch.triu(~same,diagonal=1)
         nonbond[self.links[0],self.links[1]]=False
         nonbond[self.links[1],self.links[0]]=False
-        self.rr=(nonbond & (rr<SOFT_END+2*CAP+.02)).nonzero().T.contiguous()
+        self.rr=(nonbond & (rr<getattr(self,"shell_range",SOFT_END)+2*CAP+.02)).nonzero().T.contiguous()
         self.inner=torch.triu(same & (rr<4.25),diagonal=1).nonzero().T.contiguous()
         self.inner0=dist(x,self.inner)
         # Empty ligand blocks never construct a distance matrix from a missing Mol.
@@ -138,15 +138,15 @@ class Geometry:
             pb=limit[a,b]
             return torch.stack((a+i,b+r)),pb,torch.maximum(pb,floor[a,b])+.075
         self.rl,self.pb,self.rl_goal=ligand_pairs(0,r,CAP)
-        self.pl,self.pl_pb,pl_goal=ligand_pairs(end,pend,0.)
+        self.pl,self.pl_pb,pl_goal=ligand_pairs(end,pend,getattr(self,'protein_cap',0.))
         def across(i,j,k,l,cap):
             if i==j or k==l:return edges([])
             a,b=torch.where(pair_dist(x[i:j],x[k:l])<2.17+cap)
             return torch.stack((a+i,b+k))
-        self.rp=across(0,r,end,pend,CAP)
+        self.rp=across(0,r,end,pend,CAP+getattr(self,'protein_cap',0.))
         self.ri=across(0,r,pend,len(x),CAP)
         self.li=across(r,end,pend,len(x),LCAP)
-        self.pi=across(end,pend,pend,len(x),0.)
+        self.pi=across(end,pend,pend,len(x),getattr(self,'protein_cap',0.))
         self.ii=torch.triu_indices(self.n_ions,self.n_ions,offset=1)+pend
         self.extra=torch.cat([self.rp,self.ri,self.li,self.pi,self.ii],dim=1)
         self.pairs=torch.cat([self.rr,self.rl,self.ll,self.pl,self.extra],dim=1)
@@ -224,7 +224,8 @@ class Geometry:
         d=dist(x,self.pairs)
         delta=length(x-self.ref)
         end=self.r+self.m
-        assert torch.equal(x[end:].contiguous().view(torch.uint8),self.ref[end:].contiguous().view(torch.uint8))
+        frozen=getattr(self,'frozen',slice(end,None))
+        assert torch.equal(x[frozen].contiguous().view(torch.uint8),self.ref[frozen].contiguous().view(torch.uint8))
         if self.m:
             if not callable(chemical):raise ValueError('A ligand requires the predictor-only chemistry check')
             tests=chemical(x.numpy().copy())
@@ -246,12 +247,14 @@ class Geometry:
                     volume_delta_max=float((v-self.v0).abs().max()),
                     lig_internal_delta_max=high((dist(x,self.lig_all)-dist(self.ref,self.lig_all)).abs()),
                     max_move=float(delta.max()),lig_move=high(delta[self.r:end]),
-                    frozen_move=high(delta[end:]),rms_move=float(delta.square().mean().sqrt()))
+                    frozen_move=high(delta[frozen]),rms_move=float(delta.square().mean().sqrt()))
         for k in ('rr','rl','ll','rp','pl','ri','li','pi','ii'):
             dd=dist(x,getattr(self,k))
             report[k+'20']=int((dd<2.).sum())
             report[k+'15']=int((dd<1.5).sum())
         report['safe']=bool(chem_ok and not any(report[k] for k in ('nb20','link_bad','bond_bad','flipped')))
+        if hasattr(self,'protein_check'):
+            self.protein_check(x,report)
         return report
 
 def polish(g,chemical=None):
@@ -271,5 +274,9 @@ def polish(g,chemical=None):
             displacement=fixed['max_move']>CAP+1.e-5 or fixed['lig_move']>LCAP+1.e-5,
             ligand_shape=fixed['lig_internal_delta_max']>2.e-5,
             sugar_orientation=bool((g.v0*volume(y,g.quads)<=0).any())).items() if fail]
+    if 'protein' in fixed and not fixed['protein']['ok']:
+        why.extend('protein_'+key for key in ('new_clashes','bond_bad','stereo_bad','plane_bad')
+                   if fixed['protein'][key])
+        if fixed['protein']['sidechain_max']>.35:why.append('protein_displacement')
     info=dict(skipped=original['safe'],rollback=bool(why),why=why,stages=history,raw=original,fixed_budget=fixed)
     return y.numpy(),(g.ref if why else y).numpy(),info

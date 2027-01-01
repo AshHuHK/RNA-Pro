@@ -5,12 +5,12 @@ from pathlib import Path
 from contextlib import contextmanager
 import numpy as np
 import torch
-from . import energy_v31, energy_v4_riding_h
+from . import energy_v31, energy_v4_riding_h, energy_v42
 from .cif_io import parse_cif
 from .chemistry import prepare_chemistry
 from .safety import BONDS, IDEAL, SafetyError, assess_probe, measure, validate_rna, fatal_reasons
 
-MODES={'v31':energy_v31,'v4_allh':energy_v4_riding_h}
+MODES={'v31':energy_v31,'v4_allh':energy_v4_riding_h,'v42_allh':energy_v42,'v42_rnp':energy_v42}
 _LOCK=threading.RLock()
 
 def sha(data):
@@ -49,8 +49,11 @@ def geometry(s,mode,ccd_path,pb,device='cpu'):
     """Construct the covalent graph and one callable validating all ligand copies."""
     validate_rna(s)
     mols,chem=prepare_chemistry(s,ccd_path=ccd_path,pb=pb)
+    options={}
+    if MODES[mode] is energy_v42:
+        options.update(res_names=s.res_name,sidechain=mode=='v42_rnp')
     g=MODES[mode].Geometry(s.xyz,s.seq,s.token,s.atom_name,s.element,BONDS,IDEAL,mols,
-                    chain_lengths=s.chain_lengths,n_protein=s.n_protein,n_ions=s.n_ions)
+                    chain_lengths=s.chain_lengths,n_protein=s.n_protein,n_ions=s.n_ions,**options)
     g.solver_device=device
     cache={}
     def check(x):
@@ -107,9 +110,10 @@ def audit_cif(path,*,ref=None,ccd_path=None,pb='auto',probe='off',tools=None):
         report.update(status='error',error=_error(exc))
     return report
 
-def polish_bytes(raw,*,mode='v31',device='cpu',ccd_path=None,pb='auto',probe='off',tools=None):
+def polish_bytes(raw,*,mode='v42_allh',device='cpu',ccd_path=None,pb='auto',probe='off',tools=None):
     """Return (output bytes, JSON-serializable audit). No reference arguments."""
     if mode not in MODES:raise ValueError("Unsupported mode")
+    if mode.startswith('v42_') and device!='cpu':raise ValueError('V4.2 requires CPU')
     report=dict(operation='polish',mode=mode,device=device,input_sha256=sha(raw),output_sha256=sha(raw),
                 status='rollback',reasons=[],pb_policy=pb,probe_policy=probe)
     try:
@@ -130,7 +134,7 @@ def polish_bytes(raw,*,mode='v31',device='cpu',ccd_path=None,pb='auto',probe='of
             if info['rollback']:
                 report['reasons']=[reason.upper() for reason in info['why']]
                 return raw,report
-            out=s.render(chosen)
+            out=s.render(chosen,sidechain=getattr(g,'movable',None))
             check=parse_cif(out)
             if check.xyz.tobytes()!=chosen.tobytes():
                 raise SafetyError("CIF_PRECISION","Coordinates changed during serialization")

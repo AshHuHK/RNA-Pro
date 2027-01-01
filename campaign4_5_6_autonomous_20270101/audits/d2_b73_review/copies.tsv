@@ -1,0 +1,1410 @@
+id	group	ccd	asym	op	fail	chem_ok	strict	direct	protein_dominant	modified	n_RNA	min_RNA	n45_R	n45_P	short
+1AM0	pure	AMP	B	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.5074700397013716	254	0	False
+1ARJ	pure	ARG	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.7043633261823383	101	0	False
+1ASZ	rnp	ATP	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	2	3.016819020093844	25	221	False
+1ASZ	rnp	ATP	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	2	2.6924570562963512	20	208	False
+1B23	rnp	CYS	E	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	True	1	1.311683650885381	21	53	False
+1B23	rnp	GNP	I	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	12.18946844616286	0	290	False
+1BYJ	pure	GE1	B	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	2.909910823375865	75	0	False
+1BYJ	pure	GE2	C	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	3.1490457284707696	45	0	False
+1BYJ	pure	GE3	D	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	3.2723259311993966	36	0	False
+1C0A	rnp	AMP	D	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	16.05435719672388	0	128	False
+1C0A	rnp	AMO	E	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	2.723518496357237	24	302	False
+1CVJ	rnp	AMP	U	1	"[""missing_C1"", ""mask_or_occ"", ""frame_lt3""]"	False	False	True	False	False	1	3.5696445201168148	50	9	True
+1DDY	pure	B12	E	1	[]	True	True	True	False	False	1	2.670124716188366	132	0	False
+1EHT	pure	TEP	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.7984420665791885	216	0	False
+1EI2	pure	NMY	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.64224317578833	182	0	False
+1ET4	pure	CNC	F	1	[]	True	True	True	False	False	1	2.9320206343066513	143	0	False
+1EUQ	rnp	QSI	C	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	2.577156960683613	15	213	False
+1EUY	rnp	QSI	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.713337428334341	19	223	False
+1EXD	rnp	AMP	F	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	1	3.9118875239454423	2	158	False
+1F1T	pure	ROS	J	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.921249903722715	386	0	False
+1F27	pure	BTN	H	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.870564578615154	123	0	True
+1F7U	rnp	ARG	D	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.184447361788227	9	101	False
+1FMN	pure	FMN	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.9432616261555817	310	0	False
+1FYP	pure	PAR	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.615565139697346	235	0	False
+1GAX	rnp	VAA	G	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	11.584546344160401	0	236	False
+1GTR	rnp	ATP	C	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.701569543802269	4	180	False
+1GTS	rnp	AMP	C	1	"[""frame_lt3""]"	False	False	True	True	False	1	3.2293839969876594	4	146	False
+1H3E	rnp	ATP	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.727417069185323	0	233	False
+1H3E	rnp	TYE	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	15.520065231675588	0	126	False
+1H3E	rnp	ATP	C	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.727417072737094	0	233	False
+1H3E	rnp	TYE	D	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	15.520065235656492	0	126	False
+1H4Q	rnp	ATP	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	30.669976997056917	0	193	False
+1H4Q	rnp	PRI	F	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	26.289916184727563	0	69	False
+1H4Q	rnp	ATP	H	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	20.65513045226294	0	197	False
+1H4Q	rnp	PRI	J	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	30.14713095801987	0	69	False
+1H4S	rnp	P5A	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	26.246736292346903	0	272	False
+1H4S	rnp	P5A	I	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	20.76486429043059	0	260	False
+1I5L	rnp	URI	Q	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	1	2.7428076855660146	26	131	True
+1I5L	rnp	URI	R	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.639617894857772	0	111	True
+1I5L	rnp	URI	S	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.969698484848293	0	130	True
+1I95	rnp	EDE	JC	1	"[""method_or_res""]"	True	False	True	False	False	1	2.3230114076344894	257	0	False
+1I97	rnp	TAC	KC	1	"[""method_or_res""]"	True	False	True	False	False	1	1.993700328534846	147	0	False
+1I97	rnp	TAC	LC	1	"[""method_or_res""]"	True	False	True	False	False	1	1.919716124847622	336	0	False
+1I97	rnp	TAC	MC	1	"[""method_or_res""]"	True	False	True	False	False	1	1.9736187575111743	308	9	False
+1I97	rnp	TAC	NC	1	"[""method_or_res""]"	True	False	True	False	False	1	2.0661178572385404	234	12	False
+1I97	rnp	TAC	OC	1	"[""method_or_res""]"	True	False	True	False	False	1	2.09131226745314	143	1	False
+1I97	rnp	TAC	WC	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.203255236349734	0	35	False
+1I9V	pure	NMY	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.8171281475999628	57	0	False
+1IL2	rnp	AMO	F	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	2.924238362377458	33	290	False
+1IVS	rnp	VAA	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	11.508152501596424	0	230	False
+1J1U	rnp	TYR	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	14.228991115054058	0	132	False
+1J1U	rnp	TYR	G	2	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	14.228991115613196	0	132	False
+1J7T	pure	PAR	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.513807072947321	184	0	False
+1J7T	pure	PAR	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.529341613938295	186	0	False
+1KOC	pure	ARG	C	1	"[""method_or_res""]"	True	False	True	False	False	2	2.756048802180396	112	0	True
+1KOD	pure	CIR	C	1	"[""method_or_res""]"	True	False	True	False	False	2	2.587576085837863	117	0	True
+1KOG	rnp	TSB	R	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	21.087178237023554	0	296	False
+1KOG	rnp	TSB	T	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	21.012098086578597	0	302	False
+1LC4	pure	TOY	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5997526805448246	187	0	False
+1LC4	pure	TOY	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5478473266661807	201	0	False
+1M8V	rnp	U5P	CA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	5.618842674430384	0	106	True
+1M8V	rnp	U5P	DA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	10.006485247078515	0	108	True
+1M8V	rnp	U5P	EA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	10.82105475450522	0	107	True
+1M8V	rnp	U5P	FA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	10.27577841333687	0	129	True
+1M8V	rnp	U5P	GA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	5.547015593992864	0	104	True
+1M8V	rnp	U5P	HA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	5.643733693221181	0	116	True
+1M8V	rnp	U5P	IA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	5.503788876764806	0	98	True
+1M8V	rnp	U5P	JA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	9.192495526243132	0	99	True
+1M8V	rnp	U5P	KA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	10.851311948331407	0	86	True
+1M8V	rnp	U5P	LA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	11.170077797401412	0	112	True
+1M8V	rnp	U5P	MA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	10.399855047066763	0	134	True
+1M8V	rnp	U5P	NA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	6.137760340710607	0	104	True
+1M8V	rnp	U5P	OA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	9.741299605288814	0	103	True
+1M8V	rnp	U5P	PA	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	7	6.456577421513661	0	103	True
+1MWL	pure	GET	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4294989195305274	219	0	False
+1MWL	pure	GET	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5260140538009668	218	0	False
+1N77	rnp	ATP	G	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.5401537355049943	27	150	False
+1N78	rnp	GOM	G	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.389547865182863	17	240	False
+1NEM	pure	BDG	C	1	"[""method_or_res"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	2.714456667548775	83	0	False
+1NEM	pure	NEB	D	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	2.799125756374658	75	0	False
+1NTA	pure	SRY	F	1	[]	True	True	True	False	False	2	2.3356305358510805	171	0	True
+1NYI	pure	5GP	D	1	"[""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5791608531115517	116	0	True
+1O0B	rnp	GLN	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.971696821682856	14	69	False
+1O0B	rnp	AMP	F	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.612027619319062	0	149	False
+1O0C	rnp	GLU	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.912389740402197	9	71	False
+1O0C	rnp	AMP	F	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.306413615989384	2	162	False
+1O15	pure	TEP	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.870109057161417	105	0	False
+1O9M	pure	BDG	C	1	"[""missing_C1"", ""declared_cov""]"	False	False	True	False	False	2	2.4912161688621075	94	0	False
+1O9M	pure	PA2	D	1	"[""missing_C1"", ""declared_cov""]"	False	False	True	False	False	2	2.7568170051710004	46	0	False
+1O9M	pure	P24	E	1	"[""missing_C1"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	2	2.9503806534072843	35	0	False
+1O9M	pure	42B	F	1	"[""missing_C1"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	2	2.9903553300569485	26	0	False
+1OB2	rnp	KIR	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	10.744719493779263	0	228	False
+1OB2	rnp	GNP	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	12.213946618517697	0	298	False
+1PBR	pure	PA1	C	1	"[""method_or_res"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	3.0853195944666756	96	0	False
+1PBR	pure	CYY	D	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	3.04681998155454	30	0	False
+1PVO	rnp	ANP	L	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	18.942126332595294	0	115	True
+1PVO	rnp	ANP	M	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	42.144974018262246	0	163	True
+1PVO	rnp	ANP	N	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	32.18030113283591	0	118	True
+1PVO	rnp	ANP	O	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	30.742964626073395	0	150	True
+1PVO	rnp	ANP	P	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	31.774403047106954	0	178	True
+1PVO	rnp	ANP	Q	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	5	31.055018483330517	0	155	True
+1Q2R	rnp	9DG	H	1	"[""mods"", ""frame_lt3""]"	False	False	True	True	True	1	3.8689370633288953	7	109	False
+1Q8N	pure	MGR	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.275590472822384	392	0	False
+1QF6	rnp	AMP	D	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	2.8255693231630286	14	193	False
+1QRS	rnp	ATP	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.239962654105754	3	198	False
+1QRT	rnp	ATP	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.152641749390498	5	205	False
+1QRU	rnp	ATP	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.231310879503856	4	184	False
+1QTQ	rnp	QSI	G	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.8208626340181833	17	227	False
+1RAW	pure	AMP	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.141576055151906	305	0	False
+1TFW	rnp	ATP	L	1	[]	True	True	True	True	False	4	2.9767593117348228	74	115	True
+1TFY	rnp	CTP	L	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	4	3.5075589802596343	2	98	True
+1TFY	rnp	CTP	N	1	"[""method_or_res""]"	True	False	True	True	False	4	2.962688137485956	68	125	True
+1TOB	pure	TOA	B	1	"[""method_or_res"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	2.8996223892086364	69	0	False
+1TOB	pure	TOC	C	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	2.6668869492350065	37	0	False
+1TOB	pure	TOB	D	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	2.8560059523747494	47	0	False
+1TTT	rnp	PHE	H	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	True	True	1	1.328729092027413	32	95	False
+1TTT	rnp	GNP	N	1	"[""mods"", ""RNA_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	12.170571063019194	0	298	False
+1UVN	rnp	GTP	G	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.7739974765669855	17	125	True
+1UVN	rnp	GTP	H	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.813333965244794	45	133	True
+1VFG	rnp	APC	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	8.204618821127521	0	144	False
+1WMQ	rnp	HIS	F	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.492869781537282	0	112	True
+1WMQ	rnp	HIS	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.276847138492381	0	128	True
+1WMQ	rnp	HIS	F	2	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.492869781547829	0	112	True
+1WMQ	rnp	HIS	H	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.276847138503469	0	128	True
+1WMQ	rnp	HIS	F	3	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.492869781547828	0	112	True
+1WMQ	rnp	HIS	H	3	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.276847138503469	0	128	True
+1WPU	rnp	HIS	F	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.413200293145379	0	112	True
+1WPU	rnp	HIS	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.304111515511128	0	123	True
+1WPU	rnp	HIS	F	2	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.4132002931587335	0	112	True
+1WPU	rnp	HIS	H	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.304111515522052	0	123	True
+1WPU	rnp	HIS	F	3	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.413200293158732	0	112	True
+1WPU	rnp	HIS	H	3	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.304111515522048	0	123	True
+1WRQ	rnp	HIS	F	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.356018093114593	0	119	True
+1WRQ	rnp	HIS	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.2544231548561	0	130	True
+1WRQ	rnp	HIS	F	2	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.3560180931262185	0	119	True
+1WRQ	rnp	HIS	H	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.2544231548685	0	130	True
+1WRQ	rnp	HIS	F	3	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.356018093126218	0	119	True
+1WRQ	rnp	HIS	H	3	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	6.254423154868501	0	130	True
+1XPO	rnp	AGS	N	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	32.186732810274485	0	144	True
+1XPR	rnp	AGS	N	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	31.48117300864121	0	141	True
+1XPU	rnp	AGS	N	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	31.98808198376389	0	143	True
+1Y0Q	pure	SPK	C	1	"[""links"", ""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	4.439574529163801	1	0	True
+1Y26	pure	ADE	G	1	[]	True	True	True	False	False	1	2.649306701761802	164	0	False
+1Y27	pure	GUN	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6202234637526636	182	0	False
+1YKV	pure	DAI	E	1	"[""method_or_res""]"	True	False	True	False	False	2	3.1132320825791355	242	0	True
+1YLS	pure	DAI	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	3.085044408108254	241	0	True
+1YRJ	pure	AM2	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.424854222422453	189	0	False
+1YRJ	pure	AM2	E	1	"[""missing_C1""]"	True	False	True	False	False	2	2.606680072429298	185	0	False
+1ZBH	rnp	AMP	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.897688565845588	0	109	False
+1ZBH	rnp	AMP	L	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	26.574517474452854	0	114	False
+1ZBH	rnp	AMP	O	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.055334203149048	0	117	False
+1ZBH	rnp	AMP	R	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.70503278731785	0	108	False
+1ZJW	rnp	AMP	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	4.127039374660727	1	150	False
+1ZJW	rnp	GLN	F	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.144274320093591	16	62	False
+1ZZ5	pure	CNY	F	1	[]	True	True	True	False	False	2	2.756425402582121	149	0	True
+1ZZ5	pure	CNY	G	1	[]	True	True	True	False	False	2	2.8136156453929537	61	0	True
+2A04	pure	NMY	E	1	[]	True	True	True	False	False	2	2.5626082416163425	197	0	True
+2A04	pure	NMY	F	1	[]	True	True	True	False	False	2	2.4364369476758467	55	0	True
+2AKE	rnp	TRP	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.19844159170876	0	151	False
+2AKE	rnp	TRP	D	2	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.19844159170876	0	151	False
+2AU4	pure	GTP	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.4169584191706686	309	0	False
+2AZX	rnp	TRP	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.322149808843015	0	154	False
+2AZX	rnp	TRP	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.497910674017483	0	75	False
+2AZX	rnp	TRP	I	2	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.322149808843015	0	154	False
+2AZX	rnp	TRP	J	2	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.497910674017483	0	75	False
+2B57	pure	6AP	L	1	[]	True	True	True	False	False	1	2.706977835151223	177	0	False
+2BE0	pure	JS5	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.386964180711559	209	0	False
+2BE0	pure	JS5	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4797026031361096	213	0	False
+2BEE	pure	JS4	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4884543395449317	214	0	False
+2BEE	pure	JS4	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.388213977012948	205	0	False
+2BH2	rnp	SAH	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	1	3.2195460860189624	60	193	False
+2BTE	rnp	NVA	T	1	"[""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.742378775385682	0	44	False
+2BTE	rnp	2AD	U	1	"[""missing_C1"", ""declared_cov""]"	False	False	True	True	False	1	3.183149069710687	8	120	False
+2BTE	rnp	LEU	V	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.371767955843985	0	101	False
+2BYT	rnp	LEU	E	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	15.162066185055386	0	97	False
+2CKY	pure	TPP	I	1	[]	True	True	True	False	False	1	2.6004947606176776	213	0	False
+2CT8	rnp	MSP	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	10.912780305678291	0	296	False
+2CV0	rnp	GLU	G	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.6344071439320103	17	80	False
+2CV0	rnp	GLU	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	1	65.90834510136027	0	0	False
+2CV1	rnp	ATP	I	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.9388387162278917	15	171	False
+2CV1	rnp	GAU	J	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.535832999233185	13	76	False
+2CV1	rnp	GAU	K	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	1	65.89472762672291	0	0	False
+2CV2	rnp	GSU	H	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.4602272252781847	22	222	False
+2DB3	rnp	ANP	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.95385387625942	0	281	True
+2DEU	rnp	AMP	E	1	"[""RNA_cov"", ""missing_C1"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	1	1.7264605411071505	24	143	False
+2DLC	rnp	YMP	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	7.930759484437797	0	280	False
+2DLC	rnp	YMP	D	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	7.930759484437797	0	280	False
+2DR2	rnp	TRP	D	1	"[""frame_lt3""]"	False	False	True	True	False	2	4.29881844231645	1	154	False
+2DR2	rnp	TRP	D	2	"[""frame_lt3""]"	False	False	True	True	False	2	4.29881844231644	1	154	False
+2DR8	rnp	CTP	E	1	[]	True	True	True	True	False	1	2.703201250369641	81	100	False
+2DRA	rnp	ATP	E	1	[]	True	True	True	True	False	1	3.0190125869230813	71	108	False
+2DU3	rnp	SEP	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	23.874200719605255	0	99	False
+2DU3	rnp	SEP	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	32.054072284188784	0	93	False
+2DU3	rnp	SEP	D	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	23.874200719668536	0	99	False
+2DU3	rnp	SEP	E	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	32.054072284243254	0	93	False
+2DU5	rnp	SEP	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	22.411813893569615	0	99	False
+2DU5	rnp	SEP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	31.343060858824874	0	101	False
+2DU5	rnp	SEP	D	2	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	22.411813893604855	0	99	False
+2DU5	rnp	SEP	E	2	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	31.34306085888462	0	101	False
+2DU6	rnp	SEP	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	22.368469482733946	0	87	False
+2DU6	rnp	SEP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	31.19843079387167	0	84	False
+2DU6	rnp	SEP	D	2	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	22.368469482884592	0	87	False
+2DU6	rnp	SEP	E	2	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	31.198430793951662	0	84	False
+2DVI	rnp	CTP	E	1	[]	True	True	True	True	False	1	2.8562653938316	73	92	False
+2DXI	rnp	ATP	G	1	"[""frame_lt3""]"	False	False	True	True	False	1	2.6575607236712417	18	176	False
+2DXI	rnp	GAU	H	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	1	2.506813315745716	15	78	False
+2EES	pure	HPA	O	1	[]	True	True	True	False	False	1	2.8708385534543734	167	0	False
+2EET	pure	HPA	O	1	[]	True	True	True	False	False	1	2.726593662429371	169	0	False
+2EEU	pure	HPA	O	1	[]	True	True	True	False	False	1	2.756036647071298	168	0	False
+2EEV	pure	HPA	O	1	[]	True	True	True	False	False	1	2.61547968831723	187	0	False
+2EEW	pure	HPA	K	1	[]	True	True	True	False	False	1	2.737935536129365	165	0	False
+2ESI	pure	KAN	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5720484054542987	216	0	False
+2ESI	pure	KAN	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6319393989983886	225	0	False
+2ESI	pure	KAN	E	1	"[""missing_C1""]"	True	False	True	False	False	2	2.41708688300607	69	0	False
+2ESJ	pure	LIV	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5280696192945307	187	0	False
+2ESJ	pure	LIV	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5087915417587006	177	0	False
+2ET3	pure	LLL	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5846274393033912	198	0	False
+2ET3	pure	LLL	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.657343974723636	214	0	False
+2ET4	pure	NMY	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.529646615636264	196	0	False
+2ET4	pure	NMY	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.582913664836671	187	0	False
+2ET5	pure	RIO	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4881818663433735	167	0	False
+2ET5	pure	RIO	E	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5597675675732736	169	0	False
+2ET5	pure	RIO	F	1	"[""missing_C1""]"	True	False	True	False	False	2	2.489756614611158	141	0	False
+2ET5	pure	RIO	G	1	"[""missing_C1""]"	True	False	True	False	False	2	2.3674334203943315	147	0	False
+2ET8	pure	XXX	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5319609001720345	153	0	False
+2F4S	pure	XXX	C	1	[]	True	True	True	False	False	2	2.3687579023614886	152	0	False
+2F4T	pure	AB9	C	1	"[""links""]"	True	False	True	False	False	2	2.349155380131336	180	0	False
+2F4U	pure	AB6	C	1	[]	True	True	True	False	False	2	2.606719585993093	192	0	False
+2FMT	rnp	FME	F	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	True	1	1.3996417398748895	21	60	False
+2G5K	pure	AM2	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5677916582152833	127	0	False
+2G5K	pure	AM2	F	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5638790923130546	128	0	False
+2G9C	pure	3AY	O	1	[]	True	True	True	False	False	1	2.7153780583926075	140	0	False
+2GDI	pure	TPP	K	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6310581521509575	215	0	False
+2GIS	pure	SAM	H	1	[]	True	True	True	False	False	1	2.678733656039735	234	0	False
+2HHH	rnp	KSG	V	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.5040874585365325	157	0	False
+2HHH	rnp	KSG	W	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.9124802145250817	81	15	False
+2HO7	pure	G6P	C	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.499401128270531	109	0	False
+2HOJ	pure	TPP	P	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.646126792124673	205	0	False
+2HOK	pure	TPP	I	1	"[""RNA_cov"", ""missing_C1"", ""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	1.9805420975076544	201	0	False
+2HOL	pure	TPP	P	1	"[""missing_C1""]"	True	False	True	False	False	1	2.527996242085816	189	0	False
+2HOM	pure	TPS	H	1	"[""missing_C1""]"	True	False	True	False	False	1	2.450309572278572	200	0	False
+2HOO	pure	BFT	I	1	[]	True	True	True	False	False	1	2.6267030665836573	222	0	False
+2HOP	pure	218	F	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.4360381770407455	126	0	False
+2HVY	rnp	ATP	F	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	4.015148938707011	1	114	False
+2HW8	rnp	BU1	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.184468442631188	0	28	False
+2HYI	rnp	ANP	L	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.901316520387553	0	311	True
+2I82	rnp	FOU	I	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	True	1	1.534255845678929	42	97	False
+2IY5	rnp	FYA	D	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.5284143506189443	10	278	False
+2IY5	rnp	FYA	D	2	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.5284143498696454	10	278	False
+2J0Q	rnp	ANP	L	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.937288796606031	0	282	True
+2J0S	rnp	ANP	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.16970715999452	0	300	True
+2KD4	pure	PRL	C	1	"[""RNA_cov"", ""links"", ""method_or_res""]"	True	False	True	False	False	2	2.7741559076591176	277	0	True
+2KD4	pure	PRL	D	1	"[""RNA_cov"", ""links"", ""method_or_res""]"	True	False	True	False	False	2	2.806095329813297	277	0	True
+2KGP	pure	MIX	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.223074897523699	389	0	False
+2KX8	pure	ARG	B	1	"[""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	1	2.804045292073578	119	0	False
+2KXM	pure	RIO	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.8715382637185947	212	0	False
+2L1V	pure	PRF	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.3634605983599557	258	0	False
+2M4Q	pure	AM2	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.688559093641053	172	0	False
+2MIY	pure	PRF	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.4916189516055613	219	0	False
+2MXS	pure	PAR	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.8931750724766037	180	0	False
+2N0J	pure	RIO	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.918090128834269	144	0	False
+2NPY	pure	S9L	F	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	True	4	1.6063433630453985	47	0	True
+2NPZ	pure	PDI	E	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	4	1.59107322270221	41	0	True
+2NZ4	rnp	GLP	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.436050902588039	109	0	True
+2O3V	pure	N33	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5542987295929165	126	0	False
+2O3W	pure	PAR	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.598344472928868	90	0	False
+2O3X	pure	N30	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6892893113237193	168	0	False
+2OE5	pure	AM2	E	1	[]	True	True	True	False	False	2	2.7019683565874733	149	0	True
+2OE8	pure	AM2	C	1	[]	True	True	True	False	False	2	2.6568532138603373	162	0	True
+2PWT	pure	LHA	C	1	[]	True	True	True	False	False	2	2.63601081181394	211	0	False
+2PWT	pure	LHA	D	1	[]	True	True	True	False	False	2	2.547581990829736	237	0	False
+2PWT	pure	LHA	E	1	[]	True	True	True	False	False	2	2.871578137540401	36	0	False
+2Q66	rnp	ATP	F	1	[]	True	True	True	True	False	1	2.9762422616447046	82	145	True
+2QWY	pure	SAM	H	1	"[""RNA_cov""]"	True	False	True	False	False	1	2.5796253603963515	289	0	False
+2RD2	rnp	QSI	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.9709737460974006	15	228	False
+2RE8	rnp	GSU	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.83925500792021	16	237	False
+2TOB	pure	TOA	B	1	"[""method_or_res"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	2.5218354426885186	144	0	False
+2TOB	pure	TOC	C	1	"[""method_or_res"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	2.537071343104092	39	0	False
+2TOB	pure	2TB	D	1	"[""method_or_res"", ""declared_cov""]"	False	False	True	False	False	1	2.53684784723089	76	0	False
+2UXD	rnp	PAR	X	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	3	2.572973960225803	160	0	True
+2V0G	rnp	LEU	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	15.508829936523266	0	96	False
+2XB2	rnp	ANP	Q	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.824246995767979	0	288	True
+2XGJ	rnp	ADP	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.850540733163427	0	192	True
+2XNW	pure	ZZR	J	1	"[""missing_C1""]"	True	False	True	False	False	1	2.7049426980991655	164	0	False
+2XNZ	pure	3AW	I	1	"[""missing_C1""]"	True	False	True	False	False	1	2.6808782143170924	140	0	False
+2XO0	pure	ZZS	K	1	"[""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	1	2.535802437099546	129	0	False
+2XO1	pure	N6M	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.767783409156143	176	0	False
+2XXA	rnp	GCP	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.799475321095866	0	304	False
+2XXA	rnp	GCP	I	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	10.422863953827662	0	286	False
+2XZL	rnp	ADP	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.94209739081912	0	202	True
+2XZO	rnp	ADP	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.391268986872248	0	227	True
+2YDH	pure	SAM	G	1	[]	True	True	True	False	False	2	2.270155501281795	231	0	False
+2YDH	pure	SAM	G	2	[]	True	True	True	False	False	2	2.270155501281795	231	0	False
+2YGH	pure	SAM	B	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6007356651532265	229	0	False
+2YGH	pure	SAM	B	2	"[""missing_C1""]"	True	False	True	False	False	2	2.6007356651532283	229	0	False
+2YIE	pure	FMN	L	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.5546430279003745	303	0	False
+2ZH6	rnp	ATP	E	1	[]	True	True	True	True	False	1	3.0871835060455965	74	109	False
+2ZHA	rnp	CTP	E	1	[]	True	True	True	True	False	1	2.6131100244727543	93	110	False
+2ZUE	rnp	ANP	C	1	"[""links"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	9.675961244238218	0	200	False
+2ZXU	rnp	DST	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.409514334916339	20	125	False
+2ZZM	rnp	SAM	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.821587673633411	5	258	False
+2ZZN	rnp	SAM	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.058739773174567	5	225	False
+3A6P	rnp	GTP	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	22.849595072998557	0	318	False
+3ADB	rnp	ANP	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.9482986229758525	0	188	False
+3ADC	rnp	ANP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.534109834612189	0	204	False
+3ADC	rnp	ANP	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.835584024180972	0	195	False
+3ADD	rnp	ANP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.25121541536315	0	191	False
+3ADD	rnp	ANP	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	14.651016381125235	0	187	False
+3AKZ	rnp	GSU	I	1	[]	True	True	True	True	False	1	2.7977401594858655	17	197	False
+3AL0	rnp	GSU	F	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	2.9135028745480938	15	216	False
+3AM1	rnp	ATP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	14.422120683172777	0	141	False
+3AM1	rnp	ATP	C	2	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	14.422120683172777	0	141	False
+3AMT	rnp	ATP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	6.618423226116623	0	343	False
+3AMU	rnp	APC	C	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	2.5514740837406094	18	250	False
+3AMU	rnp	AG2	D	1	"[""method_or_res""]"	True	False	True	True	False	1	2.9381526509015803	10	80	False
+3B0U	rnp	FMN	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	1	3.003501456633574	57	254	True
+3B0V	rnp	FMN	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	True	1	3.1282419983115086	57	247	False
+3B4A	pure	GLP	C	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.6183158709368906	93	0	False
+3B4B	pure	GLP	C	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	2	2.6675946093812692	124	0	False
+3B4B	pure	3AD	D	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.601426239325432	118	0	False
+3B4C	pure	GLP	C	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	2	2.735198347469521	122	0	False
+3B4C	pure	3AD	F	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.6092203080995473	100	0	False
+3BOY	rnp	HIS	F	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.290680726280741	0	111	False
+3BOY	rnp	HIS	G	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.178921184155047	0	113	False
+3BOY	rnp	HIS	H	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.194693051314165	0	113	False
+3BOY	rnp	HIS	F	2	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.290680726280747	0	111	False
+3BOY	rnp	HIS	G	2	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.178921184155048	0	113	False
+3BOY	rnp	HIS	H	2	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	6.1946930513141645	0	113	False
+3D0U	pure	LYS	E	1	[]	True	True	True	False	False	1	2.675149341625621	149	0	False
+3D2G	pure	TPP	H	1	[]	True	True	True	False	False	1	2.845536504773747	210	0	False
+3D2V	pure	PYI	I	1	[]	True	True	True	False	False	1	2.717581645507636	222	0	False
+3D2X	pure	D2X	J	1	[]	True	True	True	False	False	1	2.623538069096764	199	0	False
+3DD2	rnp	0G6	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	14.897176208933022	0	231	False
+3DIG	pure	SLZ	Q	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.497032839191346	151	0	False
+3DIL	pure	LYS	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5911387458027026	146	0	False
+3DIM	pure	LYS	S	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.478484617664594	147	0	False
+3DIO	pure	LYS	GA	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6231866117377143	143	0	False
+3DIQ	pure	HRG	L	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.48002016120837	208	0	False
+3DIR	pure	IEL	N	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.540114958028477	192	0	False
+3DIX	pure	LYS	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.555914904686774	139	0	False
+3DIY	pure	LYS	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6778368135493236	151	0	False
+3DIZ	pure	LYS	O	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.503983027099029	152	0	False
+3DJ0	pure	OLZ	T	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.647358305934426	143	0	False
+3DJ2	pure	LYS	J	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.506138264342172	145	0	False
+3DS7	pure	GNG	I	1	[]	True	True	True	False	False	1	2.621903888398656	232	0	False
+3E5C	pure	SAM	Q	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4781063334732023	223	0	False
+3E5E	pure	SAH	N	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.608245578928487	172	0	False
+3E5F	pure	EEM	Q	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5994001231053283	220	0	False
+3EGZ	rnp	CTC	D	1	[]	True	True	True	False	False	4	2.6930952452521963	207	0	False
+3EGZ	rnp	CTC	D	2	[]	True	True	True	False	False	4	2.693095245252194	207	0	False
+3EGZ	rnp	CTC	D	3	[]	True	True	True	False	False	4	2.6930952452521955	207	0	False
+3EGZ	rnp	CTC	D	4	[]	True	True	True	False	False	4	2.6930952452521972	207	0	False
+3EPK	rnp	DST	I	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.434945268850729	28	112	False
+3EPL	rnp	DMA	F	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	5.945162319062452	0	86	False
+3EPL	rnp	DMA	J	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	7.627435545450385	0	80	False
+3EX7	rnp	ADP	K	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.349064560396105	0	254	True
+3F2Q	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.6041161648436497	295	0	False
+3F2T	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.4484513472805673	298	0	False
+3F2W	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.7332833735271582	295	0	False
+3F2X	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.510652703979584	291	0	False
+3F2Y	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.41953776577263	309	0	False
+3F30	pure	FMN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.5321188755664683	297	0	False
+3F4E	pure	FMN	N	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	2	2.6050218809061843	288	0	False
+3F4G	pure	RBF	M	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	2	2.8671234713559177	247	0	False
+3F4H	pure	RS3	L	1	"[""missing_C1""]"	True	False	True	False	False	2	2.60839375861851	241	0	False
+3FHT	rnp	ANP	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.421568083949817	0	281	True
+3FO4	pure	6GU	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.803774063650637	178	0	False
+3FO6	pure	6GO	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.7216307611430324	192	0	False
+3FTF	rnp	SAH	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	10.560056107805488	0	202	False
+3FU2	pure	PRF	D	1	"[""missing_C1""]"	True	False	True	False	False	1	2.616723523798417	214	0	False
+3G0H	rnp	ANP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.200249786535446	0	269	True
+3G4M	pure	2BP	B	1	[]	True	True	True	False	False	1	2.6756597317297297	179	0	False
+3GAO	pure	XAN	B	1	[]	True	True	True	False	False	1	2.6719500369580267	183	0	False
+3GCA	pure	PQ0	B	1	[]	True	True	True	False	False	1	2.4857703031454843	236	0	False
+3GER	pure	6GU	B	1	[]	True	True	True	False	False	1	2.7996810532630336	187	0	False
+3GES	pure	6GO	B	1	[]	True	True	True	False	False	1	2.757623795951871	193	0	False
+3GOG	pure	6GU	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.8200670204801876	178	0	False
+3GOT	pure	A2F	B	1	[]	True	True	True	False	False	1	2.7837446003539914	186	0	False
+3GS1	pure	S9L	G	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	4	1.6077229238895614	47	0	True
+3GS5	pure	S9L	C	1	"[""RNA_cov"", ""links"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5974617366309574	53	0	False
+3GS8	pure	S9L	F	1	"[""RNA_cov"", ""links"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	4	1.6062393968521638	45	0	True
+3GX2	pure	SFG	B	1	[]	True	True	True	False	False	1	2.5503840887207514	222	0	False
+3GX3	pure	SAH	B	1	[]	True	True	True	False	False	1	2.47534017864212	223	0	False
+3GX5	pure	SAM	B	1	[]	True	True	True	False	False	1	2.4997683892712934	229	0	False
+3GX6	pure	SAM	B	1	[]	True	True	True	False	False	1	2.8469508250055884	211	0	False
+3GX7	pure	SAM	B	1	[]	True	True	True	False	False	1	2.440710757136128	216	0	False
+3HL2	rnp	PLR	F	1	"[""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	32.4707340791066	0	150	False
+3HL2	rnp	PLR	I	1	"[""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	32.80378621489714	0	148	False
+3HL2	rnp	SEP	J	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.021502456054145	0	73	False
+3HL2	rnp	SEP	K	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	48.953938402031085	0	25	False
+3HL2	rnp	PLR	F	2	"[""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.006044775281367	0	150	False
+3HL2	rnp	PLR	I	2	"[""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	15.127585531075342	0	148	False
+3HL2	rnp	SEP	J	2	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	42.17228514083627	0	73	False
+3HL2	rnp	SEP	K	2	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	33.41737118625581	0	25	False
+3HTX	rnp	SAH	H	1	"[""method_or_res""]"	True	False	True	True	False	2	3.0334140831742706	38	154	False
+3I5X	rnp	ANP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.911767033702082	0	253	True
+3I5Y	rnp	ANP	C	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	13.857090928474127	0	244	True
+3I61	rnp	ADP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.217776080585153	0	213	True
+3I62	rnp	ADP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.154232293736523	0	213	True
+3ICE	rnp	ADP	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.742746533075103	0	210	True
+3ICE	rnp	ADP	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.823762213386868	0	200	True
+3ICE	rnp	ADP	N	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.54673571856617	0	186	True
+3ICE	rnp	ADP	Q	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.020573124924585	0	198	True
+3ICE	rnp	ADP	T	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.657914975753886	0	194	True
+3ICE	rnp	ADP	X	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	25.797895069171826	0	219	True
+3ICQ	rnp	GTP	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.759568488873475	0	328	False
+3ID5	rnp	SAM	I	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	39.85757374703081	0	152	False
+3ID5	rnp	SAM	J	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	39.78613051051836	0	151	False
+3IEV	rnp	GNP	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.861309616990017	0	295	True
+3IQN	pure	SAM	L	1	[]	True	True	True	False	False	1	2.2004965348757075	265	0	False
+3IQR	pure	SAM	K	1	[]	True	True	True	False	False	1	2.00144073107349	249	0	False
+3IWN	rnp	C2E	E	1	"[""method_or_res""]"	True	False	True	False	False	1	2.4265048938751397	500	0	False
+3J16	rnp	ATP	N	1	"[""links"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	3	23.97127720835918	0	336	False
+3K0J	rnp	TPP	G	1	"[""method_or_res""]"	True	False	True	False	False	1	2.2381988294161874	199	0	False
+3K1V	pure	PRF	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.6231421997291724	214	0	False
+3LA5	pure	5AZ	L	1	[]	True	True	True	False	False	1	2.7851956843281225	112	0	False
+3MIJ	pure	R14	D	1	[]	True	True	True	False	False	2	2.941022101243034	238	0	True
+3MIJ	pure	R14	D	2	[]	True	True	True	False	False	2	2.941022101243034	238	0	True
+3MUM	rnp	C2E	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5754356912957457	441	0	False
+3MUR	rnp	C2E	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.541823164580887	443	0	False
+3MUT	rnp	C2E	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4545871343262595	418	0	False
+3MUV	rnp	2BA	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.4870347806172712	399	0	False
+3NMU	rnp	SAM	K	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	13.882309930267365	0	166	True
+3NPN	pure	SAH	B	1	"[""missing_C1""]"	True	False	True	False	False	1	2.80101570863142	278	0	False
+3NPQ	pure	SAH	D	1	"[""missing_C1""]"	True	False	True	False	False	1	2.705518434607313	267	0	False
+3NVK	rnp	SAM	K	1	"[""missing_C1"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.572506702519021	0	187	True
+3NVK	rnp	SAM	L	1	"[""missing_C1"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.564273802526094	0	172	True
+3OIJ	rnp	SAH	E	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	2	3.9209632745028355	2	174	True
+3OIJ	rnp	SAH	F	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	2	3.8970083397396	1	207	True
+3OIN	rnp	SAH	F	1	"[""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	1	3.879546880758113	4	219	True
+3OV7	rnp	ATP	E	1	[]	True	True	True	True	False	2	2.6070170693725827	67	104	False
+3OV7	rnp	ATP	H	1	[]	True	True	True	True	False	2	3.035946804540555	79	120	False
+3OVA	rnp	APC	C	1	[]	True	True	True	True	False	2	2.9475488121488347	74	111	False
+3OVA	rnp	APC	C	2	[]	True	True	True	True	False	2	2.9475488121488365	74	111	False
+3OVB	rnp	ATP	E	1	"[""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	0.5730392656703382	363	119	False
+3OVB	rnp	ATP	L	1	"[""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	0.14390274493559732	372	113	False
+3OVB	rnp	ATP	R	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.7416677406279564	140	0	False
+3OVS	rnp	CTP	E	1	[]	True	True	True	True	False	2	2.9494582553411344	74	106	False
+3OVS	rnp	CTP	N	1	"[""mask_or_occ""]"	False	False	True	True	False	2	2.7125088018290415	66	103	False
+3PEW	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.115326462718652	0	248	True
+3PEY	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.028223887879776	0	244	True
+3PLA	rnp	SAH	P	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.4140486229695037	20	214	True
+3PLA	rnp	SAH	Q	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.550468983106309	18	200	True
+3Q3Z	pure	C2E	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6843317604200876	416	0	False
+3Q3Z	pure	C2E	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.7808146288452957	78	0	False
+3Q50	pure	PRF	B	1	[]	True	True	True	False	False	1	2.6744102153559024	229	0	False
+3QSY	rnp	GNP	D	1	"[""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	12.331096544914406	0	176	False
+3QSY	rnp	MET	E	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	1	1.3430387187270518	20	29	False
+3R9W	rnp	GNP	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	17.152802249195318	0	288	False
+3R9W	rnp	MRD	I	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.174359740032987	0	22	False
+3R9W	rnp	MRD	J	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	36.303804125738665	0	28	False
+3R9X	rnp	GNP	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.613058179556862	0	287	False
+3R9X	rnp	MRD	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	33.3762899226382	0	47	False
+3R9X	rnp	MRD	G	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	12.910979436123348	0	68	False
+3RER	rnp	ADP	H	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.973866401167067	0	97	True
+3RER	rnp	ADP	I	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.309261895709367	0	119	True
+3RER	rnp	ADP	K	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.204393721662322	0	104	True
+3RER	rnp	ADP	L	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.759346157604678	0	121	True
+3RER	rnp	ADP	M	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.69835191441544	0	98	True
+3RKF	pure	DX4	E	1	[]	True	True	True	False	False	1	2.636808297923835	173	0	False
+3S4P	pure	JS6	C	1	[]	True	True	True	False	False	2	2.459016266721305	211	0	False
+3S4P	pure	JS6	D	1	[]	True	True	True	False	False	2	2.355960101529735	206	0	False
+3SD3	pure	FFO	G	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.8248626515283917	188	0	False
+3SKI	pure	GNG	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.5182984334665335	220	0	False
+3SKI	pure	SIN	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	3.3513212319919425	14	0	False
+3SKI	pure	GNG	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.720929436791774	212	0	False
+3SKL	pure	GNG	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5717427942933964	213	0	False
+3SKR	pure	GNG	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.357721357582358	192	0	False
+3SKT	pure	GNG	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.502329714486084	222	0	False
+3SKW	pure	GNG	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5994501341629905	230	0	False
+3SKZ	pure	GMP	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.8622412546813734	226	0	False
+3SKZ	pure	SIN	J	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.655003013180965	20	0	False
+3SLM	pure	DGP	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.3014599714094515	247	0	False
+3SLM	pure	SIN	I	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	3.2502436831720796	11	0	False
+3SLQ	pure	5GP	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4881215806306582	242	0	False
+3SLQ	pure	SIN	H	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	3.243519384865765	13	0	False
+3SQW	rnp	ANP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.873108772009248	0	258	True
+3SQX	rnp	ANP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.872855726201433	0	252	True
+3SUH	pure	FFO	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6174726359601124	196	0	False
+3SUX	pure	THF	C	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.5040555105668068	132	0	False
+3TD1	pure	GET	C	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.563647011583303	216	0	False
+3TD1	pure	GET	D	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.5537176821254195	234	0	False
+3U4M	rnp	MLI	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	8.195927464295913	0	53	False
+3U4M	rnp	MLI	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.2365437883011525	0	69	False
+3U4M	rnp	MLI	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.0605616289103725	0	23	False
+3U4M	rnp	MLI	O	1	[]	True	True	True	False	False	1	2.5109030248099984	59	0	False
+3U4M	rnp	MLI	P	1	[]	True	True	True	False	False	1	3.283741311370309	21	0	False
+3U4M	rnp	MLI	Q	1	[]	True	True	True	False	False	1	2.8461308824437412	36	0	False
+3U4M	rnp	MLI	R	1	[]	True	True	True	False	False	1	2.6268163239937414	44	0	False
+3U56	rnp	MLI	D	1	[]	True	True	True	False	False	1	2.6068542345133148	58	0	False
+3V11	rnp	GNP	F	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	13.732515574358544	0	264	False
+3V11	rnp	MET	G	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	True	1	1.391198404254401	26	85	False
+3V7E	rnp	SAM	Q	1	[]	True	True	True	False	False	1	2.7461254523419	202	0	False
+3W3S	rnp	SSA	D	1	"[""missing_C1"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	30.173456845379842	0	264	False
+3W3S	rnp	SSA	D	2	"[""missing_C1"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	30.17345684537984	0	264	False
+3WFR	rnp	CTP	I	1	"[""method_or_res"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	False	False	1	0.14154857823376615	313	159	False
+3WQY	rnp	A5A	D	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	2.806816880382473	6	222	False
+3WQY	rnp	A5A	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	72.43151202342804	0	232	False
+3WQZ	rnp	A5A	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.158921604416065	0	246	False
+3WQZ	rnp	A5A	F	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	71.22900939224131	0	245	False
+3WRU	pure	SJP	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.8503534868503593	173	0	False
+3WRU	pure	SJP	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.7205361603919185	171	0	False
+3ZD7	rnp	ADP	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.720942616969893	0	175	True
+3ZGZ	rnp	84T	F	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.1504694888222597	15	257	False
+4A36	rnp	ADP	G	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.40763489964353	0	197	True
+4AOB	pure	SAM	W	1	[]	True	True	True	False	False	2	2.5753883202344463	225	0	False
+4AOB	pure	SAM	W	2	[]	True	True	True	False	False	2	2.5753883202344463	225	0	False
+4AQ7	rnp	LMS	F	1	"[""missing_C1"", ""declared_cov"", ""frame_lt3""]"	False	False	True	True	False	1	3.025090577156326	4	170	False
+4AQ7	rnp	LEU	G	1	"[""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""frame_lt3""]"	False	False	True	True	False	1	2.873831066712169	11	66	False
+4ARC	rnp	LEU	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.486316878422883	0	82	False
+4AY2	rnp	ADP	D	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	15.846238796635623	0	143	False
+4B5R	pure	SAM	B	1	[]	True	True	True	False	False	2	2.6079622313216126	239	0	False
+4B5R	pure	SAM	B	2	[]	True	True	True	False	False	2	2.6079622313216126	239	0	False
+4C7O	rnp	GDP	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.621993240835494	0	281	False
+4C7O	rnp	GDP	K	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	9.206868142859438	0	268	False
+4CQN	rnp	ILA	F	1	"[""links""]"	True	False	True	True	False	1	2.832353967991996	20	255	False
+4CQN	rnp	ILA	G	1	"[""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	8.783157746505525	0	164	False
+4CXG	rnp	PHE	J	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	True	True	7	1.3286003913893394	32	50	True
+4CXH	rnp	PHE	J	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	True	True	7	1.3279043640263015	32	59	True
+4D25	rnp	ANP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.805268052450122	0	288	True
+4D26	rnp	ADP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.156497299848134	0	242	True
+4ED5	rnp	M2M	J	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.2875075665312163	3	69	True
+4ERJ	pure	ACA	B	1	[]	True	True	True	False	False	1	2.56599668744915	121	0	False
+4ERL	pure	LYS	B	1	"[""declared_cov"", ""mask_or_occ""]"	False	False	True	False	False	1	2.449454224924395	119	0	False
+4F3T	rnp	IPH	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.298429331954768	0	72	False
+4F3T	rnp	IPH	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.797100093801077	0	65	False
+4F8U	pure	SIS	C	1	[]	True	True	True	False	False	2	2.483005235596576	191	0	False
+4F8U	pure	SIS	D	1	[]	True	True	True	False	False	2	2.520479517869566	215	0	False
+4F8V	pure	SIS	C	1	[]	True	True	True	False	False	2	2.628457532470328	187	0	False
+4F8V	pure	SIS	D	1	[]	True	True	True	False	False	2	2.564789659991636	179	0	False
+4FE5	pure	HPA	B	1	[]	True	True	True	False	False	1	2.6886504049429703	167	0	False
+4FEJ	pure	HPA	B	1	[]	True	True	True	False	False	1	2.7286197976266306	166	0	False
+4FEL	pure	HPA	B	1	[]	True	True	True	False	False	1	2.673238859511062	163	0	False
+4FEN	pure	HPA	B	1	[]	True	True	True	False	False	1	2.724445998730751	164	0	False
+4FEO	pure	6AP	B	1	[]	True	True	True	False	False	1	2.726548734205938	180	0	False
+4FEP	pure	6AP	B	1	[]	True	True	True	False	False	1	2.6863283492529364	182	0	False
+4GL2	rnp	ANP	G	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	15.541731724618078	0	128	True
+4GPW	pure	6HS	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.667047243676046	206	0	False
+4GPW	pure	6HS	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4705807009689043	190	0	False
+4GPX	pure	6HS	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.7183697320269	205	0	False
+4GPX	pure	6HS	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6870126534871397	209	0	False
+4GPY	pure	6HS	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.4994515398382915	215	0	False
+4GPY	pure	6HS	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.562500341463392	191	0	False
+4IG8	rnp	DTP	F	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	11.564221547514562	0	90	True
+4II9	rnp	UDP	E	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	11.49114898519726	0	112	True
+4II9	rnp	MUB	F	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	7.783134137351099	0	77	True
+4J7L	rnp	UBD	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	11.319249356737398	0	129	True
+4J7M	rnp	UBD	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	19.226236293149004	0	133	True
+4J7M	rnp	UBD	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	24.327160993424613	0	92	True
+4JF2	pure	PRF	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.65885031545591	206	0	False
+4JIY	pure	NPM	B	1	[]	True	True	True	False	False	3	3.110982802909715	60	0	True
+4JIY	pure	NPM	E	1	[]	True	True	True	False	False	3	3.233506146584542	94	0	True
+4JIY	pure	NPM	B	2	[]	True	True	True	False	False	3	3.110982802909715	60	0	True
+4JIY	pure	NPM	E	2	[]	True	True	True	False	False	3	3.233506146584542	94	0	True
+4JIY	pure	NPM	B	3	[]	True	True	True	False	False	3	3.1109828029097155	60	0	True
+4JIY	pure	NPM	E	3	[]	True	True	True	False	False	3	3.233506146584542	94	0	True
+4JXX	rnp	ATP	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.8560674011654594	6	189	False
+4JXZ	rnp	ATP	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.819552801420822	5	208	False
+4JYZ	rnp	ATP	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	1	2.7937891831704125	7	190	False
+4K31	pure	AM2	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6986772685891878	103	0	False
+4K31	pure	AM2	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6372466702984	109	0	False
+4K31	pure	AM2	E	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5710962642421613	110	0	False
+4K31	pure	AM2	F	1	"[""missing_C1""]"	True	False	True	False	False	2	2.397057571273581	108	0	False
+4K32	pure	GET	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.568876991994752	223	0	False
+4K32	pure	GET	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.5427160675152076	202	0	False
+4KQY	pure	SAM	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.705625805613186	226	0	False
+4KR2	rnp	AMP	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	13.11823639061288	0	144	False
+4KR2	rnp	AMP	C	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	13.11823639061288	0	144	False
+4KR3	rnp	ANP	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.219250140659206	0	172	False
+4KR3	rnp	ANP	D	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.219250140659206	0	172	False
+4KR7	rnp	ATP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	12.72663227252206	0	193	False
+4KR7	rnp	ATP	G	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	12.473182913755414	0	203	False
+4KZD	rnp	1TU	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.3664786075517332	323	0	False
+4L81	pure	SAM	B	1	[]	True	True	True	False	False	1	2.599554384889839	223	0	False
+4LVV	pure	FFO	B	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.5528082575861397	197	0	False
+4LVV	pure	FFO	C	1	[]	True	True	True	False	False	1	2.8089695619568413	212	0	False
+4LVW	pure	7DG	B	1	[]	True	True	True	False	False	1	2.649534864839489	150	0	False
+4LVW	pure	7DG	C	1	[]	True	True	True	False	False	1	2.7208779832987724	137	0	False
+4LVX	pure	H4B	B	1	[]	True	True	True	False	False	1	2.6160063073318445	175	0	False
+4LVX	pure	H4B	C	1	[]	True	True	True	False	False	1	2.5649189071001817	164	0	False
+4LVY	pure	LYA	B	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.5530109674656707	189	0	False
+4LVY	pure	LYA	C	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.6976495324634007	175	0	False
+4LVZ	pure	6AP	B	1	[]	True	True	True	False	False	1	2.7974699283459694	145	0	False
+4LW0	pure	ADE	B	1	[]	True	True	True	False	False	1	2.7557242242285427	136	0	False
+4LX5	pure	29G	B	1	[]	True	True	True	False	False	1	2.662737125590884	200	0	False
+4LX6	pure	29H	B	1	[]	True	True	True	False	False	1	2.624878854347373	198	0	False
+4M2Z	rnp	C5P	I	1	[]	True	True	True	False	False	2	2.210577526349166	153	51	False
+4M2Z	rnp	C5P	L	1	[]	True	True	True	False	False	2	2.3017386906423574	135	43	False
+4M30	rnp	AMP	L	1	[]	True	True	True	False	False	2	2.3545814914757157	171	53	False
+4M30	rnp	AMP	P	1	[]	True	True	True	False	False	2	2.4648709905388557	175	50	False
+4N48	rnp	SAM	F	1	"[""RNA_cov""]"	True	False	True	True	False	1	2.951865173072782	21	252	True
+4N48	rnp	MGT	H	1	"[""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	1	1.6054435524178354	26	161	True
+4NYA	pure	2QB	L	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.8696931891754605	156	0	False
+4NYB	pure	2QC	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.8253546680018786	181	0	False
+4NYC	pure	SVN	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.827929631373454	147	0	False
+4NYD	pure	HPA	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.8856626621973684	178	0	False
+4NYG	pure	VIB	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	3.063018445912463	90	0	False
+4O8J	rnp	ADN	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.735401067485348	4	165	True
+4OAU	rnp	ADP	C	1	"[""RNA_cov"", ""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.83086865687555	0	157	True
+4OAU	rnp	ADP	C	2	"[""RNA_cov"", ""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.83086865687555	0	157	True
+4OAV	rnp	ACP	E	1	"[""mods"", ""RNA_cov"", ""links"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	19.819487531215334	0	160	True
+4OAV	rnp	ACP	H	1	"[""mods"", ""RNA_cov"", ""links"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	19.83120505667771	0	156	True
+4OAV	rnp	PUP	K	1	"[""mods"", ""RNA_cov"", ""links"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	74.10704185838212	0	110	True
+4OHY	rnp	ANP	C	1	"[""frame_lt3""]"	False	False	True	True	False	1	3.579170993400566	5	245	True
+4OHZ	rnp	ADP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	4.9081667657079455	0	200	True
+4OHZ	rnp	SAR	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.136978994170384	0	25	True
+4OI0	rnp	ADP	C	1	"[""frame_lt3""]"	False	False	True	True	False	1	4.136081720662686	1	205	True
+4OI0	rnp	SAR	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.7618419509494	0	18	True
+4OI0	rnp	SAR	G	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.660592876084714	0	13	True
+4OI1	rnp	ADP	C	1	"[""frame_lt3""]"	False	False	True	True	False	1	4.134869889125897	1	207	True
+4OLA	rnp	IPH	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.922687529698933	0	60	True
+4OLB	rnp	TRP	C	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.802205889799396	0	86	True
+4OLB	rnp	TRP	D	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.7861163631649	0	85	True
+4OQU	pure	SAM	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.653237644840733	242	0	False
+4P20	pure	AKN	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.6060418262184535	211	0	False
+4P20	pure	AKN	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.407904483155426	223	0	False
+4P3S	pure	GET	C	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.5659419323125765	186	0	False
+4P3S	pure	GET	D	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.6068337116126195	208	0	False
+4P3S	pure	GET	E	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.444389903431939	93	0	False
+4PDQ	pure	NMZ	D	1	[]	True	True	True	False	False	2	2.4900991948113242	227	0	False
+4Q9Q	rnp	2ZZ	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6234498279936713	262	0	False
+4Q9R	rnp	2ZY	E	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.3232763503294236	307	0	False
+4QEI	rnp	AMP	C	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.533914871260295	0	184	False
+4QEI	rnp	AMP	C	2	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	12.533914871260295	0	184	False
+4QK8	pure	2BA	B	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.4967004225577436	336	0	False
+4QK8	pure	2BA	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.45630413426351	338	0	False
+4QK9	pure	2BA	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.3766379614909807	397	0	False
+4QK9	pure	2BA	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.5376353165890473	325	0	False
+4QKA	pure	2BA	B	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.2596798445797623	338	0	False
+4QKA	pure	2BA	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.442103601405968	345	0	False
+4QLM	pure	2BA	D	1	"[""missing_C1""]"	True	False	True	False	False	1	2.15676354754062	399	0	False
+4QLM	pure	2BA	E	1	"[""missing_C1""]"	True	False	True	False	False	1	2.041640027037086	344	0	False
+4QLN	pure	2BA	B	1	"[""links"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	2	2.5779389054048556	360	0	False
+4QLN	pure	2BA	C	1	"[""links"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	2	2.537863274488993	343	0	False
+4QLN	pure	2BA	B	2	"[""links"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	2	2.5779389054048556	360	0	False
+4QLN	pure	2BA	C	2	"[""links"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	2	2.537863274488993	343	0	False
+4QM6	rnp	GTP	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	2	2.5820034856676704	9	196	True
+4QM6	rnp	GTP	I	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	2	2.609338805138189	9	189	True
+4RDX	rnp	AMP	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	2	3.498540552859151	16	199	False
+4RDX	rnp	HIS	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	2	2.5900444011638117	11	102	False
+4RDX	rnp	AMP	C	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	2	3.498540552859151	16	199	False
+4RDX	rnp	HIS	D	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	2	2.5900444011638117	11	102	False
+4RQE	rnp	SER	E	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	28.032340323276625	0	60	False
+4RQE	rnp	ANP	F	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.0022352895653	0	205	False
+4RQE	rnp	SER	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.423926828348378	0	48	False
+4RQE	rnp	ANP	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.790452597148953	0	211	False
+4RQF	rnp	ANP	D	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	33.406456711240715	0	136	False
+4RQF	rnp	SER	E	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.210433238827527	0	59	False
+4RQF	rnp	SER	F	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	30.611398220270825	0	54	False
+4RQF	rnp	ANP	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.71380990574881	0	127	False
+4RWN	rnp	APC	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	11.052436382988141	0	152	True
+4RWN	rnp	APC	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	10.420600798418487	0	104	True
+4RWO	rnp	APC	F	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	11.43484131940623	0	144	True
+4RZD	pure	PRF	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.570762727285429	198	0	False
+4TS0	pure	38E	R	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.4680779971467697	303	0	False
+4TS2	pure	38E	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.5452318165542405	303	0	False
+4TYW	rnp	ADP	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.133607842017234	0	206	True
+4TYY	rnp	CDP	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	15.921806995438676	0	183	True
+4TZ0	rnp	GDP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.182688868046615	0	218	True
+4TZ6	rnp	UDP	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.026570718653446	0	186	True
+4TZX	pure	ADE	B	1	[]	True	True	True	False	False	1	2.611863128113723	164	0	False
+4TZY	pure	ADE	B	1	[]	True	True	True	False	False	1	2.7671743710868704	166	0	False
+4V4F	rnp	TRP	OB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.703333369392759	0	126	True
+4V4F	rnp	TRP	PB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.587803964257375	0	124	True
+4V4F	rnp	TRP	QB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.630255696895094	0	125	True
+4V4F	rnp	TRP	RB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.723816219978308	0	126	True
+4V4F	rnp	TRP	SB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.696640890674316	0	127	True
+4V4F	rnp	TRP	TB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.762721816476484	0	125	True
+4V4F	rnp	TRP	UB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.778914641516512	0	128	True
+4V4F	rnp	TRP	VB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.6636847534329045	0	124	True
+4V4F	rnp	TRP	WB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.624628843425756	0	126	True
+4V4F	rnp	TRP	XB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.8334825588623085	0	125	True
+4V4F	rnp	TRP	YB	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	11	7.578085642165837	0	125	True
+4W5N	rnp	IPH	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.273092427624466	0	64	False
+4W5N	rnp	IPH	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.685457719226772	0	63	False
+4W5N	rnp	IPH	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.71360178800595	0	31	False
+4W5O	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.57105532939113	0	79	True
+4W5O	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.597873200620345	0	53	True
+4W5O	rnp	IPH	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.49891134315972	0	70	True
+4W5O	rnp	IPH	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.303009755504325	0	83	True
+4W5Q	rnp	IPH	E	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	23.787846728949635	0	78	True
+4W5Q	rnp	IPH	F	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.438098936582165	0	61	True
+4W5Q	rnp	IPH	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.259017127657913	0	75	True
+4W5Q	rnp	IPH	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.822014126809028	0	78	True
+4W5R	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.537452581426177	0	53	True
+4W5R	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.44440142445709	0	70	True
+4W5R	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.519969131399476	0	81	True
+4W5T	rnp	IPH	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.634840551544062	0	70	True
+4W5T	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.559377564488734	0	57	True
+4W5T	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.5776722453531	0	69	True
+4W5T	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.692341744317234	0	80	True
+4W90	rnp	2BA	C	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.20526959803106	349	0	False
+4W90	rnp	2BA	D	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.2418858133277064	315	0	False
+4W92	rnp	2BA	J	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.2802953756037074	296	0	False
+4W92	rnp	2BA	K	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.4499132637707532	348	0	False
+4WC2	rnp	APC	C	1	[]	True	True	True	True	False	1	3.2455101293941437	60	148	False
+4WC4	rnp	ATP	C	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.635518449980963	0	115	False
+4WC5	rnp	CTP	C	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.633566466599996	0	151	False
+4WC6	rnp	ATP	C	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	3.1917087899744123	43	133	False
+4WC7	rnp	CTP	C	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	2.850127190144318	55	150	False
+4WJ4	rnp	ASP	C	1	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.429330109511186	13	55	False
+4WJ4	rnp	ASP	C	2	"[""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.429330109511186	13	55	False
+4X4N	rnp	GMP	J	1	"[""links"", ""missing_C1""]"	True	False	True	False	False	4	3.0378948303060103	59	29	True
+4X4N	rnp	5GP	K	1	"[""links"", ""missing_C1""]"	True	False	True	False	False	4	2.6637753283638657	192	0	True
+4X4O	rnp	CTP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	6.634124961138433	0	114	False
+4X4Q	rnp	CTP	G	1	"[""method_or_res""]"	True	False	True	True	False	1	2.8052946369320977	71	109	False
+4X4R	rnp	APC	F	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	1	2.6112384035166163	68	110	False
+4X4S	rnp	CTP	E	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	1	2.307716837049118	64	89	False
+4X4S	rnp	TAR	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	26.177153130162953	0	43	False
+4X4U	rnp	APC	I	1	"[""missing_C1"", ""mask_or_occ""]"	False	False	True	True	False	2	2.8061470025641992	55	113	True
+4X4V	rnp	APC	E	1	"[""missing_C1""]"	True	False	True	True	False	1	2.9023085638849673	70	109	False
+4X4V	rnp	TAR	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	11.13847247157347	0	57	False
+4X4V	rnp	TAR	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	6.121569978363394	0	48	False
+4X4V	rnp	TAR	J	1	"[""missing_C1""]"	True	False	True	False	False	1	2.588487202981694	41	11	False
+4X4V	rnp	5GP	K	1	"[""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	1	2.5667804736673525	188	0	False
+4X4V	rnp	5GP	L	1	"[""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	1	3.0251915641823417	55	23	False
+4XBF	rnp	FAD	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.168023734158652	0	424	True
+4XBF	rnp	FAD	D	2	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.168023734158652	0	424	True
+4XBF	rnp	FAD	D	3	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.168023734158652	0	424	True
+4XBF	rnp	FAD	D	4	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.168023734158652	0	424	True
+4XNR	pure	ADE	B	1	[]	True	True	True	False	False	1	2.7429687681962402	162	0	False
+4XW7	pure	AMZ	B	1	[]	True	True	True	False	False	1	2.781634591386871	94	0	False
+4XWF	pure	AMZ	B	1	[]	True	True	True	False	False	1	2.8397651311332086	96	0	False
+4Y1I	pure	GTP	C	1	[]	True	True	True	False	False	4	2.6946428334753385	177	0	False
+4Y1I	pure	GTP	BA	1	[]	True	True	True	False	False	4	2.7375898158781924	162	0	False
+4Y1I	pure	GTP	C	2	[]	True	True	True	False	False	4	2.6946428334753385	177	0	False
+4Y1I	pure	GTP	BA	2	[]	True	True	True	False	False	4	2.7375898158781924	162	0	False
+4Y1J	pure	GTP	C	1	[]	True	True	True	False	False	2	2.310884895445898	114	0	False
+4Y1J	pure	GTP	YA	1	[]	True	True	True	False	False	2	2.167973016437242	112	0	False
+4Y1M	pure	GTP	N	1	[]	True	True	True	False	False	1	2.245740412425263	112	0	False
+4YAZ	pure	4BW	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.719907902852589	485	0	False
+4YB0	pure	GDP	C	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.678471626212373	103	0	False
+4YB0	pure	C2E	D	1	"[""RNA_cov""]"	True	False	True	False	False	1	2.4096732143591573	480	0	False
+4YCO	rnp	FMN	G	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	3.0061754772468077	69	237	False
+4YCP	rnp	FMN	C	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.9183373691196133	72	243	False
+4YHH	rnp	T1C	V	1	"[""method_or_res""]"	True	False	True	False	False	1	2.8737372879231633	143	0	False
+4YYE	rnp	TSB	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	10.573288892298365	0	262	False
+4YYE	rnp	TSB	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	10.124218192038336	0	266	False
+4Z4C	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.44990973398471	0	73	True
+4Z4C	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.437840783590094	0	52	True
+4Z4C	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.338516717335096	0	77	True
+4Z4C	rnp	IPH	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.397298970502364	0	82	True
+4Z4D	rnp	IPH	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.81651085467093	0	81	True
+4Z4D	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.572923375953213	0	52	True
+4Z4D	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.419069392587424	0	72	True
+4Z4D	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.555594953011743	0	82	True
+4Z4E	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.838527009466564	0	83	True
+4Z4E	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.502385174761717	0	54	True
+4Z4E	rnp	IPH	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.391578669696642	0	76	True
+4Z4E	rnp	IPH	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	8.464302511134632	0	82	True
+4Z4F	rnp	IPH	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	29.488901030726797	0	50	True
+4Z4F	rnp	IPH	F	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	24.75848254639205	0	74	True
+4Z4F	rnp	IPH	G	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	6.682045270723629	0	77	True
+4Z4G	rnp	IPH	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	24.605745284384298	0	77	True
+4Z4G	rnp	IPH	F	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	29.583012101542334	0	53	True
+4Z4G	rnp	IPH	G	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	24.278551068793213	0	70	True
+4Z4G	rnp	IPH	H	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	7.448653972363062	0	77	True
+4Z4H	rnp	IPH	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.827328777481902	0	70	True
+4Z4H	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.466356410385266	0	72	True
+4Z4H	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	23.60354295439564	0	69	True
+4Z4H	rnp	IPH	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.760176093362827	0	76	True
+4Z4I	rnp	IPH	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.991835989148782	0	67	True
+4Z4I	rnp	IPH	F	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.328259781579117	0	73	True
+4Z4I	rnp	IPH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	7.562495950412141	0	79	True
+4ZC7	pure	PAR	E	1	"[""missing_C1"", ""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	2.202611404674007	153	0	False
+4ZDO	rnp	PLR	F	1	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.298581243189865	0	145	False
+4ZDO	rnp	PLR	H	1	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.87099005068705	0	145	False
+4ZDO	rnp	PLR	F	3	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	32.451177694762016	0	145	False
+4ZDO	rnp	PLR	H	3	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	42.03613014351895	0	145	False
+4ZDP	rnp	PLR	F	1	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.187032000807204	0	143	False
+4ZDP	rnp	PLR	H	1	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	25.218284656177556	0	145	False
+4ZDP	rnp	PLR	F	3	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	32.59129863594043	0	143	False
+4ZDP	rnp	PLR	H	3	"[""links"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	42.30214185408518	0	145	False
+4ZLR	rnp	PE4	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.49954357314832	0	71	True
+4ZNP	pure	AMZ	C	1	[]	True	True	True	False	False	1	2.5289244749497715	267	0	False
+5AH5	rnp	LSS	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.861896695618528	0	256	False
+5AOR	rnp	ADP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.16664754981687	0	225	True
+5AXN	rnp	GNP	G	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.8080933032931816	95	58	False
+5AXN	rnp	GNP	H	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	27.137361736174725	0	182	False
+5AXN	rnp	GNP	G	2	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.8080933032931816	95	58	False
+5AXN	rnp	GNP	H	2	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	27.137361736174725	0	182	False
+5BJO	pure	747	K	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.715039226235968	365	0	False
+5BJP	pure	747	L	1	[]	True	True	True	False	False	2	2.899767232037773	353	0	False
+5BTP	pure	AMZ	J	1	"[""missing_C1""]"	True	False	True	False	False	1	2.5221381801955225	251	0	False
+5C45	pure	51B	G	1	"[""missing_C1""]"	True	False	True	False	False	2	2.7392018910624323	263	0	False
+5C7U	pure	HPA	I	1	"[""method_or_res""]"	True	False	True	False	False	1	2.2114334717553685	155	0	False
+5C7W	pure	HPA	J	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	1	2.6868758810186977	153	0	False
+5CCB	rnp	SAH	D	1	"[""frame_lt3""]"	False	False	True	True	False	2	3.1465152152818217	12	272	False
+5CCB	rnp	SAH	D	2	"[""frame_lt3""]"	False	False	True	True	False	2	3.1465152152818217	12	272	False
+5CCX	rnp	SAH	D	1	"[""mods"", ""RNA_cov"", ""links"", ""frame_lt3""]"	False	False	True	True	True	2	3.183201690122698	15	266	False
+5CCX	rnp	SAH	D	2	"[""mods"", ""RNA_cov"", ""links"", ""frame_lt3""]"	False	False	True	True	True	2	3.183201690122698	15	266	False
+5CD1	rnp	SAH	G	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	2	3.2168598042190264	15	255	False
+5CD1	rnp	SAH	H	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	2	3.575473954596789	13	207	False
+5D0A	rnp	B12	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.161493680968974	0	401	True
+5D0B	rnp	B12	F	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.2107558300188463	26	369	True
+5D5L	pure	PRF	U	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.797531054340593	199	0	False
+5DDP	rnp	GLN	E	1	[]	True	True	True	False	False	1	2.944992020362705	111	0	False
+5DDQ	rnp	GLN	E	1	[]	True	True	True	False	False	1	2.928264673829877	109	0	False
+5DDR	rnp	GLN	E	1	[]	True	True	True	False	False	1	2.847738400906936	109	0	False
+5DHB	pure	5GP	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	4	2.796031831006221	174	0	True
+5DHB	pure	5GP	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	4	2.762018645845824	121	0	True
+5DHB	pure	5GP	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	4	2.708247773007483	172	0	True
+5DHB	pure	5GP	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	4	2.800350870873148	116	0	True
+5DHC	pure	5GP	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.851283395245025	131	0	True
+5DHC	pure	5GP	I	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.854649715814534	25	0	True
+5DHC	pure	5GP	N	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.722734654717569	124	0	True
+5DHC	pure	5GP	O	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7916579303345888	52	0	True
+5DO4	rnp	0G6	D	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	15.311389584227815	0	216	False
+5DO4	rnp	MRD	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	1	2.6316924212377106	22	54	False
+5E02	rnp	ADP	C	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.891134308708692	0	144	True
+5E3H	rnp	ADP	I	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.225799148270017	0	187	True
+5E6M	rnp	GAP	E	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	2	2.5807142422205507	20	216	False
+5E6M	rnp	GAP	G	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	2	3.414121409674838	18	214	False
+5ED1	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.468065835179006	0	178	False
+5ED1	rnp	IHP	G	2	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	27.906820496968116	0	176	False
+5ED2	rnp	IHP	G	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.63542371381464	0	186	False
+5ELX	rnp	M2A	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	15.983008290056038	0	284	True
+5F98	rnp	M7G	O	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.5800803777023515	39	42	False
+5F98	rnp	M7G	R	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	6	1.5476414313399531	34	37	False
+5F98	rnp	M7G	U	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	False	False	6	1.54424123763095	36	34	False
+5F98	rnp	M7G	X	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	6	1.5305182128939177	30	41	False
+5F98	rnp	M7G	AA	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	6	1.587463700372385	38	42	False
+5F98	rnp	M7G	DA	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	False	False	6	1.542640917388108	31	20	False
+5F9H	rnp	GTP	Q	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.6110086902310583	128	137	False
+5F9H	rnp	GTP	S	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.6148792524520226	131	144	False
+5F9H	rnp	GTP	V	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.6268503311614138	131	137	False
+5F9H	rnp	GTP	Z	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.6188829482084237	123	143	False
+5F9H	rnp	GTP	CA	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	6	1.6246356514615814	134	134	False
+5F9H	rnp	GTP	FA	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	True	False	6	1.624256753102787	129	139	False
+5FJC	pure	SAM	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6870018608106676	223	0	False
+5FK1	pure	SAM	B	1	[]	True	True	True	False	False	1	2.628163046692501	213	0	False
+5FK2	pure	SAM	B	1	[]	True	True	True	False	False	1	2.7199568011275486	216	0	False
+5FK3	pure	SAM	B	1	[]	True	True	True	False	False	1	2.622585937581456	240	0	False
+5FK4	pure	SAM	B	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.583751149007969	218	0	False
+5FK4	pure	SAM	B	2	"[""mask_or_occ""]"	False	False	True	False	False	2	2.583751149007969	218	0	False
+5FK5	pure	SAM	B	1	"[""method_or_res""]"	True	False	True	False	False	2	2.3747389330197963	232	0	False
+5FK5	pure	SAM	B	2	"[""method_or_res""]"	True	False	True	False	False	2	2.3747389330197963	232	0	False
+5FK6	pure	SAM	B	1	[]	True	True	True	False	False	2	2.5851276564224057	210	0	False
+5FK6	pure	SAM	B	2	[]	True	True	True	False	False	2	2.5851276564224057	210	0	False
+5FKD	pure	SAM	B	1	[]	True	True	True	False	False	2	2.6592773454455623	218	0	False
+5FKD	pure	SAM	B	2	[]	True	True	True	False	False	2	2.6592773454455623	218	0	False
+5FKE	pure	SAM	B	1	[]	True	True	True	False	False	2	2.6171354569452454	197	0	False
+5FKE	pure	SAM	B	2	[]	True	True	True	False	False	2	2.6171354569452454	197	0	False
+5FKF	pure	SAM	B	1	[]	True	True	True	False	False	2	2.384364695259515	230	0	False
+5FKF	pure	SAM	B	2	[]	True	True	True	False	False	2	2.384364695259515	230	0	False
+5FKG	pure	SAM	B	1	[]	True	True	True	False	False	1	2.389245278325354	234	0	False
+5FKH	pure	SAM	B	1	[]	True	True	True	False	False	1	2.570839940564172	221	0	False
+5GAM	rnp	GTP	M	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	11.633441838080438	0	234	False
+5GIN	rnp	SAH	P	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.2159174429702015	22	208	True
+5GIN	rnp	SAH	Q	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.2442820469250173	17	202	True
+5GIO	rnp	SAH	P	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.587513623667517	24	212	True
+5GIO	rnp	SAH	Q	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.231490987145099	25	214	True
+5GIP	rnp	SAH	U	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.4305810003554824	19	211	True
+5GIP	rnp	SAH	V	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	4	3.378781437145647	15	223	True
+5GMF	rnp	GMP	Y	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.86445249669335	0	158	True
+5GMF	rnp	GMP	Z	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.84606701675445	0	160	True
+5GMG	rnp	SDL	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.080743853424583	0	161	True
+5GMG	rnp	SDL	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.05981434851872	0	159	True
+5HBW	pure	PZG	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.851381068885742	121	0	True
+5HBW	pure	PZG	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7365799823867754	112	0	True
+5HBX	pure	PZG	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.685943781988001	132	0	True
+5HBX	pure	PZG	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.733854787657897	34	0	True
+5HBX	pure	PZG	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6643533924763068	122	0	True
+5HBX	pure	PZG	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7971546256866078	49	0	True
+5HBY	pure	PZG	B	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	False	True	2	2.761244103660522	93	0	True
+5HBY	pure	PZG	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7792551160337937	42	0	True
+5HBY	pure	PZG	B	2	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	False	True	2	2.761244103660522	93	0	True
+5HBY	pure	PZG	C	2	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7792551160337937	42	0	True
+5HP2	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.714665765611922	0	182	False
+5HP2	rnp	IHP	G	2	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	28.294688476814866	0	189	False
+5HP3	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.539214617988524	0	183	False
+5HP3	rnp	IHP	G	2	"[""mods"", ""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	28.17777271183796	0	188	False
+5HR6	rnp	MET	E	1	"[""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.64985293976296	0	72	False
+5HR6	rnp	5AD	G	1	"[""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.360325643092966	0	162	False
+5HR7	rnp	5AD	P	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.330981616925715	0	164	False
+5HR7	rnp	MET	Q	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.453591483305204	0	74	False
+5I8Q	rnp	ANP	F	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.292769990453216	0	231	True
+5JAJ	rnp	ADP	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.193333350487197	0	190	True
+5JB2	rnp	ADP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	16.242539025657305	0	193	True
+5JBG	rnp	ADP	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	15.99413573782591	0	204	False
+5JC3	rnp	ADP	G	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.739666364656138	0	149	True
+5JC7	rnp	ADP	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.071251506961115	0	128	False
+5JC7	rnp	ADP	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.43187308251862	0	135	False
+5JCF	rnp	ADP	G	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.60311964662063	0	137	True
+5JCH	rnp	ADP	H	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.648818877025473	0	145	True
+5JJI	rnp	ADP	H	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.6198920403968	0	212	True
+5JJI	rnp	ADP	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.18610138075172	0	212	True
+5JJI	rnp	ADP	O	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.984865930908022	0	213	True
+5JJI	rnp	ADP	R	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.936468189326792	0	205	True
+5JJI	rnp	ADP	U	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.97030021571333	0	167	True
+5JJI	rnp	ADP	X	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.590616060656693	0	180	True
+5JJK	rnp	ADP	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	20.92311050011446	0	206	True
+5JJK	rnp	ADP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.629310633194528	0	197	True
+5JJK	rnp	ADP	N	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.316666549916604	0	192	True
+5JJK	rnp	ADP	Q	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.890706149002916	0	192	True
+5JJK	rnp	ADP	T	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.275892343213243	0	159	True
+5JJK	rnp	ADP	W	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.25250098039213	0	195	True
+5JJL	rnp	ADP	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.539686510232034	0	214	True
+5JJL	rnp	ADP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.98277320994783	0	208	True
+5JJL	rnp	ADP	N	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.291663845482688	0	210	True
+5JJL	rnp	ADP	Q	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	23.506414635158634	0	193	True
+5JJL	rnp	ADP	T	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.85015531675879	0	208	True
+5JS1	rnp	IPH	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	30.065729593675258	0	64	False
+5JS1	rnp	IPH	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.356302285034978	0	64	False
+5KAL	rnp	UTP	E	1	"[""frame_lt3""]"	False	False	True	True	False	1	3.0215295795341803	46	123	True
+5KI6	rnp	IPH	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	29.615511982743097	0	67	False
+5KI6	rnp	IPH	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	24.282874562127112	0	74	False
+5KI6	rnp	IPH	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	30.91918202346239	0	70	False
+5KPY	pure	4PQ	B	1	[]	True	True	True	False	False	1	2.3647251425905718	171	0	False
+5KRG	pure	PZG	E	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	False	True	2	2.98064841938796	67	0	True
+5KRG	pure	PZG	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7605675141173434	114	0	True
+5KVJ	pure	ARG	C	1	"[""frame_lt3""]"	False	False	True	False	False	2	3.622007178347387	3	0	True
+5KX9	pure	6YG	J	1	"[""missing_C1""]"	True	False	True	False	False	2	2.7678159259603947	269	0	False
+5L00	pure	5GP	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.778573914798741	120	0	True
+5L00	pure	5GP	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7277584203884335	110	0	True
+5LTA	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.338136888886687	0	216	True
+5LWJ	pure	GTP	B	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.966811251158388	191	0	False
+5NEX	pure	AG2	J	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.853124953450164	121	0	True
+5NEX	pure	AG2	J	2	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.853124953482444	121	0	True
+5NO2	rnp	GNP	MC	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	9.041712337826286	0	282	False
+5NO3	rnp	GNP	OC	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	9.051350009805175	0	288	False
+5NO4	rnp	GNP	NC	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	9.03689996624949	0	282	False
+5NPM	rnp	MLI	C	1	[]	True	True	True	False	False	1	2.599096189062653	36	0	False
+5NS4	rnp	96T	G	1	"[""missing_C1"", ""possible_covalent""]"	False	False	True	False	False	1	1.3802615694135634	112	0	False
+5O62	pure	EGD	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.666132967426792	96	0	False
+5O69	pure	AG2	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.3777308510426516	109	0	False
+5OB3	pure	1TU	B	1	[]	True	True	True	False	False	1	2.5054837856190573	301	0	False
+5OMW	rnp	LSS	F	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	2.8493755456239884	17	236	False
+5ON2	rnp	LSS	F	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	3.092360101928622	13	235	False
+5ON2	rnp	VRT	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	9.754352156857985	0	141	False
+5ON3	rnp	LSS	F	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	3.0092568850133072	14	231	False
+5ON3	rnp	9YN	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	10.379430138499897	0	130	False
+5ONH	rnp	LSS	F	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	3.032666483476219	15	228	False
+5ONH	rnp	VRT	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	9.794881163138223	0	146	False
+5SUP	rnp	ADP	J	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.036681888719993	0	230	True
+5SWD	pure	ADE	C	1	"[""missing_C1"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	1	0.46624135380723053	216	0	False
+5SWE	pure	ADE	B	1	[]	True	True	True	False	False	1	2.511606856177933	153	0	False
+5SZE	rnp	MRD	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839537684	0	57	True
+5SZE	rnp	MRD	C	2	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839332776	0	57	True
+5SZE	rnp	MRD	C	3	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839209273	0	57	True
+5SZE	rnp	MRD	C	4	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839537684	0	57	True
+5SZE	rnp	MRD	C	5	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839332776	0	57	True
+5SZE	rnp	MRD	C	6	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	6	10.464983839209273	0	57	True
+5T7B	rnp	IPH	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	23.80439392213126	0	77	False
+5T7B	rnp	IPH	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	30.09377372480892	0	62	False
+5T83	pure	SPK	K	1	"[""missing_C1""]"	True	False	True	False	False	1	3.0651533403730364	56	0	False
+5UED	pure	86S	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.889000173070264	161	0	True
+5UED	pure	86S	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.873037591121982	181	0	True
+5UEE	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8059830719375327	175	0	True
+5UEE	pure	GP3	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8096763158769726	173	0	True
+5UEG	pure	86P	E	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.883357418011163	163	0	True
+5UEG	pure	86P	F	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.771494542661051	153	0	True
+5UX3	pure	8OS	C	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.485119111833466	207	0	True
+5UZA	pure	ADE	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.7683628736132118	163	0	False
+5V0H	pure	8OS	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.526017616724005	143	0	True
+5V0H	pure	8OS	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7385070750319414	121	0	True
+5V0J	pure	8OS	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8427884198441498	142	0	True
+5V0J	pure	8OS	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.4989571825063344	32	0	True
+5V0J	pure	8OS	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.1619565213019447	148	0	True
+5V0J	pure	8OS	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.944457335401551	41	0	True
+5V0K	pure	8OS	B	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	False	True	2	3.2338119920613817	81	0	True
+5V0K	pure	8OS	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8322934170032594	42	0	True
+5V0K	pure	8OS	B	2	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	False	True	2	3.2338119920613857	81	0	True
+5V0K	pure	8OS	C	2	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8322934170032594	42	0	True
+5V0O	pure	8OS	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.605746342221369	187	0	True
+5V3F	pure	74G	F	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	2	2.9634272388570606	419	0	False
+5V3F	pure	74G	J	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	2	2.956704584499439	434	0	False
+5V9Z	pure	8OS	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.4529439455478803	186	0	True
+5VCF	pure	8OS	C	1	[]	True	True	True	False	False	2	2.721785076011702	206	0	True
+5VCI	pure	8OS	C	1	[]	True	True	True	False	False	2	2.818625374185083	230	0	True
+5VOF	rnp	RIV	D	1	"[""mods"", ""RNA_cov"", ""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	14.75600694632528	0	231	False
+5W0O	rnp	UTP	E	1	"[""frame_lt3""]"	False	False	True	True	False	2	2.927834353237902	61	170	True
+5WEA	rnp	IPH	C	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.655864546494	0	48	True
+5WT1	rnp	SAH	E	1	"[""missing_C1"", ""frame_lt3""]"	False	False	True	True	False	1	4.353568651118297	1	207	False
+5WT3	rnp	MTA	C	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	1	3.069130332846749	5	175	False
+5WWR	rnp	SFG	E	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	1	3.418449209802598	23	173	False
+5WWS	rnp	SAM	E	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	True	False	1	2.50021079111342	27	174	False
+5XI1	pure	MYC	C	1	"[""method_or_res""]"	True	False	True	False	False	2	2.8107703570373728	157	0	True
+5XI1	pure	MYC	D	1	"[""method_or_res""]"	True	False	True	False	False	2	2.704202840025134	272	0	True
+5XJ2	rnp	SAH	G	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	10.160381734954647	0	193	True
+5XZ1	pure	GET	E	1	"[""method_or_res""]"	True	False	True	False	False	2	2.605915002451153	195	0	False
+5XZ1	pure	GET	F	1	"[""method_or_res""]"	True	False	True	False	False	2	2.718279970863928	217	0	False
+5Y7M	rnp	GTP	E	1	"[""RNA_cov"", ""method_or_res"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.6015149078294606	123	0	False
+5Z1H	pure	FSJ	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.493720714113752	200	0	False
+5Z1I	pure	FSJ	B	1	[]	True	True	True	False	False	2	2.599461097997045	192	0	False
+5Z1I	pure	FSJ	B	2	[]	True	True	True	False	False	2	2.599461097997045	192	0	False
+5Z71	pure	GET	C	1	"[""missing_C1""]"	True	False	True	False	False	2	2.510650314161652	227	0	False
+5ZC9	rnp	ANP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.031420384266164	0	283	True
+5ZC9	rnp	RCG	E	1	[]	True	True	True	False	False	1	2.8411712373596907	155	82	True
+5ZEI	pure	GET	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.4495554698761155	199	0	False
+5ZEI	pure	GET	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.5523718381145013	203	0	False
+5ZEJ	pure	PAR	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	2	2.534095499384347	172	0	False
+5ZQ0	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.3277230954513017	3	199	True
+5ZQ1	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	True	1	3.402139033020256	2	194	True
+5ZQ8	rnp	SAH	E	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.7871078674893854	2	185	True
+5ZSA	rnp	IDQ	P	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.006603261026218	0	184	True
+5ZSA	rnp	IDQ	Y	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.870405171679796	0	185	True
+5ZSB	rnp	IDQ	P	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.206324780141653	0	189	True
+5ZSB	rnp	IDQ	BA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.15268280447824	0	185	True
+5ZSC	rnp	IDQ	P	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.864615668969765	0	188	True
+5ZSC	rnp	IDQ	CA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.06531939933529	0	187	True
+5ZSD	rnp	IDQ	P	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.552167074182037	0	183	True
+5ZSD	rnp	IDQ	CA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.4693765773138	0	186	True
+5ZSE	rnp	IDQ	O	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.286150439007525	0	189	True
+5ZSE	rnp	IDQ	FA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.987220667313416	0	186	True
+5ZSL	rnp	9K9	T	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.571148537449155	0	165	True
+5ZSL	rnp	9K9	U	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.530808994752494	0	171	True
+5ZSM	rnp	9K9	R	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.07246025035642	0	171	True
+5ZSM	rnp	9K9	DA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.0667011457985	0	175	True
+5ZSN	rnp	ACK	Z	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.458326820164388	0	160	True
+5ZSN	rnp	ACK	GA	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.48001869587799	0	152	True
+5ZTH	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	True	1	3.410429005271917	2	182	True
+5ZW4	rnp	SAM	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	4.6818059549707955	0	239	True
+6AAX	rnp	SAM	E	1	"[""frame_lt3""]"	False	False	True	True	False	1	3.730672593514474	4	199	False
+6AZ4	pure	GP3	C	1	[]	True	True	True	False	False	2	2.7881918872272737	237	0	True
+6BFB	pure	DKM	C	1	"[""missing_C1""]"	True	False	True	False	False	2	3.0442235463250684	220	0	False
+6C63	pure	EKJ	D	1	[]	True	True	True	False	False	1	2.991731038479226	263	0	False
+6C64	pure	EKM	D	1	"[""method_or_res""]"	True	False	True	False	False	1	2.8826592168690377	223	0	False
+6C65	pure	EKJ	D	1	[]	True	True	True	False	False	1	2.9589418449168616	270	0	False
+6C8D	pure	DGP	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.822518733330213	121	0	True
+6C8D	pure	DGP	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.879259106089621	53	0	True
+6C8D	pure	DGP	J	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8016716438583593	120	0	True
+6C8D	pure	DGP	K	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8427119094273348	55	0	True
+6C8E	pure	EQ1	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.752673791062065	193	0	True
+6C8E	pure	EQ1	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.751626791554403	172	0	True
+6C8I	pure	EQ4	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8039789585515793	130	0	True
+6C8I	pure	EQ4	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.898089888184978	28	0	True
+6C8I	pure	EQ4	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.719902204124256	127	0	True
+6C8I	pure	EQ4	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6470030222876577	55	0	True
+6C8J	pure	EQ4	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7628067250533492	127	0	True
+6C8J	pure	EQ4	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7404096409113734	128	0	True
+6C8J	pure	EQ4	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7854116392375476	53	0	True
+6C8J	pure	EQ4	K	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7965201590548214	53	0	True
+6C8K	pure	EQ1	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6427472448193003	192	0	True
+6C8K	pure	EQ1	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7013405931129877	170	0	True
+6C8L	pure	EQ1	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.97390063721032	171	0	True
+6C8L	pure	EQ1	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.871110934812515	173	0	True
+6C8M	pure	EQ4	C	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.576794326289932	133	0	True
+6C8M	pure	EQ1	D	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	True	2	0.4503665174055462	592	0	True
+6C8M	pure	EQ1	E	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.844329622248449	180	0	True
+6C8N	pure	EQ4	C	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.418522276101668	120	0	True
+6C8N	pure	EQ1	D	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	True	2	0.3274538135371172	534	0	True
+6C8N	pure	EQ4	H	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.7739316862532863	114	0	True
+6C8N	pure	EQ1	I	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	True	2	0.20455072720477072	529	0	True
+6C8O	pure	EQ4	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7963370683807063	118	0	True
+6C8O	pure	EQ4	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8494304694096337	117	0	True
+6CAB	pure	5GP	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8562503391684713	116	0	True
+6CAB	pure	5GP	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.97691400614798	52	0	True
+6CAB	pure	5GP	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6985360846206934	55	0	True
+6CAB	pure	5GP	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8623258025598717	118	0	True
+6CB3	pure	GTP	U	1	"[""missing_C1""]"	True	False	True	False	False	2	2.1212458603377415	147	0	False
+6CB3	pure	GTP	AB	1	"[""missing_C1""]"	True	False	True	False	False	2	2.316387920880265	161	0	False
+6CBD	rnp	TRP	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.622608072214035	0	73	True
+6CBD	rnp	TRP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.43003851818494	0	99	True
+6CBD	rnp	TRP	F	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.831751891479588	0	100	True
+6CC1	pure	GTP	P	1	"[""missing_C1""]"	True	False	True	False	False	2	2.740473316783068	94	0	False
+6CC1	pure	GTP	Q	1	"[""missing_C1"", ""possible_covalent""]"	False	False	True	False	False	2	1.263674008595571	170	0	False
+6CC3	pure	GTP	S	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.566143671570396	120	0	False
+6CK4	pure	GTP	E	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.7519800144623154	108	0	False
+6CK4	pure	G4P	R	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.278041483379966	153	0	False
+6CK5	pure	PRP	S	1	"[""links"", ""missing_C1""]"	True	False	True	False	False	1	2.266036628124089	138	0	False
+6D06	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.433355631659502	0	178	False
+6DB8	rnp	G4A	D	1	[]	True	True	True	False	False	1	2.9377959425392364	224	0	False
+6DCB	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	22.981025050482327	0	232	False
+6DCC	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.223427523615194	3	228	False
+6DLQ	pure	PRP	B	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.459420053589867	159	0	False
+6DLR	pure	PRP	B	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.616081420751272	155	0	False
+6DLS	pure	PRP	B	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.3375758811212917	152	0	False
+6DLT	pure	PRP	H	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.643304560583213	165	0	False
+6DMC	pure	G4P	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.7931842044519697	175	0	False
+6DMD	pure	G4P	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.6724866697516014	186	0	False
+6DME	pure	G4P	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.489664435220138	171	0	False
+6DN1	pure	GZ7	G	1	"[""method_or_res""]"	True	False	True	False	False	2	2.526984170904119	307	0	False
+6DN2	pure	GZG	I	1	"[""missing_C1""]"	True	False	True	False	False	2	2.759253703449541	326	0	False
+6DN3	pure	GZ4	H	1	"[""missing_C1""]"	True	False	True	False	False	2	2.9286259576804965	286	0	False
+6E1S	pure	HLV	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	3.184646605198135	235	0	False
+6E1T	pure	HLV	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	3.164713889121729	243	0	False
+6E1U	pure	HMJ	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.921421914068562	248	0	False
+6E1V	pure	HMV	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.965151260897157	235	0	False
+6E1W	pure	HNG	B	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.7819726813899517	230	0	False
+6E81	pure	TFX	B	1	"[""mask_or_occ""]"	False	False	True	False	False	2	3.013334359457445	268	0	False
+6E81	pure	TFX	B	2	"[""mask_or_occ""]"	False	False	True	False	False	2	3.013334359327704	268	0	False
+6E82	pure	TFX	C	1	"[""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	3.104405417885374	272	0	False
+6E82	pure	TFX	C	2	"[""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	3.1044054177486866	272	0	False
+6E84	pure	J0D	C	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.9361043573261996	298	0	False
+6E84	pure	J0D	C	2	"[""mask_or_occ""]"	False	False	True	False	False	2	2.9361043577331007	298	0	False
+6E8S	pure	EKJ	C	1	[]	True	True	True	False	False	1	2.974297564131741	386	0	False
+6E8T	pure	HZG	E	1	"[""missing_C1"", ""possible_covalent""]"	False	False	True	False	False	1	1.3801897496358955	331	0	False
+6E8U	pure	HZD	G	1	[]	True	True	True	False	False	1	2.7886249375812446	404	0	False
+6FPQ	rnp	MRD	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	12.993510457147444	0	44	True
+6FPQ	rnp	MRD	D	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	20.273264216696834	0	32	True
+6FZ0	pure	SAM	E	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	1	2.7440617704417694	310	0	False
+6G19	rnp	ANP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	15.972060042461647	0	126	True
+6G63	rnp	U5P	H	1	"[""mods"", ""missing_C1"", ""method_or_res"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	56.39056641850656	0	98	False
+6GJZ	rnp	ANP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.187751696884895	0	142	True
+6GKH	rnp	ADP	D	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.204308747984292	0	152	True
+6GKM	rnp	ATP	E	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	15.96839819769034	0	139	True
+6GZK	pure	FH8	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.7372318133471993	350	0	False
+6GZR	pure	FH8	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.7396169440270306	344	0	False
+6HAG	pure	SAH	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.5831004626223897	297	0	False
+6HBT	pure	FXQ	D	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.794465315774098	194	0	True
+6HBT	pure	FXQ	D	2	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.7944653156684107	194	0	True
+6HBX	pure	EGD	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.7350989013196565	98	0	True
+6HC5	pure	FXT	F	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.8382228594668177	103	0	True
+6HMO	pure	GDZ	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	2	2.97321543114521	105	0	True
+6IFK	rnp	ANP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	27.30350576391244	0	192	False
+6IFK	rnp	ANP	L	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	18.231640929987623	0	161	False
+6IFR	rnp	ATP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.14092189524841	0	177	False
+6IFR	rnp	ATP	L	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	25.81073586707671	0	186	False
+6IG0	rnp	ATP	L	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	19.446184947181802	0	116	False
+6IG0	rnp	ATP	M	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	27.995188908096342	0	181	False
+6IQW	rnp	ATP	H	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	26.344992863920066	0	158	False
+6IS0	rnp	SAH	C	1	"[""mods"", ""RNA_cov"", ""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	36.86664137808053	0	238	True
+6IS0	rnp	M7G	D	1	"[""mods"", ""RNA_cov"", ""links"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	22.349074242572105	0	147	True
+6IZP	pure	B2R	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.605645793272754	381	0	False
+6IZP	pure	B2R	C	1	"[""method_or_res""]"	True	False	True	False	False	1	2.6259819115904057	381	0	False
+6JBF	pure	V71	E	1	[]	True	True	True	False	False	2	2.6526912749130833	171	0	False
+6JBG	pure	S81	E	1	"[""method_or_res""]"	True	False	True	False	False	2	2.6943758089769134	154	0	False
+6JJH	pure	POH	B	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.9764826557532635	406	0	True
+6JJH	pure	POH	C	1	"[""mask_or_occ""]"	False	False	True	False	False	2	3.187049576018547	92	0	True
+6JJH	pure	POH	B	2	"[""mask_or_occ""]"	False	False	True	False	False	2	2.976482655753264	406	0	True
+6JJH	pure	POH	C	2	"[""mask_or_occ""]"	False	False	True	False	False	2	3.187049576018547	92	0	True
+6JJI	pure	POH	E	1	"[""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	2.82489309532237	277	0	True
+6JJI	pure	POH	E	2	"[""method_or_res"", ""mask_or_occ""]"	False	False	True	False	False	2	2.82489309532237	277	0	True
+6L5N	rnp	ANP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.298793554304089	0	259	True
+6LAS	rnp	SAM	F	1	[]	True	True	True	False	False	1	2.7947527618735792	225	0	False
+6LAU	rnp	SAH	F	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.6569896499610217	214	0	False
+6LAU	rnp	GTP	H	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.951555183288972	102	0	False
+6LAX	rnp	SAM	F	1	[]	True	True	True	False	False	1	2.34319973540456	223	0	False
+6LAZ	rnp	E7X	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.3400722211077176	231	0	False
+6MDZ	rnp	IPH	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	28.971952799215998	0	58	False
+6MDZ	rnp	IPH	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.016099058756403	0	68	False
+6MFN	rnp	IPH	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.453066167660857	0	68	False
+6MFR	rnp	IPH	G	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.029992008266227	0	51	False
+6MFR	rnp	IPH	H	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	24.485208269483856	0	67	False
+6N5K	pure	2BA	B	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.414683001969404	337	0	False
+6N5K	pure	2BA	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.4520379279285263	344	0	False
+6N5N	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.3930108649983173	347	0	False
+6N5N	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.423586185799875	341	0	False
+6N5O	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.507110488191531	332	0	False
+6N5O	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.5942910399567745	334	0	False
+6N5P	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4708449971619006	336	0	False
+6N5P	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4370217479538394	346	0	False
+6N5Q	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4981096853421003	334	0	False
+6N5Q	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4838109831466677	338	0	False
+6N5S	pure	5GP	B	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.616058294457517	78	0	False
+6N5S	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.47590589481911	342	0	False
+6N5S	pure	2BA	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.521508477082716	344	0	False
+6N5T	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.466033454760905	341	0	False
+6N5T	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.493492931612206	352	0	False
+6N6J	rnp	MLI	F	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	27.939275724327572	0	34	True
+6N6K	rnp	MLI	E	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	28.081227644104167	0	33	True
+6NUD	rnp	ATP	M	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	28.253899943193677	0	98	False
+6NUE	rnp	ATP	L	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	27.28879663891394	0	114	False
+6O7E	rnp	ANP	J	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	29.202320695451586	0	173	False
+6O7E	rnp	ANP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	20.412685516609532	0	183	False
+6O7H	rnp	5GP	M	1	"[""RNA_cov"", ""links"", ""missing_C1"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	False	3	1.596400952142039	39	78	True
+6OD9	pure	AMZ	D	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.7005636448711954	238	0	False
+6P2H	pure	GNG	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.698206997248362	269	0	False
+6Q57	pure	T0A	B	1	[]	True	True	True	False	False	1	2.5589515431129186	157	0	False
+6Q57	pure	T0A	C	1	[]	True	True	True	False	False	1	2.3255085465334253	151	0	False
+6QIQ	pure	J48	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.741362070212544	346	0	True
+6QIQ	pure	J48	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.9792299340601422	346	0	True
+6QIR	pure	J48	E	1	[]	True	True	True	False	False	2	2.9181646629345632	362	0	True
+6QIR	pure	J48	F	1	[]	True	True	True	False	False	2	2.8006872370902105	369	0	True
+6QIS	pure	J48	I	1	[]	True	True	True	False	False	2	2.6948043202800447	377	0	True
+6QIS	pure	J48	J	1	[]	True	True	True	False	False	2	2.8207646744455657	367	0	True
+6QIT	pure	J48	E	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.955291694570943	373	0	True
+6QIT	pure	J48	F	1	"[""mask_or_occ""]"	False	False	True	False	False	2	2.900831777266652	358	0	True
+6QIV	pure	J4H	B	1	[]	True	True	True	False	False	2	2.807195395354588	362	0	True
+6QIV	pure	J4H	B	2	[]	True	True	True	False	False	2	2.807195395354588	362	0	True
+6QN3	pure	GLN	G	1	[]	True	True	True	False	False	2	2.7087055949290573	116	0	False
+6QN3	pure	GLN	L	1	[]	True	True	True	False	False	2	2.7064648529031374	109	0	False
+6RTI	rnp	G88	N	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	9.54254127578183	0	142	False
+6RTI	rnp	G88	N	2	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	9.542541275781831	0	142	False
+6SVS	pure	GTP	H	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.59741541247103	141	0	False
+6SVS	pure	A23	I	1	"[""RNA_cov"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	1	1.5761024712879583	182	0	False
+6TB7	pure	AMP	B	1	[]	True	True	True	False	False	1	2.584754146916103	165	0	False
+6TF0	pure	NAI	L	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.633038396320874	186	0	False
+6TF1	pure	ADP	J	1	[]	True	True	True	False	False	1	2.4492280416490417	185	0	False
+6TF2	pure	ATP	J	1	"[""RNA_cov""]"	True	False	True	False	False	1	2.5815733574702073	192	0	False
+6TF3	pure	3AT	J	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.4971852153975287	180	0	False
+6TFE	pure	N6E	R	1	"[""RNA_cov""]"	True	False	True	False	False	1	2.5671920457963404	198	0	False
+6TFF	pure	NAD	J	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.7449417115851467	174	0	False
+6TFG	pure	PPS	M	1	[]	True	True	True	False	False	1	2.4032157622652175	183	0	False
+6TFH	pure	NAD	K	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	1	2.651419431172669	168	0	False
+6TRQ	rnp	M7G	J	1	"[""mods"", ""RNA_cov"", ""declared_cov"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	True	1	1.6292482929252998	31	266	True
+6U6J	pure	EQ4	C	1	"[""mods"", ""RNA_cov"", ""links""]"	True	False	True	False	True	2	2.474183905856639	139	0	True
+6U6J	pure	EQ4	D	1	"[""mods"", ""RNA_cov"", ""links""]"	True	False	True	False	True	2	2.849110387471854	137	0	True
+6U6Y	rnp	DTP	J	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	15.441636020836652	0	156	True
+6U6Y	rnp	DTP	P	1	"[""missing_C1"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	15.654510053016669	0	169	True
+6U7Y	pure	C5P	C	1	"[""mods"", ""RNA_cov"", ""links""]"	True	False	True	False	True	2	2.6030159430937054	117	0	True
+6U7Z	pure	C5P	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.5748269844787632	120	0	True
+6U8U	pure	Q1V	D	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.523069757259988	166	0	True
+6U8U	pure	Q1V	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.730777178753324	169	0	True
+6UBU	pure	GUN	L	1	[]	True	True	True	False	False	1	2.668097824293554	184	0	False
+6UC7	pure	Q44	J	1	[]	True	True	True	False	False	1	2.7916941093178522	221	0	False
+6UC8	pure	ANG	B	1	[]	True	True	True	False	False	1	2.674725032596809	203	0	False
+6UC9	pure	CMG	J	1	[]	True	True	True	False	False	1	2.7199367639708094	239	0	False
+6UET	pure	SAM	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.9756681602624955	120	0	False
+6UGJ	pure	URA	C	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	1	2.912872293802115	54	0	False
+6UP0	pure	YO3	F	1	[]	True	True	True	False	False	1	3.132585194452019	346	0	False
+6UV1	rnp	ADP	E	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.47192827206335	0	211	True
+6UV2	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.170086116035375	0	202	True
+6UV3	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.079620953243893	0	207	True
+6UV4	rnp	ADP	C	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.05832727901633	0	219	True
+6V9B	pure	QSA	C	1	"[""missing_C1""]"	True	False	True	False	False	2	3.085149100529827	39	0	False
+6V9B	pure	QSA	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.7677939055139205	207	0	False
+6V9B	pure	QSA	G	1	"[""missing_C1"", ""mask_or_occ""]"	False	False	True	False	False	2	2.667141738809545	134	0	False
+6V9D	pure	QW4	C	1	"[""missing_C1""]"	True	False	True	False	False	2	3.11386499374973	65	0	False
+6V9D	pure	QW4	D	1	"[""missing_C1""]"	True	False	True	False	False	2	2.9357602561006244	222	0	False
+6V9D	pure	QW4	H	1	"[""missing_C1""]"	True	False	True	False	False	2	2.9400080202611707	237	0	False
+6VA2	pure	QSV	C	1	"[""method_or_res""]"	True	False	True	False	False	2	3.1938938617305364	234	0	True
+6VA3	pure	MQC	C	1	"[""method_or_res""]"	True	False	True	False	False	2	3.179981289253131	180	0	True
+6VA4	pure	QSY	C	1	"[""method_or_res""]"	True	False	True	False	False	2	3.168958346207788	215	0	True
+6VFF	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.35619831794954	0	175	False
+6VFF	rnp	IHP	G	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	28.23995329275528	0	191	False
+6VUI	pure	PRF	B	1	[]	True	True	True	False	False	1	2.820047162726184	208	0	False
+6VWT	pure	ADE	C	1	"[""method_or_res""]"	True	False	True	False	False	1	2.675838933867284	170	0	False
+6VWV	pure	ADE	C	1	[]	True	True	True	False	False	1	2.595604939123055	166	0	False
+6WPI	rnp	TCE	D	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	28.81975114396375	0	43	False
+6WRE	rnp	U3P	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	20.80001331730343	0	128	True
+6WTL	pure	2BA	B	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.442445086383728	336	0	False
+6WTL	pure	2BA	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	1	2.4716187003662258	344	0	False
+6WTR	pure	2BA	B	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.2991104801640136	309	0	False
+6WTR	pure	2BA	C	1	"[""mods"", ""RNA_cov"", ""method_or_res""]"	True	False	True	False	True	1	2.418958660250309	334	0	False
+6WZR	pure	UG1	H	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.729782958405301	233	0	False
+6WZS	pure	UG4	I	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	1	2.809706212400151	221	0	False
+6XKI	rnp	ANP	C	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	13.88398377935526	0	259	True
+6XKI	rnp	V6D	E	1	[]	True	True	True	False	False	1	3.1206770658464507	122	91	True
+6Y4B	rnp	PHE	C	1	"[""mods"", ""RNA_cov"", ""method_or_res"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	False	True	1	1.476319622608862	21	21	False
+6YL5	pure	SAH	M	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.6260481717592277	304	0	False
+6YL5	pure	SAH	T	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	True	12	2.4916467056948473	188	0	False
+6YL5	pure	SAH	W	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.543131124283607	300	0	False
+6YL5	pure	SAH	AA	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.6200315435696573	298	0	False
+6YL5	pure	SAH	EA	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	True	12	2.5673683671222567	183	0	False
+6YL5	pure	SAH	FA	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.490154609818432	303	0	False
+6YL5	pure	SAH	JA	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.5652832966555583	296	0	False
+6YL5	pure	SAH	KA	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""mask_or_occ""]"	False	False	True	False	True	12	2.5146001720750775	188	0	False
+6YL5	pure	SAH	NA	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	12	2.54449775329042	300	0	False
+6YLB	pure	SAM	M	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.6018338318001755	261	0	True
+6YLB	pure	SAM	N	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.286909794110821	199	0	True
+6YLB	pure	SAM	O	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.2051657340209148	270	0	True
+6YLB	pure	SAM	P	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.4156231649410853	265	0	True
+6YLB	pure	SAM	Q	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.1395172134152127	203	0	True
+6YLB	pure	SAM	R	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.371450381559774	273	0	True
+6YLB	pure	SAM	S	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.3901856455304893	263	0	True
+6YLB	pure	SAM	T	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.4974452701310588	194	0	True
+6YLB	pure	SAM	U	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	12	2.2808800907763644	263	0	True
+6YMI	pure	CBV	M	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	True	2	1.5625652394060237	182	0	True
+6YMI	pure	AMP	N	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.341592147813108	170	0	True
+6YMI	pure	AMP	O	1	"[""mods"", ""RNA_cov"", ""missing_C1""]"	True	False	True	False	True	2	2.657067684666691	261	0	True
+6YMJ	pure	ADN	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7677798319591838	260	0	True
+6YMJ	pure	ADN	N	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.656562158053149	162	0	True
+6YMK	pure	MTA	M	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.554979718843187	264	0	True
+6YMK	pure	MTA	N	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7475076529465734	161	0	True
+6YML	pure	AMP	E	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.562965333319978	156	0	True
+6YML	pure	DSH	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.603997425209938	280	0	True
+6YMM	pure	SAM	E	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.582366399990521	262	0	True
+6YMM	pure	SAM	G	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	False	True	2	2.7589640395083075	156	0	True
+6YPU	rnp	AKN	WB	1	"[""missing_C1"", ""method_or_res""]"	True	False	True	False	False	2	2.479966532032229	190	0	False
+6YTF	rnp	T1C	HA	1	"[""mods"", ""missing_C1"", ""method_or_res""]"	True	False	True	False	True	3	2.5669236451440884	137	0	True
+6ZM2	rnp	ADP	D	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.13381721726139	0	228	True
+6ZM2	rnp	MPO	K	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.548051889243116	0	51	True
+6ZM2	rnp	MPO	L	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	11.595374120743148	0	23	True
+6ZM2	rnp	HEZ	Q	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	12.987971435139519	0	42	True
+7A3Y	pure	BER	C	1	"[""method_or_res""]"	True	False	True	False	False	2	3.204648654688997	272	0	True
+7AAV	rnp	GTP	R	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	4	15.297091913170956	0	156	False
+7AAV	rnp	KGN	T	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	4	3.0741992453320113	7	59	False
+7ABF	rnp	IHP	P	1	"[""missing_C1"", ""method_or_res"", ""frame_lt3""]"	False	False	True	True	False	3	4.053394996789742	5	94	False
+7ABF	rnp	GTP	Q	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	3	14.142428999291441	0	218	False
+7BOI	rnp	GNP	HC	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""method_or_res"", ""no_direct_RNA""]"	False	False	False	True	True	1	7.375780026546344	0	330	False
+7D12	pure	L94	B	1	"[""method_or_res""]"	True	False	True	False	False	1	2.900818332815757	99	0	False
+7D7V	rnp	GTP	C	1	[]	True	True	True	False	False	1	2.6624295295838327	93	0	False
+7D7V	rnp	NAD	L	1	[]	True	True	True	False	False	1	2.4588521712376274	213	0	False
+7D7W	pure	GTP	B	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.7733517627592787	120	0	False
+7D7W	pure	NAD	C	1	[]	True	True	True	False	False	1	2.5713949521611803	204	0	False
+7D7X	pure	GTP	B	1	[]	True	True	True	False	False	1	2.8600758731194524	114	0	False
+7D7X	pure	ADP	K	1	[]	True	True	True	False	False	1	2.3594579886067057	204	0	False
+7D7Y	pure	GTP	B	1	[]	True	True	True	False	False	1	2.86312242141338	106	0	False
+7D7Y	pure	ATP	C	1	[]	True	True	True	False	False	1	2.4317133877165693	190	0	False
+7D7Z	pure	GTP	B	1	[]	True	True	True	False	False	1	2.78237326755416	112	0	False
+7D7Z	pure	NAD	DA	1	[]	True	True	True	False	False	1	2.5439602984323475	214	0	False
+7D81	pure	NAD	E	1	[]	True	True	True	False	False	1	2.5731204791070312	193	0	False
+7D82	pure	NAD	I	1	[]	True	True	True	False	False	1	2.526085113372073	198	0	False
+7EAF	pure	SAM	B	1	"[""mask_or_occ""]"	False	False	True	False	False	1	2.4949977138666886	212	0	False
+7ELP	pure	GTP	C	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.675927802740917	99	0	False
+7ELP	pure	XAN	F	1	"[""RNA_cov""]"	True	False	True	False	False	2	2.349750199489299	213	0	False
+7ELP	pure	GTP	S	2	"[""RNA_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.3061508335563665	129	0	False
+7ELP	pure	XAN	U	2	"[""RNA_cov""]"	True	False	True	False	False	2	2.5107461042486965	200	0	False
+7ELQ	pure	GTP	C	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.5973584444325577	104	0	False
+7ELQ	pure	XAN	D	1	"[""RNA_cov""]"	True	False	True	False	False	2	2.7442611027378567	204	0	False
+7ELQ	pure	GTP	N	2	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.5913811611301691	114	0	False
+7ELQ	pure	XAN	O	2	"[""RNA_cov""]"	True	False	True	False	False	2	2.2663569886493997	212	0	False
+7ELR	pure	GTP	C	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.587115937794086	118	0	False
+7ELR	pure	XAN	D	1	"[""RNA_cov""]"	True	False	True	False	False	1	2.5610857072733832	213	0	False
+7ELS	pure	GTP	L	1	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.5641214786582265	114	0	False
+7ELS	pure	AZA	S	1	"[""RNA_cov""]"	True	False	True	False	False	2	2.779356220422281	191	0	False
+7ELS	pure	GTP	C	2	"[""RNA_cov"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	2	1.5283736454152828	122	0	False
+7ELS	pure	AZA	K	2	"[""RNA_cov""]"	True	False	True	False	False	2	2.6640234608576545	204	0	False
+7JL0	rnp	ADP	F	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	16.845290766264636	0	143	True
+7JL2	rnp	ADP	J	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.557049324986234	0	200	False
+7JL2	rnp	ADP	N	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.69210911677859	0	202	False
+7JL2	rnp	ADP	R	1	"[""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	2	17.758912579321958	0	200	False
+7KFN	rnp	IHP	E	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	11.415021944788366	0	176	False
+7KFN	rnp	IHP	G	1	"[""mods"", ""RNA_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	2	27.69855357234381	0	181	False
+7KUK	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.796928493901837	177	0	True
+7KUK	pure	GP3	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7870633290257323	178	0	True
+7KUM	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6052105481131482	180	0	True
+7KUM	pure	GP3	F	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.6351998026715253	182	0	True
+7KUN	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7950322001722987	180	0	True
+7KUN	pure	GP3	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.816120736048083	179	0	True
+7KUO	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7174072201273	182	0	True
+7KUO	pure	GP3	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7280901744627175	183	0	True
+7KUP	pure	GP3	C	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.8108349293403876	186	0	True
+7KUP	pure	GP3	H	1	"[""mods"", ""RNA_cov""]"	True	False	True	False	True	2	2.7954237603626435	184	0	True
+7L0Z	pure	2ZY	B	1	[]	True	True	True	False	False	1	2.410752281446605	315	0	False
+7LNE	pure	LCC	C	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.6066205507417735	0	0	True
+7LNE	pure	LCG	D	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5132841768815273	118	0	True
+7LNE	pure	GAO	E	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.6028243821454715	58	0	True
+7LNE	pure	GP3	F	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	6.889375225664517	0	0	True
+7LNE	pure	LKC	G	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	11.634970305075985	0	0	True
+7LNE	pure	LCC	H	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	8.759315212960427	0	0	True
+7LNE	pure	LKC	J	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	10.383514674713952	0	0	True
+7LNE	pure	LCC	K	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	7.706145275038616	0	0	True
+7LNE	pure	LCC	L	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.868856362188462	0	0	True
+7LNE	pure	LCG	M	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5819437410982713	109	0	True
+7LNE	pure	GAO	N	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.6203095383290167	61	0	True
+7LNE	pure	GP3	O	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	4.947584966425538	0	0	True
+7LNF	pure	LCC	C	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.424952165687731	0	0	True
+7LNF	pure	LCG	D	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.6090201987545063	108	0	True
+7LNF	pure	GDO	E	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5894074367511937	60	0	True
+7LNF	pure	LKC	F	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	11.114514744243223	0	0	True
+7LNF	pure	LCC	G	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	8.161545748202359	0	0	True
+7LNF	pure	GP3	H	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	6.575885415668371	0	0	True
+7LNF	pure	LKC	N	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	11.054770825304342	0	0	True
+7LNF	pure	LCC	O	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	8.13363713230434	0	0	True
+7LNF	pure	GP3	P	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	6.501908719752994	0	0	True
+7LNF	pure	LCC	Q	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.49072864017154	0	0	True
+7LNF	pure	LCG	R	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5846617935698457	107	0	True
+7LNF	pure	GDO	S	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.5809541422824351	62	0	True
+7LNG	pure	LCC	C	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.0329058206964294	0	0	True
+7LNG	pure	LCG	D	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.6457551458221205	105	0	True
+7LNG	pure	LKC	F	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	9.787236841928369	0	0	True
+7LNG	pure	LCC	G	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	7.231186555469304	0	0	True
+7LNG	pure	LCC	H	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	4.972896741336986	0	0	True
+7LNG	pure	GP3	I	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	5.840805252702746	0	0	True
+7LNG	pure	LKC	J	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	10.439378525563672	0	0	True
+7LNG	pure	LCC	K	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	7.3409043720784135	0	0	True
+7LNG	pure	GP3	L	1	"[""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	False	False	2	6.303260902104559	0	0	True
+7LNG	pure	LCG	M	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""mask_or_occ"", ""possible_covalent""]"	False	False	True	False	False	2	1.6200978365518546	113	0	True
+7MJV	rnp	SAM	E	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""frame_lt3""]"	False	False	True	True	True	1	3.164523502835777	8	173	True
+7MJW	rnp	ZKP	E	1	"[""mods"", ""RNA_cov"", ""mask_or_occ""]"	False	False	True	True	True	1	3.3600377974064517	4	70	True
+7MJW	rnp	MET	F	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	4.097771467517435	1	70	True
+7MJW	rnp	5AD	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	1	3.1915228340088695	6	138	True
+7MJX	rnp	5AD	G	1	"[""mods"", ""RNA_cov""]"	True	False	True	True	True	1	3.104096003669993	6	139	True
+7MJX	rnp	MET	H	1	"[""mods"", ""RNA_cov"", ""frame_lt3""]"	False	False	True	True	True	1	3.998443447142901	1	67	True
+7MJY	rnp	SAH	O	1	"[""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	5.131752332293521	0	167	True
+7MPQ	rnp	5GP	J	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	29.971060234868236	0	174	True
+7MPQ	rnp	5GP	K	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	24.206734068273235	0	117	True
+7MPQ	rnp	5GP	N	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.2829831462697	0	173	True
+7MPQ	rnp	5GP	Q	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	40.28765537615834	0	170	True
+7MPQ	rnp	5GP	R	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	36.53892917876768	0	122	True
+7MPQ	rnp	5GP	W	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	35.24932597401687	0	168	True
+7MPQ	rnp	5GP	X	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	34.49188454544924	0	121	True
+7MPQ	rnp	5GP	Y	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	30.74288416791437	0	123	True
+7MPQ	rnp	5GP	BA	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	21.448385153656677	0	114	True
+7MPQ	rnp	5GP	CA	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.776211626811424	0	163	True
+7MPQ	rnp	5GP	DA	1	"[""mask_or_occ"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.333809056414243	0	124	True
+7MPQ	rnp	5GP	GA	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	16.303288064691127	0	171	True
+7MPQ	rnp	5GP	HA	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	19.2642495148163	0	109	True
+7MPQ	rnp	5GP	KA	1	"[""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	31.631589083754548	0	161	True
+7NJC	rnp	TOE	C	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	True	1	22.183307728195086	0	62	True
+7NJC	rnp	6MD	D	1	"[""mods"", ""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent"", ""frame_lt3""]"	False	False	True	True	True	1	1.5503210857754597	21	142	True
+7NQ4	rnp	9DG	E	1	"[""frame_lt3""]"	False	False	True	True	False	2	3.6389549323947405	8	110	False
+7NQ4	rnp	9DG	E	2	"[""frame_lt3""]"	False	False	True	True	False	2	3.6389549323947405	8	110	False
+7OA3	pure	V5Z	C	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	1	2.8364268648777102	296	0	False
+7OA3	pure	GTP	D	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	1	1.559005861310342	121	0	False
+7OAV	pure	V5Z	E	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.219630417997554	312	0	False
+7OAV	pure	GTP	F	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.559199562916819	102	0	False
+7OAV	pure	V5Z	K	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.420733574890058	271	0	False
+7OAV	pure	GTP	L	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.5602907388688811	114	0	False
+7OAV	pure	V5Z	P	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.7526556430291085	329	0	False
+7OAV	pure	GTP	Q	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	1.9641466204435956	85	0	False
+7OAV	pure	V5Z	T	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.884562881859226	307	0	False
+7OAV	pure	GTP	U	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.560457699683012	107	0	False
+7OAW	pure	GTP	E	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.5621515484100765	119	0	False
+7OAW	pure	V6T	H	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.7036410506759214	314	0	False
+7OAW	pure	GTP	K	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.7360292152314467	105	0	False
+7OAW	pure	V6T	N	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.7482334723418247	311	0	False
+7OAW	pure	GTP	Q	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.9384682164352247	101	0	False
+7OAW	pure	V6T	T	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.636778864789385	315	0	False
+7OAW	pure	GTP	X	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.561625598278922	119	0	False
+7OAW	pure	V6T	Y	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.6196609706983076	300	0	False
+7OAX	pure	GTP	E	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.559741894930054	109	0	False
+7OAX	pure	V5Z	F	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.514998614671587	349	0	False
+7OAX	pure	GTP	M	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.5591232558396424	104	0	False
+7OAX	pure	V5Z	O	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.5903288050940554	340	0	False
+7OAX	pure	GTP	U	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.5594240636209253	106	0	False
+7OAX	pure	V5Z	W	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.6820822621612477	333	0	False
+7OAX	pure	GTP	BA	1	"[""RNA_cov"", ""missing_C1"", ""declared_cov"", ""possible_covalent""]"	False	False	True	False	False	4	1.559882211771131	105	0	False
+7OAX	pure	V5Z	DA	1	"[""RNA_cov"", ""missing_C1""]"	True	False	True	False	False	4	2.4668462497893944	347	0	False
+7OBQ	rnp	GTP	J	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	41.272504285541004	0	259	False
+7OBQ	rnp	GNP	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	6.35817851275032	0	227	False
+7OBQ	rnp	GNP	M	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	7.40956429218345	0	271	False
+7ONU	rnp	NAD	H	1	"[""missing_C1"", ""method_or_res"", ""possible_covalent"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	22.867798975852494	0	279	False
+7ONU	rnp	NAD	I	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	43.05790229446853	0	270	False
+7ONU	rnp	NAD	J	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	14.543208243025342	0	251	False
+7ONU	rnp	NAD	K	1	"[""missing_C1"", ""method_or_res"", ""no_direct_RNA"", ""frame_lt3""]"	False	False	False	True	False	1	26.094709559602293	0	277	False

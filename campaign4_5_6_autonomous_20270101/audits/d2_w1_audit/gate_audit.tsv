@@ -1,0 +1,7 @@
+file	n	fields	ndiff	sample
+rank/effects.tsv	144	1492	0	[]
+rank/seeds.tsv	48	528	0	[]
+rank/summary.tsv	12	144	0	[]
+rank/leaveout.tsv	52	676	0	[]
+direction_gate.tsv	6	78	0	[]
+additional.tsv	6	84	0	[]

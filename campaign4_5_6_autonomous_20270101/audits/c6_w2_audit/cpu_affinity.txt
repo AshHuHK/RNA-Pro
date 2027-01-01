@@ -1,0 +1,16 @@
+pid 2077604's current affinity list: 0-223
+pid 2077604's new affinity list: 41
+pid 2077605's current affinity list: 0-223
+pid 2077605's new affinity list: 42
+pid 2077606's current affinity list: 0-223
+pid 2077606's new affinity list: 43
+pid 2077607's current affinity list: 0-223
+pid 2077607's new affinity list: 44
+pid 2086585's current affinity list: 0-223
+pid 2086585's new affinity list: 45
+pid 2086586's current affinity list: 0-223
+pid 2086586's new affinity list: 46
+pid 2086587's current affinity list: 0-223
+pid 2086587's new affinity list: 47
+pid 2086588's current affinity list: 0-223
+pid 2086588's new affinity list: 48

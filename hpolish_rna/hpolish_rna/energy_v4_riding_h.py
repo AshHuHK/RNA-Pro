@@ -102,6 +102,7 @@ class RidingHydrogens:
         with torch.no_grad():
             # For local O-H torsions choose a staggered orientation using only the
             # input heavy atoms. Never differentiate through a discrete choice.
+            self.two=two
             self.rot=self._rotamers(x,two)
             self._neighbors(x,g,one,two,elements)
 

@@ -53,6 +53,8 @@ def measure(geometry,xyz,chemical):
         scope="RNA and interfaces, excluding fixed protein internals",
         pb_verified=report["chem"].get("pb_pass") is True and bool(report["chem"].get("pb_complete")),
     )
+    if report.get("protein",{}).get("enabled"):
+        report["scope"]="RNA and interfaces plus moving protein side chains relative to input"
     report["safe_with_pb"]=report["safe"] if report["chem"].get("pb_status")=="checked" else None
     return report
 
