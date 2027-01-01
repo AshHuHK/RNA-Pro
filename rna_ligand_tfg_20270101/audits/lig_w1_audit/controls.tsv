@@ -1,0 +1,4 @@
+target	edges	NC	degree	category_distance_hist	edge_overlap	canonical_true	canonical_J	typed_degree_moves	adjacent_true	adjacent_J	nc_same	pocket_size	width	blocks	intersection	composition_substitutions	unavoidable_shortage	strict	true_bases	control_bases
+7EOI	18	1	True	True	0	16	15	4	1	1	False	8	36	3	0	0	{}	True	"{""C"": 2, ""G"": 3, ""U"": 3}"	"{""C"": 2, ""G"": 3, ""U"": 3}"
+8D28	13	3	True	True	0	9	9	7	1	1	False	8	23	4	0	3	"{""U"": 3}"	False	"{""A"": 2, ""C"": 2, ""G"": 1, ""U"": 3}"	"{""A"": 2, ""C"": 3, ""G"": 3}"
+8KHH	33	7	True	True	0	24	24	25	1	1	False	10	55	3	0	0	{}	True	"{""A"": 5, ""C"": 2, ""U"": 3}"	"{""A"": 5, ""C"": 2, ""U"": 3}"

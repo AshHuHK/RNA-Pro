@@ -1,0 +1,10 @@
+id	group	a	ccd
+1DDY	pure	absent	"[""B12""]"
+1ET4	pure	absent	"[""CNC""]"
+2Q66	rnp	length	"[""ATP""]"
+3U56	rnp	absent	"[""MLI""]"
+5NPM	rnp	absent	"[""MLI""]"
+7D7V	rnp	mixed_ligands	"[""GTP"", ""NAD""]"
+7D7X	pure	mixed_ligands	"[""ADP"", ""GTP""]"
+7D7Y	pure	mixed_ligands	"[""ATP"", ""GTP""]"
+7D7Z	pure	mixed_ligands	"[""GTP"", ""NAD""]"

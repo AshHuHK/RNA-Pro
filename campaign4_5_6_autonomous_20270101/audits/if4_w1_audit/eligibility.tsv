@@ -1,0 +1,140 @@
+id	structural_screen	before_pre_and_family	group	reasons	primary
+6XKN	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_family""]"	0
+6XKO	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_family""]"	0
+7E9E	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+7E9I	1	0	preQ1	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""pre21_exact"", ""historical_family""]"	0
+7EDL	0	0	decoding_loop	"[""stoichiometry"", ""history_id"", ""historical_RNA"", ""historical_CCD"", ""pre21_exact"", ""historical_family""]"	0
+7EDM	0	0	decoding_loop	"[""stoichiometry"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+7EDT	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""lattice45""]"	0
+7EDU	0	0	not_needed	"[""stoichiometry"", ""nonorganic""]"	0
+7EOG	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_CCD""]"	0
+7EOH	0	0	not_needed	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""historical_CCD""]"	0
+7EOI	1	0	not_needed	"[""history_id"", ""historical_RNA"", ""historical_CCD""]"	0
+7EOJ	0	0	not_needed	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""historical_CCD""]"	0
+7EOK	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7EOL	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7EOM	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7EON	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7EOO	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7EOP	0	0	not_needed	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA""]"	0
+7KVT	0	0	not_needed	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_CCD""]"	0
+7KVU	0	0	not_needed	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_CCD""]"	0
+7KVV	0	0	not_needed	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""backbone""]"	0
+7MKT	0	0	polyUG	"[""ligand_mask"", ""historical_family""]"	0
+7MLW	0	0	riboswitch_guanidine_I	"[""backbone""]"	0
+7Q7X	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7Q7Y	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7Q7Z	0	0	methyltransferase_ribozyme	"[""resolution_gt3"", ""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7Q80	0	0	methyltransferase_ribozyme	"[""resolution_gt3"", ""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7Q81	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7Q82	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+7QSH	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""frame"", ""lattice45"", ""backbone""]"	0
+7REX	0	0	preQ1	"[""stoichiometry"", ""historical_RNA"", ""historical_family""]"	0
+7SXP	0	0	not_needed	"[""stoichiometry"", ""lattice45"", ""history_id"", ""historical_RNA""]"	0
+7TD7	1	0	thiM	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""pre21_exact"", ""historical_family""]"	0
+7TDA	0	0	thiM	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TDB	0	0	thiM	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TDC	0	0	thiM	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TZR	0	0	thiM	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TZS	0	0	thiM	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TZT	0	0	thiM	"[""ligand_mask"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7TZU	1	0	thiM	"[""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+7U87	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+7U88	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+7U89	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+7U8A	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+7U8B	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+7V9E	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""covalent_or_modified_polymer""]"	0
+7WI9	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+7WIB	0	0	THF_II	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""historical_RNA"", ""historical_family""]"	0
+7WIE	0	0	THF_II	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""historical_RNA"", ""historical_family""]"	0
+7WIF	0	0	THF_II	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""historical_RNA"", ""historical_family""]"	0
+7WII	0	0	THF_II	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""history_id"", ""historical_RNA"", ""historical_family""]"	0
+7Y8P	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""nonorganic"", ""lattice45""]"	0
+8D28	1	0	not_needed	"[""history_id"", ""historical_RNA"", ""historical_CCD""]"	0
+8D2A	0	0	not_needed	"[""lattice45"", ""historical_RNA""]"	0
+8D2B	0	0	not_needed	"[""lattice45"", ""historical_RNA""]"	0
+8D5L	0	0	not_needed	"[""lattice45"", ""historical_RNA""]"	0
+8D5O	0	0	not_needed	"[""lattice45"", ""historical_RNA""]"	0
+8EYU	0	0	Beetroot	"[""stoichiometry"", ""lattice45"", ""history_id"", ""historical_family""]"	0
+8EYV	0	0	Beetroot	"[""stoichiometry"", ""historical_family""]"	0
+8EYW	0	0	Beetroot	"[""stoichiometry"", ""historical_family""]"	0
+8F0N	0	0	Beetroot	"[""stoichiometry"", ""lattice45"", ""history_id"", ""historical_family""]"	0
+8FB3	0	0	preQ1	"[""stoichiometry"", ""ligand_mask"", ""history_id"", ""historical_RNA"", ""historical_family""]"	0
+8FZA	1	0	preQ1	"[""history_id"", ""historical_RNA"", ""historical_family""]"	0
+8HB1	0	0	NAD_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8HB3	0	0	NAD_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8HB8	0	0	NAD_II	"[""stoichiometry"", ""lattice45"", ""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8HBA	0	0	NAD_II	"[""stoichiometry"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8HZD	0	0	Clivia	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer""]"	0
+8HZE	0	0	Clivia	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8HZF	0	0	Clivia	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8HZJ	0	0	Clivia	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8HZK	0	0	Clivia	"[""stoichiometry"", ""lattice45""]"	0
+8HZL	0	0	Clivia	"[""stoichiometry"", ""lattice45""]"	0
+8HZM	0	0	Clivia	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8I3Z	0	0	NAD_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8K7W	0	0	Broccoli	"[""stoichiometry"", ""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8K85	0	0	Broccoli	"[""stoichiometry"", ""lattice45"", ""historical_family""]"	0
+8KEB	0	0	2dG	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8KED	0	0	2dG	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8KHH	1	0	2dG	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8OLS	0	0	group_II_intron	"[""stoichiometry"", ""pre21_exact""]"	0
+8OLV	0	0	group_II_intron	"[""stoichiometry"", ""pre21_exact""]"	0
+8OLY	0	0	group_II_intron	"[""resolution_gt3"", ""stoichiometry"", ""ligand_mask"", ""historical_RNA""]"	0
+8OLZ	0	0	group_II_intron	"[""resolution_gt3"", ""stoichiometry"", ""ligand_mask"", ""historical_RNA""]"	0
+8OM0	0	0	group_II_intron	"[""resolution_gt3"", ""ligand_mask"", ""pre21_exact""]"	0
+8Q6N	1	0	Xanthine	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8QMH	0	0	G2C4	"[""stoichiometry"", ""ligand_mask"", ""lattice45""]"	0
+8RUI	0	0	group_II_intron	"[""resolution_gt3""]"	0
+8RUJ	0	0	group_II_intron	"[""resolution_gt3""]"	0
+8RUK	0	0	group_II_intron	"[""resolution_gt3"", ""pre21_exact""]"	0
+8RUM	0	0	group_II_intron	"[""resolution_gt3"", ""pre21_exact""]"	0
+8RUN	0	0	group_II_intron	"[""resolution_gt3"", ""pre21_exact""]"	0
+8SWG	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""pre21_exact""]"	0
+8SWO	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8SX5	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8SX6	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8SXL	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8SY1	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""lattice45""]"	0
+8SYK	0	0	not_needed	"[""resolution_gt3"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_CCD""]"	0
+8TDZ	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""nonorganic"", ""lattice45""]"	0
+8TOZ	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_family""]"	0
+8U5J	0	0	Mango	"[""lattice45"", ""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+8U5K	1	1	Mango	"[""pre21_exact"", ""historical_family""]"	0
+8U5P	0	0	Mango	"[""ligand_mask"", ""pre21_exact"", ""historical_family""]"	0
+8U5T	0	0	Mango	"[""ligand_mask"", ""historical_family""]"	0
+8U5Z	0	0	Mango	"[""assembly_atoms"", ""stoichiometry"", ""ligand_mask"", ""nonorganic"", ""frame"", ""historical_CCD"", ""historical_family""]"	0
+8U60	0	0	Mango	"[""resolution_gt3"", ""historical_family""]"	0
+8VAW	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""lattice45""]"	0
+8VAX	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45""]"	0
+8VPV	0	0	preQ1	"[""resolution_gt3"", ""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_family""]"	0
+8VQV	0	0	ZTP	"[""stoichiometry"", ""pre21_exact"", ""historical_family""]"	0
+8VVJ	0	0	ZTP	"[""stoichiometry"", ""pre21_exact"", ""historical_family""]"	0
+8VXX	0	0	Mango	"[""resolution_gt3"", ""stoichiometry"", ""ligand_mask"", ""pre21_exact"", ""historical_family""]"	0
+8VXZ	0	0	Mango	"[""stoichiometry"", ""pre21_exact"", ""historical_family""]"	0
+8VY0	0	0	Mango	"[""resolution_gt3"", ""stoichiometry"", ""pre21_exact"", ""historical_family""]"	0
+8VY1	0	0	Mango	"[""resolution_gt3"", ""stoichiometry"", ""pre21_exact"", ""historical_family""]"	0
+8XZE	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZL	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZM	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZN	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZO	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZP	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZQ	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8XZR	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""history_id"", ""historical_RNA"", ""historical_family""]"	0
+8XZW	0	0	THF_II	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_RNA"", ""historical_family""]"	0
+8YAM	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+8YAN	0	0	preQ1	"[""modified_RNA"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""pre21_exact"", ""historical_family""]"	0
+8YNO	0	0	not_needed	"[""modified_RNA"", ""stoichiometry"", ""covalent_or_modified_polymer"", ""ligand_mask"", ""lattice45""]"	0
+8Z8Q	0	0	2dG	"[""resolution_gt3"", ""covalent_or_modified_polymer"", ""historical_RNA"", ""historical_family""]"	0
+8ZAU	0	0	methyltransferase_ribozyme	"[""modified_RNA"", ""covalent_or_modified_polymer""]"	0
+9BUN	1	0	RhoBAST	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+9BZ1	0	0	ZTP	"[""stoichiometry"", ""historical_RNA"", ""historical_family""]"	0
+9BZC	1	0	ZTP	"[""history_id"", ""historical_RNA"", ""historical_CCD"", ""historical_family""]"	0
+9DXL	1	0	RhoBAST	"[""historical_RNA"", ""historical_family""]"	0
+9FN2	0	0	SAMURI	"[""modified_RNA"", ""covalent_or_modified_polymer""]"	0
+9FN3	0	0	SAMURI	"[""modified_RNA"", ""covalent_or_modified_polymer""]"	0
+9IWF	0	0	Xanthine	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""lattice45"", ""historical_family""]"	0
+9IWG	0	0	Xanthine	"[""stoichiometry"", ""covalent_or_modified_polymer"", ""frame"", ""lattice45"", ""historical_family""]"	0
+9J6P	0	0	pre_mir_125a	"[""stoichiometry"", ""ligand_mask"", ""lattice45""]"	0

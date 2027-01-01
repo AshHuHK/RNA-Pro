@@ -1,0 +1,14 @@
+id	ccd	asym	op	expected	observed	positive	mask	ordered_match	missing	occ_min	occ_max	partial_count	heavy_edges	ligand_covalent	ligand_metal
+7WIE	7DG	B	1	11	11	11	11	1		0.346	1.0	2	12	0	0
+8HB8	NMN	B	1	22	22	22	22	1		1.0	1.0	0	23	0	0
+8HB8	NMN	C	1	22	22	22	22	1		1.0	1.0	0	23	0	1
+8K7W	2ZY	B	1	22	22	22	22	1		1.0	1.0	0	23	0	0
+8K7W	2ZY	B	2	22	22	22	22	1		1.0	1.0	0	23	0	0
+7EDL	GET	C	1	34	34	34	34	1		1.0	1.0	0	36	0	0
+7EDL	GET	E	1	34	34	34	34	1		1.0	1.0	0	36	0	0
+7V2Z	ATP	D	1	31	14	14	31	0	C1',C2,C2',C3',C4,C4',C5,C6,C8,N1,N3,N6,N7,N9,O2',O3',O4'	1.0	1.0	0	33	0	2
+8JOZ	SFG	C	1	27	27	27	27	1		1.0	1.0	0	29	0	0
+8TG4	9SO	E	1	40	40	40	40	1		1.0	1.0	0	43	0	2
+8KBF	OJC	E	1	35	35	35	35	1		0.97	0.97	35	39	0	0
+8KBF	OJC	F	1	35	35	35	35	1		0.96	0.96	35	39	0	0
+9BUN	FH8	H	1	32	32	32	32	1		1.0	1.0	0	35	0	0

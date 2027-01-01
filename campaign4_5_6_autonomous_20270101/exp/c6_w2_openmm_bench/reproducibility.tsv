@@ -1,0 +1,66 @@
+case_id	panel	base	status	repeat_status	status_same	error_same	both_success	output_byte_identical	max_abs_A
+rnp_v2_fb04_20270201	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb04_20270202	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb04_20270203	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb05_20270201	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb05_20270202	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb05_20270203	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb06_20270201	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb06_20270202	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb06_20270203	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb07_20270201	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb07_20270202	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb07_20270203	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb08_20270201	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb08_20270202	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v2_fb08_20270203	rnp	v2	success	success	1	1	1	1	0.0
+rnp_v1def_fb04_20270201	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb04_20270202	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb04_20270203	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb05_20270201	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb05_20270202	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb05_20270203	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb06_20270201	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb06_20270202	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb06_20270203	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb07_20270201	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb07_20270202	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb07_20270203	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb08_20270201	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb08_20270202	rnp	v1def	success	success	1	1	1	1	0.0
+rnp_v1def_fb08_20270203	rnp	v1def	success	success	1	1	1	1	0.0
+monomer_v2_8UPT_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8UPT_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8UPT_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9BUN_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9BUN_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9BUN_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8FB3_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8FB3_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8FB3_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8ITS_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8ITS_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8ITS_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8HB8_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8HB8_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8HB8_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WII_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WII_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WII_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WIA_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WIA_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_7WIA_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8XZR_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8XZR_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_8XZR_20270303	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9G7C_20270301	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9G7C_20270302	monomer	v2	success	success	1	1	1	1	0.0
+monomer_v2_9G7C_20270303	monomer	v2	success	success	1	1	1	1	0.0
+w0_v2_7E9I_20270103	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_7EOI_20270101	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_7TD7_20270101	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_8Q6N_20270101	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_8U5J_20270102	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_9BZC_20270103	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_8D28_20270103	w0	v2	param_fail	param_fail	1	1	0		
+w0_v2_8KHH_20270101	w0	v2	param_fail	param_fail	1	1	0		

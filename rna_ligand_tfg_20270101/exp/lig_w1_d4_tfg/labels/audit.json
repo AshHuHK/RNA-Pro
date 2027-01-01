@@ -1,0 +1,292 @@
+{
+  "7EOI": {
+    "n_nt": 49,
+    "pocket": {
+      "available_ACGU": [
+        4,
+        16,
+        16,
+        5
+      ],
+      "composition_ACGU": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "control_ACGU": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "control_span": 35,
+      "exact_count": 35630,
+      "intersection": 0,
+      "minimum_L1_then_span": [
+        0,
+        0
+      ],
+      "optimal_count": 35630,
+      "size": 8,
+      "span": 35,
+      "total_subsets": 95548245
+    },
+    "true_vs_fine": {
+      "NC": 1,
+      "active_endpoints": 35,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cWW@3": 2,
+        "cWW@4": 3,
+        "cWW@5": 5,
+        "cWW@6": 7
+      },
+      "canonical_or_wobble_cWW": [
+        16,
+        15
+      ],
+      "category": {
+        "cSH": 1,
+        "cWW": 17
+      },
+      "edges": 18,
+      "forced_pairs": [],
+      "jointly_matched_LW_unordered_bases": 14,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 0,
+      "overlapping_pairs": 0,
+      "unchanged_degrees": 49
+    },
+    "true_vs_shuffled": {
+      "NC": 1,
+      "active_endpoints": 35,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cWW@3": 2,
+        "cWW@4": 3,
+        "cWW@5": 12
+      },
+      "canonical_or_wobble_cWW": [
+        16,
+        15
+      ],
+      "category": {
+        "cSH": 1,
+        "cWW": 17
+      },
+      "edges": 18,
+      "forced_pairs": [],
+      "jointly_matched_LW_unordered_bases": 16,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 0,
+      "overlapping_pairs": 0,
+      "unchanged_degrees": 49
+    }
+  },
+  "8D28": {
+    "n_nt": 33,
+    "pocket": {
+      "available_ACGU": [
+        5,
+        10,
+        10,
+        0
+      ],
+      "composition_ACGU": [
+        2,
+        2,
+        1,
+        3
+      ],
+      "control_ACGU": [
+        2,
+        4,
+        2,
+        0
+      ],
+      "control_span": 22,
+      "exact_count": 0,
+      "intersection": 0,
+      "minimum_L1_then_span": [
+        6,
+        0
+      ],
+      "optimal_count": 18058,
+      "size": 8,
+      "span": 22,
+      "total_subsets": 1081575
+    },
+    "true_vs_fine": {
+      "NC": 3,
+      "active_endpoints": 24,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cWH@3": 1,
+        "cWW@3": 2,
+        "cWW@4": 1,
+        "cWW@5": 6,
+        "cWW@6": 1,
+        "tWH@5": 1
+      },
+      "canonical_or_wobble_cWW": [
+        9,
+        9
+      ],
+      "category": {
+        "cSH": 1,
+        "cWH": 1,
+        "cWW": 10,
+        "tWH": 1
+      },
+      "edges": 13,
+      "forced_pairs": [
+        [
+          0,
+          32
+        ]
+      ],
+      "jointly_matched_LW_unordered_bases": 9,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 1,
+      "overlapping_pairs": 1,
+      "unchanged_degrees": 33
+    },
+    "true_vs_shuffled": {
+      "NC": 3,
+      "active_endpoints": 24,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cWH@3": 1,
+        "cWW@3": 2,
+        "cWW@4": 1,
+        "cWW@5": 7,
+        "tWH@5": 1
+      },
+      "canonical_or_wobble_cWW": [
+        9,
+        9
+      ],
+      "category": {
+        "cSH": 1,
+        "cWH": 1,
+        "cWW": 10,
+        "tWH": 1
+      },
+      "edges": 13,
+      "forced_pairs": [],
+      "jointly_matched_LW_unordered_bases": 8,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 0,
+      "overlapping_pairs": 0,
+      "unchanged_degrees": 33
+    }
+  },
+  "8KHH": {
+    "n_nt": 71,
+    "pocket": {
+      "available_ACGU": [
+        18,
+        10,
+        13,
+        20
+      ],
+      "composition_ACGU": [
+        5,
+        2,
+        0,
+        3
+      ],
+      "control_ACGU": [
+        5,
+        2,
+        0,
+        3
+      ],
+      "control_span": 54,
+      "exact_count": 22005984,
+      "intersection": 0,
+      "minimum_L1_then_span": [
+        0,
+        0
+      ],
+      "optimal_count": 22005984,
+      "size": 10,
+      "span": 54,
+      "total_subsets": 90177170226
+    },
+    "true_vs_fine": {
+      "NC": 7,
+      "active_endpoints": 62,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cSW@3": 1,
+        "cWH@5": 1,
+        "cWS@5": 1,
+        "cWW@3": 1,
+        "cWW@4": 8,
+        "cWW@5": 8,
+        "cWW@6": 5,
+        "cWW@7": 4,
+        "tWH@5": 1,
+        "tWH@6": 1,
+        "tWS@5": 1
+      },
+      "canonical_or_wobble_cWW": [
+        24,
+        25
+      ],
+      "category": {
+        "cSH": 1,
+        "cSW": 1,
+        "cWH": 1,
+        "cWS": 1,
+        "cWW": 26,
+        "tWH": 2,
+        "tWS": 1
+      },
+      "edges": 33,
+      "forced_pairs": [],
+      "jointly_matched_LW_unordered_bases": 27,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 0,
+      "overlapping_pairs": 0,
+      "unchanged_degrees": 71
+    },
+    "true_vs_shuffled": {
+      "NC": 7,
+      "active_endpoints": 62,
+      "bin_counts": {
+        "cSH@1": 1,
+        "cSW@3": 1,
+        "cWH@5": 1,
+        "cWS@5": 1,
+        "cWW@3": 1,
+        "cWW@4": 8,
+        "cWW@5": 17,
+        "tWH@5": 2,
+        "tWS@5": 1
+      },
+      "canonical_or_wobble_cWW": [
+        24,
+        24
+      ],
+      "category": {
+        "cSH": 1,
+        "cSW": 1,
+        "cWH": 1,
+        "cWS": 1,
+        "cWW": 26,
+        "tWH": 2,
+        "tWS": 1
+      },
+      "edges": 33,
+      "forced_pairs": [],
+      "jointly_matched_LW_unordered_bases": 28,
+      "overlap_NC_pairs": 0,
+      "overlap_exact": 0,
+      "overlapping_pairs": 0,
+      "unchanged_degrees": 71
+    }
+  }
+}

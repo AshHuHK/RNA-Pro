@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hpolish-rna"
+version = "0.2.0"
+description = "Deterministic, audited RNA mmCIF coordinate refinement"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.4", "gemmi>=0.6", "rdkit>=2023.9"]
+
+[project.optional-dependencies]
+pb = ["posebusters==0.7.1"]
+test = ["pytest>=7"]
+
+[project.scripts]
+hpolish-rna = "hpolish_rna.cli:main"
+
+[tool.setuptools]
+packages = ["hpolish_rna"]
+
+[tool.setuptools.package-data]
+hpolish_rna = ["data/*.json"]

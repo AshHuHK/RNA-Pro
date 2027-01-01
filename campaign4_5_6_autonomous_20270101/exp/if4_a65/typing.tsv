@@ -1,0 +1,9 @@
+id	ccd	heavy	formal_charge	n_aromatic_systems	n_aromatic_rings	strict_rotors	mmff_coverage	uff_coverage
+7E9I	J0C	22	0	1	2	7	True	True
+7EOI	J8F	23	0	2	2	5	True	True
+7TD7	VIB	18	1	2	2	4	True	True
+8D28	TEP	13	0	1	2	0	True	True
+8KHH	GMP	20	0	1	2	2	True	True
+8Q6N	141	11	0	1	2	0	True	True
+8U5J	W6F	53	1	2	3	20	True	True
+9BZC	AMZ	22	0	1	1	5	True	True

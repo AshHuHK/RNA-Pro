@@ -1,0 +1,21 @@
+group	selection	mode	n	accepted	unchanged	rollback	before_safe	after_safe	before_rr15	after_rr15	before_rr20	after_rr20	before_rp15	after_rp15	before_rp20	after_rp20	before_nb15	after_nb15	before_nb20	after_nb20	before_bond_bad	after_bond_bad	before_flipped	after_flipped	before_link_bad	after_link_bad	before_narrow	after_narrow	protein_max_diff	max_move
+primary_rna	all	v31	6	6	0	0	0	6	39	0	151	0	0	0	0	0	39	0	151	0	0	0	0	0	0	0	4	0		1.0452721118927002
+primary_rna	all	v4_allh	6	6	0	0	0	6	39	0	151	0	0	0	0	0	39	0	151	0	0	0	0	0	0	0	4	0		1.4800002574920654
+primary_rna	top1	v31	2	2	0	0	0	2	13	0	47	0	0	0	0	0	13	0	47	0	0	0	0	0	0	0	2	0		0.9822908043861389
+primary_rna	top1	v4_allh	2	2	0	0	0	2	13	0	47	0	0	0	0	0	13	0	47	0	0	0	0	0	0	0	2	0		1.4800002574920654
+primary_rnp	all	v31	15	13	1	1	1	14	0	0	1	0	32	5	76	7	32	5	77	7	0	0	0	0	0	0	8	0	0.0	1.4800000190734863
+primary_rnp	all	v4_allh	15	13	1	1	1	14	0	0	1	0	32	5	76	7	32	5	77	7	0	0	0	0	0	0	8	0	0.0	1.480000376701355
+primary_rnp	top1	v31	5	5	0	0	0	5	0	0	0	0	10	0	28	0	10	0	28	0	0	0	0	0	0	0	0	0	0.0	1.4800000190734863
+primary_rnp	top1	v4_allh	5	5	0	0	0	5	0	0	0	0	10	0	28	0	10	0	28	0	0	0	0	0	0	0	0	0	0.0	1.480000376701355
+primary	all	v31	21	19	1	1	1	20	39	0	152	0	32	5	76	7	71	5	228	7	0	0	0	0	0	0	12	0	0.0	1.4800000190734863
+primary	all	v4_allh	21	19	1	1	1	20	39	0	152	0	32	5	76	7	71	5	228	7	0	0	0	0	0	0	12	0	0.0	1.480000376701355
+primary	top1	v31	7	7	0	0	0	7	13	0	47	0	10	0	28	0	23	0	75	0	0	0	0	0	0	0	2	0	0.0	1.4800000190734863
+primary	top1	v4_allh	7	7	0	0	0	7	13	0	47	0	10	0	28	0	23	0	75	0	0	0	0	0	0	0	2	0	0.0	1.480000376701355
+fb03	all	v31	3	3	0	0	0	3	0	0	9	0	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0		0.3599860668182373
+fb03	all	v4_allh	3	3	0	0	0	3	0	0	9	0	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0		0.5632643699645996
+fb03	top1	v31	1	1	0	0	0	1	0	0	4	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0		0.3599860668182373
+fb03	top1	v4_allh	1	1	0	0	0	1	0	0	4	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0		0.5455594062805176
+fb09	all	v31	3	0	0	3	0	0	0	0	0	0	12	12	46	46	12	12	46	46	12	12	0	0	0	0	1	1	0.0	0.0
+fb09	all	v4_allh	3	0	0	3	0	0	0	0	0	0	12	12	46	46	12	12	46	46	12	12	0	0	0	0	1	1	0.0	0.0
+fb09	top1	v31	1	0	0	1	0	0	0	0	0	0	2	2	13	13	2	2	13	13	4	4	0	0	0	0	0	0	0.0	0.0
+fb09	top1	v4_allh	1	0	0	1	0	0	0	0	0	0	2	2	13	13	2	2	13	13	4	4	0	0	0	0	0	0	0.0	0.0

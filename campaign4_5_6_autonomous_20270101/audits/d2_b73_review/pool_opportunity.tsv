@@ -1,0 +1,7 @@
+panel	base	n	hit	any_hit	miss_pool	available_in_miss	rigid2_ruled_out
+C4	v1def	4	0	0	12	0	"[""7FHI"", ""7RWR"", ""8T5O""]"
+C4	v2	4	0	0	12	0	"[""7FHI"", ""8ZNQ"", ""7RWR"", ""8T5O""]"
+W0	v1def	8	3	3	15	0	"[""7EOI"", ""7TD7"", ""8D28"", ""8KHH"", ""8U5J""]"
+W0	v2	8	3	3	15	0	"[""7EOI"", ""8U5J""]"
+X4	v1def	4	1	1	9	0	"[""8HB8"", ""8K7W"", ""9BUN""]"
+X4	v2	4	1	1	9	0	"[""8HB8"", ""8K7W"", ""9BUN""]"

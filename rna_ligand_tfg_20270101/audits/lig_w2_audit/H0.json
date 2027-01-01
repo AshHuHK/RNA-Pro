@@ -1,0 +1,1 @@
+{"RNA": {"constructed": true, "dock_unavailable": "no organic ligand for PB dock", "empty_max": "max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument.", "gradient_finite": false, "m": 0}, "RNA_MG2": {"constructed": false, "error": "AssertionError", "message": ""}}

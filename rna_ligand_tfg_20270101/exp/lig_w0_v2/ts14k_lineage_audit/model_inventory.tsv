@@ -1,0 +1,17 @@
+path	sha256	decision	reason	evidence
+rfm_lw_run/best_rfm_lw.pt	2e39f8c0c66c36b9e94865078410c4a3f72dd6db4a53bdca7283c3cac372ec47	FAIL	M1_v3 initialization, 1250 DRACO in MC replay pool	train_rfm_lw.py 355–382, train_rfm_lw.log 2
+rfm_lw_v2_run/best_rfm_lw_v2.pt	cec2966d37b67239adb4e086e6bd50562fb38fbbcaca44d0173f2ca52eb566eb	FAIL	warm start from RFM-LW v1 and MC replay	train_rfm_lw_v2_conv.py 194–219
+dir3_cond_rfm_lw_20261222/best_cond_rfm_lw.pt	14c4b5e5102234576430b8552fa055cde752debdaf4ee4a5002b4027f521d0c7	FAIL	frozen RFM-LW v2	dir3_cond_rfm_lw_20261222/train_cond_rfm_lw.py 571–581
+wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp0/best_rfm_omni.pt	7c5c90d2db5d540ef15f049bd78ae93fe20cf9e0f266701d994c8b2eea638dd0	FAIL	RFM-LW v2 warm start, 1099 MC replay pool	train_omni_temp_rnp0.log 3–4
+wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp10_k23/best_rfm_omni.pt	c7dcf4c418876477b5d4824851eba5fc621a4e9a3cc561239e949e40dce3c6cd	FAIL	RFM-LW v2 warm start, 1099 MC replay pool	train_omni_temp_rnp10_k23.log 3–4
+wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp15/best_rfm_omni.pt	909bab5572f41201bcad78e4efec3dbe86b9f6294d8b8101e5af1d5977fdf6da	FAIL	RFM-LW v2 warm start, 1099 MC replay pool	train_omni_temp_rnp15.log 3–4
+wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp30/best_rfm_omni.pt	e1f89d2cbe7540d0457bc11c564f12ccac1a7cff5930ee0e05b99847823924e8	FAIL	RFM-LW v2 warm start, 1099 MC replay pool	train_omni_temp_rnp30.log 3–4
+wave15_overnight_omni_20261222/runs/pilot_A_pure0_s1/best_scratch.pt	79d79d5c4caa2309e8663c762ccd9a4c54def2427e61f381af0f9513eb454de8	FAIL	MC replay pool and 10% MC developer score	pilot_A_s1.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_A_pure0_s2/best_scratch.pt	4fb202bb53f358a2119304080fdea465cfe42d46b7509315a56d849b9e487aff	FAIL	MC replay pool and 10% MC developer score	pilot_A_s2.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_B_anneal_s1/best_scratch.pt	d6dbfcc0b35ac0364e97b3fd1c46505a7326ad0f504ef5e0f29129a5e2ded88b	FAIL	MC replay pool and 10% MC developer score	pilot_B_s1.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_B_anneal_s2/best_scratch.pt	b407ccef5f1185588a0fb6fadc813ecac060edc146a91418136aba3322eb03ef	FAIL	MC replay pool and 10% MC developer score	pilot_B_s2.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_C_protect_s1/best_scratch.pt	df378e953f51bcd88959a5ab372667edafa6bbb5e6d643c675f6466b56428c78	FAIL	MC replay pool and 10% MC developer score	pilot_C_s1.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_D_film_s1/best_scratch.pt	ca0b49d602540281bd95d665bd59960ad87b06bf6ff65e518e830f547fbcc0c6	FAIL	MC replay pool and 10% MC developer score	pilot_D_s1.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/pilot_D_film_s2/best_scratch.pt	9b365800545d0b076d45a442226d61e4c109f1f7ca98486e8765ad7c3e23640b	FAIL	MC replay pool and 10% MC developer score	pilot_D_s2.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/flagship_B_temporal_48k/best_scratch.pt	9d468a3923458b93ae21e6b79cd16ddb59c64ac1d18183b62cf05ca55388013b	FAIL	MC replay pool and 10% MC developer score	flagship_B_temporal_48k.log 1–2, DONE.json
+wave15_overnight_omni_20261222/runs/sweetspot_B_temporal_14k/best_scratch.pt	16da9b559f25122794d687605f11d9274ab95ef7b425d2999a906f4e30666b18	FAIL	MC replay pool and 10% MC developer score	sweetspot_B_temporal_14k.log 1–2, DONE.json

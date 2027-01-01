@@ -1,0 +1,13 @@
+arm	state	pick	method	n	safe	probe_clashes	full20	tp2
+both	fixed_budget	top1	W2_adapter_only	6	6	69	0	0
+both	fixed_budget	all3	W2_adapter_only	18	18	260	0	0
+both	with_rollback	top1	W2_adapter_only	6	6	69	0	0
+both	with_rollback	all3	W2_adapter_only	18	18	260	0	0
+RNA	fixed_budget	top1	W2_adapter_only	3	3	33	0	0
+RNA	fixed_budget	all3	W2_adapter_only	9	9	133	0	0
+RNA	with_rollback	top1	W2_adapter_only	3	3	33	0	0
+RNA	with_rollback	all3	W2_adapter_only	9	9	133	0	0
+RNA_MG2	fixed_budget	top1	W2_adapter_only	3	3	36	0	0
+RNA_MG2	fixed_budget	all3	W2_adapter_only	9	9	127	0	0
+RNA_MG2	with_rollback	top1	W2_adapter_only	3	3	36	0	0
+RNA_MG2	with_rollback	all3	W2_adapter_only	9	9	127	0	0

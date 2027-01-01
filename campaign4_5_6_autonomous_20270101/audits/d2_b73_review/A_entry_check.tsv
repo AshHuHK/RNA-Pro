@@ -1,0 +1,208 @@
+id	group	copies	B_pass	flags	missing	missing_delta	links	cov	allP	oneP	polymer_alt	caution	family
+1EUY	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+1GTR	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+1GTS	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+1J7T	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+1LC4	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+1MWL	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	67	[]	decoding_site
+1N77	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+1N78	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+1NTA	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	streptomycin
+1QRS	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+1QRT	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+1QRU	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+1QTQ	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+1TFW	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+1Y26	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+1YRJ	pure	2	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	decoding_site
+1ZZ5	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2A04	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2B57	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2BE0	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2BEE	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2CKY	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	TPP
+2CV2	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+2DR2	rnp	2	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna
+2DR8	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+2DRA	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+2DVI	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+2EES	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2EET	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2EEU	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2EEV	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2EEW	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2ESI	pure	3	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2ESJ	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2ET3	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2ET4	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2ET5	pure	4	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2ET8	pure	1	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2F4S	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2F4T	pure	1	False	"[""links""]"	0	0	"[[""B"", ""1"", 1, null]]"	[]	False	False	0	[]	decoding_site
+2F4U	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2G5K	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+2G9C	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+2GIS	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+2HOL	pure	1	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	TPP
+2HOM	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	TPP
+2HOO	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	TPP
+2O3V	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	decoding_site
+2O3W	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	decoding_site
+2O3X	pure	1	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+2OE5	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2OE8	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2PWT	pure	3	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+2QWY	pure	1	False	"[""RNA_cov""]"	0	0	[]	"[[""D"", ""A"", ""PO4"", ""G""], [""A"", ""E"", ""A"", ""PO4""], [""A"", ""E"", ""A"", ""PO4""]]"	False	False	0	[]	SAM_II
+2RD2	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+2RE8	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	1	0	[]	[]	True	True	0	[]	trna
+2XNW	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	adenine_guanine
+2XNZ	pure	1	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	adenine_guanine
+2XO1	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	adenine_guanine
+2YDH	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+2YGH	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	SAM_I_IV
+2ZH6	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+2ZHA	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+2ZXU	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	2	0	[]	[]	True	True	0	[]	trna
+2ZZM	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	4	0	[]	[]	True	True	0	[]	trna
+2ZZN	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	4	0	[]	[]	True	True	0	[]	trna
+3AKZ	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+3D0U	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	lysine
+3D2G	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	TPP
+3D2V	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	TPP
+3D2X	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	TPP
+3DS7	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	deoxyguanosine
+3EGZ	rnp	4	True	[]	0	0	[]	[]	False	False	0	[]	tetracycline
+3F4H	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	flavin
+3FO4	pure	1	False	"[""missing_C1""]"	5	0	[]	[]	False	False	0	[]	adenine_guanine
+3FO6	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	adenine_guanine
+3G4M	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3GAO	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3GCA	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	preQ
+3GER	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3GES	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3GOG	pure	1	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	adenine_guanine
+3GOT	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3GX2	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3GX3	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3GX5	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3GX6	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3GX7	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3IQN	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3IQR	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3LA5	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3MIJ	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	telomeric_G4
+3NPN	pure	1	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	SAH
+3NPQ	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	SAH
+3OV7	rnp	2	True	[]	0	0	[]	[]	True	True	0	[]	trna
+3OVA	rnp	2	True	[]	0	0	[]	[]	True	True	0	[]	trna
+3Q50	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	preQ
+3RKF	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+3S4P	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+3V7E	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+3WRU	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+4AOB	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+4B5R	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+4ERJ	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	lysine
+4F8U	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+4F8V	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+4FE5	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4FEJ	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4FEL	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4FEN	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4FEO	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4FEP	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4GPW	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+4GPX	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+4GPY	pure	2	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+4JIY	pure	6	True	[]	0	0	[]	[]	False	False	0	"[""metal_assembly"", ""metal_assembly"", ""metal_assembly"", ""metal_assembly"", ""metal_assembly"", ""metal_assembly""]"	metal_cylinder
+4JXX	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	4	0	[]	[]	True	True	0	[]	trna
+4JXZ	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	4	0	[]	[]	True	True	0	[]	trna
+4K31	pure	4	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	decoding_site
+4K32	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+4L81	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+4LVW	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	THF
+4LVX	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	THF
+4LVZ	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	THF
+4LW0	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	THF
+4LX5	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4LX6	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4M2Z	rnp	2	True	[]	0	0	[]	[]	False	False	0	[]	RNase_III
+4M30	rnp	2	True	[]	0	0	[]	[]	False	False	0	[]	RNase_III
+4P20	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+4PDQ	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+4TZX	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4TZY	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4WC2	rnp	1	True	[]	0	0	[]	[]	True	True	0	[]	trna
+4XNR	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+4XW7	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	ZTP
+4XWF	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	ZTP
+4Y1I	pure	4	True	[]	0	0	[]	[]	False	False	0	"[""terminal_or_second_ligand_review"", ""terminal_or_second_ligand_review"", ""terminal_or_second_ligand_review"", ""terminal_or_second_ligand_review""]"	yybP
+4Y1J	pure	2	True	[]	0	0	[]	[]	False	False	0	"[""terminal_or_second_ligand_review"", ""terminal_or_second_ligand_review""]"	yybP
+4Y1M	pure	1	True	[]	0	0	[]	[]	False	False	0	"[""terminal_or_second_ligand_review""]"	yybP
+4YCO	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	2	0	[]	[]	True	True	0	[]	trna
+4ZNP	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	ZTP
+5BJP	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Corn
+5C45	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	flavin
+5CCB	rnp	2	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	44	[]	trna
+5DDP	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	glutamine_I
+5DDQ	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	glutamine_I
+5DDR	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	glutamine_I
+5FK1	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FK2	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FK3	pure	1	True	[]	0	0	[]	[]	False	False	22	[]	SAM_I_IV
+5FK6	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FKD	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FKE	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FKF	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FKG	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5FKH	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_I_IV
+5KPY	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	hydroxytryptophan
+5KVJ	pure	1	False	"[""frame_lt3""]"	0	0	[]	[]	False	False	0	[]	ARG_duplex
+5KX9	pure	1	False	"[""missing_C1""]"	2	0	[]	[]	False	False	0	[]	flavin
+5OB3	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Spinach_Broccoli
+5OMW	rnp	1	False	"[""frame_lt3"", ""missing_C1""]"	4	0	[]	[]	True	True	0	[]	trna
+5SWE	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+5VCF	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	RNA_template
+5VCI	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	RNA_template
+5W0O	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	U_tail
+5Z1H	pure	1	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	[]	decoding_site
+5Z1I	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+5Z71	pure	1	False	"[""missing_C1""]"	3	0	[]	[]	False	False	0	[]	decoding_site
+6AAX	rnp	1	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	rRNA
+6AZ4	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	RNA_template
+6BFB	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	flavin
+6C63	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Mango
+6C65	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Mango
+6CB3	pure	2	False	"[""missing_C1""]"	4	0	[]	[]	False	False	0	"[""terminal_or_second_ligand_review"", ""terminal_or_second_ligand_review""]"	yybP
+6CK5	pure	1	False	"[""links"", ""missing_C1""]"	9	0	"[[""A"", ""1"", 72, null]]"	[]	False	False	0	[]	PRPP
+6DB8	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	DIR2s
+6DN2	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	flavin
+6DN3	pure	1	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	flavin
+6E8S	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Mango
+6E8U	pure	1	True	[]	0	0	[]	[]	False	False	23	[]	Mango
+6JBF	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	decoding_site
+6LAS	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_VI
+6LAX	rnp	1	True	[]	0	0	[]	[]	False	False	0	[]	SAM_VI
+6Q57	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	THF
+6QIR	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	CAG_repeat
+6QIS	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	CAG_repeat
+6QIV	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	CAG_repeat
+6QN3	pure	2	True	[]	0	0	[]	[]	False	False	0	[]	glutamine_II
+6TB7	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	NAD
+6TF1	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	NAD
+6TF2	pure	1	False	"[""RNA_cov""]"	0	0	[]	"[[""A"", ""H"", ""C"", ""BR""], [""A"", ""I"", ""C"", ""BR""]]"	False	False	0	[]	NAD
+6TFE	pure	1	False	"[""RNA_cov""]"	0	0	[]	"[[""A"", ""L"", ""C"", ""BR""]]"	False	False	0	[]	NAD
+6TFG	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	NAD
+6UBU	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+6UC7	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+6UC8	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+6UC9	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+6UGJ	pure	1	False	"[""RNA_cov"", ""missing_C1""]"	3	0	[]	"[[""A"", ""D"", ""G"", ""DPO""]]"	False	False	0	[]	trna
+6UP0	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Mango
+6V9D	pure	3	False	"[""missing_C1""]"	1	0	[]	[]	False	False	0	[]	Mango
+6VUI	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	preQ
+6VWV	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	adenine_guanine
+7D81	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	NAD
+7D82	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	NAD
+7L0Z	pure	1	True	[]	0	0	[]	[]	False	False	0	[]	Spinach_Broccoli
+7NQ4	rnp	2	False	"[""frame_lt3""]"	0	0	[]	[]	True	True	0	[]	trna

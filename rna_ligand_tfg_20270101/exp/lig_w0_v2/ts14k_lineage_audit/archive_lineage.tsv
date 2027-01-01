@@ -1,0 +1,6 @@
+source	label	receipt_url	declared_archive_sha	date_evidence	archive_opened
+DRACO	10C	https://www.incarnatolab.com/downloads/datasets/Ensembles_Borovska_2025/10C_structures.tar.gz	c79ba02594d6b68292e7a45097369ca7f9d00317199ebe61551e2c74957b07f4	2025 source name and local report DOI	0
+DRACO	37C	https://www.incarnatolab.com/downloads/datasets/Ensembles_Borovska_2025/37C_structures.tar.gz	f5d2f162c65fc5259c279c5b9c300ef59b26f70705bae7091ad6771dad56a93b	2025 source name and local report DOI	0
+TR0_or_RNAStrAlign	archives/bpRNA_dataset.zip	https://dl.dropboxusercontent.com/s/w3kc4iro8ztbf3m/bpRNA_dataset.zip	ee35cd7080869f553360d014ae0f1c270c27f3b9bb4ccde2c98285be242c3e74	local receipt lacks release timestamp	0
+TR0_or_RNAStrAlign	archives/RNAStrAlign.tar.gz	https://github.com/mxfold/mxfold2/releases/download/v0.1.1/RNAStrAlign.tar.gz	48ca0d41337bcaf02ede796c8c6f4c8d70d674b32a9dce3450c2fa89ba392a90	local receipt lacks release timestamp	0
+TR0_or_RNAStrAlign	archives/bpRNA.tar.gz	https://github.com/mxfold/mxfold2/releases/download/v0.1.1/bpRNA.tar.gz	69dc58fe6cfdf1ec178b1732b7da35b828dbbc7608e89d9debdde9d538937a55	local receipt lacks release timestamp	0

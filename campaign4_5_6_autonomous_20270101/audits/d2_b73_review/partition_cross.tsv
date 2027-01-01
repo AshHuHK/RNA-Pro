@@ -1,0 +1,34 @@
+left	right	stream	n	m	ccd	fam	global80	local80	ring	scaffold	seq	smiles	union_rna	w	edges
+Train	Dev	both	41	10	0	0	0	0	0	0	0	0	0	0	{}
+Train	Dev	pure	30	6	0	0	0	0	0	0	0	0	0	0	{}
+Train	Dev	rnp	11	4	0	0	0	0	0	0	0	0	0	0	{}
+Train	W0	both	41	8	0	0	0	0	0	0	0	0	0	0	{}
+Train	W0	pure	30	8	0	0	0	0	0	0	0	0	0	0	{}
+Train	W0	rnp	11	8	0	0	0	0	0	0	0	0	0	0	{}
+Train	C4	both	41	4	0	0	0	0	0	0	0	0	0	0	{}
+Train	C4	pure	30	4	0	0	0	0	0	0	0	0	0	0	{}
+Train	C4	rnp	11	4	0	0	0	0	0	0	0	0	0	0	{}
+Train	X4	both	41	4	0	0	0	0	1	1	0	0	0	0	"{""ring"": 1, ""scaffold"": 1}"
+Train	X4	pure	30	4	0	0	0	0	1	1	0	0	0	0	"{""ring"": 1, ""scaffold"": 1}"
+Train	X4	rnp	11	4	0	0	0	0	0	0	0	0	0	0	{}
+Train	R4	both	41	4	1	0	0	0	31	31	0	1	0	0	"{""ccd"": 1, ""ring"": 31, ""scaffold"": 31, ""smiles"": 1}"
+Train	R4	pure	30	4	1	0	0	0	22	22	0	1	0	0	"{""ccd"": 1, ""ring"": 22, ""scaffold"": 22, ""smiles"": 1}"
+Train	R4	rnp	11	4	0	0	0	0	9	9	0	0	0	0	"{""ring"": 9, ""scaffold"": 9}"
+Train	Post	both	41	20	1	0	0	0	32	32	0	1	0	0	"{""ccd"": 1, ""ring"": 32, ""scaffold"": 32, ""smiles"": 1}"
+Train	Post	pure	30	20	1	0	0	0	23	23	0	1	0	0	"{""ccd"": 1, ""ring"": 23, ""scaffold"": 23, ""smiles"": 1}"
+Train	Post	rnp	11	20	0	0	0	0	9	9	0	0	0	0	"{""ring"": 9, ""scaffold"": 9}"
+Dev	W0	both	10	8	0	0	0	0	0	0	0	0	0	0	{}
+Dev	W0	pure	6	8	0	0	0	0	0	0	0	0	0	0	{}
+Dev	W0	rnp	4	8	0	0	0	0	0	0	0	0	0	0	{}
+Dev	C4	both	10	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	C4	pure	6	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	C4	rnp	4	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	X4	both	10	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	X4	pure	6	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	X4	rnp	4	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	R4	both	10	4	0	0	0	0	1	0	0	0	0	0	"{""ring"": 1}"
+Dev	R4	pure	6	4	0	0	0	0	1	0	0	0	0	0	"{""ring"": 1}"
+Dev	R4	rnp	4	4	0	0	0	0	0	0	0	0	0	0	{}
+Dev	Post	both	10	20	0	0	0	0	1	0	0	0	0	0	"{""ring"": 1}"
+Dev	Post	pure	6	20	0	0	0	0	1	0	0	0	0	0	"{""ring"": 1}"
+Dev	Post	rnp	4	20	0	0	0	0	0	0	0	0	0	0	{}

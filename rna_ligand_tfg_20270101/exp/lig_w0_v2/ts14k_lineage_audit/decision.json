@@ -1,0 +1,76 @@
+{
+  "MC_dev_weight": 0.1,
+  "alternative_or_requested_2d_candidates": 16,
+  "best_step": 10000,
+  "best_step_omit_MC_term": 10000,
+  "checkpoint_sha": "16da9b559f25122794d687605f11d9274ab95ef7b425d2999a906f4e30666b18",
+  "date_mismatches": [
+    [
+      "3amt",
+      "2011-10-12",
+      "2011-10-19"
+    ]
+  ],
+  "decision": "FAIL",
+  "full_sequence_targets": [
+    "7E9I",
+    "7TD7"
+  ],
+  "k20_targets": [
+    "7E9I",
+    "7TD7",
+    "8D28",
+    "8U5J"
+  ],
+  "k23_alias_flags": {
+    "outside_window_or_absent": [
+      "9YD3"
+    ],
+    "post21_alias": [
+      "8CF2",
+      "8R62",
+      "8R63",
+      "8SXL"
+    ]
+  },
+  "k23_max_primary": "2021-09-08",
+  "k23_unique_including_aliases": 195,
+  "k23_unique_representatives": 185,
+  "main_max_dev": "2021-03-03",
+  "main_max_train": "2021-09-29",
+  "main_n_dev": 50,
+  "main_n_train": 1902,
+  "n_chains": 11420,
+  "n_full_chain_occurrences": 5,
+  "n_k20_chain_occurrences": 23,
+  "n_manifests": 8,
+  "n_mother_occurrences": 0,
+  "n_records": 5938,
+  "n_verified_pre_cutoff_candidates": 0,
+  "policy": "All training and selection label sources must be documented by 2021-09-30",
+  "pool_roles": {
+    "aux_pool": 674,
+    "cb_pool": 2031,
+    "k23_pool": 214,
+    "manifest_only": 212,
+    "mc_pool": 1003,
+    "monitor_negative": 40,
+    "monitor_rnp": 18,
+    "pure_pool": 1095,
+    "score_mc": 24,
+    "score_pure": 31,
+    "structured_rnp_pool": 596
+  },
+  "reasons": [
+    "DRACO 2025 MC source in training pool and model selection",
+    "K23 4 post-cutoff aliases and 1 unresolved alias, primary accessions pre-cutoff",
+    "CB and auxiliary training source versions identified, all upstream release dates not locally certified"
+  ],
+  "seed": 20261225,
+  "selection_score": 0.7026,
+  "sequence_hit_streams": [
+    "train"
+  ],
+  "tag": "sweetspot_B_temporal_14k",
+  "w0_identity_count": 0
+}

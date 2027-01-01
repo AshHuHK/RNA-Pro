@@ -1,0 +1,1 @@
+{"dev": {"covered": 6, "covered_blocks": 3, "n": 6, "passed": true, "wrong_near": 0}, "mode": "reference_only", "w0_pred": {"covered": 5, "covered_blocks": 5, "n": 8, "passed": false, "wrong_near": 2}, "w0_ref": {"covered": 7, "covered_blocks": 7, "n": 8, "passed": true, "wrong_near": 5}}

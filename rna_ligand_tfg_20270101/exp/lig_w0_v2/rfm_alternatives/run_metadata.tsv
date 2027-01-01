@@ -1,0 +1,14 @@
+stage	tag	steps	best_step	best_score	scheme	no_aux_eligible	reason	path
+W14	omni_temp_rnp0	2000	1400	0.9017		no	warm-start RFM-LW v2 + MC replay	work_rfm_lw_ssadapter_20261221/wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp0/best_rfm_omni.pt
+W14	omni_temp_rnp10_k23	1400	1400	0.8967		no	warm-start RFM-LW v2 + MC replay	work_rfm_lw_ssadapter_20261221/wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp10_k23/best_rfm_omni.pt
+W14	omni_temp_rnp15	2000	1800	0.9382		no	warm-start RFM-LW v2 + MC replay	work_rfm_lw_ssadapter_20261221/wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp15/best_rfm_omni.pt
+W14	omni_temp_rnp30	2000	1800	0.9289		no	warm-start RFM-LW v2 + MC replay	work_rfm_lw_ssadapter_20261221/wave14_rfmcofold_omni_20261222/runs/omni_temp_rnp30/best_rfm_omni.pt
+W15	flagship_B_temporal_48k	48000	40000	0.7061	B	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/flagship_B_temporal_48k/best_scratch.pt
+W15	pilot_A_pure0_s1	5000	5000	0.6456	A	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_A_pure0_s1/best_scratch.pt
+W15	pilot_A_pure0_s2	5000	2000	0.6813	A	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_A_pure0_s2/best_scratch.pt
+W15	pilot_B_anneal_s1	5000	2000	0.6732	B	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_B_anneal_s1/best_scratch.pt
+W15	pilot_B_anneal_s2	5000	5000	0.6602	B	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_B_anneal_s2/best_scratch.pt
+W15	pilot_C_protect_s1	5000	1000	0.641	C	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_C_protect_s1/best_scratch.pt
+W15	pilot_D_film_s1	5000	5000	0.6918	D	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_D_film_s1/best_scratch.pt
+W15	pilot_D_film_s2	5000	4000	0.6459	D	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/pilot_D_film_s2/best_scratch.pt
+W15	sweetspot_B_temporal_14k	14000	10000	0.7026	B	no	K23 + MC + chainbreak + aux + MC dev	work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/sweetspot_B_temporal_14k/best_scratch.pt

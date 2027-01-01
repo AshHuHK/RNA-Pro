@@ -1,0 +1,9 @@
+target	release	n_nt	matched_PDB_ID	exact_chains	exact_source_ids	k20_chains	k20_source_ids	mother_hits	roles
+7E9I	2021-11-17	33	0	4	3gca,3q50,6vuh,6vui	5	3gca,3q50,3q51,6vuh,6vui	0	pure_pool
+7EOI	2021-11-24	49	0	0		0		0	
+7TD7	2022-02-16	83	0	1	2hoo	14	2gdi,2hoj,2hok,2hol,2hom,2hoo,2hop,4nya,4nyb,4nyc,4nyd,4nyg	0	pure_pool
+8Q6N	2024-08-28	46	0	0		0		0	
+8U5J	2024-03-27	36	0	0		2	6e8u,6pq7	0	pure_pool
+9BZC	2024-11-27	89	0	0		0		0	
+8D28	2022-11-30	33	0	0		2	1eht,1o15	0	pure_pool
+8KHH	2025-02-26	71	0	0		0		0	

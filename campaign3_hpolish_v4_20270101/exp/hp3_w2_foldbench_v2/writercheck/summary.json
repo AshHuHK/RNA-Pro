@@ -1,0 +1,13 @@
+{
+  "atoms_main": 50358,
+  "atoms_sentinels": 3036,
+  "cases": 29,
+  "gemmi": "0.6.7",
+  "main_exports": 27,
+  "max_chain_plddt_abs": 1.1920928955078125e-07,
+  "max_mean_plddt_abs": 7.62939453125e-06,
+  "max_reflection_abs": 1.9073486328125e-06,
+  "max_xyz_abs": 0.0,
+  "numpy": "2.4.3",
+  "sentinels": 2
+}

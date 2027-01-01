@@ -1,0 +1,16 @@
+id	name	scope	family	train20	trainFam	dev20	devFam	tier
+8UPT	fb01	standard	tRNAPyl	0	209	0	9	overlap
+9BUN	fb02	standard	RhoBAST	0	2	0	0	overlap
+8FB3	fb03	standard	preQ1	0	12	0	0	overlap
+8V1I		incomplete	mascRNA	0	209	0	9	excluded
+8V1H		incomplete	mascRNA	0	209	0	9	excluded
+8ITS	fb04	standard	DUF3268	0	37	0	0	overlap
+8HB8	fb05	standard	NAD-II	0	2	0	0	overlap
+8FZA		incomplete	preQ1	0	12	0	0	excluded
+7WII	fb06	terminal_GTP	THF-II	0	12	0	0	overlap
+7WIA	fb07	terminal_GTP	THF-II	0	12	0	0	overlap
+8XZR	fb08	terminal_GTP	folE	0	0	0	0	standardized
+7SXP		incomplete	NRAS	0	6	0	0	excluded
+9G7C	fb09	standard	raiA	0	0	0	0	proxy_primary
+7ZJ4		incomplete	FRET_tile	0	1	0	0	excluded
+8UTG		exclude	excluded	0	6	0	0	excluded

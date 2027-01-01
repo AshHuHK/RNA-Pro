@@ -1,0 +1,7 @@
+base	mode	n_dev	n_held	n_safe	n_valid	valid
+v2	raw	8	8	2	1	"[""8Q6N""]"
+v2	v31	8	8	16	4	"[""7EDL"", ""7TD7"", ""8Q6N"", ""9BZC""]"
+v2	v4_allh	8	8	16	4	"[""7EDL"", ""7TD7"", ""8Q6N"", ""9BZC""]"
+v1def	raw	8	8	2	2	"[""7EDL"", ""8Q6N""]"
+v1def	v31	8	8	14	4	"[""7E9I"", ""7EDL"", ""8Q6N"", ""9BZC""]"
+v1def	v4_allh	8	8	14	4	"[""7E9I"", ""7EDL"", ""8Q6N"", ""9BZC""]"

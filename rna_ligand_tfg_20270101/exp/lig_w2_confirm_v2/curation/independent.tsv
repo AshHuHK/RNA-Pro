@@ -1,0 +1,9 @@
+id	sequence_length	model_count	fixed_RNA_and_ligand_atom_identity	train_or_dev_20mer_N_wildcard	W0_or_peer_shared20
+7FHI	20	11	1	0	0
+7KVU	83	1	1	0	0
+7RWR	38	10	1	0	0
+7WII	50	1	1	0	0
+8T5O	124	1	1	0	0
+8ZAU	69	1	1	0	0
+8ZNQ	30	10	1	0	0
+9IWF	69	1	1	0	0

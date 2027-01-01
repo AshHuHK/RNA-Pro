@@ -1,0 +1,285 @@
+{
+  "after": {
+    "bond_bad": 0,
+    "bond_max": 1.6075245141983032,
+    "bond_min": 1.220995306968689,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "9SO",
+          "energy_ratio": 3.4553210159342194,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": 0.2710026502609253,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 4,
+    "link_max": 1.588956356048584,
+    "link_min": 1.5458626747131348,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.4788074493408203,
+    "max_move": 0.0,
+    "narrow": 0,
+    "nb15": 5,
+    "nb20": 8,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 1,
+    "pl20": 1,
+    "pl_pb_margin": -0.9746372699737549,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": null,
+    "rl_pb_margin": null,
+    "rms_move": 0.0,
+    "rp15": 4,
+    "rp20": 7,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.439678907394409,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.4237778186798096
+  },
+  "before": {
+    "bond_bad": 0,
+    "bond_max": 1.6075245141983032,
+    "bond_min": 1.220995306968689,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "9SO",
+          "energy_ratio": 3.4553210159342194,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": 0.2710026502609253,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 0.0,
+    "lig_move": 0.0,
+    "link_bad": 0,
+    "link_break": 0,
+    "link_count": 4,
+    "link_max": 1.588956356048584,
+    "link_min": 1.5458626747131348,
+    "link_short": 0,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.4788074493408203,
+    "max_move": 0.0,
+    "narrow": 0,
+    "nb15": 5,
+    "nb20": 8,
+    "pb_verified": false,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 1,
+    "pl20": 1,
+    "pl_pb_margin": -0.9746372699737549,
+    "probe": {
+      "status": "disabled"
+    },
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": null,
+    "rl_pb_margin": null,
+    "rms_move": 0.0,
+    "rp15": 4,
+    "rp20": 7,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.439678907394409,
+    "safe": false,
+    "safe_with_pb": false,
+    "scope": "RNA and interfaces, excluding fixed protein internals",
+    "sugar_failures": {
+      "C1'": 0,
+      "C2'": 0,
+      "C3'": 0,
+      "C4'": 0
+    },
+    "volume_delta_max": 0.0,
+    "volume_min_signed": 2.4237778186798096
+  },
+  "candidate": {
+    "bond_bad": 0,
+    "chem": {
+      "copies": [
+        {
+          "ccd": "9SO",
+          "energy_ratio": 3.455322878684924,
+          "lig_chiral_fail": 0,
+          "lig_ez": [],
+          "lig_ez_fail": 0,
+          "lig_stereo": [],
+          "pb_complete": true,
+          "pb_failed": [
+            "minimum_distance_to_protein"
+          ],
+          "pb_missing": [],
+          "pb_n": 22,
+          "pb_pass": false,
+          "pb_status": "checked",
+          "stereo_ok": true
+        }
+      ],
+      "pb_complete": true,
+      "pb_pass": false,
+      "pb_status": "checked",
+      "stereo_ok": true
+    },
+    "extra_min": 1.7508999109268188,
+    "flipped": 0,
+    "frozen_move": 0.0,
+    "ii15": 0,
+    "ii20": 0,
+    "li15": 0,
+    "li20": 0,
+    "lig_internal_delta_max": 1.9073486328125e-06,
+    "lig_move": 0.21999995410442352,
+    "link_bad": 0,
+    "link_max": 1.6385351419448853,
+    "link_min": 1.5854867696762085,
+    "ll15": 0,
+    "ll20": 0,
+    "ll_min": 2.4788074493408203,
+    "max_move": 1.4800009727478027,
+    "narrow": 0,
+    "nb15": 0,
+    "nb20": 2,
+    "pi15": 0,
+    "pi20": 0,
+    "pl15": 0,
+    "pl20": 1,
+    "pl_pb_margin": -0.7557650804519653,
+    "ri15": 0,
+    "ri20": 0,
+    "rl15": 0,
+    "rl20": 0,
+    "rl_min": null,
+    "rl_pb_margin": null,
+    "rms_move": 0.0780595913529396,
+    "rp15": 0,
+    "rp20": 1,
+    "rr15": 0,
+    "rr20": 0,
+    "rr_min": 2.13505220413208,
+    "safe": false,
+    "volume_delta_max": 0.04757952690124512,
+    "volume_min_signed": 2.422922134399414
+  },
+  "device": "cpu",
+  "entities": {
+    "ligands": [
+      {
+        "atoms": 40,
+        "ccd": "9SO"
+      }
+    ],
+    "n_ions": 0,
+    "n_protein": 1644,
+    "n_rna": 106,
+    "rna_lengths": [
+      5
+    ],
+    "total": 1790
+  },
+  "input_sha256": "c9a1aa7bc4c301646c9b3298da63026803750911d55f789e1cba1ef65a94eccc",
+  "mode": "v4_allh",
+  "operation": "polish",
+  "output_sha256": "c9a1aa7bc4c301646c9b3298da63026803750911d55f789e1cba1ef65a94eccc",
+  "pb_policy": "on",
+  "probe_policy": "off",
+  "reasons": [
+    "INCOMPLETE_SAFETY",
+    "EXTRA_MARGIN",
+    "PROTEIN_PB_MARGIN"
+  ],
+  "stages": [
+    {
+      "evaluations": 51,
+      "hard": 24,
+      "loss": 36.84062576293945,
+      "steps": 48
+    },
+    {
+      "evaluations": 49,
+      "hard": 256,
+      "loss": 277.6751708984375,
+      "steps": 38
+    },
+    {
+      "evaluations": 106,
+      "hard": 4096,
+      "loss": 4222.787109375,
+      "steps": 47
+    }
+  ],
+  "status": "rollback"
+}
