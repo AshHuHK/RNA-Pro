@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "cohort": "C6",
+      "tid": "T06",
+      "pdb": "9KBY",
+      "rna_len": 70,
+      "n_rna_ch": 1,
+      "nat_bp": 33,
+      "protenix_3d_f1": 0.9697,
+      "rfm_0msa_f1": 0.9846,
+      "rfm_max_p": 0.9936,
+      "n_rfm_stems": 1,
+      "rfm_stem_sizes": [
+        32
+      ]
+    },
+    {
+      "cohort": "C6",
+      "tid": "T07",
+      "pdb": "21CB",
+      "rna_len": 61,
+      "n_rna_ch": 1,
+      "nat_bp": 25,
+      "protenix_3d_f1": 0.8333,
+      "rfm_0msa_f1": 0.8182,
+      "rfm_max_p": 0.9926,
+      "n_rfm_stems": 4,
+      "rfm_stem_sizes": [
+        8,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "cohort": "C6",
+      "tid": "T08",
+      "pdb": "9M7U",
+      "rna_len": 75,
+      "n_rna_ch": 1,
+      "nat_bp": 27,
+      "protenix_3d_f1": 0.717,
+      "rfm_0msa_f1": 0.8261,
+      "rfm_max_p": 0.9955,
+      "n_rfm_stems": 3,
+      "rfm_stem_sizes": [
+        7,
+        5,
+        5
+      ]
+    },
+    {
+      "cohort": "C6",
+      "tid": "T04",
+      "pdb": "9VVA",
+      "rna_len": 26,
+      "n_rna_ch": 1,
+      "nat_bp": 0,
+      "protenix_3d_f1": 0.0,
+      "rfm_0msa_f1": 0.0,
+      "rfm_max_p": 0.9981,
+      "n_rfm_stems": 1,
+      "rfm_stem_sizes": [
+        7
+      ]
+    },
+    {
+      "cohort": "C5",
+      "tid": "T09",
+      "pdb": "9XZQ",
+      "rna_len": 71,
+      "n_rna_ch": 1,
+      "nat_bp": 26,
+      "protenix_3d_f1": 0.75,
+      "rfm_0msa_f1": 0.7755,
+      "rfm_max_p": 0.9967,
+      "n_rfm_stems": 4,
+      "rfm_stem_sizes": [
+        7,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "cohort": "C6",
+      "tid": "T12",
+      "pdb": "9V7X",
+      "rna_len": 106,
+      "n_rna_ch": 2,
+      "nat_bp": 28,
+      "protenix_3d_f1": 0.7407,
+      "rfm_0msa_f1": 0.1905,
+      "rfm_max_p": 0.7803,
+      "n_rfm_stems": 6,
+      "rfm_stem_sizes": [
+        2,
+        3,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "cohort": "C5",
+      "tid": "T10",
+      "pdb": "9XZS",
+      "rna_len": 71,
+      "n_rna_ch": 1,
+      "nat_bp": 29,
+      "protenix_3d_f1": 0.7547,
+      "rfm_0msa_f1": 0.7308,
+      "rfm_max_p": 0.9971,
+      "n_rfm_stems": 4,
+      "rfm_stem_sizes": [
+        7,
+        4,
+        6,
+        5
+      ]
+    }
+  ],
+  "wall_s": 73.54
+}

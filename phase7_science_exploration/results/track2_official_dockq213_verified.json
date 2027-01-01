@@ -1,0 +1,125 @@
+{
+  "wall_s": 6.53,
+  "rows": [
+    {
+      "cohort": "C6",
+      "tid": "T06",
+      "pdb": "9KBY",
+      "obs_official": 0.0043286839607542165,
+      "arms": {
+        "comp2": {
+          "pr_dockq_equal": 0.007911665275133341,
+          "pr_fnat_equal": 0.0,
+          "pr_irmsd_equal": 34.23744149038888,
+          "pr_lrmsd_equal": 56.912673314597534,
+          "complete": true,
+          "reason": "OK"
+        },
+        "t2pi": {
+          "pr_dockq_equal": 0.015939880898375256,
+          "pr_fnat_equal": 0.0,
+          "pr_irmsd_equal": 21.677825980409153,
+          "pr_lrmsd_equal": 40.07313276437571,
+          "complete": true,
+          "reason": "OK"
+        }
+      }
+    },
+    {
+      "cohort": "C6",
+      "tid": "T07",
+      "pdb": "21CB",
+      "obs_official": 0.009077730932966384,
+      "arms": {
+        "comp2": {
+          "pr_dockq_equal": 0.03333116927877983,
+          "pr_fnat_equal": 0.045454545454545456,
+          "pr_irmsd_equal": 19.97138916010388,
+          "pr_lrmsd_equal": 37.474857921055616,
+          "complete": true,
+          "reason": "OK"
+        },
+        "t2pi": {
+          "pr_dockq_equal": 0.007460639463003082,
+          "pr_fnat_equal": 0.0,
+          "pr_irmsd_equal": 28.78013452923306,
+          "pr_lrmsd_equal": 60.00268922822754,
+          "complete": true,
+          "reason": "OK"
+        }
+      }
+    },
+    {
+      "cohort": "C6",
+      "tid": "T08",
+      "pdb": "9M7U",
+      "obs_official": 0.013292691656350952,
+      "arms": {
+        "comp2": {
+          "pr_dockq_equal": 0.10274797818837376,
+          "pr_fnat_equal": 0.23958333333333331,
+          "pr_irmsd_equal": 11.094686478823284,
+          "pr_lrmsd_equal": 37.25811637259993,
+          "complete": true,
+          "reason": "OK"
+        },
+        "t2pi": {
+          "pr_dockq_equal": 0.14759957527916492,
+          "pr_fnat_equal": 0.3923611111111111,
+          "pr_irmsd_equal": 13.784501607065394,
+          "pr_lrmsd_equal": 42.50808546848525,
+          "complete": true,
+          "reason": "OK"
+        }
+      }
+    },
+    {
+      "cohort": "C6",
+      "tid": "T04",
+      "pdb": "9VVA",
+      "obs_official": 0.09626311211683503,
+      "arms": {
+        "comp2": {
+          "pr_dockq_equal": 0.034767804437884645,
+          "pr_fnat_equal": 0.0,
+          "pr_irmsd_equal": 8.965759034763563,
+          "pr_lrmsd_equal": 29.413370509788464,
+          "complete": true,
+          "reason": "OK"
+        },
+        "t2pi": {
+          "pr_dockq_equal": 0.06689280865814197,
+          "pr_fnat_equal": 0.08695652173913043,
+          "pr_irmsd_equal": 8.623637296738218,
+          "pr_lrmsd_equal": 28.004433700483315,
+          "complete": true,
+          "reason": "OK"
+        }
+      }
+    },
+    {
+      "cohort": "C5",
+      "tid": "T09",
+      "pdb": "9XZQ",
+      "obs_official": 0.02467191096708371,
+      "arms": {
+        "comp2": {
+          "pr_dockq_equal": 0.05798205682235605,
+          "pr_fnat_equal": 0.10909090909090909,
+          "pr_irmsd_equal": 13.958175083502368,
+          "pr_lrmsd_equal": 35.77385301127487,
+          "complete": true,
+          "reason": "OK"
+        },
+        "t2pi": {
+          "pr_dockq_equal": 0.1487632584389275,
+          "pr_fnat_equal": 0.2545454545454545,
+          "pr_irmsd_equal": 8.712638281688635,
+          "pr_lrmsd_equal": 19.264418977526073,
+          "complete": true,
+          "reason": "OK"
+        }
+      }
+    }
+  ]
+}

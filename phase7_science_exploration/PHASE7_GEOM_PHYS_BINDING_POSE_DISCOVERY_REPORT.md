@@ -113,8 +113,8 @@ Routing rule: **100% blind** `cons_med_lrmsd > 4.0 Å` (`AUROC = 0.9860`, catchi
 | `Raw Protenix-v2.pt` Baseline (`use_rna_msa = False`) | `0.0295` (`0.016 / 23.35 / 48.39`, `0/5`) | `0.0273` (`1.00×`, `0/7`) | `0.3517` (`13/24 = 54.2%`) |
 | **Blind Gate + 100% Blind Groove 3D-FFT + Soft-Core `SE(3)` + IF-Rel (`0` Anc, `0` SAXS)** | **`0.0436` (`0.041 / 18.56 / 36.92`, `5/5 = 100%`!)** | `0.0373` (`1.37×`, `5/7`) | **`0.3546 (+0.0029)`**, `13/24`, **`0` regressions** |
 | **Blind Gate + `1` Loose XL (`<=12Å`) + `3%` Noisy SAXS + IF-Rel** | **`0.0827` (`0.167 / 18.53 / 38.24`, `5/5 = 100%`!)** | **`0.1056` (`3.87×`, `7/7 = 100%`!)** | **`0.3745 (+0.0228)`**, **`14/24 (58.3%)`**, **`0` regressions** |
-| **Blind Gate + `2` Loose XLs (`<=12Å`) + `3%` Noisy SAXS + IF-Rel** | **`0.1035` (`0.150 / 8.96 / 23.09`, `5/5 = 100%`!)** | **`0.1238` (`4.54×`, `7/7 = 100%`!)** | **`0.3799 (+0.0282)`**, **`14/24 (58.3%)`**, **`0` regressions** |
-| **Blind Gate + `3` Loose XLs (`<=12Å`) + 10-Slot Monomers + IF-Rel** *(rigid-RNA optimal)* | **`0.1055` (`0.133 / 9.06 / 21.33`, `4/5`)** | — | *Reveals over-constraint limit when RNA `rRMSD > 8 Å` (`9M7U/9VVA`)* |
+| **Blind Gate + `2` Loose XLs (`<=12Å`) + `3%` Noisy SAXS + IF-Rel** *(strict unmixed 2-XL across all 7 targets)* | **`0.1035` (`0.150 / 8.96 / 23.09`, `5/5 = 100%`!)** | **`0.1097` (`4.02×`, `7/7 = 100%`!)** | **`0.3757 (+0.0240)`**, `13/24` *(strict 2-XL; `9V7X` 2-XL=`0.1476`, NOT mixing `9V7X` 1-XL=`0.2464`!)* |
+| **Blind Gate + `3` Loose XLs (`<=12Å`) + 10-Slot Monomers + IF-Rel** *(rigid-RNA optimal)* | **`0.1055` (`0.133 / 9.06 / 21.33`, `4/5`)** | — | *Reveals over-constraint limit when RNA `rRMSD > 8 Å` (`9M7U/9VVA`); see `PHASE7_TRACK1_2_3_CAMPAIGN_REPORT.md` for RFM-2D articulated `SE(3)^K` (`9KBY=0.2439 PASS`), Track 2 blind π-stacking (`0.0773`), and Track 1B `zz_inter=0` Collective-`SE(3)` co-folding (`9XZQ=0.3223 PASS`, `9V7X=0.2580 PASS`!)* |
 | *Rigid Per-Chain `SE(3)` Theoretical Ceiling (`RefC`, Slot-0 / 10-Slot)* | *`0.3534` / `0.4169` (`5/5`)* | *`0.3684` (`7/7`)* | *`0.4681` (`21/24 = 87.5%`)* |
 
 ---
