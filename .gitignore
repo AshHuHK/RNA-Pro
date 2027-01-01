@@ -25,4 +25,7 @@ data/
 rnapro_hub/
 rnapro_workspace/
 *.log
+!phase7_card8_sparse_loc_scattering/gate0a_real_evidence_census/live_gate0a_v1_3_lock/LIVE_GATE0A_WORKER_RUN.log
+!phase7_card8_sparse_loc_scattering/gate0a_real_evidence_census/live_gate0a_v1_7_lock/LIVE_GATE0A_WORKER_RUN.log
+!phase7_card8_sparse_loc_scattering/gate0a_real_evidence_census/live_gate0a_v1_9_lock/LIVE_GATE0A_WORKER_RUN.log
 .env
