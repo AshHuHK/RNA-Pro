@@ -1,0 +1,2530 @@
+#!/usr/bin/env python3
+"""
+Phase 7 Card #8 — Stage III (`Gate 0A RC6 / v6`) Metadata-Only Real-Evidence Census Engine,
+Unified Canonical Mapping & Alias-Conflict Guard, Itemized Framework/Auxiliary Conservation,
+Strict Boolean Protein-Graph Gate, Rfam Status/Family Cross-Reconciliation, Exact `#7B` `R1–R4`,
+& Hardened Clash Firewall (`card8_gate0a_census_v6.py`).
+
+Closes 100% of Codex #1 (§393.4) and Codex #2 (§231 #3):
+  1. **Single-Pass Canonical Key Normalization & Alias Collision Rejection (`#1 §393.4`, `#2 #3`)**:
+     - `canonicalize_entry_keyed_map` normalizes keys via `.strip().upper()` ONCE and hard-rejects
+       alias collisions (two distinct raw keys normalizing to the same canonical key, e.g. `"1abc"`
+       and `"1ABC"`, raising `ERR_ALIAS_KEY_COLLISION`).
+     - Applied uniformly inside `compute_exact_card7b_r1_to_r4_exposure`, `build_conflict_feature_groups_and_edges`,
+       `derive_retrieval_completeness_strict`, AND `run_gate0a_census_core` so de-exposure, S/P conflict
+       graph, and Rfam conflict graph ALWAYS consume the EXACT SAME canonicalized mappings!
+  2. **Strict Boolean `protein_graph_complete` (NO Default `True`, NO `bool("false")`!) (`#2 #3`)**:
+     - Defaults to `None` (conservatively treated as UNPROVEN `False` -> `EXPOSURE_UNKNOWN`), and
+       hard-rejects any non-`bool` value (e.g. string `"false"`, `1`, `0`) with `ERR_PROTEIN_GRAPH_COMPLETE_NOT_BOOL`!
+  3. **Full Rfam Status vs. Family List vs. Unscreened Short-RNA Cross-Reconciliation (`#1 §393.4`, `#2 #3`)**:
+     - `RFAM_HIT` without non-empty family members -> contradiction -> `conflict_graph_complete = False` + worklist!
+     - `RFAM_NO_HIT` with non-empty family members -> contradiction -> `conflict_graph_complete = False` + worklist!
+     - Explicit `RFAM_HIT`/`RFAM_NO_HIT` conflicting with `unscreened_short_rna_entries` -> contradiction ->
+       `conflict_graph_complete = False` + worklist (explicit status NEVER overrides listed unscreened short RNA!).
+  4. **Strict Framework & Auxiliary Coverage Conservation (`#1 §393.4`, `#2 #3`)**:
+     - Framework sources (`RCSB_SEARCH`, `RCSB_GRAPHQL`): `COMPLETE_ZERO` with `>0` input entries OR
+       `COMPLETE_HITS` with `0` input entries -> framework contradiction -> `frame_complete = False`
+       -> `STOP_COVERAGE_INCOMPLETE_FRAME` (NEVER `EMPTY` and NEVER `ELIGIBLE`!).
+     - Optional `source_accounting` reconciles raw count, unique key count (`<= raw`), unique key set,
+       and zero/non-zero status per source.
+     - Per-entry completeness (`per_entry_modality_complete`) strictly rejects non-list `incomplete_sources`
+       and catches contradictions where `localization_complete == True` (or `scattering_complete == True`)
+       while `*_incomplete_sources` is non-empty (EVEN on zero-entry cohorts!) -> degrades auxiliary
+       completeness to `False` -> `STOP_COVERAGE_INCOMPLETE_AUXILIARY` (NEVER `EMPTY` or `ELIGIBLE`!).
+  5. **Pair-Level E2 Worklist & Conditional Observed-Count Disclosure (`#1 §393.5`, `#2 #2, #3`)**:
+     - Emits worklist items for unverified E2 candidate `(loc_key, scat_key)` pairs, invalid/unsubstantiated
+       E2 rulings, Rfam contradictions, and coverage reconciliation contradictions.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import socket
+import ssl
+import subprocess
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import defaultdict, deque
+from datetime import date, datetime, timezone
+from pathlib import Path
+from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Set, Tuple
+
+from card8_gate0a_registry_v6 import (
+    ALLOWED_GRAPH_RULES,
+    ALLOWED_METHODS,
+    EXACT_FEASIBILITY_STEP_CAP,
+    Gate0ARegistryError,
+    build_cartesian_registry,
+    canonical_json_bytes,
+    route_gate0a_question,
+    sha256_canonical,
+    solve_four_denominators_for_question,
+)
+
+# ============================================================================
+
+PRELOCK_V1_0_SHA256: str = "220ebe67feb9fc86a4a3ea7b2ce9b7f4846a3993162a5206e64b5d0bf2b11f3c"
+STAGE2_REPORT_V1_0_SHA256: str = "9b953ce896e428815c91a4cfb93429565ee39d13605be469bd3910bf647b0f88"
+
+WINDOW_START_DATE: str = "2025-07-01"
+MAX_EXACT_BA1_TOKENS: int = 1024
+PRIOR_METADATA_ENCOUNTERS: Tuple[str, ...] = ("9U47",)
+
+EXPECTED_HTTP_PROXY: str = "http://127.0.0.1:7890"
+ALLOWED_NO_PROXY_TOKENS = frozenset({"localhost", "127.0.0.1", "::1"})
+
+RCSB_SEARCH_URL: str = "https://search.rcsb.org/rcsbsearch/v2/query"
+RCSB_GRAPHQL_URL: str = "https://data.rcsb.org/graphql"
+SASBDB_ALL_SUMMARY_URL: str = "https://www.sasbdb.org/rest-api/entry/summary/all.json"
+BMRB_PDB_MAP_URL: str = "https://api.bmrb.io/v2/mappings/pdb/bmrb?match_type=exact"
+EPMC_SEARCH_BASE_URL: str = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+
+ALLOWED_METADATA_ENDPOINTS: Tuple[Tuple[str, str, str], ...] = (
+    ("POST", "search.rcsb.org", "/rcsbsearch/v2/query"),
+    ("POST", "data.rcsb.org", "/graphql"),
+    ("GET", "www.sasbdb.org", "/rest-api/entry/summary/all.json"),
+    ("GET", "api.bmrb.io", "/v2/mappings/pdb/bmrb"),
+    ("GET", "www.ebi.ac.uk", "/europepmc/webservices/rest/search"),
+)
+
+FORBIDDEN_RAW_DATA_EXTENSIONS: Tuple[str, ...] = (
+    ".cif", ".cif.gz", ".pdb", ".pdb.gz", ".bcif", ".bcif.gz", ".ent", ".ent.gz",
+    ".map", ".map.gz", ".mrc", ".mrc.gz", ".ccp4", ".dat", ".sub", ".out",
+    ".h5", ".hdf5", ".pt", ".pth", ".npz", ".npy", ".a3m", ".sto", ".fasta", ".fa",
+)
+
+EXPECTED_FRAME_SOURCES: Tuple[str, ...] = ("RCSB_SEARCH", "RCSB_GRAPHQL")
+EXPECTED_LOC_AUX_SOURCES: Tuple[str, ...] = ("BMRB", "EuropePMC")
+EXPECTED_SCAT_AUX_SOURCES: Tuple[str, ...] = ("SASBDB", "EuropePMC")
+COMPLETE_SOURCE_STATUSES = frozenset({"COMPLETE", "COMPLETE_ZERO", "COMPLETE_HITS"})
+ALLOWED_SOURCE_STATUSES = COMPLETE_SOURCE_STATUSES | frozenset({"TRUNCATED_PAGE_CAP", "NOT_QUERIED", "FAILED"})
+ALLOWED_RFAM_STATUSES = frozenset({"RFAM_HIT", "RFAM_NO_HIT", "RFAM_UNSCREENED_TOO_SHORT_LT_10NT", "RFAM_NOT_RUN_OR_FAILED"})
+
+TRANSIENT_HTTP_RETRY_CODES = frozenset({429, 500, 502, 503, 504})
+MAX_HTTP_RESPONSE_BYTES: int = 64 * 1024 * 1024
+MAX_HTTP_ATTEMPTS: int = 3
+MAX_RETRY_AFTER_S: float = 15.0
+DEFAULT_MAX_TOTAL_REQUESTS: int = 4000
+DEFAULT_MAX_WORKLIST_ITEMS: int = 2000
+
+CANONICAL_AA_20 = frozenset("ACDEFGHIKLMNPQRSTVWY")
+CANONICAL_RNA_4 = frozenset("ACGU")
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$", re.ASCII)
+
+ADJUDICATION_MANIFEST_SCHEMA: str = "phase7_card8_gate0a_adjudication_manifest_v6"
+HISTORICAL_80_MANIFEST_SCHEMA: str = "phase7_card8_gate0a_historical80_manifest_v6"
+LOCAL_ASSETS_MANIFEST_SCHEMA: str = "phase7_card8_gate0a_local_assets_manifest_v6"
+
+API_SCHEMA_CONTRACTS: Dict[str, Dict[str, Any]] = {
+    "RCSB_SEARCH_V2": {
+        "endpoint": RCSB_SEARCH_URL, "method": "POST", "schema_version": "rcsbsearch_v2_2026_12",
+        "required_top_keys": ["total_count"], "valid_zero_shape": {"total_count": 0, "result_set": []},
+        "sort_key": "rcsb_id:asc", "pagination": "start+rows_zero_drift_exact_raw_and_unique_count",
+    },
+    "RCSB_GRAPHQL_V1": {
+        "endpoint": RCSB_GRAPHQL_URL, "method": "POST", "schema_version": "rcsb_graphql_v1_2026_12",
+        "reject_nonempty_errors": True, "require_exact_id_set_match": True,
+        "required_entry_subtrees": ["rcsb_id", "rcsb_accession_info", "exptl", "assemblies", "polymer_entities"],
+    },
+    "SASBDB_REST_SUMMARY": {
+        "endpoint": SASBDB_ALL_SUMMARY_URL, "method": "GET", "schema_version": "sasbdb_summary_all_json_2026_12",
+        "top_type": "list_of_objects", "paginated": False,
+        "required_row_keys": ["code", "pdb_ids", "uniprot_ids", "dois", "pmids"],
+        "join_keys": ["pdb_ids", "uniprot_ids", "dois", "pmids"],
+    },
+    "BMRB_PDB_MAP_V2": {
+        "endpoint": BMRB_PDB_MAP_URL, "method": "GET", "schema_version": "bmrb_v2_pdb_exact_2026_12",
+        "top_type": "list_of_objects", "paginated": False, "cardinality": "1_pdb_to_many_bmrb",
+        "required_row_keys": ["pdb_id", "bmrb_ids"],
+    },
+    "EUROPEPMC_REST_SEARCH": {
+        "endpoint": EPMC_SEARCH_BASE_URL, "method": "GET", "schema_version": "epmc_rest_core_cursor_2026_12",
+        "required_top_keys": ["hitCount", "resultList"], "pagination": "cursorMark_zero_drift_exhaustion_or_cap",
+        "stable_record_key": "id_or_pmid_or_doi",
+    },
+}
+
+LOC_MENTION_PATTERNS = (
+    re.compile(r"\b(?:XL-MS|cross-?link(?:ing|ed)?\s+mass\s+spectrometry|UV\s+cross-?link|CLIR-MS|eCLIP|iCLIP|PAR-CLIP|RBDmap|chemical\s+shift\s+perturbation|NMR\s+CSP|site-?directed\s+mutagenesis)\b", re.IGNORECASE),
+)
+SCAT_MENTION_PATTERNS = (
+    re.compile(r"\b(?:SAXS|SANS|small-?angle\s+(?:X-ray|neutron)\s+scattering|SASBDB)\b", re.IGNORECASE),
+)
+
+
+class Gate0ATransportError(RuntimeError):
+    """Hard transport / firewall / API contract error."""
+
+
+class Gate0AInputError(RuntimeError):
+    """Hard input / snapshot / manifest / schema validation error."""
+
+
+def strict_json_loads_no_dup(raw: bytes) -> Any:
+    def _no_dup(pairs: List[Tuple[str, Any]]) -> Dict[str, Any]:
+        out: Dict[str, Any] = {}
+        for k, v in pairs:
+            if k in out:
+                raise Gate0ATransportError(f"ERR_JSON_DUPLICATE_KEY:{k!r}")
+            out[k] = v
+        return out
+
+    def _reject_const(s: str) -> Any:
+        raise Gate0ATransportError(f"ERR_JSON_NONFINITE_CONST:{s!r}")
+
+    try:
+        text = raw.decode("utf-8", errors="strict")
+    except UnicodeDecodeError as exc:
+        raise Gate0ATransportError(f"ERR_INVALID_UTF8_JSON:{exc}") from exc
+    return json.loads(text, object_pairs_hook=_no_dup, parse_constant=_reject_const)
+
+
+def validate_snapshot_date_strict(
+    snapshot_date_iso: str,
+    *,
+    authorized_capture_date_iso: Optional[str] = None,
+) -> date:
+    if not isinstance(snapshot_date_iso, str) or not ISO_DATE_RE.fullmatch(snapshot_date_iso):
+        raise Gate0AInputError(f"ERR_INVALID_SNAPSHOT_DATE_FORMAT:{snapshot_date_iso!r}")
+    try:
+        d_snap = date.fromisoformat(snapshot_date_iso)
+    except ValueError as exc:
+        raise Gate0AInputError(f"ERR_INVALID_SNAPSHOT_DATE_CALENDAR:{snapshot_date_iso!r}") from exc
+    d_start = date.fromisoformat(WINDOW_START_DATE)
+    if d_snap < d_start:
+        raise Gate0AInputError(f"ERR_SNAPSHOT_BEFORE_WINDOW_START:{snapshot_date_iso}<{WINDOW_START_DATE}")
+    if authorized_capture_date_iso is not None:
+        if not isinstance(authorized_capture_date_iso, str) or not ISO_DATE_RE.fullmatch(authorized_capture_date_iso):
+            raise Gate0AInputError(f"ERR_INVALID_AUTHORIZED_CAPTURE_DATE:{authorized_capture_date_iso!r}")
+        d_cap = date.fromisoformat(authorized_capture_date_iso)
+        if d_snap > d_cap:
+            raise Gate0AInputError(f"ERR_SNAPSHOT_AFTER_AUTHORIZED_CAPTURE:{snapshot_date_iso}>{authorized_capture_date_iso}")
+    return d_snap
+
+
+# ============================================================================
+# Hardened Clash Proxy, Endpoint+Method Whitelist, & Parse-Safe Audit Transport
+# ============================================================================
+
+def validate_metadata_only_request(url: str, *, method: str) -> str:
+    if not isinstance(url, str) or not url.strip():
+        raise Gate0ATransportError(f"ERR_EMPTY_URL:{url!r}")
+    m_up = str(method or "").strip().upper()
+    parsed = urllib.parse.urlparse(url.strip())
+    if parsed.scheme != "https":
+        raise Gate0ATransportError(f"ERR_NON_HTTPS_URL_FORBIDDEN:{url}")
+    host = (parsed.hostname or "").lower()
+    path = parsed.path or ""
+    path_lower = path.lower()
+    for ext in FORBIDDEN_RAW_DATA_EXTENSIONS:
+        if path_lower.endswith(ext):
+            raise Gate0ATransportError(f"ERR_RAW_DATA_DOWNLOAD_FORBIDDEN:{url}:ext={ext}")
+    if (m_up, host, path) not in ALLOWED_METADATA_ENDPOINTS:
+        raise Gate0ATransportError(f"ERR_ENDPOINT_OR_METHOD_NOT_ALLOWLISTED:method={m_up},host={host},path={path}")
+    return url.strip()
+
+
+def verify_clash_proxy_env(env_map: Optional[Dict[str, str]] = None, *, probe_tcp: bool = True) -> Dict[str, str]:
+    e = dict(os.environ if env_map is None else env_map)
+    snap: Dict[str, str] = {}
+    for k in ("http_proxy", "HTTP_PROXY", "https_proxy", "HTTPS_PROXY"):
+        if k not in e or e[k].strip() != EXPECTED_HTTP_PROXY:
+            raise Gate0ATransportError(f"ERR_CLASH_PROXY_ENV_INVALID:{k}={e.get(k)!r}:expected={EXPECTED_HTTP_PROXY!r}")
+        snap[k] = e[k].strip()
+    for k in ("no_proxy", "NO_PROXY"):
+        if k not in e:
+            raise Gate0ATransportError(f"ERR_NO_PROXY_MISSING:{k}")
+        toks = [t.strip() for t in e[k].split(",") if t.strip()]
+        if not toks or not set(toks).issubset(ALLOWED_NO_PROXY_TOKENS):
+            raise Gate0ATransportError(f"ERR_NO_PROXY_EXPANDED:{k}={e[k]!r}:allowed={sorted(ALLOWED_NO_PROXY_TOKENS)}")
+        snap[k] = e[k].strip()
+    if probe_tcp:
+        try:
+            with socket.create_connection(("127.0.0.1", 7890), timeout=3.0):
+                pass
+        except OSError as exc:
+            raise Gate0ATransportError(f"ERR_CLASH_PROXY_UNREACHABLE_127_0_0_1_7890:{exc}") from exc
+    return snap
+
+
+class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req: Any, fp: Any, code: int, msg: str, headers: Any, newurl: str) -> Any:
+        raise Gate0ATransportError(f"ERR_HTTP_REDIRECT_FORBIDDEN:code={code},newurl={newurl}")
+
+
+def _is_explicit_timeout_exc(exc: BaseException) -> bool:
+    if isinstance(exc, (TimeoutError, socket.timeout)):
+        return True
+    if isinstance(exc, urllib.error.URLError) and isinstance(getattr(exc, "reason", None), (TimeoutError, socket.timeout)):
+        return True
+    return False
+
+
+def _parse_retry_after_capped(headers: Any, default_s: float) -> float:
+    ra = headers.get("Retry-After") if headers is not None else None
+    if ra is not None:
+        try:
+            val = float(str(ra).strip())
+            if val >= 0.0:
+                return min(val, MAX_RETRY_AFTER_S)
+        except ValueError:
+            pass
+    return min(default_s, MAX_RETRY_AFTER_S)
+
+
+def make_clash_metadata_transport(
+    *,
+    audit_log: List[Dict[str, Any]],
+    timeout_s: float = 30.0,
+    max_total_requests: int = DEFAULT_MAX_TOTAL_REQUESTS,
+    min_interval_per_host_s: float = 0.0,
+    proxy_check_fn: Callable[..., Dict[str, str]] = verify_clash_proxy_env,
+    sleep_fn: Callable[[float], None] = time.sleep,
+    opener_open_fn: Optional[Callable[..., Any]] = None,
+) -> Callable[..., Any]:
+    """
+    Hardened Clash transport (`Codex #1 §391.6`):
+      - Mandatory `audit_log` list and `batch_key` per call;
+      - Preserves received `raw_bytes`, `raw_sha256`, and `body_read_status`
+        (`READ_NONEMPTY` / `READ_EMPTY` / `NOT_READ`) EVEN when JSON parsing fails!
+    """
+    if not isinstance(audit_log, list):
+        raise Gate0ATransportError("ERR_TRANSPORT_AUDIT_LOG_REQUIRED")
+    proxy_check_fn(probe_tcp=True)
+    if opener_open_fn is None:
+        ctx = ssl.create_default_context()
+        opener = urllib.request.build_opener(
+            urllib.request.ProxyHandler({"http": EXPECTED_HTTP_PROXY, "https": EXPECTED_HTTP_PROXY}),
+            urllib.request.HTTPSHandler(context=ctx),
+            _NoRedirectHandler(),
+        )
+        open_call = opener.open
+    else:
+        open_call = opener_open_fn
+
+    state = {"total_requests": 0, "last_host_ts": {}}
+
+    def _fetch_json(url: str, post_payload: Optional[Dict[str, Any]] = None, *, batch_key: str = "single") -> Any:
+        if not isinstance(batch_key, str) or not batch_key.strip():
+            raise Gate0ATransportError("ERR_TRANSPORT_BATCH_KEY_REQUIRED")
+        method = "POST" if post_payload is not None else "GET"
+        clean_url = validate_metadata_only_request(url, method=method)
+        host = (urllib.parse.urlparse(clean_url).hostname or "").lower()
+        data = canonical_json_bytes(post_payload) if post_payload is not None else None
+        req_body_sha = hashlib.sha256(data).hexdigest() if data is not None else None
+        headers = {"Accept": "application/json", "User-Agent": "TFG-RNP-Card8-Gate0A-MetadataCensus/3.0"}
+        if data is not None:
+            headers["Content-Type"] = "application/json"
+
+        last_err: Optional[Exception] = None
+        for attempt in range(1, MAX_HTTP_ATTEMPTS + 1):
+            state["total_requests"] += 1
+            if state["total_requests"] > max_total_requests:
+                raise Gate0ATransportError(f"ERR_HTTP_TOTAL_REQUEST_BUDGET_EXCEEDED:{max_total_requests}")
+            if min_interval_per_host_s > 0.0:
+                prev = state["last_host_ts"].get(host)
+                now = time.monotonic()
+                if prev is not None and (now - prev) < min_interval_per_host_s:
+                    sleep_fn(min_interval_per_host_s - (now - prev))
+                state["last_host_ts"][host] = time.monotonic()
+
+            if attempt > 1:
+                proxy_check_fn(probe_tcp=True)
+
+            req = urllib.request.Request(clean_url, data=data, headers=headers, method=method)
+            utc_now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            try:
+                with open_call(req, timeout=timeout_s) as resp:
+                    status = int(getattr(resp, "status", 200))
+                    raw_ctype = str(resp.headers.get("Content-Type", ""))
+                    media_type = raw_ctype.split(";")[0].strip().lower()
+                    raw = resp.read(MAX_HTTP_RESPONSE_BYTES + 1)
+                    body_status = "READ_NONEMPTY" if len(raw) > 0 else "READ_EMPTY"
+                    truncated = len(raw) > MAX_HTTP_RESPONSE_BYTES
+                    raw_sha = hashlib.sha256(raw).hexdigest()
+                    if status != 200:
+                        audit_log.append({
+                            "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                            "utc": utc_now, "req_body_sha256": req_body_sha, "status": status,
+                            "error_class": "NON_200_STATUS", "retry_reason": None,
+                            "body_read_status": body_status, "raw_bytes": len(raw), "raw_sha256": raw_sha,
+                            "truncated": truncated, "parsed_ok": False,
+                        })
+                        raise Gate0ATransportError(f"ERR_HTTP_STATUS_NOT_200:{status}:{clean_url}")
+                    if media_type != "application/json":
+                        audit_log.append({
+                            "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                            "utc": utc_now, "req_body_sha256": req_body_sha, "status": status,
+                            "error_class": "NON_JSON_MEDIA_TYPE", "retry_reason": None,
+                            "body_read_status": body_status, "raw_bytes": len(raw), "raw_sha256": raw_sha,
+                            "truncated": truncated, "parsed_ok": False,
+                        })
+                        raise Gate0ATransportError(f"ERR_NON_JSON_CONTENT_TYPE:{raw_ctype!r}:{clean_url}")
+                    if truncated:
+                        audit_log.append({
+                            "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                            "utc": utc_now, "req_body_sha256": req_body_sha, "status": status,
+                            "error_class": "RESPONSE_TRUNCATED_OVER_MAX_BYTES", "retry_reason": None,
+                            "body_read_status": body_status, "raw_bytes": len(raw), "raw_sha256": raw_sha,
+                            "truncated": True, "parsed_ok": False,
+                        })
+                        raise Gate0ATransportError(f"ERR_HTTP_RESPONSE_EXCEEDS_MAX_BYTES:{clean_url}")
+                    try:
+                        parsed = strict_json_loads_no_dup(raw)
+                    except Exception as parse_exc:
+                        # Preserve received response bytes & SHA-256 even on JSON parse failure!
+                        audit_log.append({
+                            "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                            "utc": utc_now, "req_body_sha256": req_body_sha, "status": status,
+                            "error_class": f"JSON_PARSE_ERROR:{type(parse_exc).__name__}", "retry_reason": None,
+                            "body_read_status": body_status, "raw_bytes": len(raw), "raw_sha256": raw_sha,
+                            "truncated": False, "parsed_ok": False,
+                        })
+                        raise Gate0ATransportError(f"ERR_JSON_PARSE_FAILED:{clean_url}:{parse_exc}") from parse_exc
+                    p_count = len(parsed) if isinstance(parsed, (list, dict)) else 1
+                    audit_log.append({
+                        "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                        "utc": utc_now, "req_body_sha256": req_body_sha, "status": status,
+                        "error_class": None, "retry_reason": None,
+                        "body_read_status": body_status, "raw_bytes": len(raw), "raw_sha256": raw_sha,
+                        "truncated": False, "parsed_ok": True, "parsed_top_len": p_count,
+                    })
+                    return parsed
+            except urllib.error.HTTPError as he:
+                last_err = he
+                retryable = (he.code in TRANSIENT_HTTP_RETRY_CODES) and (attempt < MAX_HTTP_ATTEMPTS)
+                audit_log.append({
+                    "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                    "utc": utc_now, "req_body_sha256": req_body_sha, "status": he.code,
+                    "error_class": "HTTP_ERROR", "retry_reason": (f"TRANSIENT_HTTP_{he.code}" if retryable else None),
+                    "body_read_status": "NOT_READ", "raw_bytes": 0, "raw_sha256": None, "truncated": False, "parsed_ok": False,
+                })
+                if retryable:
+                    sleep_fn(_parse_retry_after_capped(getattr(he, "headers", None), float(attempt)))
+                    continue
+                raise Gate0ATransportError(f"ERR_HTTP_ERROR:code={he.code},url={clean_url}") from he
+            except Exception as exc:
+                if isinstance(exc, Gate0ATransportError):
+                    raise
+                last_err = exc
+                is_to = _is_explicit_timeout_exc(exc)
+                retryable = is_to and (attempt < MAX_HTTP_ATTEMPTS)
+                audit_log.append({
+                    "url": clean_url, "method": method, "batch_key": batch_key, "attempt": attempt,
+                    "utc": utc_now, "req_body_sha256": req_body_sha, "status": None,
+                    "error_class": ("TIMEOUT" if is_to else type(exc).__name__),
+                    "retry_reason": ("EXPLICIT_TIMEOUT" if retryable else None),
+                    "body_read_status": "NOT_READ", "raw_bytes": 0, "raw_sha256": None, "truncated": False, "parsed_ok": False,
+                })
+                if retryable:
+                    sleep_fn(float(attempt))
+                    continue
+                raise Gate0ATransportError(f"ERR_NON_RETRYABLE_TRANSPORT:{type(exc).__name__}:{clean_url}:{exc}") from exc
+        raise Gate0ATransportError(f"ERR_HTTP_EXHAUSTED:{clean_url}:{last_err}")
+
+    return _fetch_json
+
+
+# ============================================================================
+# Taxonomy, BA1 Operator Parser, & Eligibility Frame (`§391.4.4`)
+# ============================================================================
+
+def parse_ncbi_nodes_lines(lines: Iterable[str]) -> Dict[int, int]:
+    parents: Dict[int, int] = {}
+    for line in lines:
+        parts = line.split("\t|\t")
+        if len(parts) >= 2:
+            parents[int(parts[0].strip())] = int(parts[1].strip())
+    return parents
+
+
+def validate_taxid_lineage(tid: Any, parents: Dict[int, int]) -> Tuple[str, Optional[bool]]:
+    if not isinstance(tid, int) or isinstance(tid, bool) or tid <= 0:
+        return "INVALID_TAXID_TYPE_OR_VALUE", None
+    if tid not in parents:
+        return "UNKNOWN_TAXID_NOT_IN_NODES_DMP", None
+    cur = tid
+    seen: Set[int] = set()
+    viral = False
+    while True:
+        if cur == 10239:
+            viral = True
+        if cur == 1:
+            if parents.get(1) != 1:
+                return "MALFORMED_NCBI_ROOT", None
+            return "OK", viral
+        if cur in seen:
+            return "NCBI_PARENT_CHAIN_CYCLE", None
+        seen.add(cur)
+        nxt = parents.get(cur)
+        if nxt is None:
+            return "NCBI_BROKEN_PARENT_CHAIN", None
+        if nxt == cur:
+            return "NCBI_NONROOT_SELF_LOOP", None
+        cur = nxt
+
+
+def normalize_experimental_method(raw_methods: Sequence[Any]) -> Tuple[Optional[str], Optional[str]]:
+    raw_clean: List[str] = []
+    for m in raw_methods:
+        if not isinstance(m, str) or not m.strip():
+            return None, "EXCLUDED_INVALID_METHOD_VALUE"
+        raw_clean.append(m.strip().upper())
+    uniq_raw = sorted(set(raw_clean))
+    if len(uniq_raw) == 0:
+        return None, "EXCLUDED_MISSING_METHOD"
+    if len(uniq_raw) > 1:
+        return None, f"EXCLUDED_HYBRID_MULTI_METHOD:{'+'.join(uniq_raw)}"
+    s = uniq_raw[0]
+    if s == "X-RAY DIFFRACTION":
+        return "X-ray", None
+    if s == "ELECTRON MICROSCOPY":
+        return "Cryo-EM", None
+    if s in ("SOLUTION NMR", "SOLID-STATE NMR"):
+        return "NMR", None
+    return None, f"EXCLUDED_UNSUPPORTED_METHOD:{s}"
+
+
+def parse_pdbx_oper_expression_unique_ops(expr: str) -> Optional[Set[Tuple[str, ...]]]:
+    s = re.sub(r"\s+", "", str(expr or ""))
+    if not s:
+        return None
+
+    def _expand_group(grp: str) -> Optional[List[str]]:
+        if not grp:
+            return None
+        ops: List[str] = []
+        for part in grp.split(","):
+            if not part:
+                return None
+            if "-" in part:
+                bounds = part.split("-")
+                if len(bounds) != 2 or not bounds[0].isdigit() or not bounds[1].isdigit():
+                    return None
+                lo, hi = int(bounds[0]), int(bounds[1])
+                if hi < lo or (hi - lo) > 10000:
+                    return None
+                ops.extend(str(k) for k in range(lo, hi + 1))
+            elif part.isdigit():
+                ops.append(str(int(part)))
+            else:
+                return None
+        return ops if ops else None
+
+    if "(" in s or ")" in s:
+        groups = re.findall(r"\(([^()]+)\)", s)
+        if not groups or "".join(f"({g})" for g in groups) != s:
+            return None
+        tuples: Set[Tuple[str, ...]] = {()}
+        for g in groups:
+            eg = _expand_group(g)
+            if eg is None:
+                return None
+            nxt: Set[Tuple[str, ...]] = set()
+            for t in tuples:
+                for op in eg:
+                    nxt.add(t + (op,))
+            tuples = nxt
+        return tuples
+    eg0 = _expand_group(s)
+    if eg0 is None:
+        return None
+    return {(op,) for op in eg0}
+
+
+def count_pdbx_oper_expression(expr: str) -> Optional[int]:
+    ops = parse_pdbx_oper_expression_unique_ops(expr)
+    return len(ops) if ops is not None else None
+
+
+def tokenize_polymer_sequence_strict(raw_seq: Any) -> Optional[List[str]]:
+    if not isinstance(raw_seq, str):
+        return None
+    clean = re.sub(r"\s+", "", raw_seq.strip().upper())
+    if not clean:
+        return None
+    toks: List[str] = []
+    i = 0
+    n = len(clean)
+    while i < n:
+        ch = clean[i]
+        if ch == "(":
+            j = clean.find(")", i + 1)
+            if j == -1 or j == i + 1:
+                return None
+            toks.append(clean[i + 1 : j])
+            i = j + 1
+        elif ch.isalpha():
+            toks.append(ch)
+            i += 1
+        else:
+            return None
+    return toks
+
+
+def compute_exact_ba1_tokens(
+    ba1_entities: Sequence[Dict[str, Any]],
+    *,
+    nonstd_ccd_heavy_atom_counts: Optional[Dict[str, int]] = None,
+) -> Tuple[Optional[int], List[str]]:
+    total = 0
+    reasons: List[str] = []
+    ccd_map = nonstd_ccd_heavy_atom_counts or {}
+    for k_ccd, v_ccd in ccd_map.items():
+        if not isinstance(v_ccd, int) or isinstance(v_ccd, bool) or v_ccd <= 0:
+            raise Gate0AInputError(f"ERR_INVALID_CCD_HEAVY_ATOM_COUNT:{k_ccd}={v_ccd!r}")
+
+    for ent in ba1_entities:
+        copies = ent.get("ba1_copies")
+        if not isinstance(copies, int) or isinstance(copies, bool) or copies <= 0:
+            reasons.append(f"EXCLUDED_INVALID_BA1_COPIES:{ent.get('entity_id')}")
+            continue
+        kind = str(ent.get("polymer_type", "")).strip()
+        toks = tokenize_polymer_sequence_strict(ent.get("raw_sequence"))
+        if toks is None:
+            reasons.append(f"EXCLUDED_UNPARSEABLE_SEQUENCE:{ent.get('entity_id')}")
+            continue
+        canon_set = CANONICAL_AA_20 if kind == "polypeptide(L)" else (CANONICAL_RNA_4 if kind == "polyribonucleotide" else frozenset())
+        ent_tok_sum = 0
+        for tk in toks:
+            if len(tk) == 1 and tk in canon_set:
+                ent_tok_sum += 1
+            elif tk in ccd_map:
+                ent_tok_sum += ccd_map[tk]
+            else:
+                reasons.append(f"EXCLUDED_UNRESOLVED_NONSTANDARD_MONOMER:{ent.get('entity_id')}:{tk}")
+                ent_tok_sum = -1
+                break
+        if ent_tok_sum > 0:
+            total += copies * ent_tok_sum
+    if reasons:
+        return None, sorted(set(reasons))
+    return total, []
+
+
+def evaluate_entry_eligibility_frame(
+    raw_entry: Dict[str, Any],
+    *,
+    snapshot_date_iso: str,
+    ncbi_parents: Dict[int, int],
+    nonstd_ccd_heavy_atom_counts: Optional[Dict[str, int]] = None,
+    authorized_capture_date_iso: Optional[str] = None,
+) -> Dict[str, Any]:
+    d_snap = validate_snapshot_date_strict(snapshot_date_iso, authorized_capture_date_iso=authorized_capture_date_iso)
+    d_start = date.fromisoformat(WINDOW_START_DATE)
+    eid = str(raw_entry["entry_id"]).upper()
+    exclusions: List[str] = []
+    retrieval_parse_errors: List[str] = list(raw_entry.get("parse_errors") or [])
+
+    rel_date = str(raw_entry.get("release_date") or "").strip()[:10]
+    if not ISO_DATE_RE.fullmatch(rel_date):
+        retrieval_parse_errors.append(f"PARSE_INVALID_RELEASE_DATE:{rel_date!r}")
+    else:
+        try:
+            d_rel = date.fromisoformat(rel_date)
+            if d_rel < d_start or d_rel > d_snap:
+                exclusions.append(f"EXCLUDED_OUTSIDE_RELEASE_WINDOW:{rel_date}")
+        except ValueError:
+            retrieval_parse_errors.append(f"PARSE_INVALID_RELEASE_DATE:{rel_date!r}")
+
+    method, m_err = normalize_experimental_method(raw_entry.get("exptl_methods") or [])
+    if m_err is not None:
+        exclusions.append(m_err)
+
+    entities = list(raw_entry.get("ba1_polymer_entities") or [])
+    n_prot_L = 0
+    n_rna = 0
+    for ent in entities:
+        pt = str(ent.get("polymer_type", "")).strip()
+        if pt == "polypeptide(L)":
+            n_prot_L += 1
+        elif pt == "polyribonucleotide":
+            n_rna += 1
+        elif pt == "polydeoxyribonucleotide":
+            exclusions.append("EXCLUDED_CONTAINS_DNA")
+        elif pt == "polydeoxyribonucleotide/polyribonucleotide hybrid":
+            exclusions.append("EXCLUDED_CONTAINS_DNA_RNA_HYBRID")
+        elif pt == "polypeptide(D)":
+            exclusions.append("EXCLUDED_CONTAINS_POLYPEPTIDE_D")
+        else:
+            exclusions.append(f"EXCLUDED_OTHER_POLYMER_TYPE:{pt}")
+
+        if ent.get("has_missing_source_organism_slot") is True:
+            exclusions.append(f"EXCLUDED_PARTIAL_MISSING_TAXONOMY:{ent.get('entity_id')}")
+        tids = ent.get("ncbi_taxonomy_ids")
+        if not isinstance(tids, list) or len(tids) == 0:
+            exclusions.append(f"EXCLUDED_UNKNOWN_TAXONOMY:{ent.get('entity_id')}")
+        else:
+            for tid in tids:
+                st_t, is_vir = validate_taxid_lineage(tid, ncbi_parents)
+                if st_t != "OK":
+                    exclusions.append(f"EXCLUDED_TAXONOMY_{st_t}:{ent.get('entity_id')}:{tid!r}")
+                elif is_vir:
+                    exclusions.append(f"EXCLUDED_VIRAL_TAXONOMY:{ent.get('entity_id')}:{tid}")
+
+    if n_prot_L == 0:
+        exclusions.append("EXCLUDED_NO_POLYPEPTIDE_L")
+    if n_rna == 0:
+        exclusions.append("EXCLUDED_NO_POLYRIBONUCLEOTIDE")
+
+    ba1_tokens: Optional[int] = None
+    if (
+        not retrieval_parse_errors
+        and n_prot_L > 0 and n_rna > 0
+        and not any(x.startswith("EXCLUDED_CONTAINS_") or x.startswith("EXCLUDED_OTHER_POLYMER") for x in exclusions)
+    ):
+        ba1_tokens, tok_errs = compute_exact_ba1_tokens(entities, nonstd_ccd_heavy_atom_counts=nonstd_ccd_heavy_atom_counts)
+        exclusions.extend(tok_errs)
+        if ba1_tokens is not None and ba1_tokens > MAX_EXACT_BA1_TOKENS:
+            exclusions.append(f"EXCLUDED_EXACT_BA1_TOKENS_GT_{MAX_EXACT_BA1_TOKENS}:{ba1_tokens}")
+
+    all_reasons = sorted(set(retrieval_parse_errors + exclusions))
+    excl_kind = "IN_FRAME" if not all_reasons else ("RETRIEVAL_OR_PARSE_FAILURE" if retrieval_parse_errors else "PROTOCOL_EXCLUSION")
+    return {
+        "entry_id": eid,
+        "in_frame": (len(all_reasons) == 0),
+        "exclusion_kind": excl_kind,
+        "exclusion_reasons": all_reasons,
+        "retrieval_parse_errors": sorted(set(retrieval_parse_errors)),
+        "method": method or "EXCLUDED",
+        "release_date": rel_date,
+        "exact_ba1_tokens": ba1_tokens,
+        "n_prot_L_entities": n_prot_L,
+        "n_rna_entities": n_rna,
+    }
+
+
+# ============================================================================
+# Historical-80 Validators (Strict Production vs. Synthetic UT) & `#7B` R1–R4
+# ============================================================================
+
+def _validate_historical_manifest_core(manifest: Dict[str, Any], *, require_exact_80: bool) -> Dict[str, Any]:
+    if not isinstance(manifest, dict) or manifest.get("schema") != HISTORICAL_80_MANIFEST_SCHEMA:
+        raise Gate0AInputError(f"ERR_BAD_HISTORICAL80_SCHEMA:{manifest.get('schema') if isinstance(manifest, dict) else None}")
+    raw_ids = manifest.get("historical_80_pdb_ids")
+    if not isinstance(raw_ids, list) or len(raw_ids) == 0:
+        raise Gate0AInputError("ERR_HISTORICAL80_IDS_EMPTY_OR_NOT_LIST")
+    norm_ids = [str(x).strip().upper() for x in raw_ids]
+    if any(not x for x in norm_ids):
+        raise Gate0AInputError("ERR_HISTORICAL80_EMPTY_ID")
+    if len(norm_ids) != len(set(norm_ids)):
+        raise Gate0AInputError("ERR_HISTORICAL80_DUPLICATE_IDS")
+    if require_exact_80 and len(norm_ids) != 80:
+        raise Gate0AInputError(f"ERR_HISTORICAL80_COUNT_NOT_80:{len(norm_ids)}")
+    if "9U47" in set(norm_ids):
+        raise Gate0AInputError("ERR_9U47_MUST_NOT_BE_MIXED_INTO_H80")
+    ent_map_raw = manifest.get("entry_to_protein_entities")
+    if not isinstance(ent_map_raw, dict):
+        raise Gate0AInputError("ERR_HISTORICAL80_ENTITY_MAP_MISSING")
+    ent_map = canonicalize_entry_keyed_map(ent_map_raw, map_name="historical_80_entry_to_protein_entities")
+    missing_or_empty: List[str] = []
+    for pid in norm_ids:
+        vals = ent_map.get(pid)
+        if not isinstance(vals, list) or len([str(p).strip() for p in vals if isinstance(p, str) and p.strip()]) == 0:
+            missing_or_empty.append(pid)
+    if missing_or_empty:
+        raise Gate0AInputError(f"ERR_HISTORICAL80_MISSING_OR_EMPTY_ENTITY_MAPPING:{missing_or_empty[:5]}")
+    return {
+        "n_historical_entries": len(norm_ids),
+        "historical_ids": sorted(norm_ids),
+        "entry_to_protein_entities": {pid: sorted({str(p).strip().upper() for p in ent_map[pid] if isinstance(p, str) and p.strip()}) for pid in sorted(norm_ids)},
+        "prior_metadata_encounters_separate": list(PRIOR_METADATA_ENCOUNTERS),
+        "manifest_sha256": sha256_canonical(manifest),
+    }
+
+
+def validate_historical_80_manifest_production(manifest: Dict[str, Any]) -> Dict[str, Any]:
+    """Strict production validator: EXACT 80 unique entries, ZERO small-cohort exceptions!"""
+    return _validate_historical_manifest_core(manifest, require_exact_80=True)
+
+
+def validate_historical_80_manifest_synthetic_ut(manifest: Dict[str, Any]) -> Dict[str, Any]:
+    """Offline synthetic UT validator only (never used by live production entry!)."""
+    return _validate_historical_manifest_core(manifest, require_exact_80=False)
+
+
+
+
+# ============================================================================
+# Canonical Entry/Entity Key Normalizers & Local Assets Manifest Validator (`v4`)
+# ============================================================================
+
+SHA256_HEX_RE = re.compile(r"^[0-9a-f]{64}$", re.ASCII)
+REQUIRED_LOCAL_ASSET_KEYS: Tuple[str, ...] = (
+    "nodes_dmp",
+    "mmseqs_bin",
+    "cmscan_bin",
+    "rfam_cm_14_9",
+    "protenix_ccd",
+)
+
+
+def canonicalize_entry_keyed_map(
+    raw_map: Optional[Dict[Any, Any]],
+    *,
+    map_name: str,
+) -> Dict[str, Any]:
+    """
+    Canonicalize an entry-ID-keyed dictionary via `.strip().upper()` ONCE and hard-reject
+    any alias key collision (e.g. `"1abc"` and `"1ABC"` appearing in the same dict) (`#1 §393.4`)!
+    """
+    if raw_map is None:
+        return {}
+    if not isinstance(raw_map, dict):
+        raise Gate0AInputError(f"ERR_MAP_NOT_DICT:{map_name}")
+    out: Dict[str, Any] = {}
+    seen_raw_key: Dict[str, str] = {}
+    for raw_k, val in raw_map.items():
+        if not isinstance(raw_k, str) or not raw_k.strip():
+            raise Gate0AInputError(f"ERR_BAD_MAP_KEY:{map_name}:{raw_k!r}")
+        ck = raw_k.strip().upper()
+        if ck in seen_raw_key:
+            raise Gate0AInputError(f"ERR_ALIAS_KEY_COLLISION:{map_name}:{seen_raw_key[ck]!r}_vs_{raw_k!r}->{ck}")
+        seen_raw_key[ck] = raw_k
+        out[ck] = val
+    return out
+
+
+def _canonicalize_str_seq_map(
+    raw_map: Optional[Dict[Any, Any]],
+    *,
+    map_name: str,
+    uppercase_values: bool = True,
+) -> Dict[str, List[str]]:
+    cmap = canonicalize_entry_keyed_map(raw_map, map_name=map_name)
+    out: Dict[str, List[str]] = {}
+    for ck, raw_v in cmap.items():
+        if not isinstance(raw_v, (list, tuple, set)):
+            raise Gate0AInputError(f"ERR_MAP_VALUE_NOT_SEQUENCE:{map_name}:{ck}")
+        vals: Set[str] = set()
+        for item in raw_v:
+            if not isinstance(item, str):
+                raise Gate0AInputError(f"ERR_MAP_ELEMENT_NOT_STR:{map_name}:{ck}:{item!r}")
+            s = item.strip()
+            if s:
+                vals.add(s.upper() if uppercase_values else s)
+        out[ck] = sorted(vals)
+    return out
+
+
+def validate_local_assets_manifest_strict(manifest: Dict[str, Any]) -> Dict[str, Any]:
+    """Validate frozen `local_assets_manifest` content constraints (`Codex #1 §393.6`)."""
+    if not isinstance(manifest, dict) or manifest.get("schema") != LOCAL_ASSETS_MANIFEST_SCHEMA:
+        raise Gate0AInputError("ERR_BAD_LOCAL_ASSETS_MANIFEST_SCHEMA")
+    assets = manifest.get("assets")
+    if not isinstance(assets, dict):
+        raise Gate0AInputError("ERR_LOCAL_ASSETS_MANIFEST_MISSING_ASSETS_DICT")
+    missing = [k for k in REQUIRED_LOCAL_ASSET_KEYS if k not in assets]
+    if missing:
+        raise Gate0AInputError(f"ERR_LOCAL_ASSETS_MANIFEST_MISSING_KEYS:{missing}")
+    validated: Dict[str, Dict[str, str]] = {}
+    for k in REQUIRED_LOCAL_ASSET_KEYS:
+        info = assets[k]
+        if not isinstance(info, dict):
+            raise Gate0AInputError(f"ERR_LOCAL_ASSET_ENTRY_NOT_DICT:{k}")
+        p = info.get("path")
+        sha = info.get("sha256")
+        ver = info.get("version")
+        if not isinstance(p, str) or not p.strip():
+            raise Gate0AInputError(f"ERR_LOCAL_ASSET_BAD_PATH:{k}")
+        if not isinstance(sha, str) or not SHA256_HEX_RE.fullmatch(sha):
+            raise Gate0AInputError(f"ERR_LOCAL_ASSET_BAD_SHA256:{k}:{sha!r}")
+        if not isinstance(ver, str) or not ver.strip():
+            raise Gate0AInputError(f"ERR_LOCAL_ASSET_BAD_VERSION:{k}")
+        validated[k] = {"path": p.strip(), "sha256": sha, "version": ver.strip()}
+    return {"schema": LOCAL_ASSETS_MANIFEST_SCHEMA, "assets": validated}
+
+
+def _validate_protein_graph_complete_flag(val: Optional[bool]) -> Tuple[bool, Optional[str]]:
+    """
+    Strict boolean validator for `protein_graph_complete` (`Codex #2 §231 #3`):
+      - `None` -> conservative unproven `False` (NEVER defaults to `True`!);
+      - Non-`bool` (e.g. `"false"`, `1`, `0`) -> HARD REJECT (`ERR_PROTEIN_GRAPH_COMPLETE_NOT_BOOL`)!
+    """
+    if val is None:
+        return False, "PROTEIN_GRAPH_COMPLETE_EVIDENCE_NOT_PROVIDED_CONSERVATIVE_UNPROVEN"
+    if not isinstance(val, bool):
+        raise Gate0AInputError(f"ERR_PROTEIN_GRAPH_COMPLETE_NOT_BOOL:{val!r}")
+    return val, (None if val else "PROTEIN_GRAPH_COMPLETE_DECLARED_FALSE")
+
+
+def compute_exact_card7b_r1_to_r4_exposure(
+    *,
+    target_entry_ids: Sequence[str],
+    entry_prot_entities: Dict[str, Sequence[str]],
+    historical_entry_ids: Sequence[str],
+    s_entity_edges: Sequence[Tuple[str, str]],
+    p_entity_edges: Sequence[Tuple[str, str]],
+    protein_graph_complete: Optional[bool] = None,
+) -> Dict[str, Any]:
+    """
+    Exact `#7B Pre-Lock v2.0` protein-only `R1 ⊆ R2 ⊆ R3 ⊆ R4` with:
+      - Unified canonical entry & protein-entity key normalization + alias collision rejection;
+      - Strict boolean `protein_graph_complete` (default `None` -> unproven `False`; non-bool rejected!);
+      - Strict non-empty entity coverage checks for ALL historical & target entries!
+    """
+    pg_ok, pg_reason = _validate_protein_graph_complete_flag(protein_graph_complete)
+    h_set = {str(x).strip().upper() for x in historical_entry_ids if str(x).strip()}
+    canon_prot_map = _canonicalize_str_seq_map(entry_prot_entities, map_name="entry_prot_entities", uppercase_values=True)
+    ent_to_prots: Dict[str, Set[str]] = {k: set(v) for k, v in canon_prot_map.items()}
+    t_ids = sorted({str(x).strip().upper() for x in target_entry_ids})
+
+    missing_or_empty_h = sorted(he for he in h_set if len(ent_to_prots.get(he, set())) == 0)
+    if (not pg_ok) or len(h_set) == 0 or len(missing_or_empty_h) > 0:
+        per_e = {eid: {f"{r}_status": "EXPOSURE_UNKNOWN" for r in ALLOWED_GRAPH_RULES} for eid in t_ids}
+        return {
+            "protein_graph_complete": False,
+            "protein_graph_incompleteness_reason": pg_reason or ("HISTORICAL_SET_EMPTY" if len(h_set) == 0 else "MISSING_OR_EMPTY_HISTORICAL_PROTEIN_ENTITIES"),
+            "missing_or_empty_historical_entries": missing_or_empty_h,
+            "missing_or_empty_target_entries": sorted(eid for eid in t_ids if len(ent_to_prots.get(eid, set())) == 0),
+            "per_entry_exposure": per_e,
+            "counts_by_rule": {r: {"EXPOSED": 0, "UNEXPOSED": 0, "EXPOSURE_UNKNOWN": len(t_ids)} for r in ALLOWED_GRAPH_RULES},
+            "graph_definition_note": "Protein graph incomplete/unproven or historical entity mapping missing/empty; all entries recorded EXPOSURE_UNKNOWN (never UNEXPOSED).",
+        }
+
+    adj_s: Dict[str, Set[str]] = defaultdict(set)
+    adj_p: Dict[str, Set[str]] = defaultdict(set)
+    adj_sp: Dict[str, Set[str]] = defaultdict(set)
+    for a, b in s_entity_edges:
+        sa, sb = str(a).strip().upper(), str(b).strip().upper()
+        if sa and sb and sa != sb:
+            adj_s[sa].add(sb); adj_s[sb].add(sa)
+            adj_sp[sa].add(sb); adj_sp[sb].add(sa)
+    for a, b in p_entity_edges:
+        sa, sb = str(a).strip().upper(), str(b).strip().upper()
+        if sa and sb and sa != sb:
+            adj_p[sa].add(sb); adj_p[sb].add(sa)
+            adj_sp[sa].add(sb); adj_sp[sb].add(sa)
+
+    def _closure(seeds: Set[str], adj: Dict[str, Set[str]]) -> Set[str]:
+        vis = set(seeds)
+        dq: deque[str] = deque(seeds)
+        while dq:
+            cur = dq.popleft()
+            for nb in adj.get(cur, ()):
+                if nb not in vis:
+                    vis.add(nb)
+                    dq.append(nb)
+        return vis
+
+    def _one_hop_p(seeds: Set[str]) -> Set[str]:
+        out: Set[str] = set()
+        for u in seeds:
+            out |= adj_p.get(u, set())
+        return out
+
+    h_prots: Set[str] = set()
+    for he in h_set:
+        h_prots |= ent_to_prots[he]
+
+    s_of_h = _closure(h_prots, adj_s)
+    p_of_h = _one_hop_p(h_prots)
+    r1_prots = s_of_h | p_of_h
+    r2_prots = s_of_h | _closure(_one_hop_p(s_of_h), adj_s)
+    r3_prots = _closure(h_prots, adj_sp)
+
+    prot_to_entries: Dict[str, Set[str]] = defaultdict(set)
+    for eid, ps in ent_to_prots.items():
+        for p in ps:
+            prot_to_entries[p].add(eid)
+    r4_entries: Set[str] = set(h_set)
+    dq_e: deque[str] = deque(h_set)
+    visited_prots_r4: Set[str] = set()
+    while dq_e:
+        cur_e = dq_e.popleft()
+        for p in ent_to_prots.get(cur_e, ()):
+            if p not in visited_prots_r4:
+                comp_p = _closure({p}, adj_sp)
+                visited_prots_r4 |= comp_p
+                for cp in comp_p:
+                    for nb_e in prot_to_entries.get(cp, ()):
+                        if nb_e not in r4_entries:
+                            r4_entries.add(nb_e)
+                            dq_e.append(nb_e)
+
+    per_entry: Dict[str, Dict[str, str]] = {}
+    counts: Dict[str, Dict[str, int]] = {r: {"EXPOSED": 0, "UNEXPOSED": 0, "EXPOSURE_UNKNOWN": 0} for r in ALLOWED_GRAPH_RULES}
+    missing_target_maps: List[str] = []
+
+    for eid in t_ids:
+        ps = ent_to_prots.get(eid, set())
+        if len(ps) == 0:
+            missing_target_maps.append(eid)
+            per_entry[eid] = {f"{r}_status": "EXPOSURE_UNKNOWN" for r in ALLOWED_GRAPH_RULES}
+            for r in ALLOWED_GRAPH_RULES:
+                counts[r]["EXPOSURE_UNKNOWN"] += 1
+            continue
+        e_r1 = (eid in h_set) or bool(ps & r1_prots)
+        e_r2 = (eid in h_set) or bool(ps & r2_prots)
+        e_r3 = (eid in h_set) or bool(ps & r3_prots)
+        e_r4 = (eid in r4_entries)
+        assert (not e_r1 or e_r2) and (not e_r2 or e_r3) and (not e_r3 or e_r4)
+        st_map = {
+            "R1_status": ("EXPOSED" if e_r1 else "UNEXPOSED"),
+            "R2_status": ("EXPOSED" if e_r2 else "UNEXPOSED"),
+            "R3_status": ("EXPOSED" if e_r3 else "UNEXPOSED"),
+            "R4_status": ("EXPOSED" if e_r4 else "UNEXPOSED"),
+        }
+        per_entry[eid] = st_map
+        for r in ALLOWED_GRAPH_RULES:
+            counts[r][st_map[f"{r}_status"]] += 1
+
+    all_targets_mapped = (len(missing_target_maps) == 0)
+    return {
+        "protein_graph_complete": all_targets_mapped,
+        "protein_graph_incompleteness_reason": (None if all_targets_mapped else "MISSING_OR_EMPTY_TARGET_PROTEIN_ENTITIES"),
+        "missing_or_empty_historical_entries": [],
+        "missing_or_empty_target_entries": missing_target_maps,
+        "per_entry_exposure": per_entry,
+        "counts_by_rule": counts,
+        "monotonic_hierarchy_verified": True,
+        "graph_definition_note": "Exact #7B Pre-Lock v2.0 protein-only rules (R1=S(H)∪P(H), R2=S(H)∪S(P(S(H))), R3=entity S∪P CC, R4=whole-PDB projection; R1⊆R2⊆R3⊆R4). RNA Rfam audited separately.",
+    }
+
+
+def build_conflict_feature_groups_and_edges(
+    *,
+    in_frame_entry_ids: Sequence[str],
+    entry_prot_entities: Dict[str, Sequence[str]],
+    s_entity_edges: Sequence[Tuple[str, str]],
+    p_entity_edges: Sequence[Tuple[str, str]],
+    entry_rfam_families: Optional[Dict[str, Sequence[str]]] = None,
+    same_complex_groups: Optional[Sequence[Dict[str, Any]]] = None,
+    extra_confirmed_pairwise_edges: Optional[Sequence[Tuple[str, str]]] = None,
+    extra_unresolved_pairwise_edges: Optional[Sequence[Tuple[str, str]]] = None,
+) -> Tuple[List[Dict[str, Any]], List[Tuple[str, str]], List[Tuple[str, str]]]:
+    """
+    Build conflict feature groups & pairwise edges consuming ONLY canonically normalized maps
+    (rejecting alias key collisions; case-insensitive key differences NEVER drop S, P, or Rfam edges!) (`#1 §393.4`).
+    """
+    in_set = {str(x).strip().upper() for x in in_frame_entry_ids if str(x).strip()}
+    canon_prots = _canonicalize_str_seq_map(entry_prot_entities, map_name="entry_prot_entities", uppercase_values=True)
+    canon_rfams = _canonicalize_str_seq_map(entry_rfam_families, map_name="entry_rfam_families", uppercase_values=True)
+
+    adj_s: Dict[str, Set[str]] = defaultdict(set)
+    for a, b in s_entity_edges:
+        sa, sb = str(a).strip().upper(), str(b).strip().upper()
+        if sa and sb and sa != sb:
+            adj_s[sa].add(sb); adj_s[sb].add(sa)
+
+    all_prots: Set[str] = set()
+    for eid in in_set:
+        for p in canon_prots.get(eid, ()):
+            all_prots.add(p)
+
+    prot_to_scc: Dict[str, int] = {}
+    scc_id = 0
+    for p in sorted(all_prots):
+        if p in prot_to_scc:
+            continue
+        dq: deque[str] = deque([p])
+        prot_to_scc[p] = scc_id
+        while dq:
+            cur = dq.popleft()
+            for nb in adj_s.get(cur, ()):
+                if nb not in prot_to_scc:
+                    prot_to_scc[nb] = scc_id
+                    dq.append(nb)
+        scc_id += 1
+
+    scc_to_entries: Dict[int, Set[str]] = defaultdict(set)
+    for eid in sorted(in_set):
+        for p in canon_prots.get(eid, ()):
+            scc_to_entries[prot_to_scc[p]].add(eid)
+
+    feature_groups: List[Dict[str, Any]] = []
+    for cid, mems in sorted(scc_to_entries.items()):
+        if len(mems) >= 2:
+            feature_groups.append({"group_id": f"PROT_SCC_{cid}", "feature_kind": "protein_S_component", "members": sorted(mems)})
+
+    prot_to_in_entries: Dict[str, Set[str]] = defaultdict(set)
+    for eid in in_set:
+        for p in canon_prots.get(eid, ()):
+            prot_to_in_entries[p].add(eid)
+    conf_pairs: Set[Tuple[str, str]] = set()
+    for a, b in p_entity_edges:
+        sa, sb = str(a).strip().upper(), str(b).strip().upper()
+        for ea in prot_to_in_entries.get(sa, ()):
+            for eb in prot_to_in_entries.get(sb, ()):
+                if ea != eb:
+                    conf_pairs.add((min(ea, eb), max(ea, eb)))
+
+    rfam_to_entries: Dict[str, Set[str]] = defaultdict(set)
+    for eid in sorted(in_set):
+        for rf in canon_rfams.get(eid, ()):
+            rfam_to_entries[rf].add(eid)
+    for rf, mems in sorted(rfam_to_entries.items()):
+        if len(mems) >= 2:
+            feature_groups.append({"group_id": f"RFAM_{rf}", "feature_kind": "rfam_14_9_family", "members": sorted(mems)})
+
+    for idx_g, g in enumerate(same_complex_groups or ()):
+        mems = sorted({str(m).strip().upper() for m in (g.get("members") or []) if str(m).strip().upper() in in_set})
+        if len(mems) >= 2:
+            feature_groups.append({"group_id": str(g.get("group_id") or f"COMPLEX_{idx_g}"), "feature_kind": str(g.get("feature_kind") or "same_complex"), "members": mems})
+
+    for u_r, v_r in (extra_confirmed_pairwise_edges or ()):
+        u, v = str(u_r).strip().upper(), str(v_r).strip().upper()
+        if u != v and u in in_set and v in in_set:
+            conf_pairs.add((min(u, v), max(u, v)))
+
+    group_covered: Set[Tuple[str, str]] = set(conf_pairs)
+    for grp in feature_groups:
+        ms = grp["members"]
+        for i in range(len(ms)):
+            for j in range(i + 1, len(ms)):
+                group_covered.add((ms[i], ms[j]))
+
+    unres_pairs: Set[Tuple[str, str]] = set()
+    for u_r, v_r in (extra_unresolved_pairwise_edges or ()):
+        u, v = str(u_r).strip().upper(), str(v_r).strip().upper()
+        if u != v and u in in_set and v in in_set:
+            e = (min(u, v), max(u, v))
+            if e not in group_covered:
+                unres_pairs.add(e)
+
+    return feature_groups, sorted(conf_pairs), sorted(unres_pairs)
+
+
+# ============================================================================
+# Strict Itemized Framework & Auxiliary Completeness Conservation (`v4`)
+# ============================================================================
+
+def _validate_incomplete_source_list(raw: Any, field: str) -> List[str]:
+    if raw is None:
+        return []
+    if not isinstance(raw, list):
+        raise Gate0AInputError(f"ERR_INCOMPLETE_SOURCES_MUST_BE_LIST:{field}={raw!r}")
+    out: List[str] = []
+    for item in raw:
+        if not isinstance(item, str) or not item.strip():
+            raise Gate0AInputError(f"ERR_INCOMPLETE_SOURCE_ELEMENT_BAD:{field}:{item!r}")
+        out.append(item.strip())
+    return sorted(set(out))
+
+
+
+def derive_retrieval_completeness_strict(
+    raw_completeness: Dict[str, Any],
+    *,
+    in_frame_ids: Sequence[str],
+    n_parse_failure_entries: int,
+    raw_entry_ids: Optional[Sequence[str]] = None,
+) -> Dict[str, Any]:
+    """
+    STRICTLY DERIVE & RECONCILE completeness across framework sources (`RCSB_SEARCH`, `RCSB_GRAPHQL`)
+    vs. auxiliary sources (`SASBDB`, `BMRB`, `EuropePMC`) (`Codex #1 §395.4`, `Codex #2 §233 #1`):
+      - Explicit entry unit for BOTH framework sources: pre-exclusion unique PDB entries (`n_raw_entries`);
+      - Whenever `source_accounting` reports counts for EITHER `RCSB_SEARCH` OR `RCSB_GRAPHQL`,
+        `raw_count == unique_count == n_raw_entries` is ALWAYS reconciled EVEN WHEN `unique_keys` is
+        omitted (catching `479 != 480`, `0 != 480`, and `1 != 0` immediately -> `frame_complete = False`!);
+      - When `unique_keys` or `unique_keys_sha256` is supplied, also checks exact set/digest equality and
+        no silent duplicates;
+      - Auxiliary sources ONLY verify internal consistency (`uc <= rc`, zero/non-zero status match,
+        `len(set(unique_keys)) == uc`), NEVER forcing entry-count equality with `n_raw_entries`;
+      - Per-entry completeness (`per_entry_modality_complete`) rejects alias collisions, non-bool flags,
+        and `complete=True` with non-empty `incomplete_sources` (even on zero-entry cohorts!).
+    """
+    if not isinstance(raw_completeness, dict):
+        raise Gate0AInputError("ERR_RETRIEVAL_COMPLETENESS_NOT_DICT")
+    qs = raw_completeness.get("queried_sources")
+    if not isinstance(qs, dict):
+        raise Gate0AInputError("ERR_QUERIED_SOURCES_MUST_BE_DICT")
+    for sname, sval in qs.items():
+        if not isinstance(sval, str) or sval not in ALLOWED_SOURCE_STATUSES:
+            raise Gate0AInputError(f"ERR_BAD_SOURCE_STATUS:{sname}={sval!r}")
+
+    for bf in ("frame_complete", "global_loc_sources_complete", "global_scat_sources_complete"):
+        if bf in raw_completeness and not isinstance(raw_completeness[bf], bool):
+            raise Gate0AInputError(f"ERR_COMPLETENESS_FLAG_NOT_BOOL:{bf}={raw_completeness[bf]!r}")
+
+    raw_set = (
+        {str(x).strip().upper() for x in raw_entry_ids if str(x).strip()}
+        if raw_entry_ids is not None
+        else {str(x).strip().upper() for x in in_frame_ids if str(x).strip()}
+    )
+    raw_sorted = sorted(raw_set)
+    n_raw_entries = len(raw_sorted)
+    raw_ids_sha256 = sha256_canonical(raw_sorted)
+
+    frame_contradictions: List[str] = []
+    aux_loc_contradictions: List[str] = []
+    aux_scat_contradictions: List[str] = []
+
+    frame_src_ok = all(qs.get(s) in COMPLETE_SOURCE_STATUSES for s in EXPECTED_FRAME_SOURCES)
+    loc_src_ok = all(qs.get(s) in COMPLETE_SOURCE_STATUSES for s in EXPECTED_LOC_AUX_SOURCES)
+    scat_src_ok = all(qs.get(s) in COMPLETE_SOURCE_STATUSES for s in EXPECTED_SCAT_AUX_SOURCES)
+
+    # 1. Framework zero vs. non-zero conservation for BOTH RCSB_SEARCH & RCSB_GRAPHQL
+    for fsrc in EXPECTED_FRAME_SOURCES:
+        fst = qs.get(fsrc)
+        if fst == "COMPLETE_ZERO" and n_raw_entries > 0:
+            frame_contradictions.append(f"{fsrc}_DECLARED_COMPLETE_ZERO_WITH_NONZERO_RAW_ENTRIES:{n_raw_entries}")
+        elif fst == "COMPLETE_HITS" and n_raw_entries == 0:
+            frame_contradictions.append(f"{fsrc}_DECLARED_COMPLETE_HITS_WITH_ZERO_RAW_ENTRIES")
+
+    # 2. Per-source accounting conservation (BOTH count & optional key-set/digest for BOTH framework sources!)
+    src_acc = raw_completeness.get("source_accounting")
+    reconciled_src_acc: Dict[str, Dict[str, Any]] = {}
+    if src_acc is not None:
+        if not isinstance(src_acc, dict):
+            raise Gate0AInputError("ERR_SOURCE_ACCOUNTING_NOT_DICT")
+        for sname, srec in sorted(src_acc.items()):
+            if not isinstance(srec, dict):
+                raise Gate0AInputError(f"ERR_SOURCE_ACCOUNTING_ROW_NOT_DICT:{sname}")
+            rc = srec.get("raw_count")
+            uc = srec.get("unique_count")
+            if not isinstance(rc, int) or isinstance(rc, bool) or rc < 0:
+                raise Gate0AInputError(f"ERR_SOURCE_ACCOUNTING_BAD_RAW_COUNT:{sname}:{rc!r}")
+            if not isinstance(uc, int) or isinstance(uc, bool) or uc < 0:
+                raise Gate0AInputError(f"ERR_SOURCE_ACCOUNTING_BAD_UNIQUE_COUNT:{sname}:{uc!r}")
+            st = qs.get(sname)
+            target_list = (
+                frame_contradictions if sname in EXPECTED_FRAME_SOURCES else (
+                    aux_loc_contradictions if sname == "BMRB" else (
+                        aux_scat_contradictions if sname == "SASBDB" else None
+                    )
+                )
+            )
+            def _add_c(msg: str) -> None:
+                if target_list is not None:
+                    target_list.append(msg)
+                else:
+                    aux_loc_contradictions.append(msg)
+                    aux_scat_contradictions.append(msg)
+            if uc > rc:
+                _add_c(f"{sname}_UNIQUE_GT_RAW:{uc}>{rc}")
+            if st == "COMPLETE_ZERO" and (rc != 0 or uc != 0):
+                _add_c(f"{sname}_COMPLETE_ZERO_NONZERO_COUNTS:raw={rc},unique={uc}")
+            if st == "COMPLETE_HITS" and (rc == 0 or uc == 0):
+                _add_c(f"{sname}_COMPLETE_HITS_ZERO_COUNTS:raw={rc},unique={uc}")
+
+            # Framework-source count conservation EVEN WITHOUT `unique_keys` (`#1 §395.4`, `#2 §233 #1`)!
+            if sname in EXPECTED_FRAME_SOURCES:
+                if uc != n_raw_entries:
+                    frame_contradictions.append(f"{sname}_UNIQUE_COUNT_MISMATCH_RAW_ENTRIES:{uc}!={n_raw_entries}")
+                if rc != n_raw_entries:
+                    frame_contradictions.append(f"{sname}_RAW_COUNT_MISMATCH_RAW_ENTRIES:{rc}!={n_raw_entries}")
+
+            uk_sha_rec: Optional[str] = None
+            if "unique_keys" in srec:
+                uk = srec["unique_keys"]
+                if not isinstance(uk, list) or not all(isinstance(x, str) and x.strip() for x in uk):
+                    raise Gate0AInputError(f"ERR_SOURCE_ACCOUNTING_BAD_UNIQUE_KEYS:{sname}")
+                uk_norm_list = [x.strip().upper() for x in uk]
+                uk_set = set(uk_norm_list)
+                if len(uk_set) != uc:
+                    _add_c(f"{sname}_UNIQUE_KEYS_LEN_MISMATCH:{len(uk_set)}!={uc}")
+                if sname in EXPECTED_FRAME_SOURCES and len(uk_norm_list) != len(uk_set):
+                    frame_contradictions.append(f"{sname}_DUPLICATE_KEYS_IN_UNIQUE_KEYS_LIST:{len(uk_norm_list)}!={len(uk_set)}")
+                if sname in EXPECTED_FRAME_SOURCES and uk_set != raw_set:
+                    frame_contradictions.append(f"{sname}_UNIQUE_KEYS_MISMATCH_RAW_ENTRIES:{len(uk_set)}!={len(raw_set)}")
+                uk_sha_rec = sha256_canonical(sorted(uk_set))
+            if "unique_keys_sha256" in srec:
+                sha_decl = srec["unique_keys_sha256"]
+                if not isinstance(sha_decl, str) or not SHA256_HEX_RE.fullmatch(sha_decl):
+                    raise Gate0AInputError(f"ERR_SOURCE_ACCOUNTING_BAD_KEYS_SHA256:{sname}:{sha_decl!r}")
+                if uk_sha_rec is not None and uk_sha_rec != sha_decl:
+                    _add_c(f"{sname}_UNIQUE_KEYS_SHA256_INTERNAL_MISMATCH")
+                if sname in EXPECTED_FRAME_SOURCES and sha_decl != raw_ids_sha256:
+                    frame_contradictions.append(f"{sname}_UNIQUE_KEYS_SHA256_MISMATCH_RAW_ENTRIES")
+                uk_sha_rec = sha_decl
+            reconciled_src_acc[sname] = {
+                "status": st, "raw_count": rc, "unique_count": uc,
+                "unique_keys_sha256": uk_sha_rec,
+            }
+
+        # Cross-check RCSB_SEARCH vs RCSB_GRAPHQL counts if both provided
+        if "RCSB_SEARCH" in reconciled_src_acc and "RCSB_GRAPHQL" in reconciled_src_acc:
+            s_a, g_a = reconciled_src_acc["RCSB_SEARCH"], reconciled_src_acc["RCSB_GRAPHQL"]
+            if s_a["unique_count"] != g_a["unique_count"] or s_a["raw_count"] != g_a["raw_count"]:
+                frame_contradictions.append(
+                    f"FRAMEWORK_SOURCES_COUNT_DISAGREEMENT:SEARCH=({s_a['raw_count']},{s_a['unique_count']}),"
+                    f"GRAPHQL=({g_a['raw_count']},{g_a['unique_count']})"
+                )
+
+    # 3. Top-level optional incomplete_sources lists
+    top_loc_inc = _validate_incomplete_source_list(raw_completeness.get("localization_incomplete_sources"), "localization_incomplete_sources")
+    top_scat_inc = _validate_incomplete_source_list(raw_completeness.get("scattering_incomplete_sources"), "scattering_incomplete_sources")
+    if top_loc_inc:
+        aux_loc_contradictions.append(f"TOP_LEVEL_LOC_INCOMPLETE_SOURCES_NONEMPTY:{top_loc_inc}")
+    if top_scat_inc:
+        aux_scat_contradictions.append(f"TOP_LEVEL_SCAT_INCOMPLETE_SOURCES_NONEMPTY:{top_scat_inc}")
+
+    claimed_frame = raw_completeness.get("frame_complete", True)
+    claimed_loc = raw_completeness.get("global_loc_sources_complete", True)
+    claimed_scat = raw_completeness.get("global_scat_sources_complete", True)
+
+    derived_frame_complete = bool(claimed_frame and frame_src_ok and (n_parse_failure_entries == 0) and len(frame_contradictions) == 0)
+    derived_global_loc_complete = bool(claimed_loc and loc_src_ok and len(aux_loc_contradictions) == 0)
+    derived_global_scat_complete = bool(claimed_scat and scat_src_ok and len(aux_scat_contradictions) == 0)
+
+    pe_raw = raw_completeness.get("per_entry_modality_complete")
+    pe_map = canonicalize_entry_keyed_map(pe_raw, map_name="per_entry_modality_complete") if pe_raw is not None else {}
+
+    per_entry_derived: Dict[str, Dict[str, Any]] = {}
+    all_in_frame_loc_complete = derived_global_loc_complete
+    all_in_frame_scat_complete = derived_global_scat_complete
+    missing_entry_keys: List[str] = []
+
+    in_frame_canon = sorted({str(x).strip().upper() for x in in_frame_ids})
+    in_frame_set = set(in_frame_canon)
+
+    for ck, rec in sorted(pe_map.items()):
+        if not isinstance(rec, dict):
+            raise Gate0AInputError(f"ERR_PER_ENTRY_COMPLETENESS_ROW_NOT_DICT:{ck}")
+        lc = rec.get("localization_complete")
+        sc = rec.get("scattering_complete")
+        if not isinstance(lc, bool) or not isinstance(sc, bool):
+            raise Gate0AInputError(f"ERR_PER_ENTRY_COMPLETENESS_NON_BOOL:{ck}:loc={lc!r},scat={sc!r}")
+        loc_inc_raw = _validate_incomplete_source_list(rec.get("localization_incomplete_sources"), f"{ck}.localization_incomplete_sources")
+        scat_inc_raw = _validate_incomplete_source_list(rec.get("scattering_incomplete_sources"), f"{ck}.scattering_incomplete_sources")
+
+        if lc is True and len(loc_inc_raw) > 0:
+            aux_loc_contradictions.append(f"PER_ENTRY_LOC_COMPLETE_TRUE_WITH_NONEMPTY_INCOMPLETE_SOURCES:{ck}:{loc_inc_raw}")
+        if sc is True and len(scat_inc_raw) > 0:
+            aux_scat_contradictions.append(f"PER_ENTRY_SCAT_COMPLETE_TRUE_WITH_NONEMPTY_INCOMPLETE_SOURCES:{ck}:{scat_inc_raw}")
+
+        loc_ok = derived_global_loc_complete and lc and (len(loc_inc_raw) == 0)
+        scat_ok = derived_global_scat_complete and sc and (len(scat_inc_raw) == 0)
+        loc_inc = list(loc_inc_raw) if loc_inc_raw else ([] if loc_ok else ["LOC_SOURCE_INCOMPLETE"])
+        scat_inc = list(scat_inc_raw) if scat_inc_raw else ([] if scat_ok else ["SCAT_SOURCE_INCOMPLETE"])
+        if not loc_ok:
+            all_in_frame_loc_complete = False
+        if not scat_ok:
+            all_in_frame_scat_complete = False
+        if ck in in_frame_set:
+            per_entry_derived[ck] = {
+                "localization_complete": loc_ok,
+                "scattering_complete": scat_ok,
+                "localization_incomplete_sources": loc_inc,
+                "scattering_incomplete_sources": scat_inc,
+            }
+
+    for eid in in_frame_canon:
+        if eid not in per_entry_derived:
+            missing_entry_keys.append(eid)
+            all_in_frame_loc_complete = False
+            all_in_frame_scat_complete = False
+            per_entry_derived[eid] = {
+                "localization_complete": False,
+                "scattering_complete": False,
+                "localization_incomplete_sources": ["MISSING_PER_ENTRY_COMPLETENESS_RECORD"],
+                "scattering_incomplete_sources": ["MISSING_PER_ENTRY_COMPLETENESS_RECORD"],
+            }
+
+    return {
+        "frame_complete": derived_frame_complete,
+        "frame_sources_complete": frame_src_ok,
+        "framework_source_entry_unit": "pre_exclusion_unique_pdb_entries",
+        "n_raw_entries_reconciled": n_raw_entries,
+        "raw_entry_ids_sha256": raw_ids_sha256,
+        "source_accounting_reconciled": reconciled_src_acc,
+        "n_parse_failure_entries": n_parse_failure_entries,
+        "global_loc_sources_complete": derived_global_loc_complete and len(aux_loc_contradictions) == 0,
+        "global_scat_sources_complete": derived_global_scat_complete and len(aux_scat_contradictions) == 0,
+        "all_in_frame_e1_aux_complete": all_in_frame_loc_complete,
+        "all_in_frame_e2_aux_complete": (all_in_frame_loc_complete and all_in_frame_scat_complete),
+        "missing_per_entry_completeness_ids": missing_entry_keys,
+        "framework_reconciliation_contradictions": frame_contradictions,
+        "auxiliary_loc_reconciliation_contradictions": aux_loc_contradictions,
+        "auxiliary_scat_reconciliation_contradictions": aux_scat_contradictions,
+        "per_entry_derived": per_entry_derived,
+        "queried_sources": dict(qs),
+    }
+
+
+def extract_automated_auxiliary_records_for_entry(
+    *,
+    entry_id: str,
+    method: str,
+    retrieval_utc: str,
+    primary_doi: Optional[str],
+    primary_pmid: Optional[str],
+    rcsb_related_dbs: Sequence[Dict[str, Any]],
+    sasbdb_matches: Sequence[Dict[str, Any]],
+    bmrb_ids: Sequence[str],
+    epmc_abstracts: Sequence[Dict[str, Any]],
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    eid = str(entry_id).upper()
+    norm_doi = str(primary_doi or "").strip().lower()
+    norm_pmid = str(primary_pmid or "").strip()
+    loc_recs: List[Dict[str, Any]] = []
+    scat_recs: List[Dict[str, Any]] = []
+
+    all_bmrb: Set[str] = {str(x).strip() for x in bmrb_ids if str(x).strip()}
+    seen_rcsb_sas: Set[str] = set()
+    for rel in rcsb_related_dbs:
+        dbn = str(rel.get("db_name", "")).strip().upper()
+        dbid = str(rel.get("db_id", "")).strip().upper()
+        if dbn == "BMRB" and dbid:
+            all_bmrb.add(dbid)
+        elif dbn == "SASBDB" and dbid and dbid not in seen_rcsb_sas:
+            seen_rcsb_sas.add(dbid)
+            scat_recs.append({
+                "record_id": f"RCSB_REL_SASBDB:{dbid}",
+                "stable_record_key": f"SASBDB:{dbid}",
+                "source_db": "RCSB_RELATED_DB",
+                "source_timestamp": retrieval_utc,
+                "evidence_origin": "sasbdb_rcsb_crossref",
+                "adjudication_mode": "automated_metadata_only",
+                "forward_circular": None, "reverse_circular": None,
+                "same_construct_verified": None, "same_state_verified": None,
+                "correspondence_verified": None, "auditable_continuous_q_block": None,
+            })
+
+    for bid in sorted(all_bmrb):
+        loc_recs.append({
+            "record_id": f"BMRB:{bid}",
+            "stable_record_key": f"BMRB:{bid}",
+            "source_db": "BMRB",
+            "source_timestamp": retrieval_utc,
+            "evidence_origin": "bmrb_metadata",
+            "adjudication_mode": "automated_metadata_only",
+            "forward_circular": None, "reverse_circular": None,
+            "same_construct_verified": None, "same_state_verified": None,
+            "correspondence_verified": None,
+            "same_deposition_nmr_bmrb_link": (method == "NMR"),
+        })
+
+    for sm in sorted(sasbdb_matches, key=lambda x: str(x.get("code", ""))):
+        code = str(sm.get("code", "")).strip().upper()
+        if not code:
+            continue
+        sm_pdbs = {str(x).upper() for x in (sm.get("pdb_ids") or [])}
+        sm_dois = {str(x).strip().lower() for x in (sm.get("dois") or []) if str(x).strip()}
+        sm_pmids = {str(x).strip() for x in (sm.get("pmids") or []) if str(x).strip()}
+        same_pub = (bool(norm_doi) and norm_doi in sm_dois) or (bool(norm_pmid) and norm_pmid in sm_pmids)
+        same_dep_overlap = (eid in sm_pdbs) and same_pub
+        scat_recs.append({
+            "record_id": f"SASBDB:{code}",
+            "stable_record_key": f"SASBDB:{code}",
+            "source_db": "SASBDB",
+            "source_timestamp": retrieval_utc,
+            "evidence_origin": "sasbdb_rest_metadata",
+            "adjudication_mode": "automated_metadata_only",
+            "forward_circular": None, "reverse_circular": None,
+            "same_construct_verified": None, "same_state_verified": None,
+            "correspondence_verified": None,
+            "auditable_continuous_q_block": None,
+            "has_q_range_summary_metadata": bool(sm.get("has_q_range_metadata", False)),
+            "same_deposition_citation_overlap": same_dep_overlap,
+            "match_basis": list(sm.get("match_basis") or []),
+        })
+
+    for art in sorted(epmc_abstracts, key=lambda x: str(x.get("stable_key") or x.get("pmid") or x.get("doi") or "")):
+        aid = str(art.get("stable_key") or art.get("pmid") or art.get("doi") or "UNKNOWN").strip()
+        text = f"{art.get('title', '')} {art.get('abstract', '')}"
+        if any(p.search(text) for p in LOC_MENTION_PATTERNS):
+            loc_recs.append({
+                "record_id": f"EPMC_LOC:{aid}",
+                "stable_record_key": f"EPMC_LOC:{aid}",
+                "source_db": "EuropePMC",
+                "source_timestamp": retrieval_utc,
+                "evidence_origin": "europepmc_metadata_mention",
+                "adjudication_mode": "automated_metadata_only",
+                "forward_circular": None, "reverse_circular": None,
+                "same_construct_verified": None, "same_state_verified": None,
+                "correspondence_verified": None,
+            })
+        if any(p.search(text) for p in SCAT_MENTION_PATTERNS):
+            scat_recs.append({
+                "record_id": f"EPMC_SCAT:{aid}",
+                "stable_record_key": f"EPMC_SCAT:{aid}",
+                "source_db": "EuropePMC",
+                "source_timestamp": retrieval_utc,
+                "evidence_origin": "europepmc_metadata_mention",
+                "adjudication_mode": "automated_metadata_only",
+                "forward_circular": None, "reverse_circular": None,
+                "same_construct_verified": None, "same_state_verified": None,
+                "correspondence_verified": None, "auditable_continuous_q_block": None,
+            })
+
+    return loc_recs, scat_recs
+
+
+
+
+# ============================================================================
+# End-to-End Deterministic Gate 0A Census Core (`v4`)
+# ============================================================================
+
+def run_gate0a_census_core(
+    *,
+    snapshot_date_iso: str,
+    retrieval_utc: str,
+    raw_entries: Sequence[Dict[str, Any]],
+    retrieval_completeness: Dict[str, Any],
+    ncbi_parents: Dict[int, int],
+    historical_entry_ids: Sequence[str],
+    entry_prot_entities: Dict[str, Sequence[str]],
+    s_entity_edges: Sequence[Tuple[str, str]],
+    p_entity_edges: Sequence[Tuple[str, str]],
+    protein_graph_complete: Optional[bool] = None,
+    entry_rfam_families: Optional[Dict[str, Sequence[str]]] = None,
+    rna_rfam_status_by_entry: Optional[Dict[str, str]] = None,
+    unscreened_short_rna_entries: Optional[Sequence[str]] = None,
+    same_complex_groups: Optional[Sequence[Dict[str, Any]]] = None,
+    extra_confirmed_pairwise_edges: Optional[Sequence[Tuple[str, str]]] = None,
+    extra_unresolved_pairwise_edges: Optional[Sequence[Tuple[str, str]]] = None,
+    scenario_constraints: Optional[Sequence[Dict[str, Any]]] = None,
+    allowed_control_pairs: Optional[Sequence[Tuple[str, str]]] = None,
+    forbidden_control_pairs: Optional[Sequence[Tuple[str, str]]] = None,
+    conditional_independence_attestation_e1: Optional[Dict[str, Any]] = None,
+    conditional_independence_attestation_e2: Optional[Dict[str, Any]] = None,
+    nonstd_ccd_heavy_atom_counts: Optional[Dict[str, int]] = None,
+    adjudication_manifest: Optional[Dict[str, Any]] = None,
+    authorized_capture_date_iso: Optional[str] = None,
+    max_worklist_items: int = DEFAULT_MAX_WORKLIST_ITEMS,
+    exact_feasibility_step_cap: int = EXACT_FEASIBILITY_STEP_CAP,
+) -> Dict[str, Any]:
+    """Pure deterministic Gate 0A v4 census core with unified canonical maps, conservation checks, & feasibility-proven projection."""
+    validate_snapshot_date_strict(snapshot_date_iso, authorized_capture_date_iso=authorized_capture_date_iso)
+
+    # 0. Canonicalize all entry-keyed input maps ONCE at entry (rejecting alias collisions!) (`#1 §393.4`)
+    canon_prot_entities = _canonicalize_str_seq_map(entry_prot_entities, map_name="entry_prot_entities", uppercase_values=True)
+    canon_rfam_families = _canonicalize_str_seq_map(entry_rfam_families, map_name="entry_rfam_families", uppercase_values=True)
+    canon_rfam_status_raw = canonicalize_entry_keyed_map(rna_rfam_status_by_entry, map_name="rna_rfam_status_by_entry")
+    canon_rfam_status: Dict[str, str] = {}
+    for ck, sval in canon_rfam_status_raw.items():
+        if not isinstance(sval, str) or sval.strip() not in ALLOWED_RFAM_STATUSES:
+            raise Gate0AInputError(f"ERR_BAD_RFAM_STATUS:{ck}={sval!r}")
+        canon_rfam_status[ck] = sval.strip()
+
+    adj_by_entry: Dict[str, Dict[str, List[Dict[str, Any]]]] = defaultdict(lambda: {"localization": [], "scattering": []})
+    all_adj_records: List[Dict[str, Any]] = []
+    if adjudication_manifest is not None:
+        if not isinstance(adjudication_manifest, dict) or adjudication_manifest.get("schema") != ADJUDICATION_MANIFEST_SCHEMA:
+            raise Gate0ARegistryError("ERR_BAD_ADJUDICATION_SCHEMA", {"schema": adjudication_manifest.get("schema") if isinstance(adjudication_manifest, dict) else None})
+        for rec in adjudication_manifest.get("records") or []:
+            eid = str(rec.get("entry_id") or "").strip().upper()
+            mod = str(rec.get("modality") or "").strip()
+            if not eid or mod not in ("localization", "scattering"):
+                raise Gate0ARegistryError("ERR_BAD_ADJUDICATION_RECORD", {"entry_id": eid, "modality": mod})
+            rec_copy = dict(rec)
+            adj_by_entry[eid][mod].append(rec_copy)
+            all_adj_records.append(rec_copy)
+
+    # 1. Evaluate common eligibility frame & count RETRIEVAL_OR_PARSE_FAILURE entries
+    elig_by_id: Dict[str, Dict[str, Any]] = {}
+    n_parse_fail = 0
+    for raw in sorted(raw_entries, key=lambda x: str(x["entry_id"]).upper()):
+        elig = evaluate_entry_eligibility_frame(
+            raw, snapshot_date_iso=snapshot_date_iso, ncbi_parents=ncbi_parents,
+            nonstd_ccd_heavy_atom_counts=nonstd_ccd_heavy_atom_counts,
+            authorized_capture_date_iso=authorized_capture_date_iso,
+        )
+        if elig["entry_id"] in elig_by_id:
+            raise Gate0AInputError(f"ERR_DUPLICATE_RAW_ENTRY_ID:{elig['entry_id']}")
+        elig_by_id[elig["entry_id"]] = elig
+        if elig["exclusion_kind"] == "RETRIEVAL_OR_PARSE_FAILURE":
+            n_parse_fail += 1
+
+    all_raw_ids = sorted(elig_by_id.keys())
+    in_frame_raw_ids = sorted(eid for eid, el in elig_by_id.items() if el["in_frame"])
+    in_frame_raw_set = set(in_frame_raw_ids)
+
+    # 2. STRICT itemized framework & auxiliary completeness conservation (`#1 §393.4`, `#2 #3`)
+    comp_ledger = derive_retrieval_completeness_strict(
+        retrieval_completeness,
+        in_frame_ids=in_frame_raw_ids,
+        n_parse_failure_entries=n_parse_fail,
+        raw_entry_ids=all_raw_ids,
+    )
+    frame_complete = comp_ledger["frame_complete"]
+    aux_e1_complete = comp_ledger["all_in_frame_e1_aux_complete"]
+    aux_e2_complete = comp_ledger["all_in_frame_e2_aux_complete"]
+
+    orphan_or_out_of_frame_adjudications = [
+        {"entry_id": str(r["entry_id"]).upper(), "modality": r["modality"], "stable_record_key": r.get("stable_record_key") or r.get("record_id"),
+         "reason": ("ENTRY_NOT_IN_RAW_INPUT" if str(r["entry_id"]).upper() not in elig_by_id else "ENTRY_OUT_OF_FRAME")}
+        for r in all_adj_records
+        if str(r["entry_id"]).upper() not in in_frame_raw_set
+    ]
+
+    # 3. Exact `#7B` protein de-exposure `R1..R4` consuming validated canonical `canon_prot_entities`
+    exposure_audit = compute_exact_card7b_r1_to_r4_exposure(
+        target_entry_ids=in_frame_raw_ids,
+        entry_prot_entities=canon_prot_entities,
+        historical_entry_ids=historical_entry_ids,
+        s_entity_edges=s_entity_edges,
+        p_entity_edges=p_entity_edges,
+        protein_graph_complete=protein_graph_complete,
+    )
+    derived_prot_graph_complete = bool(exposure_audit["protein_graph_complete"])
+    per_entry_exp = exposure_audit["per_entry_exposure"]
+
+    # 4. Separate RNA Rfam 14.9 audit with full status / family-list / short-RNA cross-reconciliation (`#1 §393.4`, `#2 #3`)
+    h_set_upper = {str(x).strip().upper() for x in historical_entry_ids if str(x).strip()}
+    h_rfams: Set[str] = set()
+    for he in h_set_upper:
+        for rf in canon_rfam_families.get(he, ()):
+            h_rfams.add(rf)
+    short_rna_set = {str(x).strip().upper() for x in (unscreened_short_rna_entries or ()) if str(x).strip()}
+
+    rna_audit_by_entry: Dict[str, Dict[str, Any]] = {}
+    rfam_contradictions: List[Dict[str, Any]] = []
+    n_rfam_failed_or_missing = 0
+    n_short_rna_unscreened = 0
+
+    for eid in in_frame_raw_ids:
+        has_fam_key = (eid in canon_rfam_families)
+        rfams = canon_rfam_families.get(eid, [])
+        in_short = (eid in short_rna_set)
+        entry_contras: List[str] = []
+
+        if eid in canon_rfam_status:
+            st_r = canon_rfam_status[eid]
+            if st_r == "RFAM_HIT" and len(rfams) == 0:
+                entry_contras.append("RFAM_HIT_WITHOUT_FAMILY_MEMBERS")
+            if st_r == "RFAM_NO_HIT" and len(rfams) > 0:
+                entry_contras.append("RFAM_NO_HIT_WITH_NONEMPTY_FAMILIES")
+            if in_short and st_r in ("RFAM_HIT", "RFAM_NO_HIT"):
+                entry_contras.append("EXPLICIT_RFAM_STATUS_CONFLICTS_WITH_UNSCREENED_SHORT_RNA")
+            if st_r in ("RFAM_NOT_RUN_OR_FAILED", "RFAM_UNSCREENED_TOO_SHORT_LT_10NT") and len(rfams) > 0:
+                entry_contras.append(f"{st_r}_WITH_NONEMPTY_FAMILIES")
+        elif in_short:
+            st_r = "RFAM_UNSCREENED_TOO_SHORT_LT_10NT"
+            if len(rfams) > 0:
+                entry_contras.append("UNSCREENED_SHORT_RNA_WITH_NONEMPTY_FAMILIES")
+        elif has_fam_key:
+            st_r = "RFAM_HIT" if rfams else "RFAM_NO_HIT"
+        else:
+            st_r = "RFAM_NOT_RUN_OR_FAILED"
+
+        if st_r == "RFAM_NOT_RUN_OR_FAILED":
+            n_rfam_failed_or_missing += 1
+        elif st_r == "RFAM_UNSCREENED_TOO_SHORT_LT_10NT":
+            n_short_rna_unscreened += 1
+        if entry_contras:
+            rfam_contradictions.append({"entry_id": eid, "rfam_status": st_r, "rfam_families": rfams, "in_short_rna_set": in_short, "contradictions": entry_contras})
+
+        rna_audit_by_entry[eid] = {
+            "rfam_status": st_r,
+            "rfam_families": rfams,
+            "shares_rfam_with_historical_80": sorted(set(rfams) & h_rfams),
+            "has_unscreened_short_rna": (st_r == "RFAM_UNSCREENED_TOO_SHORT_LT_10NT" or in_short),
+            "reconciliation_contradictions": entry_contras,
+        }
+
+    n_rfam_contradictions = len(rfam_contradictions)
+    rna_rfam_complete = (n_rfam_failed_or_missing == 0 and n_short_rna_unscreened == 0 and n_rfam_contradictions == 0)
+    conflict_graph_complete = derived_prot_graph_complete and rna_rfam_complete
+
+    # 5. Prepare entries & build 4x4 Cartesian registry
+    prepared_entries: List[Dict[str, Any]] = []
+    for raw in sorted(raw_entries, key=lambda x: str(x["entry_id"]).upper()):
+        eid = str(raw["entry_id"]).upper()
+        elig = elig_by_id[eid]
+        if elig["in_frame"]:
+            pe_d = comp_ledger["per_entry_derived"][eid]
+            auto_loc, auto_scat = extract_automated_auxiliary_records_for_entry(
+                entry_id=eid, method=elig["method"], retrieval_utc=retrieval_utc,
+                primary_doi=raw.get("primary_doi"), primary_pmid=raw.get("primary_pmid"),
+                rcsb_related_dbs=raw.get("rcsb_related_dbs") or [],
+                sasbdb_matches=raw.get("sasbdb_matches") or [],
+                bmrb_ids=raw.get("bmrb_ids") or [],
+                epmc_abstracts=raw.get("epmc_abstracts") or [],
+            )
+            loc_recs = list(auto_loc) + list(adj_by_entry[eid]["localization"])
+            scat_recs = list(auto_scat) + list(adj_by_entry[eid]["scattering"])
+            loc_c, scat_c = pe_d["localization_complete"], pe_d["scattering_complete"]
+            loc_inc, scat_inc = pe_d["localization_incomplete_sources"], pe_d["scattering_incomplete_sources"]
+        else:
+            loc_c = scat_c = True
+            loc_inc = scat_inc = []
+            loc_recs, scat_recs = [], []
+
+        prepared_entries.append({
+            **elig,
+            "loc_retrieval_complete": loc_c,
+            "scat_retrieval_complete": scat_c,
+            "loc_incomplete_sources": loc_inc,
+            "scat_incomplete_sources": scat_inc,
+            "graph_exposure_by_rule": per_entry_exp.get(eid, {f"{r}_status": "EXPOSURE_UNKNOWN" for r in ALLOWED_GRAPH_RULES}),
+            "rna_rfam_audit": rna_audit_by_entry.get(eid),
+            "control_cluster_id": raw.get("control_cluster_id"),
+            "loc_control_state": raw.get("loc_control_state"),
+            "scat_control_state": raw.get("scat_control_state"),
+            "representative_sort_key": raw.get("representative_sort_key") or eid,
+            "localization_records": loc_recs,
+            "scattering_records": scat_recs,
+        })
+
+    registry = build_cartesian_registry(prepared_entries, authorized_capture_date_iso=authorized_capture_date_iso)
+    in_frame_recs = registry["in_frame_records"]
+    in_frame_ids = [r["entry_id"] for r in in_frame_recs]
+    known_protocol_oof_ids = [r["entry_id"] for r in registry["out_of_frame_excluded"] if r.get("exclusion_kind") == "PROTOCOL_EXCLUSION"]
+
+    # Consume ONLY the single validated canonical maps `canon_prot_entities` & `canon_rfam_families`!
+    feat_groups, conf_pairs, unres_pairs = build_conflict_feature_groups_and_edges(
+        in_frame_entry_ids=in_frame_ids,
+        entry_prot_entities=canon_prot_entities,
+        s_entity_edges=s_entity_edges,
+        p_entity_edges=p_entity_edges,
+        entry_rfam_families=canon_rfam_families,
+        same_complex_groups=same_complex_groups,
+        extra_confirmed_pairwise_edges=extra_confirmed_pairwise_edges,
+        extra_unresolved_pairwise_edges=extra_unresolved_pairwise_edges,
+    )
+    sc_constraints = list(scenario_constraints or ())
+
+    # 6. Overall descriptive denominators & routing (NOT primary — R2 is primary!)
+    overall_e1_denoms = solve_four_denominators_for_question(
+        in_frame_recs, question="E1", stratum_entry_ids=None,
+        confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+        unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+        allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+        known_out_of_frame_ids=known_protocol_oof_ids,
+        exact_feasibility_step_cap=exact_feasibility_step_cap,
+    )
+    overall_e2_denoms = solve_four_denominators_for_question(
+        in_frame_recs, question="E2", stratum_entry_ids=None,
+        confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+        unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+        allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+        known_out_of_frame_ids=known_protocol_oof_ids,
+        exact_feasibility_step_cap=exact_feasibility_step_cap,
+    )
+    overall_e1_route = route_gate0a_question(
+        overall_e1_denoms, stratum_name="overall_all_exposure",
+        frame_retrieval_complete=frame_complete, auxiliary_retrieval_complete=aux_e1_complete,
+        conflict_graph_complete=conflict_graph_complete,
+        conditional_independence_attestation=conditional_independence_attestation_e1,
+    )
+    overall_e2_route = route_gate0a_question(
+        overall_e2_denoms, stratum_name="overall_all_exposure",
+        frame_retrieval_complete=frame_complete, auxiliary_retrieval_complete=aux_e2_complete,
+        conflict_graph_complete=conflict_graph_complete,
+        conditional_independence_attestation=conditional_independence_attestation_e2,
+    )
+
+    # 7. Method stratification — GLOBAL-FEASIBILITY-PROVEN PROJECTION
+    by_method: Dict[str, Any] = {}
+    for meth in ALLOWED_METHODS:
+        sub_ids = [r["entry_id"] for r in in_frame_recs if r["method"] == meth]
+        sub_e1 = solve_four_denominators_for_question(
+            in_frame_recs, question="E1", stratum_entry_ids=sub_ids,
+            confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+            unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+            allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+            known_out_of_frame_ids=known_protocol_oof_ids,
+            exact_feasibility_step_cap=exact_feasibility_step_cap,
+        )
+        sub_e2 = solve_four_denominators_for_question(
+            in_frame_recs, question="E2", stratum_entry_ids=sub_ids,
+            confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+            unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+            allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+            known_out_of_frame_ids=known_protocol_oof_ids,
+            exact_feasibility_step_cap=exact_feasibility_step_cap,
+        )
+        by_method[meth] = {
+            "n_in_frame_entries": len(sub_ids),
+            "decision_authority": "STRATIFIED_DESCRIPTIVE_ONLY_NEVER_SUMMED_ACROSS_METHODS",
+            "E1_denominators": sub_e1,
+            "E2_denominators": sub_e2,
+            "E1_routing": route_gate0a_question(
+                sub_e1, stratum_name=f"method_{meth}",
+                frame_retrieval_complete=frame_complete, auxiliary_retrieval_complete=aux_e1_complete,
+                conflict_graph_complete=conflict_graph_complete,
+                conditional_independence_attestation=conditional_independence_attestation_e1,
+            ),
+            "E2_routing": route_gate0a_question(
+                sub_e2, stratum_name=f"method_{meth}",
+                frame_retrieval_complete=frame_complete, auxiliary_retrieval_complete=aux_e2_complete,
+                conflict_graph_complete=conflict_graph_complete,
+                conditional_independence_attestation=conditional_independence_attestation_e2,
+            ),
+        }
+
+    # 8. Protein de-exposure stratification R1..R4 — GLOBAL-FEASIBILITY-PROVEN PROJECTION, R2 PRIMARY!
+    by_deexposure_rule: Dict[str, Any] = {}
+    for rule in ALLOWED_GRAPH_RULES:
+        st_key = f"{rule}_status"
+        unexp_ids = [r["entry_id"] for r in in_frame_recs if r["graph_exposure_by_rule"].get(st_key) == "UNEXPOSED"]
+        exp_ids = [r["entry_id"] for r in in_frame_recs if r["graph_exposure_by_rule"].get(st_key) == "EXPOSED"]
+        unk_ids = [r["entry_id"] for r in in_frame_recs if r["graph_exposure_by_rule"].get(st_key) not in ("UNEXPOSED", "EXPOSED")]
+        rule_exposure_complete = derived_prot_graph_complete and (len(unk_ids) == 0)
+
+        sub_e1 = solve_four_denominators_for_question(
+            in_frame_recs, question="E1", stratum_entry_ids=unexp_ids,
+            confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+            unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+            allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+            known_out_of_frame_ids=known_protocol_oof_ids,
+            exact_feasibility_step_cap=exact_feasibility_step_cap,
+        )
+        sub_e2 = solve_four_denominators_for_question(
+            in_frame_recs, question="E2", stratum_entry_ids=unexp_ids,
+            confirmed_feature_groups=feat_groups, confirmed_pairwise_edges=conf_pairs,
+            unresolved_pairwise_edges=unres_pairs, scenario_constraints=sc_constraints,
+            allowed_control_pairs=allowed_control_pairs, forbidden_control_pairs=forbidden_control_pairs,
+            known_out_of_frame_ids=known_protocol_oof_ids,
+            exact_feasibility_step_cap=exact_feasibility_step_cap,
+        )
+        by_deexposure_rule[rule] = {
+            "decision_authority": ("PRIMARY_DECISION_LAYER" if rule == "R2" else "SENSITIVITY_COMPARATOR_ONLY_NEVER_SUMMED"),
+            "n_in_frame_unexposed_entries": len(unexp_ids),
+            "n_in_frame_exposed_entries": len(exp_ids),
+            "n_in_frame_exposure_unknown_entries": len(unk_ids),
+            "exposure_unknown_entry_ids": unk_ids,
+            "unexposed_E1_denominators": sub_e1,
+            "unexposed_E2_denominators": sub_e2,
+            "unexposed_E1_routing": route_gate0a_question(
+                sub_e1, stratum_name=f"{rule}_unexposed",
+                frame_retrieval_complete=(frame_complete and rule_exposure_complete),
+                auxiliary_retrieval_complete=aux_e1_complete,
+                conflict_graph_complete=(conflict_graph_complete and rule_exposure_complete),
+                conditional_independence_attestation=conditional_independence_attestation_e1,
+            ),
+            "unexposed_E2_routing": route_gate0a_question(
+                sub_e2, stratum_name=f"{rule}_unexposed",
+                frame_retrieval_complete=(frame_complete and rule_exposure_complete),
+                auxiliary_retrieval_complete=aux_e2_complete,
+                conflict_graph_complete=(conflict_graph_complete and rule_exposure_complete),
+                conditional_independence_attestation=conditional_independence_attestation_e2,
+            ),
+        }
+
+    # 9. Complete bounded worklist (including E2 pair-level tickets, Rfam & coverage contradictions!)
+    worklist_items: List[Dict[str, Any]] = []
+    counts_by_kind: Dict[str, int] = defaultdict(int)
+    for r in in_frame_recs:
+        eid = r["entry_id"]
+        for mod_key, mod_lbl, q_aff in (("localization_adjudication", "localization", ["E1", "E2"]), ("scattering_adjudication", "scattering", ["E2"])):
+            for u_item in r[mod_key]["unresolved_evidence_items"]:
+                worklist_items.append({
+                    "item_kind": "UNRESOLVED_EVIDENCE_RECORD",
+                    "entry_id": eid, "method": r["method"], "modality": mod_lbl,
+                    "stable_record_key": u_item["stable_record_key"],
+                    "quarantined_conflict": bool(u_item.get("quarantined_conflict", False)),
+                    "reason": u_item["reason"], "affected_questions": q_aff,
+                    "entry_winning_status": r["localization_status"] if mod_lbl == "localization" else r["scattering_status"],
+                })
+        if r["e2_compat_status"] == "E2_COMPAT_UNVERIFIED":
+            unv_pairs = r.get("e2_unverified_candidate_pairs") or []
+            if unv_pairs:
+                for up in unv_pairs:
+                    worklist_items.append({
+                        "item_kind": "UNVERIFIED_E2_CROSS_MODALITY_COMPATIBILITY",
+                        "entry_id": eid, "method": r["method"], "modality": "E2_joint",
+                        "loc_stable_record_key": up["loc_stable_record_key"],
+                        "scat_stable_record_key": up["scat_stable_record_key"],
+                        "pair_status": up["pair_status"],
+                        "affected_questions": ["E2"], "reason": "E2_PAIR_COMPAT_UNVERIFIED",
+                    })
+            else:
+                worklist_items.append({
+                    "item_kind": "UNVERIFIED_E2_CROSS_MODALITY_COMPATIBILITY",
+                    "entry_id": eid, "method": r["method"], "modality": "E2_joint",
+                    "affected_questions": ["E2"], "reason": "E2_COMPAT_UNVERIFIED",
+                })
+        for inv_e2 in (r.get("e2_invalid_or_unsubstantiated_rulings") or []):
+            worklist_items.append({
+                "item_kind": "INVALID_OR_UNSUBSTANTIATED_E2_RULING",
+                "entry_id": eid, "method": r["method"], "modality": "E2_joint",
+                **inv_e2, "affected_questions": ["E2"],
+            })
+        if r["e1_question_eligibility"] in ("VERIFIED", "UNRESOLVED") and (r["loc_control_state"] == "UNKNOWN" or r["control_cluster_id"] is None):
+            worklist_items.append({
+                "item_kind": "UNKNOWN_CONTROL_OR_CLUSTER",
+                "entry_id": eid, "method": r["method"], "modality": "localization",
+                "control_state": r["loc_control_state"], "control_cluster_id": r["control_cluster_id"],
+                "affected_questions": ["E1"], "reason": "CONTROL_LEGALITY_OR_CLUSTER_UNKNOWN",
+            })
+        if r["e2_question_eligibility"] in ("VERIFIED", "UNRESOLVED") and (r["scat_control_state"] == "UNKNOWN" or r["control_cluster_id"] is None):
+            worklist_items.append({
+                "item_kind": "UNKNOWN_CONTROL_OR_CLUSTER",
+                "entry_id": eid, "method": r["method"], "modality": "scattering",
+                "control_state": r["scat_control_state"], "control_cluster_id": r["control_cluster_id"],
+                "affected_questions": ["E2"], "reason": "CONTROL_LEGALITY_OR_CLUSTER_UNKNOWN",
+            })
+        ra = r.get("rna_rfam_audit") or {}
+        if ra.get("rfam_status") in ("RFAM_UNSCREENED_TOO_SHORT_LT_10NT", "RFAM_NOT_RUN_OR_FAILED"):
+            worklist_items.append({
+                "item_kind": "UNSCREENED_OR_FAILED_RNA_HOMOLOGY",
+                "entry_id": eid, "method": r["method"], "rfam_status": ra.get("rfam_status"),
+                "affected_questions": ["E1", "E2"], "reason": "RNA_CONFLICT_UNSCREENED_OR_FAILED",
+            })
+        if ra.get("reconciliation_contradictions"):
+            worklist_items.append({
+                "item_kind": "RFAM_EVIDENCE_CONTRADICTION",
+                "entry_id": eid, "method": r["method"], "rfam_status": ra.get("rfam_status"),
+                "contradictions": ra["reconciliation_contradictions"],
+                "affected_questions": ["E1", "E2"], "reason": ";".join(ra["reconciliation_contradictions"]),
+            })
+    for c_msg in (
+        comp_ledger["framework_reconciliation_contradictions"]
+        + comp_ledger["auxiliary_loc_reconciliation_contradictions"]
+        + comp_ledger["auxiliary_scat_reconciliation_contradictions"]
+    ):
+        worklist_items.append({
+            "item_kind": "COVERAGE_RECONCILIATION_CONTRADICTION",
+            "affected_questions": ["E1", "E2"], "reason": c_msg,
+        })
+    for u, v in unres_pairs:
+        worklist_items.append({"item_kind": "UNRESOLVED_CONFLICT_EDGE", "edge": [u, v], "affected_questions": ["E1", "E2"], "reason": "UNRESOLVED_CONFLICT_OR_SOURCE_EDGE"})
+    for idx_c, sc in enumerate(sc_constraints):
+        worklist_items.append({"item_kind": "SCENARIO_COUPLING_CONSTRAINT", "constraint_index": idx_c, "constraint_kind": sc.get("kind"), "affected_questions": ["E1", "E2"]})
+
+    for it in worklist_items:
+        counts_by_kind[it["item_kind"]] += 1
+    worklist_truncated = len(worklist_items) > max_worklist_items
+
+    return {
+        "schema": "phase7_card8_gate0a_census_v6",
+        "window_start_date": WINDOW_START_DATE,
+        "snapshot_date_iso": snapshot_date_iso,
+        "authorized_capture_date_iso": authorized_capture_date_iso,
+        "retrieval_utc": retrieval_utc,
+        "prior_metadata_encounters_separate": list(PRIOR_METADATA_ENCOUNTERS),
+        "retrieval_completeness_ledger": {
+            **{k: v for k, v in comp_ledger.items() if k != "per_entry_derived"},
+            "protein_graph_complete": derived_prot_graph_complete,
+            "rna_rfam_complete": rna_rfam_complete,
+            "n_rfam_contradictions": n_rfam_contradictions,
+            "conflict_graph_complete": conflict_graph_complete,
+        },
+        "scope_statement": "Counts and bounds apply strictly to the queried window and verified-complete databases as observed at retrieval UTC; missing/unretrieved or contradictory records NEVER count as zero; R2 is the primary de-exposure decision layer; Track 2B permanently excluded.",
+        "exposure_audit_protein_only_R1_to_R4": exposure_audit,
+        "separate_rna_rfam_audit": {
+            "n_in_frame_entries": len(in_frame_raw_ids),
+            "n_rfam_hit": sum(1 for v in rna_audit_by_entry.values() if v["rfam_status"] == "RFAM_HIT"),
+            "n_rfam_no_hit": sum(1 for v in rna_audit_by_entry.values() if v["rfam_status"] == "RFAM_NO_HIT"),
+            "n_unscreened_short_rna_lt_10nt": n_short_rna_unscreened,
+            "n_rfam_not_run_or_failed": n_rfam_failed_or_missing,
+            "n_rfam_contradictions": n_rfam_contradictions,
+            "rfam_reconciliation_contradictions": rfam_contradictions,
+            "per_entry": rna_audit_by_entry,
+        },
+        "orphan_or_out_of_frame_adjudications": orphan_or_out_of_frame_adjudications,
+        "conflict_graph_summary": {
+            "n_in_frame_entries": len(in_frame_ids),
+            "conflict_graph_complete": conflict_graph_complete,
+            "n_confirmed_feature_groups": len(feat_groups),
+            "n_confirmed_pairwise_edges": len(conf_pairs),
+            "n_unresolved_pairwise_edges": len(unres_pairs),
+            "n_scenario_constraints": len(sc_constraints),
+            "confirmed_feature_groups": feat_groups,
+            "confirmed_pairwise_edges": [list(e) for e in conf_pairs],
+            "unresolved_pairwise_edges": [list(e) for e in unres_pairs],
+        },
+        "cartesian_registry": registry,
+        "overall_in_frame_all_exposure_strata": {
+            "decision_authority": "DESCRIPTIVE_ALL_EXPOSURE_STRATA_NOT_PRIMARY",
+            "E1_denominators": overall_e1_denoms,
+            "E2_denominators": overall_e2_denoms,
+            "E1_routing": overall_e1_route,
+            "E2_routing": overall_e2_route,
+        },
+        "stratified_by_method": by_method,
+        "stratified_by_deexposure_rule_R1_to_R4": by_deexposure_rule,
+        "bounded_unresolved_adjudication_worklist": {
+            "total_items": len(worklist_items),
+            "counts_by_kind": dict(sorted(counts_by_kind.items())),
+            "max_worklist_items_cap": max_worklist_items,
+            "truncated": worklist_truncated,
+            "unemitted_item_count": max(0, len(worklist_items) - max_worklist_items),
+            "termination_criterion": (
+                f"TRUNCATED_VIEW_ONLY: adjudicating only the {min(len(worklist_items), max_worklist_items)} emitted items CANNOT clear all unresolved items; all {len(worklist_items)} items (including {max(0, len(worklist_items) - max_worklist_items)} unemitted) must be adjudicated before claiming resolution."
+                if worklist_truncated
+                else f"Exhaustive adjudication of all {len(worklist_items)} unresolved items (0 unemitted)."
+            ),
+            "items": worklist_items[:max_worklist_items],
+        },
+    }
+
+# Hardened Mockable REST / GraphQL Fetchers (`§391.4.4`)
+# ============================================================================
+
+RCSB_ENTRY_METADATA_GQL: str = """
+query($ids: [String!]!) {
+  entries(entry_ids: $ids) {
+    rcsb_id
+    rcsb_accession_info { initial_release_date }
+    exptl { method }
+    rcsb_primary_citation { pdbx_database_id_DOI pdbx_database_id_PubMed title }
+    pdbx_database_related { db_name db_id content_type }
+    assemblies {
+      rcsb_assembly_container_identifiers { assembly_id }
+      rcsb_assembly_info { polymer_entity_instance_count }
+      pdbx_struct_assembly_gen { asym_id_list oper_expression }
+      polymer_entity_instances {
+        rcsb_polymer_entity_instance_container_identifiers { entity_id asym_id auth_asym_id }
+      }
+      nonpolymer_entity_instances {
+        rcsb_nonpolymer_entity_instance_container_identifiers { asym_id }
+      }
+    }
+    polymer_entities {
+      rcsb_polymer_entity_container_identifiers { entity_id uniprot_ids }
+      entity_poly { type pdbx_seq_one_letter_code }
+      rcsb_entity_source_organism { ncbi_taxonomy_id }
+    }
+  }
+}
+"""
+
+
+def fetch_rcsb_post_cutoff_rnp_ids(
+    transport: Callable[..., Any],
+    *,
+    snapshot_date_iso: str,
+    rows_per_page: int = 500,
+    max_pages: int = 50,
+    authorized_capture_date_iso: Optional[str] = None,
+) -> Tuple[List[str], Dict[str, Any]]:
+    """Checks exact raw count == unique count == total_count AND strictly ascending sort order (`Codex #1 §391.4.4`)!"""
+    d_snap = validate_snapshot_date_strict(snapshot_date_iso, authorized_capture_date_iso=authorized_capture_date_iso)
+    next_day = date.fromordinal(d_snap.toordinal() + 1).isoformat()
+    if not isinstance(rows_per_page, int) or isinstance(rows_per_page, bool) or rows_per_page <= 0:
+        raise Gate0ATransportError("ERR_INVALID_ROWS_PER_PAGE")
+
+    ids: List[str] = []
+    start = 0
+    total_count: Optional[int] = None
+    pages = 0
+    while True:
+        if pages >= max_pages:
+            raise Gate0ATransportError(f"ERR_RCSB_SEARCH_PAGE_CAP_EXCEEDED:max_pages={max_pages}")
+        payload = {
+            "query": {
+                "type": "group", "logical_operator": "and",
+                "nodes": [
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_accession_info.initial_release_date", "operator": "range", "value": {"from": f"{WINDOW_START_DATE}T00:00:00Z", "include_lower": True, "to": f"{next_day}T00:00:00Z", "include_upper": False}}},
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater_or_equal", "value": 1}},
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_RNA", "operator": "greater_or_equal", "value": 1}},
+                ],
+            },
+            "return_type": "entry",
+            "request_options": {"paginate": {"start": start, "rows": rows_per_page}, "sort": [{"sort_by": "rcsb_id", "direction": "asc"}]},
+        }
+        resp = transport(RCSB_SEARCH_URL, payload)
+        pages += 1
+        if not isinstance(resp, dict) or "total_count" not in resp:
+            raise Gate0ATransportError("ERR_RCSB_SEARCH_MISSING_TOTAL_COUNT")
+        tc = resp["total_count"]
+        if not isinstance(tc, int) or isinstance(tc, bool) or tc < 0:
+            raise Gate0ATransportError(f"ERR_RCSB_SEARCH_BAD_TOTAL_COUNT:{tc!r}")
+        if total_count is None:
+            total_count = tc
+        elif tc != total_count:
+            raise Gate0ATransportError(f"ERR_RCSB_SEARCH_TOTAL_DRIFT:{total_count}!={tc}")
+        if total_count == 0:
+            rs = resp.get("result_set", [])
+            if rs is not None and (not isinstance(rs, list) or len(rs) != 0):
+                raise Gate0ATransportError("ERR_RCSB_SEARCH_ZERO_COUNT_NONEMPTY_RESULT_SET")
+            break
+        rs = resp.get("result_set")
+        if not isinstance(rs, list) or len(rs) == 0:
+            raise Gate0ATransportError(f"ERR_RCSB_SEARCH_EMPTY_PAGE_BEFORE_TOTAL:start={start},total={total_count}")
+        page_ids: List[str] = []
+        for item in rs:
+            if not isinstance(item, dict) or not isinstance(item.get("identifier"), str) or not item["identifier"].strip():
+                raise Gate0ATransportError(f"ERR_RCSB_SEARCH_BAD_ITEM:{item!r}")
+            page_ids.append(item["identifier"].strip().upper())
+        ids.extend(page_ids)
+        start += len(page_ids)
+        if start >= total_count:
+            break
+
+    if len(ids) != total_count:
+        raise Gate0ATransportError(f"ERR_RCSB_SEARCH_RAW_COUNT_MISMATCH:raw={len(ids)},expected={total_count}")
+    if len(set(ids)) != total_count:
+        raise Gate0ATransportError(f"ERR_RCSB_SEARCH_DUPLICATE_IDS_RETURNED:unique={len(set(ids))},raw={len(ids)}")
+    if ids != sorted(ids):
+        raise Gate0ATransportError("ERR_RCSB_SEARCH_UNSORTED_PAGE_ORDER")
+    return ids, {
+        "status": ("COMPLETE_ZERO" if total_count == 0 else "COMPLETE_HITS"),
+        "total_count": total_count, "pages": pages,
+        "window_half_open_utc": [f"{WINDOW_START_DATE}T00:00:00Z", f"{next_day}T00:00:00Z"],
+    }
+
+
+def parse_rcsb_graphql_entry_to_raw(gql_entry: Dict[str, Any]) -> Dict[str, Any]:
+    """
+    Hardened BA1 parser (`Codex #1 §391.4.4`):
+      - Requires `rcsb_assembly_info.polymer_entity_instance_count` (never skips cross-check!);
+      - Accounts for EVERY `asym_id` in `pdbx_struct_assembly_gen.asym_id_list` via either
+        `polymer_entity_instances` OR verified `nonpolymer_entity_instances` (unknown `asym_id` fails closed!).
+    """
+    if not isinstance(gql_entry, dict) or not isinstance(gql_entry.get("rcsb_id"), str) or not gql_entry["rcsb_id"].strip():
+        raise Gate0ATransportError(f"ERR_RCSB_GQL_BAD_ENTRY:{gql_entry!r}")
+    for req_k in ("rcsb_accession_info", "exptl", "assemblies", "polymer_entities"):
+        if gql_entry.get(req_k) is None:
+            raise Gate0ATransportError(f"ERR_RCSB_GQL_MISSING_SUBTREE:{gql_entry['rcsb_id']}:{req_k}")
+
+    eid = gql_entry["rcsb_id"].strip().upper()
+    parse_errors: List[str] = []
+    rel = str(((gql_entry.get("rcsb_accession_info") or {}).get("initial_release_date")) or "")[:10]
+    methods = [x.get("method") for x in (gql_entry.get("exptl") or []) if isinstance(x, dict)]
+    cit = gql_entry.get("rcsb_primary_citation") or {}
+    rel_dbs = [
+        {"db_name": str(x.get("db_name", "")), "db_id": str(x.get("db_id", "")), "content_type": str(x.get("content_type", ""))}
+        for x in (gql_entry.get("pdbx_database_related") or []) if isinstance(x, dict)
+    ]
+
+    pe_by_id: Dict[str, Dict[str, Any]] = {}
+    uniprot_ids: Set[str] = set()
+    for pe in (gql_entry.get("polymer_entities") or []):
+        if not isinstance(pe, dict):
+            parse_errors.append("PARSE_NON_DICT_POLYMER_ENTITY")
+            continue
+        pe_ids = pe.get("rcsb_polymer_entity_container_identifiers") or {}
+        ent_id = str(pe_ids.get("entity_id") or "").strip()
+        if not ent_id or ent_id in pe_by_id:
+            parse_errors.append(f"PARSE_MISSING_OR_DUP_ENTITY_ID:{ent_id!r}")
+            continue
+        pe_by_id[ent_id] = pe
+        for up in (pe_ids.get("uniprot_ids") or []):
+            if isinstance(up, str) and up.strip():
+                uniprot_ids.add(up.strip().upper())
+
+    ba1_list = [
+        asm for asm in (gql_entry.get("assemblies") or [])
+        if isinstance(asm, dict) and str(((asm.get("rcsb_assembly_container_identifiers") or {}).get("assembly_id")) or "") == "1"
+    ]
+    ba1_copies: Dict[str, int] = defaultdict(int)
+    if len(ba1_list) != 1:
+        parse_errors.append(f"PARSE_BA1_NOT_UNIQUE:count={len(ba1_list)}")
+    else:
+        asm = ba1_list[0]
+        asym_to_entity: Dict[str, str] = {}
+        poly_insts = asm.get("polymer_entity_instances")
+        if not isinstance(poly_insts, list) or len(poly_insts) == 0:
+            parse_errors.append("PARSE_BA1_EMPTY_POLYMER_INSTANCES")
+        else:
+            for inst in poly_insts:
+                if not isinstance(inst, dict):
+                    parse_errors.append("PARSE_BA1_NON_DICT_INSTANCE")
+                    continue
+                ci = inst.get("rcsb_polymer_entity_instance_container_identifiers") or {}
+                ent_id = str(ci.get("entity_id") or "").strip()
+                asym_id = str(ci.get("asym_id") or "").strip()
+                if not ent_id or not asym_id:
+                    parse_errors.append(f"PARSE_BA1_INSTANCE_MISSING_ENTITY_OR_ASYM:{ent_id!r}:{asym_id!r}")
+                    continue
+                if ent_id not in pe_by_id:
+                    parse_errors.append(f"PARSE_BA1_INSTANCE_UNKNOWN_ENTITY:{ent_id}")
+                    continue
+                if asym_id in asym_to_entity and asym_to_entity[asym_id] != ent_id:
+                    parse_errors.append(f"PARSE_BA1_ASYM_ENTITY_CONFLICT:{asym_id}")
+                    continue
+                asym_to_entity[asym_id] = ent_id
+
+        # Collect verified nonpolymer asym_ids so unknown asym_ids in assembly_gen cannot slip through!
+        nonpoly_asyms: Set[str] = set()
+        for npi in (asm.get("nonpolymer_entity_instances") or []):
+            if isinstance(npi, dict):
+                nci = npi.get("rcsb_nonpolymer_entity_instance_container_identifiers") or {}
+                na = str(nci.get("asym_id") or "").strip()
+                if na:
+                    nonpoly_asyms.add(na)
+
+        gens = asm.get("pdbx_struct_assembly_gen")
+        if not isinstance(gens, list) or len(gens) == 0:
+            parse_errors.append("PARSE_BA1_MISSING_ASSEMBLY_GEN")
+        else:
+            asym_ops: Dict[str, Set[Tuple[str, ...]]] = defaultdict(set)
+            for gen in gens:
+                if not isinstance(gen, dict):
+                    parse_errors.append("PARSE_BA1_NON_DICT_GEN")
+                    continue
+                ops = parse_pdbx_oper_expression_unique_ops(str(gen.get("oper_expression") or ""))
+                if ops is None:
+                    parse_errors.append(f"PARSE_BA1_BAD_OPER_EXPRESSION:{gen.get('oper_expression')!r}")
+                    continue
+                alist = gen.get("asym_id_list")
+                if not isinstance(alist, list) or len(alist) == 0:
+                    parse_errors.append("PARSE_BA1_EMPTY_ASYM_ID_LIST")
+                    continue
+                for raw_asym in alist:
+                    sa = str(raw_asym or "").strip()
+                    if sa in asym_to_entity:
+                        asym_ops[sa] |= ops
+                    elif sa in nonpoly_asyms:
+                        pass  # Verified non-polymer instance explicitly separated!
+                    else:
+                        parse_errors.append(f"PARSE_BA1_UNACCOUNTED_GEN_ASYM_ID:{sa!r}")
+            uncovered = sorted(set(asym_to_entity.keys()) - set(asym_ops.keys()))
+            if uncovered:
+                parse_errors.append(f"PARSE_BA1_POLYMER_ASYMS_NOT_IN_GEN:{uncovered}")
+            for asym_id, op_set in asym_ops.items():
+                ba1_copies[asym_to_entity[asym_id]] += len(op_set)
+
+            # MANDATORY declared polymer_entity_instance_count cross-check!
+            declared_cnt = (asm.get("rcsb_assembly_info") or {}).get("polymer_entity_instance_count")
+            total_computed_copies = sum(ba1_copies.values())
+            if declared_cnt is None:
+                parse_errors.append("PARSE_BA1_MISSING_DECLARED_INSTANCE_COUNT")
+            elif not isinstance(declared_cnt, int) or isinstance(declared_cnt, bool) or declared_cnt != total_computed_copies:
+                parse_errors.append(f"PARSE_BA1_COPY_COUNT_MISMATCH:computed={total_computed_copies},declared={declared_cnt!r}")
+
+    ba1_entities: List[Dict[str, Any]] = []
+    for ent_id in sorted(ba1_copies.keys()):
+        pe = pe_by_id[ent_id]
+        ep = pe.get("entity_poly") or {}
+        srcs = pe.get("rcsb_entity_source_organism")
+        tids: List[Any] = []
+        missing_slot = False
+        if not isinstance(srcs, list) or len(srcs) == 0:
+            missing_slot = True
+        else:
+            for src in srcs:
+                if not isinstance(src, dict) or src.get("ncbi_taxonomy_id") is None:
+                    missing_slot = True
+                else:
+                    tids.append(src["ncbi_taxonomy_id"])
+        ba1_entities.append({
+            "entity_id": f"{eid}_{ent_id}",
+            "polymer_type": str(ep.get("type") or ""),
+            "raw_sequence": ep.get("pdbx_seq_one_letter_code"),
+            "ba1_copies": ba1_copies[ent_id],
+            "ncbi_taxonomy_ids": tids,
+            "has_missing_source_organism_slot": missing_slot,
+        })
+
+    return {
+        "entry_id": eid,
+        "release_date": rel,
+        "exptl_methods": methods,
+        "primary_doi": cit.get("pdbx_database_id_DOI"),
+        "primary_pmid": (str(cit["pdbx_database_id_PubMed"]) if cit.get("pdbx_database_id_PubMed") is not None else None),
+        "primary_title": cit.get("title"),
+        "uniprot_ids": sorted(uniprot_ids),
+        "rcsb_related_dbs": rel_dbs,
+        "ba1_polymer_entities": ba1_entities,
+        "parse_errors": sorted(set(parse_errors)),
+    }
+
+
+def fetch_rcsb_entries_metadata(
+    transport: Callable[..., Any],
+    entry_ids: Sequence[str],
+    *,
+    batch_size: int = 50,
+) -> List[Dict[str, Any]]:
+    out: List[Dict[str, Any]] = []
+    ordered = sorted({str(x).strip().upper() for x in entry_ids})
+    for i in range(0, len(ordered), batch_size):
+        chunk = ordered[i : i + batch_size]
+        resp = transport(RCSB_GRAPHQL_URL, {"query": RCSB_ENTRY_METADATA_GQL, "variables": {"ids": chunk}})
+        if not isinstance(resp, dict):
+            raise Gate0ATransportError("ERR_RCSB_GQL_NON_DICT_RESPONSE")
+        if resp.get("errors"):
+            raise Gate0ATransportError(f"ERR_RCSB_GQL_ERRORS_PRESENT:{resp['errors']!r}")
+        ents = ((resp.get("data") or {}).get("entries"))
+        if not isinstance(ents, list) or len(ents) != len(chunk):
+            raise Gate0ATransportError(f"ERR_RCSB_GQL_COUNT_MISMATCH:chunk={len(chunk)},got={len(ents) if isinstance(ents, list) else None}")
+        seen_batch: Set[str] = set()
+        for ge in ents:
+            if not isinstance(ge, dict) or not isinstance(ge.get("rcsb_id"), str):
+                raise Gate0ATransportError(f"ERR_RCSB_GQL_NULL_OR_BAD_ELEMENT:{ge!r}")
+            rid = ge["rcsb_id"].strip().upper()
+            if rid in seen_batch:
+                raise Gate0ATransportError(f"ERR_RCSB_GQL_DUPLICATE_ID:{rid}")
+            seen_batch.add(rid)
+            out.append(parse_rcsb_graphql_entry_to_raw(ge))
+        if seen_batch != set(chunk):
+            raise Gate0ATransportError(f"ERR_RCSB_GQL_ID_SET_MISMATCH:expected={chunk},got={sorted(seen_batch)}")
+    return out
+
+
+def _require_present_str_list(container: Dict[str, Any], field: str) -> List[str]:
+    """Distinguishes MISSING required field from explicit empty list `[]` (`Codex #1 §391.4.4`)!"""
+    if field not in container:
+        raise Gate0ATransportError(f"ERR_MISSING_REQUIRED_FIELD:{field}")
+    val = container[field]
+    if not isinstance(val, list):
+        raise Gate0ATransportError(f"ERR_EXPECTED_LIST_OF_STR:{field}:got={type(val).__name__}")
+    out: List[str] = []
+    for item in val:
+        if not isinstance(item, str):
+            raise Gate0ATransportError(f"ERR_NON_STR_ELEMENT_IN_LIST:{field}:{item!r}")
+        if item.strip():
+            out.append(item.strip())
+    return out
+
+
+def index_sasbdb_summaries_metadata(transport: Callable[..., Any]) -> Dict[str, Any]:
+    raw = transport(SASBDB_ALL_SUMMARY_URL, None)
+    if not isinstance(raw, list):
+        raise Gate0ATransportError("ERR_SASBDB_SUMMARY_NOT_LIST")
+    by_pdb: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    by_uniprot: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    by_doi: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    by_pmid: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    seen_codes: Set[str] = set()
+    for idx_i, item in enumerate(raw):
+        if not isinstance(item, dict) or not isinstance(item.get("code"), str) or not item["code"].strip():
+            raise Gate0ATransportError(f"ERR_SASBDB_MALFORMED_ROW:idx={idx_i}")
+        code = item["code"].strip().upper()
+        if code in seen_codes:
+            raise Gate0ATransportError(f"ERR_SASBDB_DUPLICATE_CODE:{code}")
+        seen_codes.add(code)
+        pdbs = sorted({x.upper() for x in _require_present_str_list(item, "pdb_ids")})
+        ups = sorted({x.upper() for x in _require_present_str_list(item, "uniprot_ids")})
+        dois = sorted({x.lower() for x in _require_present_str_list(item, "dois")})
+        pmids = sorted(set(_require_present_str_list(item, "pmids")))
+        rec = {
+            "code": code, "experiment_type": str(item.get("experiment_type") or ""),
+            "pdb_ids": pdbs, "uniprot_ids": ups, "dois": dois, "pmids": pmids,
+            "has_q_range_metadata": bool(item.get("q_min") is not None and item.get("q_max") is not None),
+        }
+        for p in pdbs:
+            by_pdb[p].append(rec)
+        for u in ups:
+            by_uniprot[u].append(rec)
+        for d in dois:
+            by_doi[d].append(rec)
+        for pm in pmids:
+            by_pmid[pm].append(rec)
+    return {"status": "COMPLETE", "n_sasbdb_entries": len(seen_codes), "by_pdb": dict(by_pdb), "by_uniprot": dict(by_uniprot), "by_doi": dict(by_doi), "by_pmid": dict(by_pmid)}
+
+
+def match_sasbdb_for_entry(entry_raw: Dict[str, Any], sas_index: Dict[str, Any]) -> List[Dict[str, Any]]:
+    eid = str(entry_raw["entry_id"]).upper()
+    hits_by_code: Dict[str, Dict[str, Any]] = {}
+    basis_by_code: Dict[str, Set[str]] = defaultdict(set)
+
+    def _add(recs: Sequence[Dict[str, Any]], tag: str) -> None:
+        for r in recs:
+            c = r["code"]
+            hits_by_code[c] = r
+            basis_by_code[c].add(tag)
+
+    _add(sas_index["by_pdb"].get(eid, ()), f"pdb_id:{eid}")
+    for up in (entry_raw.get("uniprot_ids") or []):
+        _add(sas_index["by_uniprot"].get(str(up).upper(), ()), f"uniprot:{str(up).upper()}")
+    doi = str(entry_raw.get("primary_doi") or "").strip().lower()
+    if doi:
+        _add(sas_index["by_doi"].get(doi, ()), f"doi:{doi}")
+    pmid = str(entry_raw.get("primary_pmid") or "").strip()
+    if pmid:
+        _add(sas_index["by_pmid"].get(pmid, ()), f"pmid:{pmid}")
+
+    return [{**hits_by_code[c], "match_basis": sorted(basis_by_code[c])} for c in sorted(hits_by_code.keys())]
+
+
+def fetch_bmrb_pdb_mapping(transport: Callable[..., Any]) -> Dict[str, List[str]]:
+    raw = transport(BMRB_PDB_MAP_URL, None)
+    if not isinstance(raw, list):
+        raise Gate0ATransportError("ERR_BMRB_MAP_NOT_LIST")
+    by_pdb: Dict[str, Set[str]] = defaultdict(set)
+    for idx_i, row in enumerate(raw):
+        if not isinstance(row, dict) or not isinstance(row.get("pdb_id"), str) or not row["pdb_id"].strip():
+            raise Gate0ATransportError(f"ERR_BMRB_MALFORMED_ROW:idx={idx_i}")
+        pid = row["pdb_id"].strip().upper()
+        bids = _require_present_str_list(row, "bmrb_ids")
+        for bid in bids:
+            by_pdb[pid].add(bid)
+    return {k: sorted(v) for k, v in sorted(by_pdb.items())}
+
+
+def fetch_epmc_mentions_for_pdb(
+    transport: Callable[..., Any],
+    entry_id: str,
+    primary_doi: Optional[str] = None,
+    *,
+    page_size: int = 25,
+    max_pages: int = 20,
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """Rejects `hitCount` drift across pages (`26 -> 27`) AND rejects `hitCount == 0` with non-empty rows (`Codex #1 §391.4.4`)!"""
+    q_parts = [f'"{entry_id.upper()}"']
+    if primary_doi and str(primary_doi).strip():
+        q_parts.append(f'DOI:"{str(primary_doi).strip()}"')
+    q_str = urllib.parse.quote(" OR ".join(q_parts))
+
+    cursor = "*"
+    pages = 0
+    hit_count: Optional[int] = None
+    raw_seen = 0
+    by_key: Dict[str, Dict[str, Any]] = {}
+    truncated = False
+
+    while True:
+        if pages >= max_pages:
+            truncated = True
+            break
+        cur_enc = urllib.parse.quote(cursor, safe="")
+        url = f"{EPMC_SEARCH_BASE_URL}?query={q_str}&format=json&resultType=core&pageSize={page_size}&cursorMark={cur_enc}"
+        resp = transport(url, None)
+        pages += 1
+        if not isinstance(resp, dict) or "hitCount" not in resp or "resultList" not in resp:
+            raise Gate0ATransportError(f"ERR_EPMC_MISSING_HITCOUNT_OR_RESULTLIST:{entry_id}")
+        hc = resp["hitCount"]
+        if not isinstance(hc, int) or isinstance(hc, bool) or hc < 0:
+            raise Gate0ATransportError(f"ERR_EPMC_BAD_HITCOUNT:{hc!r}")
+        if hit_count is None:
+            hit_count = hc
+        elif hc != hit_count:
+            raise Gate0ATransportError(f"ERR_EPMC_HITCOUNT_DRIFT:{entry_id}:{hit_count}!={hc}")
+        rl = resp["resultList"]
+        if not isinstance(rl, dict) or not isinstance(rl.get("result"), list):
+            raise Gate0ATransportError(f"ERR_EPMC_BAD_RESULT_LIST:{entry_id}")
+        rows = rl["result"]
+        if hit_count == 0 and len(rows) > 0:
+            raise Gate0ATransportError(f"ERR_EPMC_ZERO_HITCOUNT_WITH_ROWS:{entry_id}:rows={len(rows)}")
+        raw_seen += len(rows)
+        for art in rows:
+            if not isinstance(art, dict):
+                raise Gate0ATransportError(f"ERR_EPMC_NON_DICT_ARTICLE:{entry_id}")
+            skey = str(art.get("id") or art.get("pmid") or art.get("doi") or "").strip()
+            if not skey:
+                raise Gate0ATransportError(f"ERR_EPMC_ARTICLE_MISSING_STABLE_KEY:{entry_id}")
+            by_key[skey] = {
+                "stable_key": skey,
+                "pmid": str(art.get("pmid") or ""),
+                "doi": str(art.get("doi") or ""),
+                "title": str(art.get("title") or ""),
+                "abstract": str(art.get("abstractText") or ""),
+            }
+        nxt_cursor = resp.get("nextCursorMark")
+        if hit_count == 0 or len(rows) == 0 or not nxt_cursor or nxt_cursor == cursor:
+            break
+        if len(by_key) >= hit_count:
+            break
+        cursor = str(nxt_cursor)
+
+    if not truncated and hit_count is not None:
+        if len(by_key) != hit_count or raw_seen > hit_count:
+            raise Gate0ATransportError(f"ERR_EPMC_COUNT_MISMATCH:{entry_id}:unique={len(by_key)},raw={raw_seen},hitCount={hit_count}")
+
+    status = "TRUNCATED_PAGE_CAP" if truncated else ("COMPLETE_ZERO" if hit_count == 0 else "COMPLETE_HITS")
+    return [by_key[k] for k in sorted(by_key.keys())], {
+        "status": status, "complete": (not truncated), "hit_count": hit_count,
+        "raw_rows_seen": raw_seen, "n_unique_records": len(by_key), "pages": pages,
+    }
+
+
+# ============================================================================
+# Isolated Local Subprocess Wrappers & Strict `#7B` MMseqs/cmscan Parsers
+# ============================================================================
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def run_isolated_local_tool_subprocess(
+    *,
+    tool_name: str,
+    binary_path: Path,
+    expected_binary_sha256: str,
+    argv_args: Sequence[str],
+    expected_output_path: Path,
+    timeout_s: float = 300.0,
+    drop_to_nobody_if_root: bool = True,
+) -> Dict[str, Any]:
+    bin_p = binary_path.resolve()
+    if not bin_p.is_file():
+        raise Gate0AInputError(f"ERR_MISSING_LOCAL_TOOL:{tool_name}:{bin_p}")
+    actual_sha = _sha256_file(bin_p)
+    if actual_sha != expected_binary_sha256:
+        raise Gate0AInputError(f"ERR_LOCAL_TOOL_SHA_MISMATCH:{tool_name}:{actual_sha}!={expected_binary_sha256}")
+
+    clean_env = {
+        "PATH": "/usr/bin:/bin",
+        "LC_ALL": "C",
+        "CUDA_VISIBLE_DEVICES": "",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "HF_HUB_OFFLINE": "1",
+    }
+    full_argv = [str(bin_p)] + [str(a) for a in argv_args]
+    if drop_to_nobody_if_root and os.geteuid() == 0:
+        exec_argv = ["setpriv", "--reuid=65534", "--regid=65534", "--clear-groups", "--"] + full_argv
+    else:
+        exec_argv = full_argv
+
+    proc = subprocess.run(exec_argv, shell=False, env=clean_env, capture_output=True, timeout=timeout_s, check=False)
+    out_exists = expected_output_path.is_file()
+    out_sha = _sha256_file(expected_output_path) if out_exists else None
+    out_lines = len(expected_output_path.read_bytes().splitlines()) if out_exists else 0
+    return {
+        "tool_name": tool_name, "binary_path": str(bin_p), "binary_sha256": actual_sha,
+        "argv": full_argv, "dropped_to_nobody": bool(drop_to_nobody_if_root and os.geteuid() == 0),
+        "env_allowlist_keys": sorted(clean_env.keys()), "timeout_s": timeout_s,
+        "returncode": proc.returncode,
+        "stdout_bytes": len(proc.stdout), "stdout_sha256": hashlib.sha256(proc.stdout).hexdigest(),
+        "stderr_bytes": len(proc.stderr), "stderr_sha256": hashlib.sha256(proc.stderr).hexdigest(),
+        "stderr_text": proc.stderr.decode("utf-8", errors="replace"),
+        "output_exists": out_exists, "output_sha256": out_sha, "output_lines": out_lines,
+    }
+
+
+def parse_mmseqs_bilateral_hits(
+    tsv_lines: Iterable[str],
+    *,
+    valid_entity_ids: Set[str],
+    max_seqs_cap: int = 10000,
+) -> Tuple[List[Tuple[str, str]], Dict[str, Any]]:
+    """
+    Exact `#7B Pre-Lock v2.0 §2.2` MMseqs2 parser (`Codex #1 §391.4.3`):
+      - Diagonal self-hit requires FULL-LENGTH identity (`qstart == 1, qend == qlen, tstart == 1,
+        tend == tlen, fident == 1.0`, rejecting truncated diagonal rows!);
+      - Verifies zero `--max-seqs` cap truncation (`max_hits_per_query < max_seqs_cap`)!
+    """
+    edges: Set[Tuple[str, str]] = set()
+    full_self_hits: Set[str] = set()
+    hits_per_query: Dict[str, int] = defaultdict(int)
+    n_rows = 0
+    for raw_line in tsv_lines:
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) < 10:
+            raise Gate0AInputError(f"ERR_MMSEQS_BAD_ROW_COLS:{len(parts)}")
+        n_rows += 1
+        q, t = parts[0].strip(), parts[1].strip()
+        fident = float(parts[2])
+        qstart, qend, qlen = int(parts[4]), int(parts[5]), int(parts[6])
+        tstart, tend, tlen = int(parts[7]), int(parts[8]), int(parts[9])
+        hits_per_query[q] += 1
+        if q == t:
+            if q in valid_entity_ids and qstart == 1 and qend == qlen and tstart == 1 and tend == tlen and fident == 1.0:
+                full_self_hits.add(q)
+            continue
+        if q in valid_entity_ids and t in valid_entity_ids:
+            q_cov_ok = (qend - qstart + 1) * 2 >= qlen
+            t_cov_ok = (tend - tstart + 1) * 2 >= tlen
+            if fident >= 0.30 and q_cov_ok and t_cov_ok:
+                edges.add((min(q, t), max(q, t)))
+    missing_self = sorted(valid_entity_ids - full_self_hits)
+    max_hpq = max(hits_per_query.values()) if hits_per_query else 0
+    cap_ok = (max_hpq < max_seqs_cap)
+    return sorted(edges), {
+        "n_rows": n_rows, "n_edges": len(edges),
+        "missing_full_length_self_hits": missing_self,
+        "max_hits_per_query": max_hpq, "max_seqs_cap": max_seqs_cap, "cap_not_truncated": cap_ok,
+        "complete": (len(missing_self) == 0 and cap_ok),
+    }
+
+
+def parse_cmscan_rfam_tblout(tblout_lines: Iterable[str], *, max_evalue: float = 1e-5) -> Tuple[Dict[str, List[str]], Dict[str, Any]]:
+    hits: Dict[str, Set[str]] = defaultdict(set)
+    n_rows = 0
+    for raw_line in tblout_lines:
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        cols = line.split()
+        if len(cols) < 16:
+            raise Gate0AInputError(f"ERR_CMSCAN_BAD_ROW_COLS:{len(cols)}")
+        n_rows += 1
+        rfam_acc = cols[1].strip().upper()
+        qname = cols[2].strip().upper()
+        evalue = float(cols[15])
+        if evalue <= max_evalue:
+            hits[qname].add(rfam_acc)
+    return {k: sorted(v) for k, v in sorted(hits.items())}, {"n_rows": n_rows, "n_queries_with_hits": len(hits)}

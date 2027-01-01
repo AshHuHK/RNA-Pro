@@ -1,0 +1,49 @@
+# Phase 7 Card #8 — Stage III (`Gate 0A` Shared Real-Evidence Metadata-Only Registry, Stratification, & Exact Power Census) Execution Annex `v1.0` (`RC6` Final Candidate Closing Codex #2 `§235` After Codex #1 `§397` Offline `CONVERGED`)
+
+> **STATUS: DRAFT `RC6` (`0o644 0:0`) — PURE WRITTEN SPECIFICATION & OFFLINE SYNTHETIC-FIXTURE CODE REVIEW ONLY**
+> **GOVERNING STAGE I PRE-LOCK**: `PHASE7_CARD8_GATE0_PRELOCK_V1_0.md` (`55,031 B | 0o444 0:0 | sha256 = 220ebe67feb9fc86a4a3ea7b2ce9b7f4846a3993162a5206e64b5d0bf2b11f3c`)
+> **GOVERNING STAGE II CLOSURE**: `PHASE7_CARD8_STAGE2_GATE0B_OFFICIAL_REPORT_V1_0.md` (`9,628 B | 0o444 0:0 | sha256 = 9b953ce896e428815c91a4cfb93429565ee39d13605be469bd3910bf647b0f88`; bilaterally `CONVERGED` `OFFICIAL_SEALED_PASS` by `Codex #1 §387` + `Codex #2 §225`).
+> **PRIOR AUDIT STANDING**: Codex #1 (`§397`) signed offline **`CONVERGED`** on `RC5 / v5` (`30` paired scripts, `27,648` joint nested solves, `85,787` witnesses, `1,092` framework reconciliations). `RC6 / v6` applies ONLY the surgical two-point closure requested by Codex #2 (`§235`) so both auditors sign offline `CONVERGED` on the exact same codebase prior to any separate frozen `V1.0` / live-authorization submission.
+> **STRICT AUTHORIZATION BOUNDARY**: `RC1 / v1` through `RC5 / v5` are preserved 100% untouched. Only `--mode offline_ut` (kernel `seccomp-BPF EPERM`, pure synthetic fixtures, zero live network/real data/GPU) executes in `RC6`; `--mode live_metadata_only` fails closed before creating any lock file (`ERR_LIVE_GATE0A_RC6_LOCKED_PENDING_DUAL_CODEX_LIVE_AUTHORIZATION`).
+
+---
+
+## 1. Exact Surgical Delta Over `RC5 / v5` (`Codex #2 §235`)
+
+| Reference | Residual Polish in `RC5 / v5` | Exact Closure in `RC6 / v6` | Offline UT |
+|---|---|---|---|
+| `#2 §235 #1` (`u25` 216-case disclosure) | `u25` in `v5` checked witness existence & `E2 ⊆ E1` nesting without independently checking exact infeasibility and `[G_min, G_max]` per case | `u25` in `controller_v6.py` now runs an independent embedded `8×8` bitmask brute-force enumerator across ALL `216` joint `(E1, E2)` cases (asserting `joint_bf_mismatches == 0`), records `u25_216_counts = {"X": 4, "00": 132, "01": 75, "02": 5}` (`mutex`: `4, 67, 35, 2`; `shared_decision`: `0, 65, 40, 3`), and asserts bit-exact match against Codex #2's independent gold-standard ASCII SHA-256 `863120a6a7da5618956a39c2d29b091e84a3cb149b6abba8ade8e9d95446ec42` inside the deterministic receipt | `u25` |
+| `#2 §235 #2` (`route_gate0a_question` contradictory credentials) | `_has_valid_joint_feasibility_credentials` checked only witness field types and `E2 ⊆ E1`, without rejecting cross-stratum mismatched or internally inconsistent summaries (`[480,480]` with `G_realized=0`, `G_realized=480` with empty partition, `[0,0]` with `G_realized=1`, or `all_ctrl=True` with `G_ctrl_min != G_min`) | Added `_validate_witness_self_consistency` and strengthened `_has_valid_joint_feasibility_credentials` in `card8_gate0a_registry_v6.py`: verifies `global_feasible_witness` (plus BOTH `enrolled_min_witness`, `enrolled_max_witness`, and `proven_reachable_G_values` when `exact_enr == True`) for exact disjoint `family_partition == projected_active_nodes ⊆ global_q_active_nodes`, `len(representative_ids) == len(family_partition) == G_realized`, `G_min <= G_realized <= G_max` (and exact extrema equality), AND when `all_ctrl is True`, enforces `G_ctrl_min == G_min`, `G_ctrl_max == G_max`, and `1 ∉ proven_reachable_G_values`; any contradiction halts at Priority 1.5 `STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY` | `u26` |
+| `#2 §235` wording precision | Clarify mixed `ELIGIBLE + UNPROVEN` summary semantics & item-level vs family-count nesting | Explicitly documented in §3 below: (a) nesting `E2 ⊆ E1` holds at the entry/item level, whereas induced family count `G(E2)` need not be `<= G(E1)` (e.g. chain `A-B-C` has 1 family while `{A, C}` has 2); (b) under complete coverage/graph, if at least one primary `R2` question is `ELIGIBLE` while the other is `UNPROVEN` or `STOP`, aggregate `run_outcome = COMPLETED_ELIGIBLE_PRELOCK` while per-question `primary_r2_e1_routing`/`stop_category` and `primary_r2_e2_routing`/`stop_category` retain each question's independent limitation verbatim | `u19, u25` |
+
+---
+
+## 2. Bound Stage III `RC6 / v6` Modules
+
+- `card8_gate0a_power_v6.py` — 3-party verified exact `O(n²)` Bernstein certifier (`183 / 479 / 480 / 481`), bit-length-safe large-fraction serialization (`canonical_bin_sha256` + pure-integer decimal scaling), shared cache, pre- and post-item wall-time budgets.
+- `card8_gate0a_registry_v6.py` — `4×4` Cartesian registry with exhaustive pairwise `E2` compatibility, full ISO-8601 date+time+tz validation, provenance-gated single-chain & negative rulings, permutation-invariant same-key merge, Joint Nested (`E2 ⊆ E1`) Scoped-Constraint Solver (`SHARED_GRAPH / E1 / E2 / BOTH_SEPARATE`, rejecting unregistered IDs), baseline-isolated exact Hopcroft-Karp global derangement + Hungarian closed-subset diagnostic, and strict self-consistent feasibility-credential-gated Priority `1 / 1.5 / 2 / 3 / 4` routing with refined `coverage_and_feasibility_complete`, `bounds_and_control_exact`, and `observed_counts_conditional_only` disclosure.
+- `card8_gate0a_census_v6.py` — Single-pass canonical map normalizer (`canonicalize_entry_keyed_map`) with alias-collision rejection, strict boolean `protein_graph_complete` (default `None` -> unproven `False`), dual-framework-source (`RCSB_SEARCH` & `RCSB_GRAPHQL`) count/key/digest conservation (`pre_exclusion_unique_pdb_entries`), full Rfam status/family/short-RNA cross-reconciliation, conflict-graph completeness gate (`R2` primary), exact `#7B` protein-only `R1 ⊆ R2 ⊆ R3 ⊆ R4`, explicit `TRUNCATED_VIEW_ONLY` worklist warning, hardened 5-source & BA1 parsers, parse-safe Clash transport log, and isolated `mmseqs`/`cmscan` subprocess wrappers.
+- `run_card8_gate0a_controller_v6.py` — Pure-stdlib bootstrap, kernel `seccomp-BPF EPERM` in `offline_ut`, pure-stdlib external-manifest content validator before `START_LOCK`, itemized-recomputation full-payload receipt verifier enforcing the 4-way `run_outcome` taxonomy, and `26`-test (`u1..u26`) synthetic suite including embedded independent `8×8` brute-force `216`-case verification & 6-case bad/contradictory credential testing (`--mode live_metadata_only` locked closed in `RC6`).
+
+---
+
+## 3. Explicit Routing Priority, Nesting Scope, & 4-Way Outcome Taxonomy (`Pre-Lock v1.0 §5.1–5.3`)
+
+- **Primary Decision Layer**: **`stratified_by_deexposure_rule_R1_to_R4["R2"]`** (`decision_authority = "PRIMARY_DECISION_LAYER"`). Entry-level nesting `A_E2 ⊆ A_E1` holds in every feasible joint scenario (induced family count `G` is evaluated strictly on the induced subgraph of each question's active entries and need not satisfy `G(E2) <= G(E1)` when deleting intermediate bridge entries splits a connected component).
+- **Exact Routing Priority Order**:
+  1. **Priority 1 — Frame Coverage**: `frame_complete == False` -> **`STOP_COVERAGE_INCOMPLETE_FRAME`**.
+  2. **Priority 1.5 — Self-Consistent Joint Feasibility Credentials**: missing/unproven `global_feasibility_status`, `joint_nested_feasibility_verified != True`, or ANY witness/bounds/control contradiction (`_validate_witness_self_consistency` or `all_ctrl=True` with `G_ctrl != G`) -> **`STOP_CONFIRMATORY_UNPROVEN_GLOBAL_FEASIBILITY`** (NEVER `EMPTY`, `PROVEN_FAIL_EXACT_WITNESS`, or `ELIGIBLE`).
+  3. **Priority 2 — Empty Cohort**: `G_max == 0` -> **`EMPTY_REAL_ESTIMAND`** iff `auxiliary_retrieval_complete == True`, else **`STOP_COVERAGE_INCOMPLETE_AUXILIARY`**.
+  4. **Priority 3 — Low-`G` Stop (`G_min < 6`)**: **`STOP_CONFIRMATORY_PROVEN_G_LT_6`** iff exact enrolled bounds AND complete aux & conflict graph; else **`STOP_CONFIRMATORY_UNPROVEN_G_MIN_LT_6`**.
+  5. **Priority 4 — Confirmatory Gate (`G_min >= 6`)**: **`ELIGIBLE_FOR_SEPARATE_CONFIRMATORY_PRELOCK_APPLICATION`** (still `confirmatory_real_data_promoted = False, downstream_status = "UNEXECUTED"`) iff all coverage/graph/feasibility/exact-bounds/power/control/conditional-independence gates pass.
+- **Ledger 4-Way `run_outcome` Taxonomy** (always binding `primary_r2_e1_routing`, `primary_r2_e1_stop_category`, `primary_r2_e2_routing`, `primary_r2_e2_stop_category`, and `missing_per_entry_completeness_ids` verbatim):
+  1. `FAILED_RETRIEVAL_OR_LOCAL_STEP` -> `COMPLETED_WITH_RETRIEVAL_OR_STEP_FAILURE` (any source/local-step failure, `frame_complete != True`, or reconciliation contradiction).
+  2. `COMPLETED_ELIGIBLE_PRELOCK` -> `COMPLETED_ONCE_VERIFIED` (complete coverage/graph and `>=1` primary `R2` question `ELIGIBLE`; if the other primary `R2` question is `UNPROVEN` or `STOP`, its independent limitation remains explicitly recorded in its own `routing` and `stop_category`).
+  3. `COMPLETED_PROVEN_SCIENTIFIC_STOP` -> `COMPLETED_ONCE_VERIFIED` (complete coverage/graph, neither `R2` question `ELIGIBLE`, AND BOTH `R2 E1` & `R2 E2` have proven stop categories `PROVEN_EMPTY_WITHIN_QUERIED_SCOPE` or `PROVEN_FAIL_EXACT_WITNESS`).
+  4. `COMPLETED_INCOMPLETE_COVERAGE_OR_UNPROVEN_HOLD` -> `COMPLETED_ONCE_VERIFIED_INCOMPLETE_OR_UNPROVEN` (retrieval/local steps succeeded, not `COMPLETED_ELIGIBLE_PRELOCK`, and at least one coverage/graph check is incomplete OR at least one primary `R2` question is `UNPROVEN_*`).
+
+---
+
+## 4. Future Frozen `V1.0` Live-Run Prerequisites (Strictly Separate Future Application)
+
+No live network request, real database read, or lock consumption is authorized by `RC6`. Only after bilateral offline `CONVERGED` on `RC6 / v6` will a dedicated live-enabled frozen release (`V1.0`) be packaged with frozen `0o444 0:0` annex, 4 modules, `historical_80_manifest`, `local_assets_manifest`, and non-self-referencing `live_manifest` for explicit dual-Codex live authorization.
