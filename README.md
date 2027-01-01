@@ -1,5 +1,6 @@
 # RNA-Pro: RNA & RNP All-Atom Structure Prediction with Zero-MSA 2D Priors, Calibrated Pairwise Ranking, and Training-Free Guided Diffusion
 
+[![hpolish_rna V4](https://img.shields.io/badge/hpolish__rna_V4--RidingH-CONDITIONAL_PASS_(11%2F11_Group_Probe%E2%89%A4raw_%7C_0.0%C3%85_Prot_Drift)-brightgreen.svg)](campaign3_hpolish_v4_20270101/reports/CAMPAIGN3_HPOLISH_RNA_V4_RELEASE_REPORT_20270101.md)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
 [![TFG RNP Card 6](https://img.shields.io/badge/TFG_RNP_Card--6-CLOSED_CONVERGED_(J_1%E2%86%9211%2F12_%7C_Y__prim_1%E2%86%923%2F12)-brightgreen.svg)](docs/TFG_RNP_STATUS_AND_BACKUP_20261231.md)
 [![TFG RNP Card 7](https://img.shields.io/badge/TFG_RNP_Card--7-v1.3_G%3D0_%7C_Card--7B_v2.0_G%3D1_CLOSED_(Option_B)-brightgreen.svg)](phase6_card7_rnp_cryoem_relpose/PHASE6_CARD7B_STAGE3_GATE1_V7_LIVE_REPORT.md)
@@ -14,6 +15,22 @@
 > - All formal evaluations enforce pure deterministic FP32 (`TF32=False`, Math SDPA, `LAYERNORM_TYPE=torch`), `C10/S5/200` (`f0`) / `C10/S10/200` (`f2` blind `infer`), and cryptographic `SHA256SUMS` verification.
 > - **`f1_locked_confirm`, `D_2025H2_Untouched70`, `E=2026`, `Sealed71`, `Lockbox`, `MC-BlindTest`, and `Rfam 15.1` remain strictly sealed/excluded.**
 > - *(Model checkpoints `.pt`, raw coordinate `.npz`, and sealed evaluation data are intentionally excluded via `.gitignore`.)*
+
+---
+
+## Live Update (`2027-01-01 07:25 UTC`) — `hpolish_rna` (`HpolishV4-RidingH`) Standalone Release + RNA–Small-Molecule/Ion & G4 Three-Campaign Closure (`CONVERGED §1–§63`)
+
+Three strictly `2021-09-30`-cutoff, zero-sealed-touch 3-agent campaigns (`agy_lead × codex_a × codex_b`, dual H800 FP32 deterministic) have converged with full SHA-256 verification:
+
+- **Campaign 3 — Production Package [`hpolish_rna/`](hpolish_rna/README.md) & FoldBench End-to-End Validation (`CONDITIONAL PASS`, [`CAMPAIGN3_HPOLISH_RNA_V4_RELEASE_REPORT_20270101.md`](campaign3_hpolish_v4_20270101/reports/CAMPAIGN3_HPOLISH_RNA_V4_RELEASE_REPORT_20270101.md))**:
+  - Zero-upstream-edit installable CLI (`pip install --no-deps ./hpolish_rna`; `python -m hpolish_rna polish --in pred.cif --out pred_polished.cif --mode v4_allh --device cpu --pb off --probe off --audit-json receipt.json`).
+  - **Differentiable Explicit Riding-Hydrogen `HpolishV4-RidingH`** (single first-principles recipe locked on W0 only, zero re-tuning) solved the Campaign 2 all-H Probe gap, achieving **`RNA Reduce/Probe <= raw`** across all **11/11** dev/blind/FoldBench strata while preserving 100% of existing `<2.0 Å` valid Top-1 hits (`v2` W0 `151→96`, `v1-def` W0 `172→93`; blind `Confirm-4` `168→105 / 247→241`; blind `X-Ray-4` `213→166 / 274→235`; blind `D2` `66→48`; FoldBench primary monomers `249→194 / 273→222`) and fixing Campaign 1's `6XJQ_A K2` counterexample (`14/37 → 0/0`).
+  - **Direct Official Protenix `.cif` FoldBench Validation (`54` native `.cif`s, `216` CLI runs, `3,008` SHA-256 files PASS)**: `0` execution errors, bit-exact repeat, `302,148` non-coordinate lines preserved, `90,024` frozen protein atoms `0.0 Å` drift, `4.2–4.7 s/structure` on CPU. Primary monomers `0→6/6` safe (`PASS`); primary RNPs `v2` `0→5/5` Top-1 (`14/15` all-seed, Probe `33→18`) and `v1-def` `0→2/5` (`12/15` all-seed, Probe `78→65`, `ΔInterface lDDT15 = -0.000135 / -0.000025`, `Fnat` unchanged → `CONDITIONAL`, ship with `receipt.json`; does not replace legacy G4 `HpolishV2`).
+- **Campaign 2 — RNA–Small-Molecule Ligand & Non-G4 RNA–Ion × RFM/TFG (`CONVERGED §56`, [`OVERNIGHT_RNA_LIGAND_ION_RFM_TFG_REPORT_20270101.md`](rna_ligand_tfg_20270101/reports/OVERNIGHT_RNA_LIGAND_ION_RFM_TFG_REPORT_20270101.md))**:
+  - Exposed official Protenix `has_clash=0/96` blind spot (`59/96` real `<2.0 Å` clashes under PoseBusters 0.7.1 + all-atom audit); `HpolishV3.1` lifted `v2` Top-1 full safety `2/16 → 16/16` (`v1-def` `2/16 → 14/16`) and rescued `100% (4/4)` geometric `<2 Å` Top-1 hits on both hosts (`v2 1→4/16`, `v1-def 2→4/16`, `ΔPLI = -0.0003..-0.0020`).
+  - Decisively falsified (`KILL`) blind zero-leak `RFM-PurePre21 + TFG` (dose ratio `1.0000 ± 4e-8`), both late (`94..159`) and early+mid (`20..159`) Oracle 2D-TFG (`0/9` & `0/6` `<2 Å`), Oracle Pocket-Footprint TFG (`0/9`), `K=3` Route B reranking, and fixed `2×Mg²⁺` co-folding (non-G4 D2 safe ion F1=`0.000`).
+- **Campaign 1 — RNA G-Quadruplex × Protenix × TFG (`CONVERGED §40`, [`FINAL_REPORT_RFM_PROTENIX_G4_TFG_20261231.md`](g4_tfg_20261231/reports/FINAL_REPORT_RFM_PROTENIX_G4_TFG_20261231.md))**:
+  - `protenix_base_default_v1.0.0 + 2×K⁺` (zero TFG + `HpolishV2`) replicated `17/30` rings & `6/12` complete safe G4 paths across `5/5` seeds (with honest disclosure of non-G4 `8K30_A` `+6.79 Å` degradation and Oracle TFG `0/3` KILL on `8EYU_A/8F0N_A`).
 
 ---
 
