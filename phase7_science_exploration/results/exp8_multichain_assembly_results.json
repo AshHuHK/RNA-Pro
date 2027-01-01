@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "cohort": "C5",
+      "tid": "T10",
+      "pdb": "9XZS",
+      "stoich": "2P/1R",
+      "obs_dq": 0.022397197957061146,
+      "refc_dq": 0.3714580790459968,
+      "arms": {
+        "1XL_per_copy_NS": {
+          "top1": 0.0695568546550285,
+          "top5": 0.06956350442087122,
+          "ifrel_top1": 0.06945586741680436,
+          "rel": {
+            "c15_pre": 652,
+            "c20_pre": 1587,
+            "c15_post": 5,
+            "c20_post": 48,
+            "max_bond_dev": 0.2699,
+            "mean_iface_shift_A": 0.573
+          }
+        },
+        "2XL_per_copy_NS": {
+          "top1": 0.07821099036438031,
+          "top5": 0.10202482135773898,
+          "ifrel_top1": 0.10187670265869711,
+          "rel": {
+            "c15_pre": 436,
+            "c20_pre": 1067,
+            "c15_post": 2,
+            "c20_post": 24,
+            "max_bond_dev": 0.2296,
+            "mean_iface_shift_A": 0.424
+          }
+        }
+      },
+      "wall_s": 11.78
+    },
+    {
+      "cohort": "C6",
+      "tid": "T12",
+      "pdb": "9V7X",
+      "stoich": "2P/2R_C2",
+      "obs_dq": 0.021629887653670698,
+      "refc_dq": 0.4414051848565972,
+      "arms": {
+        "C2_1XL_per_iface_NS": {
+          "top1": 0.24776262214138314,
+          "top5": 0.31253809713639474,
+          "ifrel_top1": 0.24590741510722391,
+          "rel": {
+            "c15_pre": 306,
+            "c20_pre": 703,
+            "c15_post": 2,
+            "c20_post": 26,
+            "max_bond_dev": 0.2137,
+            "mean_iface_shift_A": 0.334
+          }
+        },
+        "C2_2XL_per_iface_NS": {
+          "top1": 0.17287030164882589,
+          "top5": 0.28523712011876434,
+          "ifrel_top1": 0.14695548705592443,
+          "rel": {
+            "c15_pre": 308,
+            "c20_pre": 776,
+            "c15_post": 0,
+            "c20_post": 1,
+            "max_bond_dev": 0.0673,
+            "mean_iface_shift_A": 0.432
+          }
+        }
+      },
+      "wall_s": 17.14
+    }
+  ]
+}

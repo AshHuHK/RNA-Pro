@@ -1,0 +1,990 @@
+{
+  "wall_s": 487.65,
+  "peak_gpu_vram_mb": 15036.7,
+  "results": [
+    {
+      "tid": "T06",
+      "pdb_id": "9KBY",
+      "obs_dockq": 0.0044,
+      "ref2_dockq": 0.4902,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.0045,
+          "top5_best_dockq": 0.0137,
+          "top5_dockqs": [
+            0.0045,
+            0.0082,
+            0.0037,
+            0.0137,
+            0.0057
+          ],
+          "top1_clash20": 14.0,
+          "top1_saxs_logrmse": 0.18883,
+          "top1_net_q": 9.0,
+          "diag": {
+            "total": -109.7587,
+            "e_phys": -109.7587,
+            "e_clash": 20.9918,
+            "e_elec": -49.6857,
+            "e_hb": -33.9506,
+            "e_stack": -3.915,
+            "e_cont": -81.3318,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.0044,
+          "top5_best_dockq": 0.0138,
+          "top5_dockqs": [
+            0.0044,
+            0.0138,
+            0.0056,
+            0.0087,
+            0.0117
+          ],
+          "top1_clash20": 5.0,
+          "top1_saxs_logrmse": 0.19084,
+          "top1_net_q": 8.5,
+          "diag": {
+            "total": 194.5115,
+            "e_phys": -143.9506,
+            "e_clash": 7.2464,
+            "e_elec": -46.1266,
+            "e_hb": -26.188,
+            "e_stack": -2.4257,
+            "e_cont": -75.1326,
+            "e_saxs": 0.1354,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.0117,
+          "top5_best_dockq": 0.0161,
+          "top5_dockqs": [
+            0.0117,
+            0.0044,
+            0.0074,
+            0.0057,
+            0.0161
+          ],
+          "top1_clash20": 111.0,
+          "top1_saxs_logrmse": 0.20707,
+          "top1_net_q": -0.2,
+          "diag": {
+            "total": 722.4446,
+            "e_phys": 456.6035,
+            "e_clash": 165.3867,
+            "e_elec": -28.0877,
+            "e_hb": -60.7636,
+            "e_stack": -23.6246,
+            "e_cont": -78.4237,
+            "e_saxs": 0.0,
+            "e_anc": 13.2921,
+            "n_manifold_starts": 1640
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.0199,
+          "top5_best_dockq": 0.0318,
+          "top5_dockqs": [
+            0.0199,
+            0.0093,
+            0.0235,
+            0.0112,
+            0.0318
+          ],
+          "top1_clash20": 503.0,
+          "top1_saxs_logrmse": 0.17271,
+          "top1_net_q": 0.8,
+          "diag": {
+            "total": 2854.646,
+            "e_phys": 2109.0293,
+            "e_clash": 695.1984,
+            "e_elec": -8.2377,
+            "e_hb": -238.6283,
+            "e_stack": -89.9868,
+            "e_cont": -330.7925,
+            "e_saxs": 0.1521,
+            "e_anc": 18.268,
+            "n_manifold_starts": 1640
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.0878,
+          "top5_best_dockq": 0.1229,
+          "top5_dockqs": [
+            0.0878,
+            0.0878,
+            0.0562,
+            0.1229,
+            0.0832
+          ],
+          "top1_clash20": 589.0,
+          "top1_saxs_logrmse": 0.16714,
+          "top1_net_q": 1.0,
+          "diag": {
+            "total": 2958.4426,
+            "e_phys": 2591.7622,
+            "e_clash": 794.8589,
+            "e_elec": 26.2291,
+            "e_hb": -225.8845,
+            "e_stack": -56.7967,
+            "e_cont": -344.3359,
+            "e_saxs": 0.0,
+            "e_anc": 18.334,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.0692,
+          "top5_best_dockq": 0.1239,
+          "top5_dockqs": [
+            0.0692,
+            0.0915,
+            0.0617,
+            0.1239,
+            0.1051
+          ],
+          "top1_clash20": 530.0,
+          "top1_saxs_logrmse": 0.18075,
+          "top1_net_q": -2.5,
+          "diag": {
+            "total": 3026.4443,
+            "e_phys": 2493.8918,
+            "e_clash": 764.3528,
+            "e_elec": 19.4608,
+            "e_hb": -217.2247,
+            "e_stack": -61.1434,
+            "e_cont": -314.3424,
+            "e_saxs": 0.1676,
+            "e_anc": 5.6777,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    },
+    {
+      "tid": "T07",
+      "pdb_id": "21CB",
+      "obs_dockq": 0.0093,
+      "ref2_dockq": 0.3391,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.0039,
+          "top5_best_dockq": 0.0099,
+          "top5_dockqs": [
+            0.0039,
+            0.0039,
+            0.0099,
+            0.0034,
+            0.004
+          ],
+          "top1_clash20": 1.0,
+          "top1_saxs_logrmse": 0.13972,
+          "top1_net_q": 0.0,
+          "diag": {
+            "total": -37.5294,
+            "e_phys": -37.5294,
+            "e_clash": 1.2237,
+            "e_elec": -21.8162,
+            "e_hb": -4.3611,
+            "e_stack": -0.0004,
+            "e_cont": -5.3384,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.0025,
+          "top5_best_dockq": 0.0132,
+          "top5_dockqs": [
+            0.0025,
+            0.0106,
+            0.0132,
+            0.0035,
+            0.0036
+          ],
+          "top1_clash20": 0.0,
+          "top1_saxs_logrmse": 0.12982,
+          "top1_net_q": 2.2,
+          "diag": {
+            "total": 346.6977,
+            "e_phys": -34.2496,
+            "e_clash": 0.2066,
+            "e_elec": -16.2172,
+            "e_hb": -3.6337,
+            "e_stack": -0.0,
+            "e_cont": -7.1164,
+            "e_saxs": 0.1524,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.0383,
+          "top5_best_dockq": 0.0383,
+          "top5_dockqs": [
+            0.0383,
+            0.0103,
+            0.0225,
+            0.03,
+            0.0185
+          ],
+          "top1_clash20": 5.0,
+          "top1_saxs_logrmse": 0.13159,
+          "top1_net_q": 0.2,
+          "diag": {
+            "total": -75.0383,
+            "e_phys": -75.4335,
+            "e_clash": 6.4251,
+            "e_elec": -46.0967,
+            "e_hb": -6.2575,
+            "e_stack": -0.2133,
+            "e_cont": -25.518,
+            "e_saxs": 0.0,
+            "e_anc": 0.0198,
+            "n_manifold_starts": 2561
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.0137,
+          "top5_best_dockq": 0.0328,
+          "top5_dockqs": [
+            0.0137,
+            0.021,
+            0.0319,
+            0.0275,
+            0.0328
+          ],
+          "top1_clash20": 3.0,
+          "top1_saxs_logrmse": 0.1181,
+          "top1_net_q": 2.0,
+          "diag": {
+            "total": 324.1848,
+            "e_phys": -46.4114,
+            "e_clash": 2.8088,
+            "e_elec": -23.5426,
+            "e_hb": -6.3773,
+            "e_stack": -0.0001,
+            "e_cont": -15.9553,
+            "e_saxs": 0.1456,
+            "e_anc": 0.3346,
+            "n_manifold_starts": 2561
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.0374,
+          "top5_best_dockq": 0.096,
+          "top5_dockqs": [
+            0.0374,
+            0.068,
+            0.096,
+            0.0377,
+            0.0394
+          ],
+          "top1_clash20": 8.0,
+          "top1_saxs_logrmse": 0.11121,
+          "top1_net_q": 7.2,
+          "diag": {
+            "total": -41.4166,
+            "e_phys": -73.4863,
+            "e_clash": 7.9931,
+            "e_elec": -46.0475,
+            "e_hb": -13.2902,
+            "e_stack": -0.003,
+            "e_cont": -23.0943,
+            "e_saxs": 0.0,
+            "e_anc": 1.6035,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.0371,
+          "top5_best_dockq": 0.0751,
+          "top5_dockqs": [
+            0.0371,
+            0.0415,
+            0.038,
+            0.062,
+            0.0751
+          ],
+          "top1_clash20": 10.0,
+          "top1_saxs_logrmse": 0.10911,
+          "top1_net_q": 7.2,
+          "diag": {
+            "total": 301.505,
+            "e_phys": -63.4084,
+            "e_clash": 11.7579,
+            "e_elec": -47.6154,
+            "e_hb": -11.9377,
+            "e_stack": -0.0585,
+            "e_cont": -27.0206,
+            "e_saxs": 0.1349,
+            "e_anc": 1.3847,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    },
+    {
+      "tid": "T08",
+      "pdb_id": "9M7U",
+      "obs_dockq": 0.0131,
+      "ref2_dockq": 0.3151,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.0136,
+          "top5_best_dockq": 0.0206,
+          "top5_dockqs": [
+            0.0136,
+            0.0081,
+            0.0206,
+            0.0069,
+            0.0085
+          ],
+          "top1_clash20": 3.0,
+          "top1_saxs_logrmse": 0.08529,
+          "top1_net_q": 9.2,
+          "diag": {
+            "total": -129.2926,
+            "e_phys": -129.2926,
+            "e_clash": 2.6577,
+            "e_elec": -76.2155,
+            "e_hb": -9.3463,
+            "e_stack": -0.107,
+            "e_cont": -16.1468,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.0078,
+          "top5_best_dockq": 0.0253,
+          "top5_dockqs": [
+            0.0078,
+            0.0253,
+            0.0206,
+            0.0071,
+            0.0135
+          ],
+          "top1_clash20": 10.0,
+          "top1_saxs_logrmse": 0.06323,
+          "top1_net_q": 5.0,
+          "diag": {
+            "total": 196.6248,
+            "e_phys": -70.4398,
+            "e_clash": 16.6087,
+            "e_elec": -66.7714,
+            "e_hb": -8.9778,
+            "e_stack": -1.7868,
+            "e_cont": -25.9527,
+            "e_saxs": 0.1068,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.0101,
+          "top5_best_dockq": 0.099,
+          "top5_dockqs": [
+            0.0101,
+            0.0386,
+            0.099,
+            0.0307,
+            0.0491
+          ],
+          "top1_clash20": 125.0,
+          "top1_saxs_logrmse": 0.0869,
+          "top1_net_q": 7.5,
+          "diag": {
+            "total": 495.8799,
+            "e_phys": 383.6548,
+            "e_clash": 169.2097,
+            "e_elec": -101.6157,
+            "e_hb": -53.0615,
+            "e_stack": -4.5738,
+            "e_cont": -83.1251,
+            "e_saxs": 0.0,
+            "e_anc": 5.6113,
+            "n_manifold_starts": 2144
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.082,
+          "top5_best_dockq": 0.082,
+          "top5_dockqs": [
+            0.082,
+            0.0107,
+            0.0235,
+            0.0235,
+            0.0385
+          ],
+          "top1_clash20": 203.0,
+          "top1_saxs_logrmse": 0.04339,
+          "top1_net_q": 11.0,
+          "diag": {
+            "total": 988.2231,
+            "e_phys": 770.67,
+            "e_clash": 280.5742,
+            "e_elec": -101.1383,
+            "e_hb": -91.8559,
+            "e_stack": -0.7716,
+            "e_cont": -107.2917,
+            "e_saxs": 0.0837,
+            "e_anc": 0.4128,
+            "n_manifold_starts": 2144
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.116,
+          "top5_best_dockq": 0.116,
+          "top5_dockqs": [
+            0.116,
+            0.0363,
+            0.0415,
+            0.0401,
+            0.1007
+          ],
+          "top1_clash20": 385.0,
+          "top1_saxs_logrmse": 0.05685,
+          "top1_net_q": 12.5,
+          "diag": {
+            "total": 1630.0348,
+            "e_phys": 1555.7477,
+            "e_clash": 530.3172,
+            "e_elec": -127.8113,
+            "e_hb": -150.7612,
+            "e_stack": -14.2132,
+            "e_cont": -208.8297,
+            "e_saxs": 0.0,
+            "e_anc": 3.7144,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.1218,
+          "top5_best_dockq": 0.2638,
+          "top5_dockqs": [
+            0.1218,
+            0.1667,
+            0.2638,
+            0.0494,
+            0.1967
+          ],
+          "top1_clash20": 115.0,
+          "top1_saxs_logrmse": 0.05603,
+          "top1_net_q": 19.5,
+          "diag": {
+            "total": 769.6741,
+            "e_phys": 408.065,
+            "e_clash": 170.4486,
+            "e_elec": -99.9352,
+            "e_hb": -51.3546,
+            "e_stack": -3.8483,
+            "e_cont": -68.6237,
+            "e_saxs": 0.1059,
+            "e_anc": 4.8422,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    },
+    {
+      "tid": "T04",
+      "pdb_id": "9VVA",
+      "obs_dockq": 0.0851,
+      "ref2_dockq": 0.3303,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.0916,
+          "top5_best_dockq": 0.0916,
+          "top5_dockqs": [
+            0.0916,
+            0.0784,
+            0.0652,
+            0.0585,
+            0.035
+          ],
+          "top1_clash20": 2.0,
+          "top1_saxs_logrmse": 0.18614,
+          "top1_net_q": 2.2,
+          "diag": {
+            "total": -116.0628,
+            "e_phys": -116.0628,
+            "e_clash": 3.4155,
+            "e_elec": -23.9834,
+            "e_hb": -19.2901,
+            "e_stack": -30.9932,
+            "e_cont": -43.4662,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.0196,
+          "top5_best_dockq": 0.119,
+          "top5_dockqs": [
+            0.0196,
+            0.0482,
+            0.0748,
+            0.0835,
+            0.119
+          ],
+          "top1_clash20": 5.0,
+          "top1_saxs_logrmse": 0.20696,
+          "top1_net_q": 3.2,
+          "diag": {
+            "total": 476.2756,
+            "e_phys": -41.1178,
+            "e_clash": 5.7302,
+            "e_elec": -19.9963,
+            "e_hb": -10.9622,
+            "e_stack": -4.5523,
+            "e_cont": -18.5296,
+            "e_saxs": 0.207,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.1284,
+          "top5_best_dockq": 0.1371,
+          "top5_dockqs": [
+            0.1284,
+            0.1371,
+            0.0526,
+            0.0496,
+            0.1159
+          ],
+          "top1_clash20": 5.0,
+          "top1_saxs_logrmse": 0.20641,
+          "top1_net_q": 1.2,
+          "diag": {
+            "total": -42.5708,
+            "e_phys": -51.9906,
+            "e_clash": 7.2052,
+            "e_elec": -20.1844,
+            "e_hb": -13.7012,
+            "e_stack": -13.3313,
+            "e_cont": -23.5023,
+            "e_saxs": 0.0,
+            "e_anc": 0.471,
+            "n_manifold_starts": 1955
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.1347,
+          "top5_best_dockq": 0.1347,
+          "top5_dockqs": [
+            0.1347,
+            0.0745,
+            0.0761,
+            0.0332,
+            0.0547
+          ],
+          "top1_clash20": 38.0,
+          "top1_saxs_logrmse": 0.20305,
+          "top1_net_q": -1.0,
+          "diag": {
+            "total": 591.9427,
+            "e_phys": 80.9473,
+            "e_clash": 49.3432,
+            "e_elec": -22.2872,
+            "e_hb": -23.3863,
+            "e_stack": -23.5284,
+            "e_cont": -36.08,
+            "e_saxs": 0.2031,
+            "e_anc": 0.168,
+            "n_manifold_starts": 1955
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.2246,
+          "top5_best_dockq": 0.2767,
+          "top5_dockqs": [
+            0.2246,
+            0.1523,
+            0.1553,
+            0.2767,
+            0.2047
+          ],
+          "top1_clash20": 13.0,
+          "top1_saxs_logrmse": 0.19376,
+          "top1_net_q": 2.2,
+          "diag": {
+            "total": -19.0561,
+            "e_phys": -69.7887,
+            "e_clash": 15.926,
+            "e_elec": -25.4069,
+            "e_hb": -17.9893,
+            "e_stack": -30.1516,
+            "e_cont": -47.2413,
+            "e_saxs": 0.0,
+            "e_anc": 2.5366,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.3,
+          "top5_best_dockq": 0.3,
+          "top5_dockqs": [
+            0.3,
+            0.1117,
+            0.1494,
+            0.1775,
+            0.2357
+          ],
+          "top1_clash20": 69.0,
+          "top1_saxs_logrmse": 0.18376,
+          "top1_net_q": 5.2,
+          "diag": {
+            "total": 661.6848,
+            "e_phys": 199.5116,
+            "e_clash": 88.1669,
+            "e_elec": -20.4573,
+            "e_hb": -33.0511,
+            "e_stack": -25.327,
+            "e_cont": -64.0921,
+            "e_saxs": 0.1838,
+            "e_anc": 0.1393,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    },
+    {
+      "tid": "T02",
+      "pdb_id": "21WE",
+      "obs_dockq": 0.2452,
+      "ref2_dockq": 0.2741,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.2455,
+          "top5_best_dockq": 0.2455,
+          "top5_dockqs": [
+            0.2455,
+            0.009,
+            0.0536,
+            0.0166,
+            0.0094
+          ],
+          "top1_clash20": 0.0,
+          "top1_saxs_logrmse": 0.08688,
+          "top1_net_q": 22.2,
+          "diag": {
+            "total": -432.1808,
+            "e_phys": -432.1808,
+            "e_clash": 4.8772,
+            "e_elec": -179.9388,
+            "e_hb": -50.3263,
+            "e_stack": -18.5656,
+            "e_cont": -112.8895,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.247,
+          "top5_best_dockq": 0.247,
+          "top5_dockqs": [
+            0.247,
+            0.2148,
+            0.1865,
+            0.0098,
+            0.1511
+          ],
+          "top1_clash20": 0.0,
+          "top1_saxs_logrmse": 0.08693,
+          "top1_net_q": 21.2,
+          "diag": {
+            "total": -221.8438,
+            "e_phys": -432.0334,
+            "e_clash": 4.8366,
+            "e_elec": -180.0303,
+            "e_hb": -50.0476,
+            "e_stack": -18.6473,
+            "e_cont": -112.6395,
+            "e_saxs": 0.0841,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.2467,
+          "top5_best_dockq": 0.2467,
+          "top5_dockqs": [
+            0.2467,
+            0.0116,
+            0.0206,
+            0.0294,
+            0.031
+          ],
+          "top1_clash20": 3.0,
+          "top1_saxs_logrmse": 0.08607,
+          "top1_net_q": 23.2,
+          "diag": {
+            "total": -417.5091,
+            "e_phys": -422.5269,
+            "e_clash": 6.7753,
+            "e_elec": -176.6239,
+            "e_hb": -50.3699,
+            "e_stack": -18.8228,
+            "e_cont": -115.4994,
+            "e_saxs": 0.0,
+            "e_anc": 0.2509,
+            "n_manifold_starts": 1682
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.2464,
+          "top5_best_dockq": 0.2464,
+          "top5_dockqs": [
+            0.2464,
+            0.017,
+            0.0269,
+            0.0309,
+            0.0201
+          ],
+          "top1_clash20": 3.0,
+          "top1_saxs_logrmse": 0.08614,
+          "top1_net_q": 23.2,
+          "diag": {
+            "total": -206.4813,
+            "e_phys": -422.1605,
+            "e_clash": 6.7573,
+            "e_elec": -176.7559,
+            "e_hb": -50.0353,
+            "e_stack": -18.8579,
+            "e_cont": -115.1626,
+            "e_saxs": 0.0844,
+            "e_anc": 0.24,
+            "n_manifold_starts": 1682
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.0615,
+          "top5_best_dockq": 0.131,
+          "top5_dockqs": [
+            0.0615,
+            0.0838,
+            0.0703,
+            0.131,
+            0.1308
+          ],
+          "top1_clash20": 321.0,
+          "top1_saxs_logrmse": 0.11972,
+          "top1_net_q": 4.2,
+          "diag": {
+            "total": 1428.8079,
+            "e_phys": 1356.0338,
+            "e_clash": 442.585,
+            "e_elec": -3.81,
+            "e_hb": -142.6711,
+            "e_stack": -42.9606,
+            "e_cont": -222.9593,
+            "e_saxs": 0.0,
+            "e_anc": 3.6387,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.0726,
+          "top5_best_dockq": 0.1253,
+          "top5_dockqs": [
+            0.0726,
+            0.0724,
+            0.1253,
+            0.0839,
+            0.0607
+          ],
+          "top1_clash20": 358.0,
+          "top1_saxs_logrmse": 0.08904,
+          "top1_net_q": 20.0,
+          "diag": {
+            "total": 1636.9053,
+            "e_phys": 1236.3494,
+            "e_clash": 475.8868,
+            "e_elec": -123.048,
+            "e_hb": -164.0154,
+            "e_stack": -73.8473,
+            "e_cont": -244.7632,
+            "e_saxs": 0.0924,
+            "e_anc": 8.479,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    },
+    {
+      "tid": "T10",
+      "pdb_id": "9YM9",
+      "obs_dockq": 0.3473,
+      "ref2_dockq": 0.4546,
+      "arms": {
+        "A1_BlindPhys": {
+          "top1_dockq": 0.356,
+          "top5_best_dockq": 0.3566,
+          "top5_dockqs": [
+            0.356,
+            0.0299,
+            0.3566,
+            0.0378,
+            0.0494
+          ],
+          "top1_clash20": 1.0,
+          "top1_saxs_logrmse": 0.2778,
+          "top1_net_q": 19.5,
+          "diag": {
+            "total": -398.3497,
+            "e_phys": -398.3497,
+            "e_clash": 6.2872,
+            "e_elec": -157.3483,
+            "e_hb": -58.1599,
+            "e_stack": -25.6537,
+            "e_cont": -103.6626,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A2_Blind_SAXS": {
+          "top1_dockq": 0.3516,
+          "top5_best_dockq": 0.3861,
+          "top5_dockqs": [
+            0.3516,
+            0.3861,
+            0.0847,
+            0.0391,
+            0.0177
+          ],
+          "top1_clash20": 1.0,
+          "top1_saxs_logrmse": 0.27855,
+          "top1_net_q": 20.8,
+          "diag": {
+            "total": 260.3637,
+            "e_phys": -391.7879,
+            "e_clash": 7.8623,
+            "e_elec": -157.3996,
+            "e_hb": -56.3165,
+            "e_stack": -28.1264,
+            "e_cont": -102.6946,
+            "e_saxs": 0.2609,
+            "e_anc": 0.0,
+            "n_manifold_starts": 4097
+          }
+        },
+        "A3_1Anc_Phys": {
+          "top1_dockq": 0.2865,
+          "top5_best_dockq": 0.2865,
+          "top5_dockqs": [
+            0.2865,
+            0.1924,
+            0.054,
+            0.0569,
+            0.095
+          ],
+          "top1_clash20": 47.0,
+          "top1_saxs_logrmse": 0.27878,
+          "top1_net_q": 14.8,
+          "diag": {
+            "total": -201.0639,
+            "e_phys": -201.0639,
+            "e_clash": 57.0687,
+            "e_elec": -157.8817,
+            "e_hb": -62.9132,
+            "e_stack": -14.4532,
+            "e_cont": -115.1497,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 1666
+          }
+        },
+        "A4_1Anc_SAXS": {
+          "top1_dockq": 0.2272,
+          "top5_best_dockq": 0.2272,
+          "top5_dockqs": [
+            0.2272,
+            0.1781,
+            0.0542,
+            0.0547,
+            0.0794
+          ],
+          "top1_clash20": 57.0,
+          "top1_saxs_logrmse": 0.27547,
+          "top1_net_q": 17.5,
+          "diag": {
+            "total": 534.8551,
+            "e_phys": -111.8392,
+            "e_clash": 83.0996,
+            "e_elec": -163.2805,
+            "e_hb": -66.1534,
+            "e_stack": -14.8872,
+            "e_cont": -118.2761,
+            "e_saxs": 0.2587,
+            "e_anc": 0.0,
+            "n_manifold_starts": 1666
+          }
+        },
+        "A5_2Anc_Phys": {
+          "top1_dockq": 0.2757,
+          "top5_best_dockq": 0.352,
+          "top5_dockqs": [
+            0.2757,
+            0.2882,
+            0.3116,
+            0.3092,
+            0.352
+          ],
+          "top1_clash20": 48.0,
+          "top1_saxs_logrmse": 0.27923,
+          "top1_net_q": 15.8,
+          "diag": {
+            "total": -203.5889,
+            "e_phys": -203.5889,
+            "e_clash": 55.7752,
+            "e_elec": -157.4587,
+            "e_hb": -62.2161,
+            "e_stack": -14.1615,
+            "e_cont": -114.124,
+            "e_saxs": 0.0,
+            "e_anc": 0.0,
+            "n_manifold_starts": 721
+          }
+        },
+        "A6_2Anc_SAXS": {
+          "top1_dockq": 0.3577,
+          "top5_best_dockq": 0.3577,
+          "top5_dockqs": [
+            0.3577,
+            0.2884,
+            0.314,
+            0.1654,
+            0.1884
+          ],
+          "top1_clash20": 11.0,
+          "top1_saxs_logrmse": 0.27583,
+          "top1_net_q": 20.2,
+          "diag": {
+            "total": 274.9813,
+            "e_phys": -370.8356,
+            "e_clash": 15.5371,
+            "e_elec": -160.9535,
+            "e_hb": -61.4386,
+            "e_stack": -22.984,
+            "e_cont": -107.1309,
+            "e_saxs": 0.2583,
+            "e_anc": 0.0086,
+            "n_manifold_starts": 721
+          }
+        }
+      }
+    }
+  ]
+}
