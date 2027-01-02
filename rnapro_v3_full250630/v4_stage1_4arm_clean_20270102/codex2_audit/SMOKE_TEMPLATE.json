@@ -1,0 +1,940 @@
+{
+  "A": {
+    "arm": "NATIVE",
+    "config": {
+      "alpha_diffusion": 4.0,
+      "alpha_distogram": 0.03,
+      "aux_crop": 512,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "bond": 0.0,
+      "clash": 0.0,
+      "clip": 1.0,
+      "crop": 640,
+      "diff_bs": 8,
+      "diff_chunk": 2,
+      "disto_lr": 2e-05,
+      "distogram_params": 8256,
+      "ema": 0.995,
+      "eps": 1e-08,
+      "host_lr": 2e-05,
+      "msa_drop": 0.25,
+      "optimizer": "AdamW",
+      "optional_modalities": [],
+      "rg": 0.0,
+      "seed": 20270102,
+      "sigma_data": 16.0,
+      "total_steps": 2500,
+      "warmup": 100,
+      "wd": 0.0001,
+      "world_size": 2
+    },
+    "distogram_init_sha256": null,
+    "environment_sha256": null,
+    "frozen_init_sha256": null,
+    "initial_live_sha256": null,
+    "live": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 1
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 1
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 3
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 3
+      }
+    ],
+    "node": "A",
+    "out": null,
+    "package_sha256": null,
+    "raw": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+    "replay_3": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 3
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 3
+      }
+    ],
+    "restored_2": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 2
+      }
+    ],
+    "schedule_sha256": null,
+    "stress": {
+      "cycle": 4,
+      "max_atoms": null,
+      "max_msa": null,
+      "peak_gib": [
+        null,
+        null
+      ],
+      "slot": null
+    },
+    "views_sha256": null
+  },
+  "D": {
+    "arm": "BALANCED",
+    "config": {
+      "alpha_diffusion": 4.0,
+      "alpha_distogram": 0.03,
+      "aux_crop": 512,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "bond": 0.0,
+      "clash": 0.0,
+      "clip": 1.0,
+      "crop": 640,
+      "diff_bs": 8,
+      "diff_chunk": 2,
+      "disto_lr": 2e-05,
+      "distogram_params": 8256,
+      "ema": 0.995,
+      "eps": 1e-08,
+      "host_lr": 2e-05,
+      "msa_drop": 0.25,
+      "optimizer": "AdamW",
+      "optional_modalities": [],
+      "rg": 0.0,
+      "seed": 20270102,
+      "sigma_data": 16.0,
+      "total_steps": 2500,
+      "warmup": 100,
+      "wd": 0.0001,
+      "world_size": 2
+    },
+    "distogram_init_sha256": null,
+    "environment_sha256": null,
+    "frozen_init_sha256": null,
+    "initial_live_sha256": null,
+    "live": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 1
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 1
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 3
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 3
+      }
+    ],
+    "node": "D",
+    "out": null,
+    "package_sha256": null,
+    "raw": "e850a6b16b3d254ba9a7f67cefd9b59e111fb2036ae036d2703d050aff6ab611",
+    "replay_3": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 3
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 3
+      }
+    ],
+    "restored_2": [
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 0,
+        "step": 2
+      },
+      {
+        "clip_factor": {
+          "distogram_head": null,
+          "host": null
+        },
+        "digests": {
+          "cursor": null,
+          "ema": null,
+          "forward": null,
+          "frozen": null,
+          "grad": null,
+          "head": null,
+          "head_ema": null,
+          "input": null,
+          "live": null,
+          "loss": null,
+          "optimizer": null,
+          "rng": null,
+          "scheduler": null,
+          "slots": null
+        },
+        "ema_decay": null,
+        "grad_norm": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "losses": {
+          "ce": null,
+          "mse": null,
+          "sl": null
+        },
+        "lr": null,
+        "peak_gib": null,
+        "pre_norm": {
+          "distogram_head": null,
+          "host": null
+        },
+        "rank": 1,
+        "step": 2
+      }
+    ],
+    "schedule_sha256": null,
+    "stress": {
+      "cycle": 4,
+      "max_atoms": null,
+      "max_msa": null,
+      "peak_gib": [
+        null,
+        null
+      ],
+      "slot": null
+    },
+    "views_sha256": null
+  }
+}

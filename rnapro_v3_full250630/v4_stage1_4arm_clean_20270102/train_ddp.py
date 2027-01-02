@@ -253,6 +253,7 @@ def main():
     if not single:
         dist.init_process_group("nccl",timeout=timedelta(minutes=60))
     pause=parent/"PAUSE.json"
+    batches=None
     try:
         seed_all(SEED,device)
         h,ce=build(device)
@@ -369,8 +370,12 @@ def main():
             save(pause,dict(arm=args.arm,rank=rank,reason=type(err).__name__))
         raise
     finally:
-        if not single:
-            dist.destroy_process_group()
+        try:
+            if batches is not None:
+                batches.close()
+        finally:
+            if not single:
+                dist.destroy_process_group()
 
 
 if __name__=="__main__":

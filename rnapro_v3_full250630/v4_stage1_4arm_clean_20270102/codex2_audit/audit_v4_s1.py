@@ -30,7 +30,7 @@ def run(a):
     four = a.world_size==1
     if strict and not four:
         need(a.package_sha256==BUNDLE,"two-rank mode only for original bundle")
-    baseline=verify()
+    baseline=verify(legacy=not four)
     start = audit_static.inventory(strict,four)
     print("collecting signed sources and allocation",flush=True)
     import audit_tape
@@ -54,6 +54,10 @@ def run(a):
     contracts.setup()
     import torch
     torch.set_num_threads(1)
+    if four:
+        import audit_guard365
+        print("checking autocast, THP and prefetch workers",flush=True)
+        result["guard365"]=audit_guard365.exercise()
     result["environment"] = audit_static.env_receipt(P3, RAW_FILE, MSA)
     import audit_math
     print("checking independent dense objectives",flush=True)
@@ -91,7 +95,7 @@ def run(a):
         result["training_functions"] = audit_training.fingerprint()
     result["watch"] = watch.verify(P3)
     end = audit_static.inventory(strict,four)
-    need(verify()==baseline,"tape changed")
+    need(verify(legacy=not four)==baseline,"tape changed")
     changed = sorted(k for k,h in start["files"].items() if end["files"].get(k)!=h)
     need(not changed, "source changed during tests "+str(changed))
     result["snapshot"] = start
@@ -128,7 +132,7 @@ def run_dual(a):
                 env[k] = str(w)
             for k in ("PYTHONOPTIMIZE","PYTHONPATH","LOCAL_RANK","RANK","WORLD_SIZE","MASTER_ADDR","MASTER_PORT"):
                 env.pop(k,None)
-            env.update(PYTHONHASHSEED="0", CUDA_VISIBLE_DEVICES="")
+            env.update(PYTHONHASHSEED="0", CUDA_VISIBLE_DEVICES="", NUMPY_MADVISE_HUGEPAGE="0")
             cmd = [sys.executable,*flag,"-B",str(Path(__file__).resolve()),*sys.argv[1:],"--child",str(w/"child.json")]
             jobs.append((w,subprocess.Popen(cmd,env=env)))
         codes = [p.wait() for w,p in jobs]

@@ -108,6 +108,13 @@ def sources():
 
 
 def setup():
+    os.environ.setdefault("NUMPY_MADVISE_HUGEPAGE","0")
+    if sys.platform.startswith("linux"):
+        import ctypes
+        libc=ctypes.CDLL(None,use_errno=True)
+        if libc.prctl(41,1,0,0,0)!=0:  # PR_SET_THP_DISABLE, this process and its descendants
+            err=ctypes.get_errno()
+            raise OSError(err,"PR_SET_THP_DISABLE: "+os.strerror(err))
     os.environ.update(PROTENIX_ROOT_DIR=str(RT), LAYERNORM_TYPE="torch",
                       PYTHONDONTWRITEBYTECODE="1", CUBLAS_WORKSPACE_CONFIG=":4096:8")
     sys.dont_write_bytecode = True

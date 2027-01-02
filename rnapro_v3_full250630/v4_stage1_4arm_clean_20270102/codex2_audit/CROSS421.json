@@ -1,0 +1,109 @@
+{
+  "bundle": "7c26b31c5843aa69a538266b550c7ea8e7273b791ef7292f78685348057954f2",
+  "changed": [
+    "baseline",
+    "package_sha256",
+    "snapshot"
+  ],
+  "common": "5f1c75e5535c8e8c6cc208e0f75dd859cecc1c98f7ef30bf42d4ebe837ca1716",
+  "equal_sections": [
+    "baseline_reports",
+    "crop",
+    "decisions",
+    "environment",
+    "environment_lock",
+    "features",
+    "four",
+    "four_receipts",
+    "gate417",
+    "host",
+    "log_check",
+    "math",
+    "panel_tests",
+    "physical_sites",
+    "real_pair",
+    "smoke_negatives",
+    "state",
+    "tape",
+    "training",
+    "training_functions",
+    "virtual",
+    "watch",
+    "world_size"
+  ],
+  "guards": {
+    "bf16": {
+      "cached_trainable_grads": 0,
+      "cycles": 2,
+      "device": "cpu",
+      "forward": "9ddfe41413b23be6a9ddadd07c1b82aa5cb812d2bd1af49dc6811578cf9f7881",
+      "input_grad_both": true,
+      "uncached_exact_grads": 2
+    },
+    "parent_thp": 1,
+    "prefetch": {
+      "close": {
+        "blocked": 2,
+        "manager_stopped": true,
+        "reaped": 2,
+        "spawned": 2,
+        "thp": 1,
+        "under_5s": true
+      },
+      "drain": {
+        "blocked": 0,
+        "manager_stopped": true,
+        "reaped": 2,
+        "spawned": 2,
+        "thp": 1,
+        "under_5s": true
+      },
+      "error": {
+        "blocked": 1,
+        "manager_stopped": true,
+        "reaped": 2,
+        "spawned": 2,
+        "thp": 1,
+        "under_5s": true
+      }
+    },
+    "source": {
+      "host_negatives": 4,
+      "launch_before_python": true,
+      "training_finally": true
+    }
+  },
+  "implementation": [
+    "contracts.py",
+    "host.py",
+    "prefetch_v4.py",
+    "preflight.py",
+    "tests/test_v4_cpu.py",
+    "train_ddp.py"
+  ],
+  "launch_authorized": false,
+  "new": [
+    "guard365"
+  ],
+  "parent": "2ca137fdc6c65229345250aac3058ef677a625acd889710e8d6345e2fde3eed3",
+  "preflight": [
+    "-B",
+    "-O -B"
+  ],
+  "receipt": "0c90c8400375967dc45491a126c6ee0b1117e6cf038b8fd00b918d5ffdb2bd9c",
+  "seconds": {
+    "close": {
+      "0": 0.0708,
+      "1": 0.0776
+    },
+    "drain": {
+      "0": 0.933,
+      "1": 0.9604
+    },
+    "error": {
+      "0": 0.0643,
+      "1": 0.0678
+    }
+  },
+  "synthetic_faults_per_mode": 8
+}

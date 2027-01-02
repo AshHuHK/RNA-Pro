@@ -308,7 +308,7 @@ def run(roots,bundle,world=2,smoke_only=False):
     checked(ROOT/"SHA256SUMS",bundle)
     manifests(ROOT)
     manifests(HERE)
-    pins=verify()
+    pins=verify(legacy=world==2)
     tape=read(ROOT/"data_v4_2500/schedule.json")
     slots=tape["slots"]+tape["onehop_slots"]
     by_rank={(r,t):[q for q in slots if q["rank_owner"]==r and q["step"]==t]

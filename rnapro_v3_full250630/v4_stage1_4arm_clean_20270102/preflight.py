@@ -111,8 +111,8 @@ def verify_357():
     hashes={name:sha256 for sha256,name in (line.split("  ") for line in reference.read_text().splitlines())}
     stable={k:h for k,h in hashes.items() if k.startswith(("data_v4_2500/","reports/crops_",
                 "reports/prefetch_","reports/real_","reports/gloo_")) or
-                k in ("build_schedule.py","host.py","crop_safe.py","replay_crops.py","environment.json")}
-    require(len(stable)==18 and all(file_sha(ROOT/k)==h for k,h in stable.items()),"base evidence drift")
+                k in ("build_schedule.py","crop_safe.py","replay_crops.py","environment.json")}
+    require(len(stable)==17 and all(file_sha(ROOT/k)==h for k,h in stable.items()),"base evidence drift")
     return stable
 
 

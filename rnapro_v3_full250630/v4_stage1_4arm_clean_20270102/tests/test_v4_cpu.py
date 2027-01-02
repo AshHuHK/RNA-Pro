@@ -343,11 +343,105 @@ def four_gates():
     return "four-arm schema fixture passed"
 
 
+def trunk_autocast():
+    """Guard the autocast context enclosing the actual recycling call, even on CPU."""
+    import ast
+    import inspect
+    import host
+
+    def check(tree):
+        contexts=[(block,item.context_expr) for block in ast.walk(tree) if isinstance(block,ast.With)
+                  for item in block.items if isinstance(item.context_expr,ast.Call)
+                  and ast.unparse(item.context_expr.func)=="torch.autocast"]
+        require(len(contexts)==1,"trunk autocast context")
+        block,call=contexts[0]
+        require(any(isinstance(n,ast.Call) and ast.unparse(n.func)=="host.get_pairformer_output"
+                    for n in ast.walk(block)),"unprotected trunk recycle")
+        values=[kw.value for kw in call.keywords if kw.arg=="cache_enabled"]
+        require(len(values)==1 and isinstance(values[0],ast.Constant) and values[0].value is False,
+                "trunk must disable the autocast weight cache explicitly")
+        return call
+
+    tree=ast.parse(inspect.getsource(host.trunk))
+    call=check(tree)
+    flag=next(kw for kw in call.keywords if kw.arg=="cache_enabled")
+    flag.value=ast.Constant(value=True)
+    reject("trunk cache enabled",lambda:check(tree))
+    call.keywords.remove(flag)
+    reject("trunk cache omitted",lambda:check(tree))
+    return dict(cache_enabled=False,negative_controls=2)
+
+
+def _probe_thp():
+    if sys.platform.startswith("linux"):
+        import ctypes
+        require(ctypes.CDLL(None).prctl(42,0,0,0,0)==1,"THP still enabled")
+    require(os.environ.get("NUMPY_MADVISE_HUGEPAGE")=="0","NumPy huge pages")
+
+
+def _probe_start(scratch):
+    # The child checks inheritance before invoking any explicit worker setup.
+    _probe_thp()
+
+
+def _probe_batch(slot,view):
+    import io
+    import time
+    idx=slot["slot_idx"]
+    if idx:
+        (Path(view)/str(os.getpid())).touch()
+        time.sleep(30)
+    buf=io.BytesIO()
+    torch.save({"meta":{"slot_idx":idx}},buf)
+    return buf.getvalue()
+
+
+def process_guards():
+    import multiprocessing as mp
+    import tempfile
+    import time
+    from unittest.mock import patch
+    import prefetch_v4
+    from contracts import setup
+    setup()
+    _probe_thp()
+    require("export NUMPY_MADVISE_HUGEPAGE=0" in (ROOT/"launch_v4.sh").read_text().splitlines(),
+            "launcher THP setting")
+    with tempfile.TemporaryDirectory(dir=ROOT/"runtime") as path, \
+         patch.object(prefetch_v4,"pool_start",_probe_start), \
+         patch.object(prefetch_v4,"_packed",_probe_batch):
+        slots=[dict(slot_idx=i) for i in range(3)]
+        batches=prefetch_v4.samples(slots,[path]*3,path,workers=2)
+        try:
+            slot,_=next(batches)
+            require(slot==slots[0],"probe batch")
+            deadline=time.monotonic()+45.
+            while len(list(Path(path).iterdir()))<2 and time.monotonic()<deadline:
+                time.sleep(.02)
+            pids={int(p.name) for p in Path(path).iterdir()}
+            workers=[p for p in mp.active_children() if p.pid in pids]
+            require(len(workers)==2 and all(p.is_alive() for p in workers),"probe workers not busy")
+        finally:
+            start=time.monotonic()
+            batches.close()
+            elapsed=time.monotonic()-start
+        print("prefetch close seconds",round(elapsed,4),flush=True)
+        require(elapsed<5 and all(not p.is_alive() and p.exitcode is not None for p in workers),
+                "unfinished prefetch teardown")
+        for pid in pids:
+            try:
+                os.waitpid(pid,os.WNOHANG)
+            except ChildProcessError:
+                continue
+            raise ValueError("unreaped prefetch worker")
+    return dict(thp_disabled=True,spawn_inherited=True,closed_under_5s=True,reaped=2)
+
+
 def run():
     require(os.getenv("CUDA_VISIBLE_DEVICES")=="","CPU only")
     torch.set_num_threads(1)
     result=scan()
-    for fn in (geometry,lddt,msa,schedule,gates,four_gates):
+    for fn in (process_guards,trunk_autocast,geometry,lddt,msa,schedule,gates,four_gates):
         result[fn.__name__]=fn()
         print(fn.__name__,result[fn.__name__],flush=True)
     result["rejected"]=negative

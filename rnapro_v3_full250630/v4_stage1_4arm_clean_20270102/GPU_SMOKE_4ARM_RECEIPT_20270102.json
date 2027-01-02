@@ -1,0 +1,48 @@
+{
+  "bundle": "7c26b31c5843aa69a538266b550c7ea8e7273b791ef7292f78685348057954f2",
+  "codex1_section": 365,
+  "codex2_cpu_section": 421,
+  "codex2_cpu365_sha256": "0c90c8400375967dc45491a126c6ee0b1117e6cf038b8fd00b918d5ffdb2bd9c",
+  "compare_four_common_sha256": "d2afe84531e9c57ee70f73e05596ca35b9365b875773df600215e4cb1648b5d5",
+  "compare_four_status": "four_pass",
+  "audit_runs_smoke_status": "SMOKE_PASS_TIMING_PENDING",
+  "data_identity": "8166e8d8f657bb2bb2d2b52c681700944f19189b6bf2c0537b71612de3463ffa",
+  "world_size": 1,
+  "cross_arm_invariants": {
+    "common_contract": "724674ed7664c49d8f4cafb78c648aa85a95c02c8b33e6d70bd259f9782e5408",
+    "first_forward": "6854a090ed653765610decefcf9a38d09839e396dc2e0d0250d86f42b3947bfc",
+    "inputs": "603a46a73fd7d042d15ac6dc9d29a6866d38f1f7545f1621b244cebd8134c254",
+    "runtime": "e18f5e6a548f919c59751251979b5efa22b457eed93c300fe706923c672c7ea2",
+    "step1_slot0_common_sha256": "8e0375d7928304d0df856876f1737a7f53490a15049c3702b0ec8edafa78e183"
+  },
+  "arms": {
+    "NATIVE": {
+      "node": "kk-cpu--1f82b2d366e6-3tmrcgmfie", "gpu_id": 0, "cpu_range": "0-31",
+      "smoke_wall_s": [122.5, 117.8, 137.0], "stress_wall_s": 165.3,
+      "peak_reserved_gib": {"smoke": 38.53, "replay": 36.85, "stress": 42.08},
+      "replay_2_to_3_bitwise_equal": true,
+      "step3_sha256": "2470c26c65d1dce01ac55dd7af48528dc832c5d9072e171402c980472b9f9976"
+    },
+    "BALANCED": {
+      "node": "kk-cpu--1f82b2d366e6-3tmrcgmfie", "gpu_id": 1, "cpu_range": "32-63",
+      "smoke_wall_s": [126.4, 122.4, 139.4], "stress_wall_s": 169.1,
+      "peak_reserved_gib": {"smoke": 38.53, "replay": 36.85, "stress": 42.08},
+      "replay_2_to_3_bitwise_equal": true,
+      "step3_sha256": "09c15a41b5d5fbc5130644d53be32edaeed76f52590cffb91b29534842a3bd95"
+    },
+    "FRONTIER_TOPO": {
+      "node": "kk-cpu-3--e67adbfdd26b-ya7nd6hthf", "gpu_id": 0, "cpu_range": "0-31",
+      "smoke_wall_s": [133.9, 124.9, 125.6], "stress_wall_s": 165.7,
+      "peak_reserved_gib": {"smoke": 38.78, "replay": 37.04, "stress": 42.96},
+      "replay_2_to_3_bitwise_equal": true,
+      "step3_sha256": "da43deb1115702d658d39c06df24b985318bf46d5f22245ffb89def103e528da"
+    },
+    "SIGMA_MULTISCALE": {
+      "node": "kk-cpu-3--e67adbfdd26b-ya7nd6hthf", "gpu_id": 1, "cpu_range": "32-63",
+      "smoke_wall_s": [124.6, 110.8, 119.3], "stress_wall_s": 148.7,
+      "peak_reserved_gib": {"smoke": 38.53, "replay": 36.85, "stress": 40.21},
+      "replay_2_to_3_bitwise_equal": true,
+      "step3_sha256": "d0b2f23aefb4ccc6c78ae1a3698fbd893ab298d79d3e523813650e3882c1689f"
+    }
+  }
+}

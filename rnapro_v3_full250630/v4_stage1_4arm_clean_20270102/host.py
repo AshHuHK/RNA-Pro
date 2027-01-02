@@ -151,7 +151,7 @@ def trunk(host,ifd,n_cycle):
     require(1<=n_cycle<=4,"recycle count")
     ifd=update_input_feature_dict(host.relative_position_encoding.generate_relp(ifd))
     ifd["_v4_depths"]=[]
-    with torch.autocast(ifd["ref_pos"].device.type,dtype=torch.bfloat16,enabled=ifd["ref_pos"].is_cuda):
+    with torch.autocast(ifd["ref_pos"].device.type,dtype=torch.bfloat16,enabled=ifd["ref_pos"].is_cuda,cache_enabled=False):
         inp,s,z=host.get_pairformer_output(ifd,N_cycle=n_cycle,inplace_safe=False,chunk_size=None)
     require(len(ifd["_v4_depths"])==n_cycle,"one MSA call per cycle")
     require(z.requires_grad,"no last-cycle trunk gradient")

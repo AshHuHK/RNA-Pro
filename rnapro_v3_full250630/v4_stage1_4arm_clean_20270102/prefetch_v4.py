@@ -5,6 +5,7 @@ import io
 import os
 import random
 import tempfile
+import time
 import sys
 from collections import deque
 from concurrent.futures import ProcessPoolExecutor
@@ -263,8 +264,10 @@ def samples(seq,views,scratch,workers=3):
     require(1<=workers<=4,"worker limit")
     it=iter(seq)
     pending=deque()
-    with ProcessPoolExecutor(max_workers=workers,mp_context=mp.get_context("spawn"),
-                             initializer=pool_start,initargs=(scratch,)) as pool:
+    pool=ProcessPoolExecutor(max_workers=workers,mp_context=mp.get_context("spawn"),
+                             initializer=pool_start,initargs=(scratch,))
+    completed=False
+    try:
         def push():
             s=next(it,None)
             if s is not None:
@@ -278,4 +281,26 @@ def samples(seq,views,scratch,workers=3):
             sample=torch.load(io.BytesIO(raw),map_location="cpu",weights_only=False)
             require(s["slot_idx"]==sample["meta"]["slot_idx"],"prefetch cursor")
             yield s,sample
+        completed=True
+    finally:
+        if completed:
+            pool.shutdown(wait=True)
+        else:
+            # CPython 3.12 clears both references inside shutdown. Limit cleanup
+            # strictly to the workers belonging to this prefetch generator.
+            children=tuple((pool._processes or {}).values())
+            manager=pool._executor_manager_thread
+            pool.shutdown(wait=False,cancel_futures=True)
+            for child in children:
+                if child.is_alive():
+                    child.terminate()
+            deadline=time.monotonic()+5.
+            for child in children:
+                child.join(timeout=max(0.,deadline-time.monotonic()))
+            for child in children:
+                if child.is_alive():
+                    child.kill()
+                    child.join(timeout=5)
+            if manager is not None:
+                manager.join(timeout=5)
 
