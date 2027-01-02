@@ -1,0 +1,171 @@
+{
+  "baseline_mean": 0.351696,
+  "baseline_pass": 13,
+  "entries": [
+    {
+      "label": "Strict Blind: Track 2 Comp2 (0-param, 5t)",
+      "mean": 0.355409,
+      "delta": 0.003713,
+      "pass": 13,
+      "regressions": 0,
+      "new_pass": [],
+      "replacements": {
+        "9KBY": 0.0079,
+        "21CB": 0.0333,
+        "9M7U": 0.1027,
+        "9VVA": 0.0348,
+        "9XZQ": 0.058
+      }
+    },
+    {
+      "label": "Strict Blind: Track 2B OpenJaw Polar H-Bonds (5t)",
+      "mean": 0.359449,
+      "delta": 0.007753,
+      "pass": 13,
+      "regressions": 0,
+      "new_pass": [],
+      "replacements": {
+        "9KBY": 0.0229,
+        "21CB": 0.0079,
+        "9M7U": 0.0701,
+        "9VVA": 0.1694,
+        "9XZQ": 0.0634
+      }
+    },
+    {
+      "label": "Strict Blind: Track 2B OpenJaw Clean Contacts (5t)",
+      "mean": 0.360253,
+      "delta": 0.008557,
+      "pass": 13,
+      "regressions": 0,
+      "new_pass": [],
+      "replacements": {
+        "9KBY": 0.0229,
+        "21CB": 0.0079,
+        "9M7U": 0.0492,
+        "9VVA": 0.2096,
+        "9XZQ": 0.0634
+      }
+    },
+    {
+      "label": "Strict Blind: Track 2 T2_pi (5t)",
+      "mean": 0.361655,
+      "delta": 0.009959,
+      "pass": 13,
+      "regressions": 0,
+      "new_pass": [],
+      "replacements": {
+        "9KBY": 0.0159,
+        "21CB": 0.0075,
+        "9M7U": 0.1476,
+        "9VVA": 0.0669,
+        "9XZQ": 0.1488
+      }
+    },
+    {
+      "label": "Strict Blind: Track 2 + T1B/C/D MaskPR (6t, incl 21WE!)",
+      "mean": 0.370711,
+      "delta": 0.019015,
+      "pass": 14,
+      "regressions": 0,
+      "new_pass": [
+        "21WE(0.2458)"
+      ],
+      "replacements": {
+        "21WE": 0.2458,
+        "9VVA": 0.1758,
+        "9XZQ": 0.1703,
+        "9M7U": 0.1488,
+        "9KBY": 0.0598,
+        "21CB": 0.0333
+      }
+    },
+    {
+      "label": "Strict <=1-XL: Full Track 1+3+Exp8 (8 routed targets!)",
+      "mean": 0.384673,
+      "delta": 0.032977,
+      "pass": 16,
+      "regressions": 0,
+      "new_pass": [
+        "21WE(0.2458)",
+        "9VVA(0.2546)",
+        "9V7X(0.2580)"
+      ],
+      "replacements": {
+        "9KBY": 0.1358,
+        "21CB": 0.0594,
+        "9M7U": 0.1096,
+        "9VVA": 0.2546,
+        "9XZQ": 0.0696,
+        "9V7X": 0.258,
+        "9XZS": 0.0797,
+        "21WE": 0.2458
+      }
+    },
+    {
+      "label": "Strict <=2-XL (exact 2-XL on 7t + blind 21WE)",
+      "mean": 0.394067,
+      "delta": 0.042371,
+      "pass": 15,
+      "regressions": 0,
+      "new_pass": [
+        "9XZQ(0.3223)",
+        "21WE(0.2458)"
+      ],
+      "replacements": {
+        "9KBY": 0.197,
+        "21CB": 0.1,
+        "9M7U": 0.1267,
+        "9VVA": 0.1957,
+        "9XZQ": 0.3223,
+        "9V7X": 0.1476,
+        "9XZS": 0.1027,
+        "21WE": 0.2458
+      }
+    },
+    {
+      "label": "Strict 3-XL (6t at 3-XL + blind 21WE, 9V7X Obs)",
+      "mean": 0.378127,
+      "delta": 0.026431,
+      "pass": 15,
+      "regressions": 0,
+      "new_pass": [
+        "21WE(0.2458)",
+        "9KBY(0.2439)"
+      ],
+      "replacements": {
+        "9KBY": 0.2439,
+        "21CB": 0.133,
+        "9M7U": 0.0675,
+        "9VVA": 0.0567,
+        "9XZQ": 0.1287,
+        "9XZS": 0.1582,
+        "21WE": 0.2458
+      }
+    },
+    {
+      "label": "HETEROGENEOUS Best-Mechanism (all 8 SE(3) targets!)",
+      "mean": 0.407681,
+      "delta": 0.055985,
+      "pass": 18,
+      "regressions": 0,
+      "new_pass": [
+        "9XZQ(0.3223)",
+        "21WE(0.2458)",
+        "9VVA(0.2546)",
+        "9KBY(0.2439)",
+        "9V7X(0.2580)"
+      ],
+      "replacements": {
+        "21WE": 0.2458,
+        "9V7X": 0.258,
+        "9VVA": 0.2546,
+        "9XZQ": 0.3223,
+        "9KBY": 0.2439,
+        "9XZS": 0.1582,
+        "9M7U": 0.1488,
+        "21CB": 0.133
+      }
+    }
+  ]
+}

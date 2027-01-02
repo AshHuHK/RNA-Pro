@@ -1,0 +1,34 @@
+{
+  "2XL_rigid_NS": {
+    "pr_dockq_equal": 0.08056274180605719,
+    "pr_fnat_equal": 0.08333333333333333,
+    "pr_irmsd_equal": 6.37219831838229,
+    "pr_lrmsd_equal": 31.439671520379104,
+    "o3p_breaks": 0,
+    "c15_post": 2
+  },
+  "2XL_flex_RFM_NS": {
+    "pr_dockq_equal": 0.08737690701256356,
+    "pr_fnat_equal": 0.12698412698412698,
+    "pr_irmsd_equal": 6.671826875388779,
+    "pr_lrmsd_equal": 33.469074881306604,
+    "o3p_breaks": 0,
+    "c15_post": 3
+  },
+  "3XL_rigid_NS": {
+    "pr_dockq_equal": 0.11177050572309928,
+    "pr_fnat_equal": 0.15476190476190477,
+    "pr_irmsd_equal": 5.609079160032536,
+    "pr_lrmsd_equal": 27.738662393524077,
+    "o3p_breaks": 0,
+    "c15_post": 0
+  },
+  "3XL_flex_RFM_NS": {
+    "pr_dockq_equal": 0.15564054186039106,
+    "pr_fnat_equal": 0.28174603174603174,
+    "pr_irmsd_equal": 5.604781332815525,
+    "pr_lrmsd_equal": 27.786332920007958,
+    "o3p_breaks": 0,
+    "c15_post": 3
+  }
+}

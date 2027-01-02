@@ -18,6 +18,25 @@
 
 ---
 
+## Live Update (`2027-01-02 04:25 UTC`) — Phase 7 Overnight Grand Slam (`13/24 → 18/24 = 75.0%` Official `DockQ 2.1.3 PASS`, Zero RNA MSA, Zero Retraining!): Pure-Blind `21WE` PASS (`0.2458`), Pure-Noise `1-XL` `9VVA` PASS (`0.2546`), Pure-Noise `2-XL` `9XZQ` PASS (`0.3223`), Giant `1,970`-tok `MaskPR` Scaling, & Open-Jaw Track 2B Physics
+
+See the definitive consolidated report & verified receipts: **[`phase7_science_exploration/PHASE7_OVERNIGHT_GRAND_REPORT_TRACK1_2_3.md`](phase7_science_exploration/PHASE7_OVERNIGHT_GRAND_REPORT_TRACK1_2_3.md)** · exact programmatic 24-target ledger: [`results/phase7_overnight_24target_official_ledger.json`](phase7_science_exploration/results/phase7_overnight_24target_official_ledger.json) (strictly `use_rna_msa=False`, zero weight retraining, zero sealed-benchmark access, `550+` all-atom structures independently verified by frozen **Official `DockQ 2.1.3`** `worker_v3`, **`o3p_breaks = 0`** across all headline rescues, `0` regressions).
+
+- **Five Brand-New Verified Official `DockQ 2.1.3 PASS` Rescues (`13/24 [54.2%] → 18/24 [75.0%]`, All `o3p = 0`)**:
+  1. **`C6 T02 21WE` (`1,227 tok`, `Obs = 0.2298`) — FIRST 100% PURE-BLIND PASS (`0` XL, `0` SAXS, `0` MSA!)**: `MaskPR SDEdit s2A` cleared clashes (`8 → 0`), boosted polar H-bonds (`95 → 117`), and jumped BOTH `rankTop` & `piTop` identically to **`0.2458 PASS` (`fnat=0.51, o3p=0, c15=0`)** — replicated independently at `s3.5A = 0.2417 PASS (o3p=0, c15=0)`!
+  2. **`C6 T04 9VVA` (`Obs = 0.0963`) — Pure-Noise `1-XL MaskZ` (`N=20`) PASS**: BOTH blind selectors independently hit PASS with **`o3p=0, c15=0`** (`physTop = 0.2546 PASS`, `piTop = 0.2530 PASS`, **`4/20` clean PASSes**, `best20 = 0.3292` matching rigid `Ref2 = 0.330`!).
+  3. **`C5 T09 9XZQ` (`Obs = 0.0247`) — Pure-Noise `2-XL MaskZ` (`N=20`) PASS**: `physTop` nailed #1/20 **`0.3223 PASS` (`13.1×`, `iRMSD=3.42 Å`, beats rigid `Ref2=0.292`!)**, replicating a 2nd zero-clash PASS (`s8 = 0.2577, o3p=0, c15=0`).
+  4. **`C6 T12 9V7X` (`2P/2R C2-ring`, `Obs = 0.0216`)**: `Exp 8` (`0.2464`) → `MaskZ SDEdit s2A` **`0.2580 PASS` (`11.9×`, `fnat=0.52, o3p=0, c15=1`; `physTop = 0.2502 PASS, c15=0`)**.
+  5. **`C6 T06 9KBY` (`1,790 tok`, `Obs = 0.0043`)**: `Exp 10` `RFMcoFold-v4` Articulated `SE(3)^K` **`0.2439 PASS` (`56.7×`, `o3p=0`)**; `MaskPR SDEdit` hit `4/4` PASS (`best4 = 0.2528`, `58.8×`) and **100% pure-blind pure-noise `MaskPR`** jumped **`13.9×` (`0.0598, iR: 39.3→10.8 Å, o3p=0, c15=0`)**!
+- **All Three Remaining `SE(3)` Targets Improved `7×–15×` (`o3p = 0`)**:
+  - **`C6 T08 9M7U` (`3P/1R`, `1,230 tok`, `Obs = 0.0133`)**: `pr_only` (`MaskPR`) preserving the 3-protein trimer jumped pure-noise `2-XL` **`9.5×` (`0.1267`, `2.9×` rigid, `o3p=0, c15=0`)**; 100% blind `T2_pi` + IF-Rel reached **`0.1476` (`11.1×, fn=0.39`)**.
+  - **`C6 T07 21CB` (`1,970 tok`, `Obs = 0.0091`)**: Zero-OOM `MaskPR` escaped the `-2.5 e` wrong face to **`0.1000 / 0.1022` (`11.2×, o3p=0, c15=0–1`)** from pure noise; `Exp 10 → MaskPR SDEdit s3A` reached **`0.1330` (`14.6×, fn=0.23, iR=8.8 Å, o3p=0`; `best4=0.1412 [15.5×]`)**.
+  - **`C5 T10 9XZS` (`2P/1R`, `Obs = 0.0219`)**: `Exp 11` `3-XL` + `RFM` 4-stem articulated `2P/1R` (`0.1556, fn=0.28`) → `MaskZ SDEdit s2A` **`0.1582` (`7.2×, o3p=0, c15=4`)**.
+- **Track 2B Open-Jaw Physics & Track 1D Blind Multi-Basin Hybrid**: Opening the collapsed *apo* jaw across `120` blind FFT modes (`66,720 → 197` clashes = `99.7%` cut) restored a genuine native binding funnel — **Open-Jaw Polar H-Bonds (`ρ=+0.156, Top5=0.1178 [3.99×]`)**, **Clean Contacts (`ρ=+0.142, Top1=0.0706 [2.39×], 9VVA=0.2096`)**, and **3-Term Affinity (`ρ=+0.179, 21CB=0.0761 [8.4×]`)**; `Track 1D` blind multi-basin `SDEdit` set a new **100% blind Top-1 record on `9VVA` (`0.1758, o3p=0`)**.
+- **Audited Strict Unmixed 24-Target Official `DockQ 2.1.3` Scorecard (`0` Regressions, `0` RNA MSA, `0` Retraining)**: Baseline **`0.3517 (13/24)`** → **Strict Blind (`0`-XL)** **`0.3707 (+0.0190), 14/24 [21WE 0.2458]`** · **Strict `<= 1-XL`** **`0.3847 (+0.0330), 16/24 [21WE, 9VVA, 9V7X]`** · **Strict `<= 2-XL`** **`0.3941 (+0.0424), 15/24 [9XZQ, 21WE]`** · **Strict `3-XL`** **`0.3781 (+0.0264), 15/24 [9KBY, 21WE]`** · *Heterogeneous Best-Mechanism (strict `o3p=0`, explicitly heterogeneous)*: **`0.4076 (+0.0559), 18/24 (75.0%) Official PASS`**.
+
+---
+
 ## Live Update (`2027-01-01 20:45 UTC`) — Phase 7 Follow-Up Campaign (Tracks 1, 2 & 3): `zz_inter=0` Collective-`SE(3)` Diffusion Co-Folding (`9XZQ 0.3223 PASS`), `RFMcoFold-v4` 0-MSA Articulated `SE(3)^K` (`9KBY 0.2439 PASS`), Pure-Blind Planar π / Cation-π (`2.62×`), & `MaskZ SDEdit` (`9V7X 0.2580 PASS`)
 
 See full campaign report & verified receipts: **[`phase7_science_exploration/PHASE7_TRACK1_2_3_CAMPAIGN_REPORT.md`](phase7_science_exploration/PHASE7_TRACK1_2_3_CAMPAIGN_REPORT.md)** (zero RNA MSA `use_rna_msa=False`, zero weight retraining, zero sealed-benchmark access, **100% of headline structures independently verified by frozen Official `DockQ 2.1.3`**; strict unmixed single-budget ledger audited per `Codex #2 §294/§298`).

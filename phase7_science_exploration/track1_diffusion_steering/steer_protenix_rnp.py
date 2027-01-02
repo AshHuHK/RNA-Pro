@@ -1560,16 +1560,21 @@ def extract_loose_xl_pairs(
         if not cands:
             continue
         chosen = [cands[0]]
-        if n_xl_per_iface >= 2:
-            p0 = cands[0][3]
-            far = [x for x in cands[1:] if float(np.linalg.norm(x[3] - p0)) >= 12.0]
+        while len(chosen) < n_xl_per_iface and len(chosen) < len(cands):
+            chosen_ids = {(x[1], x[2]) for x in chosen}
+            rem = [x for x in cands if (x[1], x[2]) not in chosen_ids]
+            if not rem:
+                break
+            far = [x for x in rem if min(float(np.linalg.norm(x[3] - c[3])) for c in chosen) >= 12.0]
             if not far:
-                far = [x for x in cands[1:] if float(np.linalg.norm(x[3] - p0)) >= 10.0]
+                far = [x for x in rem if min(float(np.linalg.norm(x[3] - c[3])) for c in chosen) >= 10.0]
             if far:
                 far.sort(key=lambda x: x[0])
                 chosen.append(far[0])
-            elif len(cands) > 1:
-                chosen.append(cands[-1])
+            else:
+                # Fallback: pick candidate maximizing minimum distance to already chosen anchors
+                rem.sort(key=lambda x: -min(float(np.linalg.norm(x[3] - c[3])) for c in chosen))
+                chosen.append(rem[0])
         for _, pi_g, ri_g, _ in chosen[:n_xl_per_iface]:
             all_anchors.append((pi_g, ri_g))
 
