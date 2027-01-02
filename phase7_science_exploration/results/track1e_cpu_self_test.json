@@ -1,0 +1,76 @@
+{
+  "status": "ALL_PASSED",
+  "targets": [
+    {
+      "pdb": "9XZQ",
+      "n_prot_patch": 12,
+      "n_rna_patch": 10,
+      "n_rfm_stems": 4,
+      "stem_atom_sizes": [
+        342,
+        345,
+        444,
+        380
+      ],
+      "autograd_checks": {
+        "prot_patch": {
+          "e": 0.0,
+          "rel_err": 0.0,
+          "pass": true
+        },
+        "rna_patch": {
+          "e": 149.7796,
+          "rel_err": 1.838e-09,
+          "pass": true
+        },
+        "dual_patch": {
+          "e": 252.3315,
+          "rel_err": 9.22e-10,
+          "pass": true
+        }
+      },
+      "se3_invariance_diff": 2.558e-13,
+      "sim_energy": [
+        -176.15,
+        -728.12
+      ],
+      "sim_o3p_breaks": 0
+    },
+    {
+      "pdb": "9M7U",
+      "n_prot_patch": 10,
+      "n_rna_patch": 8,
+      "n_rfm_stems": 4,
+      "stem_atom_sizes": [
+        385,
+        405,
+        402,
+        405
+      ],
+      "autograd_checks": {
+        "prot_patch": {
+          "e": 1652.4032,
+          "rel_err": 4.753e-09,
+          "pass": true
+        },
+        "rna_patch": {
+          "e": 1216.3602,
+          "rel_err": 1.847e-09,
+          "pass": true
+        },
+        "dual_patch": {
+          "e": 2505.9232,
+          "rel_err": 1.722e-09,
+          "pass": true
+        }
+      },
+      "se3_invariance_diff": 0.0,
+      "sim_energy": [
+        2230.76,
+        956.33
+      ],
+      "sim_o3p_breaks": 0
+    }
+  ],
+  "wall_s": 66.93
+}
