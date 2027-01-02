@@ -1,0 +1,3 @@
+# NON_PRODUCTION_RESEARCH · Stage 2 HOLD
+numpy
+scipy
